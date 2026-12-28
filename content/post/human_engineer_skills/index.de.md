@@ -32,13 +32,13 @@ Die Formel für diese Attention-Berechnung lautet wie folgt:
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Hierbei sind $Q$ (Query), $K$ (Key) und $V$ (Value) lineare Transformationen der Eingabesequenz, und $d_k$ ist die Dimension der Keys.
-Die größte Einschränkung bei dieser Berechnung ist der Rechenaufwand, der mit der Matrixmultiplikation $QK^T$ einhergeht. Wenn die Eingabesequenz (Anzahl der Token) $N$ ist, steigt dieser Rechenaufwand sowohl zeitlich als auch räumlich (Speicher) in der Größenordnung von $O(N^2)$.
+Bei standardmäßiger dichter Self-Attention benötigt die Multiplikation $QK^T$ Rechenaufwand der Ordnung $O(N^2 \cdot d)$. Wird die $N \times N$-Matrix der Attention-Scores vollständig materialisiert, benötigt sie Speicher der Ordnung $O(N^2)$. Der Speicherbedarf hängt von der Implementierung ab; manche Algorithmen speichern diese Matrix nicht vollständig.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-In den letzten Jahren wurden Fortschritte bei Hardware-Optimierungen wie FlashAttention, Sparse Attention und sogar alternativen Architekturen wie Mamba ([State](https://kenji.blog/de/p/iac-infrastructure-as-code-terraform/) Space Models) erzielt, die in linearer Zeit $O(N)$ verarbeitet werden können. Dennoch bleibt es extrem schwierig, „einen unendlichen Kontext vollständig zu verstehen und eine global optimierte Ausgabe zu generieren“.
+[FlashAttention](https://arxiv.org/abs/2205.14135) reduziert durch Kachelung den Datentransfer zwischen GPU-Speicherebenen; der Rechenaufwand dichter Attention bleibt quadratisch zur Sequenzlänge. Sparse Attention kann den Aufwand durch eingeschränkte Interaktionen reduzieren. [Mamba](https://arxiv.org/abs/2312.00752) ist eine eigenständige Architektur mit selektiven State-Space-Modellen und linearer Skalierung mit der Sequenzlänge in der untersuchten Implementierung; ein Vergleich hängt von Aufgabe und Ressourcen ab.
 
-Selbst wenn das Kontextfenster physisch vergrößert werden könnte, tritt das Phänomen „Lost in the Middle“ (Verlust mittlerer Informationen) auf. LLMs lassen sich stark von den Informationen am Anfang und Ende eines Prompts beeinflussen und neigen dazu, in der Mitte platzierte wichtige Anforderungen oder Einschränkungen zu ignorieren. Dies ist der Grund, warum eine KI, der man den gesamten Quellcode eines Unternehmenssystems mit Zehntausenden von Zeilen übergibt und die angewiesen wird, „ein optimales Refactoring durchzuführen“, lokal korrekten, aber im Gesamtsystem fehlerhaften Code generiert.
+Einige Tests zur Suche und Beantwortung von Fragen in langen Kontexten zeigen, dass die Leistung mancher Modelle von der Position relevanter Informationen abhängt: Sie kann höher sein, wenn Informationen am Anfang oder Ende stehen, und sinken, wenn sie in der Mitte stehen ([Studie Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)). Das bedeutet nicht, dass jedes Modell bei jeder Aufgabe mittlere Inhalte ignoriert.
 
 ### 1.2 Eigenschaften von probabilistischen generativen Modellen und „Halluzinationen“
 
@@ -51,7 +51,7 @@ Bugs, bei denen nicht existierende, fiktive Bibliotheksfunktionen aufgerufen wer
 
 ### 1.3 Fehlen von Real-World Grounding
 
-KI besitzt nicht die Fähigkeit, „physische Einschränkungen“ oder „reale Geschäftsbeschränkungen“ instinktiv zu verstehen (Grounding). Beispielsweise kann sie die geschäftliche Realität „Wenn die Latenz der Zahlungsabwicklung um 100 ms steigt, sinkt die Conversion-Rate um 5 %“ oder das umgebungsspezifische implizite Wissen „Diese Legacy-Datenbank führt um 2 Uhr morgens eine Stapelverarbeitung durch, weshalb Transaktionen in diesem Zeitraum zu Timeouts neigen“ nicht berücksichtigen, es sei denn, dies wird ihr explizit als Text mitgeteilt.
+KI erhält physische Einschränkungen sowie geschäfts- und umgebungsspezifische Informationen nicht automatisch. Wie sich etwa eine Verzögerung bei der Zahlungsabwicklung auf Conversions oder ein nächtlicher Batchlauf in einer Legacy-Datenbank auf Transaktionen auswirkt, lässt sich ohne verlässliche Messdaten und Betriebskontext nicht zuverlässig beurteilen.
 
 Angesichts dieser technischen und strukturellen Grenzen erweist sich KI als ein hervorragendes Werkzeug zur „schnellen Generierung von Code für klar definierte, enge Bereiche (Funktionen, Klassen, Module)“. Die Fähigkeit jedoch, „aus vagen Anforderungen ein komplettes System zu entwerfen und dieses mit den Gegebenheiten der realen Welt abzugleichen“, bleibt ein Bereich, den nur Menschen beherrschen.
 
@@ -116,7 +116,7 @@ Anstatt die KI anzuweisen, „das gesamte System zu erstellen“, delegiert der 
 
 ## 4. Menschliche Fähigkeit ③: Architekturdesign und Skalierung verteilter Systeme
 
-Moderne Software hat sich von Monolithen, die auf einem einzigen Server laufen, zu Cloud-nativen [Microservices](https://kenji.blog/de/p/microservices-architecture-bff-api-gateway/)-Architekturen und ereignisgesteuerten Architekturen ([Event-Driven](https://kenji.blog/de/p/event-driven-architecture-async/) Architecture) entwickelt. Der Entwurf solcher verteilten Systeme ist für eine KI, die nur lokale Logik optimieren kann, ein äußerst schwieriges Terrain.
+Der Entwurf verteilter Systeme erfordert die Betrachtung des Zusammenspiels von Teilausfällen, Partitionen, Wiederholungen und Datenkonsistenz. KI-Werkzeuge können Analyse und Implementierung unterstützen; Ergebnisse müssen jedoch gegen die Systemanforderungen geprüft werden.
 
 ### 4.1 CAP-Theorem und Kompromissentscheidungen
 
@@ -126,7 +126,7 @@ Das CAP-Theorem bedeutet nicht, dass ein System jederzeit beliebige zwei von dre
 - **Availability (Verfügbarkeit)**: Anfragen an nicht ausgefallene Knoten erhalten auch während einer Partition eine Antwort
 - **Partition Tolerance (Partitionstoleranz)**: Das System hat ein definiertes Verhalten, obwohl Kommunikation zwischen Knoten verzögert wird oder ausfällt
 
-Während einer Partition kann ein konsistenzorientierter Entwurf (CP) Anfragen verzögern oder ablehnen, um die Konsistenz zu bewahren. Ein verfügbarkeitsorientierter Entwurf (AP) kann von beiden Seiten aus mit veralteten oder widersprüchlichen Werten antworten, die später abgeglichen werden. CP und AP bezeichnen Entwurfsentscheidungen während einer Partition; sie teilen nicht jedes System oder jede Anfrage pauschal in eine feste Auswahl von zwei Eigenschaften ein.
+KI kann Optionen vergleichen und Risiken sichtbar machen. Die Entscheidung, welche Risiken akzeptabel sind, erfordert jedoch klare Geschäftskriterien und eine verantwortliche Person. Werkzeuge sollten diese Entscheidung unterstützen, nicht Prüfung und Verantwortung ersetzen.
 
 ### 4.2 Asynchrone Kommunikation und [Eventual Consistency](https://kenji.blog/de/p/cap-theorem-distributed-systems-tradeoff/)
 
@@ -158,9 +158,9 @@ Ingenieure müssen die „drei Säulen der Observability“ – Logs, Metriken u
 
 ### 5.2 Umgebungsabhängige Bugs und Chaos Engineering
 
-„Bugs, die in der lokalen oder Testumgebung nicht reproduzierbar sind, sondern nur zu Spitzenzeiten in der Produktionsumgebung auftreten“ – wie Speicherlecks, Datenbank-Deadlocks, Erschöpfung von Verbindungspools oder Netzwerk-Paketverluste – werden durch statische Analyse des Quellcodes niemals gefunden.
+Statische Analyse allein erkennt solche Laufzeitprobleme möglicherweise nicht; wichtig sind zusätzlich Telemetriedaten aus dem Betrieb sowie reproduzierbare Tests oder Lasttests.
 
-Menschliche Ingenieure beobachten die Metriken der Produktionsumgebung, stellen Hypothesen auf, analysieren Thread-Dumps oder [Heap](https://kenji.blog/de/p/c-language-pointers-memory-management-stack-heap/)-Dumps und identifizieren Engpässe. Eine KI kann kein Terminal öffnen, um die Prozesse eines Produktionsservers direkt zu profilieren (was aus Sicherheitsgründen auch nicht erlaubt sein sollte).
+Ein KI-Agent kann mit geeigneten Werkzeugen und begrenzten Berechtigungen bei der Analyse von Telemetriedaten oder bei eingeschränkten Diagnosen helfen. Produktionszugriff sollte auf das nötige Minimum beschränkt, menschlich freigegeben und auditierbar sein.
 Je komplexer Systeme werden, desto schneller steigt der Wert von Ingenieuren, die über „Low-Level-Wissen“ (physische Infrastruktur, Netzwerkprotokolle, OS-Kernel-Tuning) und die Fähigkeit zu „intuitiver Hypothesenbildung“ verfügen.
 
 ---

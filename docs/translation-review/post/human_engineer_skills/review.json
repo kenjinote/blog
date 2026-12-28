@@ -5,25 +5,25 @@
     "post/human_engineer_skills/index.ar.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ar.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "d7e002889ea7d75219f777dfeaaf00aeca30336227722e011a556dfd74678a27",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "b6d0189bb4c504b2dc46152126979cd2b5295b284d25fb492c19eaad5c2c933c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -31,15 +31,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -49,25 +65,25 @@
     "post/human_engineer_skills/index.de.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.de.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "2ed79151316a913eb35e260179d50ea8c4a3e4fa84c5eccc4006c4cbdb843cdf",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "f5c023251a2b33c4d891ab16cedf1239739b10f22275b75f45ce324d8f18f68b",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -75,15 +91,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -93,25 +125,25 @@
     "post/human_engineer_skills/index.en.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.en.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "ec55ece2e5c05f5e9153c8d680130a4c8fc7c62f212147d5e90a96a3fab8321c",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "a843029149191ef7c2e1903b6dd3b710c848037b059b39e78b809ef1f70a3c79",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -119,15 +151,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -137,25 +185,25 @@
     "post/human_engineer_skills/index.es.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.es.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "fce8691e61d981fb21d80f75a58b01f998ea4a6c79e60344a05e5f87c86b3d55",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "ce44b34843fe686c1ec196a539309d48b985a2df7367830380e992766588cc4c",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -163,15 +211,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -181,25 +245,25 @@
     "post/human_engineer_skills/index.fr.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.fr.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "7631604ee6d68ec0c653f7dbd5bd2191031b06af75f1a8a2b6fba0424e711100",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "f1618ff327a81a828e32e0110e6389082590bb61c487269a18c839e56e7d5714",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -207,15 +271,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -225,25 +305,25 @@
     "post/human_engineer_skills/index.hi.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.hi.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "c81d1d29d99497c5fc2145a3ad48a8145698cf9f2459529112a2f778f1fc83c6",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "afe4df7d7000e78ca2bb572ecfcbbb2ad31f9863f4b4a3c80b232467d942fab1",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -251,15 +331,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -269,25 +365,25 @@
     "post/human_engineer_skills/index.id.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.id.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "8a953e73b500ef04ea8969842056505e581870a5c7b4ad58381919fadce640d3",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "78e9cb9ddf1243141f0454257d959b9791ca6b2f8d239f01140eebca446070d4",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -295,15 +391,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -313,25 +425,25 @@
     "post/human_engineer_skills/index.ko.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ko.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "54aef2131f8ff24ada0f460f78b79db5810350cfd009cbe7003fdeca5c86f015",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "295452d3059bfe1d65004a020d3c0c5a8eae044b551a22fe465e328d5ee43937",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -339,15 +451,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -357,25 +485,25 @@
     "post/human_engineer_skills/index.pt.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.pt.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "b487c5c080965b9e0ef43afd3b34409c86ef16b8952386067620e93b081331bf",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "31a9fdbdc50636039c9e372f4c9d5d53929809ebce63ac5c9d96587a5ebe879d",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -383,15 +511,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -401,25 +545,25 @@
     "post/human_engineer_skills/index.ru.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.ru.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "7ab6035fda367fba4b97f10c52b84c6dd612fad601c2811d8fc789bf9cf85f96",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "8aa7e79d03fb1bf3d4caf5f08f78213d310f791f79fe7b4856f1a96271c7a2cd",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -427,15 +571,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -445,25 +605,25 @@
     "post/human_engineer_skills/index.zh-cn.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-cn.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "f61e223213aa22b9e8a910b6f6dd3b01e8586c4f885219695709788135db5932",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "1d44e21301bd3f3dba7d3af8915a885e7dd0aba767444e709b145de84fe2ec1e",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -471,15 +631,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"
@@ -489,25 +665,25 @@
     "post/human_engineer_skills/index.zh-tw.md": {
       "source": "post/human_engineer_skills/index.md",
       "translation": "post/human_engineer_skills/index.zh-tw.md",
-      "sourceHash": "f7ba104dab2eefa0afab9a1e0c5ebaaa220354b0cf1dd4fee4fa842a3e88263c",
-      "translationHash": "fece3b9ae329866eb4067e445644978427e46b4dc431f2481004be9fcc93571e",
+      "sourceHash": "9c417f8e9d29114c6f6e7c396bb936411514f020c2bfb65a8c37de43de6bab01",
+      "translationHash": "cf66b74d3a635848e719e0fa74c3f9b64d7994356a704604b3da4f92fb9b4826",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Targeted AI review of the CAP section in the Japanese source and all 12 translations. Corrected the theorem statement and definitions, removed an invalid equation, and clarified CP/AP as design choices during a partition. The rest of the article remains unreviewed.",
+      "summary": "Targeted AI review of LLM limits, grounding, distributed-system design, CAP, and runtime-debugging passages across the Japanese source and all 12 translations. Qualified dense-attention compute and memory claims; distinguished FlashAttention, Sparse Attention and Mamba; cited position-sensitive long-context findings; removed an unsupported conversion-rate statistic and a wrong Terraform link; corrected the CAP statement and equation; and updated claims about AI assistance and production access. The rest of the article remains unreviewed.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared and corrected the CAP theorem explanation in the Japanese source and all 12 translations. Other article sections remain unchecked."
+          "note": "Compared and corrected selected passages on standard dense attention, alternative sequence architectures, long-context retrieval, business grounding, distributed-system design, CAP, and production diagnostics. Other sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked CAP, linearizability, availability, partition tolerance, and the CP/AP partition-time tradeoff in the revised section."
+          "note": "Checked the revised terms for dense self-attention, attention-score matrices, FlashAttention, Sparse Attention, selective state-space models, linearizability, availability, partition tolerance, and least-privilege production access."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Removed the malformed CAP equation and replaced the inaccurate any-two claim with the partition-time impossibility statement. Other article formulas and value models were not reviewed."
+          "note": "Qualified O(N^2·d) as dense-attention arithmetic and O(N^2) memory as applying when the full score matrix is materialized; removed the invalid CAP equation. Display-equation structures match across all 13 editions, but the value-function formula and other mathematical claims remain unchecked."
         },
         "code": {
           "status": "checked",
@@ -515,15 +691,31 @@
         },
         "links": {
           "status": "checked",
-          "note": "Checked the localized CAP article link in the section heading and used the Gilbert-Lynch paper as the authority for the corrected CAP statement. Other links in the article were not checked."
+          "note": "Removed the unrelated Terraform link from State Space Models and added links to primary papers for Transformer attention, FlashAttention, Mamba, and Lost in the Middle. Checked the localized CAP article link. Other article links remain unchecked."
         }
       },
       "limitations": [
-        "Partial review only: only the CAP section was compared across editions.",
-        "The remainder of the article, including LLM claims, DDD, observability, examples, value model, code diagrams, and other links, remains unchecked.",
+        "Partial review only: selected passages in sections 1, 4, and 5.2 were compared across editions; the complete article was not reviewed sentence by sentence.",
+        "The DDD section, observability details, eventual-consistency discussion, value-function formula, time-allocation diagrams, code diagrams, and remaining links need review.",
         "No build or rendered-page review was performed."
       ],
       "references": [
+        {
+          "title": "Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+          "url": "https://arxiv.org/abs/2205.14135"
+        },
+        {
+          "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+          "url": "https://arxiv.org/abs/2312.00752"
+        },
+        {
+          "title": "Lost in the Middle: How Language Models Use Long Contexts",
+          "url": "https://aclanthology.org/2024.tacl-1.9/"
+        },
         {
           "title": "Gilbert and Lynch, Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
           "url": "https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf"

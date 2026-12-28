@@ -32,13 +32,13 @@ A fórmula de cálculo para esta atenção é expressa da seguinte forma:
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Aqui, $Q$ (Query), $K$ (Key) e $V$ (Value) são transformações lineares da sequência de entrada, e $d_k$ é a dimensão da chave.
-A restrição mais grave nesse cálculo é a complexidade computacional associada à multiplicação de matrizes $QK^T$. Se a sequência de entrada (número de tokens) for $N$, essa complexidade computacional aumenta na ordem de $O(N^2)$, tanto em tempo quanto em espaço (memória).
+Na autoatenção densa padrão, a multiplicação $QK^T$ exige trabalho aritmético da ordem de $O(N^2 \cdot d)$. Materializar a matriz completa de pontuações de atenção $N \times N$ pode exigir memória da ordem de $O(N^2)$. O uso de memória depende da implementação; alguns algoritmos evitam armazenar toda a matriz.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-Nos últimos anos, avanços têm sido feitos em otimizações no nível de hardware, como FlashAttention, e na pesquisa de arquiteturas alternativas capazes de processamento em tempo linear $O(N)$, como Sparse Attention e Mamba ([State](https://kenji.blog/pt/p/iac-infrastructure-as-code-terraform/) Space Models). No entanto, continua sendo extremamente difícil "compreender perfeitamente um contexto infinito e gerar uma saída otimizada globalmente".
+[FlashAttention](https://arxiv.org/abs/2205.14135) usa blocos para reduzir a movimentação de dados entre níveis de memória da GPU, embora o cálculo da atenção densa continue quadrático em relação ao comprimento da sequência. Sparse Attention pode reduzir o trabalho ao limitar as interações. [Mamba](https://arxiv.org/abs/2312.00752) é uma arquitetura distinta de espaço de estados seletivo, com escalonamento linear em relação ao comprimento da sequência na implementação estudada no artigo; a comparação depende da tarefa e dos recursos.
 
-Além disso, mesmo que a janela de contexto possa ser expandida fisicamente, ocorre um fenômeno chamado "Lost in the Middle (Perda de informação no meio)". Os LLMs são fortemente influenciados pelas informações no início e no final do prompt, e tendem a ignorar requisitos e restrições importantes localizados no meio. É por isso que, ao fornecer o código-fonte inteiro de um sistema corporativo de dezenas de milhares de linhas a um [LLM](https://kenji.blog/pt/p/large-language-models-llm-transformer-prompt-engineering/) e pedir "Faça a refatoração ideal", o resultado muitas vezes é um código localmente correto, mas quebrado no contexto geral.
+Alguns testes de recuperação e perguntas e respostas com contextos longos mostram que o desempenho de certos modelos depende da posição da informação: pode ser maior quando ela está no início ou no fim e menor quando está no meio ([estudo Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)). Isso não significa que todo modelo ignore informações intermediárias em todas as tarefas.
 
 ### 1.2 Características dos modelos generativos probabilísticos e as "Alucinações"
 
@@ -51,7 +51,7 @@ Bugs como chamar uma função de biblioteca fictícia que não existe ou passar 
 
 ### 1.3 A falta de ancoragem no mundo real (Grounding)
 
-A IA não tem a capacidade de entender intuitivamente as "restrições físicas" ou "restrições reais de negócios" (Grounding). Por exemplo, ela não consegue levar em consideração realidades de negócios como "um atraso de 100ms no processamento de pagamentos reduz a taxa de conversão em 5%", ou o conhecimento tácito específico de um ambiente como "esse banco de dados legado executa processos em lote às 2 da manhã, então transações durante esse período têm maior chance de timeout", a menos que isso seja explicitamente fornecido como texto.
+A IA não recebe automaticamente as restrições físicas nem informações específicas do negócio e do ambiente. Por exemplo, não é possível avaliar com confiança o efeito da latência de pagamentos nas conversões ou de um processamento em lote noturno de um banco de dados legado nas transações sem medições confiáveis e contexto operacional.
 
 Considerando essas limitações técnicas e estruturais, fica claro que a IA é uma ferramenta excelente para "gerar código rapidamente para escopos estreitos e claramente definidos (funções, classes, módulos)", mas "projetar um sistema inteiro a partir de requisitos ambíguos e alinhá-lo com as restrições do mundo real" é uma tarefa que apenas humanos podem realizar.
 
@@ -116,7 +116,7 @@ O paradigma fundamental do desenvolvimento de software daqui para frente não é
 
 ## 4. Habilidade humana ③: Design de Arquitetura e Escalabilidade de Sistemas Distribuídos
 
-O software moderno evoluiu de sistemas monolíticos rodando em um único servidor para arquiteturas nativas em nuvem baseadas em microsserviços e orientadas a eventos. Projetar tais [sistemas distribuídos](/pt/p/cap-theorem-distributed-systems-tradeoff/) é uma área de imensa dificuldade para a IA, que consegue otimizar apenas lógicas locais.
+Projetar sistemas distribuídos exige considerar as interações entre falhas parciais, partições, novas tentativas e consistência de dados. Ferramentas de IA podem auxiliar na análise e implementação, mas os resultados ainda precisam ser verificados em relação aos requisitos do sistema.
 
 ### 4.1 O Teorema CAP e a avaliação de trade-offs
 
@@ -126,7 +126,7 @@ O teorema CAP não significa que um sistema possa sempre escolher quaisquer duas
 - **Availability (disponibilidade)**: solicitações a nós que não falharam recebem resposta durante a partição
 - **Partition Tolerance (tolerância a partições)**: o sistema tem comportamento definido mesmo quando a comunicação entre nós é dividida, atrasada ou perdida
 
-Durante uma partição, um projeto que prioriza consistência (CP) pode atrasar ou rejeitar algumas solicitações para preservá-la. Um projeto que prioriza disponibilidade (AP) pode responder de cada lado com valores antigos ou conflitantes, reconciliados depois. CP e AP descrevem escolhas de projeto durante uma partição; não são rótulos absolutos que obrigam todo sistema ou solicitação a escolher sempre duas propriedades.
+A IA pode ajudar a comparar opções e explicitar riscos, mas escolher quais riscos são aceitáveis requer critérios de negócio claros e uma pessoa responsável. As ferramentas devem apoiar essa decisão, sem substituir a revisão nem a responsabilização.
 
 ### 4.2 Comunicação Assíncrona e Consistência Eventual ([Eventual Consistency](https://kenji.blog/pt/p/cap-theorem-distributed-systems-tradeoff/))
 
@@ -158,9 +158,9 @@ Os engenheiros precisam incorporar os "três pilares da observabilidade" - Logs,
 
 ### 5.2 Bugs Dependentes de Ambiente e Engenharia do Caos
 
-"Bugs que não ocorrem em ambientes locais ou de teste, mas só se reproduzem no ambiente de produção em horários de pico" — como memory leaks, deadlocks de banco de dados, esgotamento do pool de conexões e perda de pacotes na rede — não podem ser encontrados apenas pela análise estática do código-fonte.
+A análise estática, sozinha, pode não revelar esses problemas em tempo de execução; telemetria operacional e testes reproduzíveis ou de carga também são importantes.
 
-Os engenheiros humanos elaboram hipóteses enquanto analisam as métricas do ambiente de produção, decifram thread dumps e heap dumps para identificar os gargalos. A IA não pode (nem deveria, por questões de segurança) abrir o terminal para perfilar diretamente o processo no servidor de produção.
+Com ferramentas adequadas e permissões bem delimitadas, um agente de IA pode ajudar a analisar telemetria ou executar diagnósticos restritos. O acesso à produção deve seguir o princípio do menor privilégio, exigir aprovação humana e ser auditável.
 À medida que os sistemas ficam mais complexos, o valor dos engenheiros que dominam "conhecimentos de baixo nível", como infraestrutura física, protocolos de rede e otimização de kernel do OS, aliados a uma "intuição forte para gerar hipóteses", aumenta vertiginosamente.
 
 ---

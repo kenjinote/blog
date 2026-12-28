@@ -32,13 +32,13 @@ Rumus perhitungan attention ini dinyatakan sebagai berikut:
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Di sini, $Q$ (Query), $K$ (Key), dan $V$ (Value) adalah transformasi linear dari urutan input, dan $d_k$ adalah jumlah dimensi key.
-Kendala paling signifikan dalam perhitungan ini adalah kompleksitas komputasi yang terkait dengan perkalian matriks $QK^T$. Jika urutan input (jumlah token) adalah $N$, kompleksitas ini meningkat pada orde $O(N^2)$ baik dalam waktu maupun ruang (memori).
+Pada self-attention padat standar, perkalian $QK^T$ memerlukan operasi aritmetika berorde $O(N^2 \cdot d)$. Jika seluruh matriks skor attention $N \times N$ diwujudkan, memorinya dapat berorde $O(N^2)$. Penggunaan memori bergantung pada implementasi; beberapa algoritma tidak menyimpan seluruh matriks tersebut.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-Dalam beberapa tahun terakhir, penelitian tentang pengoptimalan di tingkat perangkat keras seperti FlashAttention, Sparse Attention, dan bahkan arsitektur alternatif yang dapat memproses dalam waktu linier $O(N)$ seperti Mamba ([State](https://kenji.blog/id/p/iac-infrastructure-as-code-terraform/) Space Models) sedang berkembang, tetapi masih sangat sulit untuk "sepenuhnya memahami konteks yang tak terbatas dan menghasilkan output yang dioptimalkan secara keseluruhan."
+[FlashAttention](https://arxiv.org/abs/2205.14135) menggunakan tiling untuk mengurangi perpindahan data antartingkat memori GPU, sementara komputasi attention padat tetap kuadratik terhadap panjang urutan. Sparse Attention dapat mengurangi komputasi dengan membatasi interaksi. [Mamba](https://arxiv.org/abs/2312.00752) adalah arsitektur ruang-keadaan selektif yang terpisah dan memiliki penskalaan linear terhadap panjang urutan pada implementasi yang dikaji dalam papernya; perbandingan bergantung pada tugas dan sumber daya.
 
-Selain itu, bahkan jika jendela konteks (context window) secara fisik dapat diperluas, fenomena yang disebut "Lost in the Middle" (Kehilangan Informasi di Tengah) akan terjadi. [LLM](https://kenji.blog/id/p/large-language-models-llm-transformer-prompt-engineering/) cenderung sangat dipengaruhi oleh informasi di awal dan akhir prompt, dan cenderung mengabaikan persyaratan atau kendala penting yang ditempatkan di tengah. Inilah sebabnya mengapa jika Anda meminta LLM untuk membaca seluruh kode sumber sistem perusahaan yang berjumlah puluhan ribu baris dan menginstruksikannya untuk "melakukan refactoring yang optimal", ia akan menghasilkan kode yang secara lokal benar tetapi secara keseluruhan berantakan.
+Beberapa pengujian pencarian informasi dan tanya-jawab dengan konteks panjang menunjukkan bahwa performa sebagian model bergantung pada posisi informasi: performa dapat lebih tinggi saat informasi relevan berada di awal atau akhir, dan lebih rendah saat berada di tengah ([studi Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)). Ini tidak berarti setiap model selalu mengabaikan informasi di tengah untuk semua tugas.
 
 ### 1.2 Karakteristik Model Generatif Probabilistik dan "Halusinasi"
 
@@ -51,7 +51,7 @@ Bug seperti memanggil fungsi pustaka fiktif yang tidak ada atau meneruskan varia
 
 ### 1.3 Kurangnya Grounding di Dunia Nyata
 
-AI tidak memiliki kemampuan (Grounding) untuk memahami "batasan fisik" atau "batasan bisnis nyata" secara intuitif. Misalnya, realitas bisnis bahwa "jika latensi pemrosesan pembayaran tertunda 100 ms, tingkat konversi akan turun 5%", atau pengetahuan tersirat spesifik lingkungan seperti "DB warisan ini menjalankan pemrosesan batch pada pukul 2 pagi, sehingga transaksi selama jam tersebut rentan mengalami time-out," tidak dapat dipertimbangkan kecuali diberikan secara eksplisit sebagai teks.
+AI tidak otomatis memiliki akses ke batasan fisik atau fakta khusus bisnis dan lingkungan. Misalnya, dampak latensi pembayaran terhadap konversi atau dampak proses batch malam pada basis data lama terhadap transaksi tidak dapat dinilai secara andal tanpa pengukuran tepercaya dan konteks operasional.
 
 Berdasarkan batasan teknis dan struktural ini, terbukti bahwa AI sangat unggul sebagai "alat yang dengan cepat menghasilkan kode untuk cakupan yang sempit dan didefinisikan dengan jelas (fungsi, kelas, modul)", tetapi "merancang keseluruhan sistem dari persyaratan yang ambigu dan menyelaraskannya dengan batasan dunia nyata" adalah area yang hanya dapat dilakukan oleh manusia.
 
@@ -116,7 +116,7 @@ Paradigma dasar pengembangan perangkat lunak di masa depan bukanlah menginstruks
 
 ## 4. Keterampilan Khas Manusia ③: Desain Arsitektur dan Penskalaan Sistem Terdistribusi
 
-Perangkat lunak modern telah berevolusi dari monolit yang berjalan pada satu server ke arsitektur layanan mikro (microservices) cloud-native dan arsitektur event-driven (berbasis peristiwa). Merancang [sistem terdistribusi](/id/p/cap-theorem-distributed-systems-tradeoff/) seperti itu adalah area yang sangat sulit bagi AI, yang hanya mampu mengoptimalkan logika secara lokal.
+Perancangan sistem terdistribusi perlu mempertimbangkan interaksi antara kegagalan parsial, partisi, percobaan ulang, dan konsistensi data. Alat AI dapat membantu analisis dan implementasi, tetapi hasilnya tetap harus diperiksa terhadap kebutuhan sistem.
 
 ### 4.1 Teorema CAP dan Penilaian Trade-off
 
@@ -126,7 +126,7 @@ Teorema CAP tidak berarti bahwa sistem selalu dapat memilih sembarang dua dari t
 - **Availability (ketersediaan)**: permintaan ke node yang tidak gagal tetap memperoleh respons saat terjadi partisi
 - **Partition Tolerance (toleransi partisi)**: sistem memiliki perilaku yang terdefinisi meskipun komunikasi antar-node terpartisi, tertunda, atau hilang
 
-Saat terjadi partisi, desain yang mengutamakan konsistensi (CP) dapat menunda atau menolak sebagian permintaan demi menjaga konsistensi. Desain yang mengutamakan ketersediaan (AP) dapat merespons dari masing-masing sisi dengan nilai lama atau bertentangan, lalu menyelaraskannya kemudian. CP dan AP menjelaskan pilihan desain saat partisi; keduanya bukan label mutlak yang selalu membatasi setiap sistem atau permintaan pada pilihan tetap dua sifat.
+AI dapat membantu membandingkan pilihan dan menampilkan risiko, tetapi penentuan risiko yang dapat diterima membutuhkan kriteria bisnis yang jelas dan pemilik keputusan yang bertanggung jawab. Alat seharusnya mendukung keputusan itu, bukan menggantikan peninjauan dan akuntabilitas.
 
 ### 4.2 Komunikasi Asinkron dan Konsistensi Akhir ([Eventual Consistency](https://kenji.blog/id/p/cap-theorem-distributed-systems-tradeoff/))
 
@@ -158,9 +158,9 @@ Insinyur harus memasukkan "tiga pilar observabilitas" dengan tepat ke dalam sist
 
 ### 5.2 Bug Terkait Lingkungan dan Chaos Engineering
 
-"Bug yang tidak dapat direproduksi di lingkungan lokal atau pengujian, tetapi hanya terjadi selama jam sibuk di lingkungan produksi"—misalnya kebocoran memori (memory leak), kebuntuan basis data (database deadlock), penipisan connection pool, atau packet loss di jaringan—masalah-masalah ini tidak akan pernah dapat ditemukan hanya melalui analisis statis kode sumber.
+Analisis statis saja mungkin tidak menemukan masalah runtime ini; telemetri operasional serta pengujian yang dapat direproduksi atau pengujian beban juga penting.
 
-Insinyur manusia merumuskan hipotesis sambil menatap metrik lingkungan produksi, menganalisis thread dump dan heap dump, dan mengidentifikasi bottleneck. AI tidak dapat langsung membuka terminal dan memprofilkan proses di server produksi (dan juga tidak seharusnya diizinkan karena alasan keamanan).
+Dengan alat yang sesuai dan izin yang dibatasi, agen AI dapat membantu menganalisis telemetri atau menjalankan diagnostik terbatas. Akses produksi harus mengikuti prinsip hak akses minimum, memerlukan persetujuan manusia, dan dapat diaudit.
 Semakin kompleks sebuah sistem, semakin tinggi nilai dari seorang insinyur yang memiliki "pengetahuan tingkat rendah (low-layer)" seperti infrastruktur fisik, protokol jaringan, dan OS kernel tuning, serta "kemampuan penalaran hipotesis intuitif."
 
 ---

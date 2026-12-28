@@ -32,13 +32,13 @@ tags: ["Generative AI", "DDD", "Architecture", "Future of Work"]
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 這裡的 $Q$ (Query)、$K$ (Key)、$V$ (Value) 是輸入序列的線性轉換，而 $d_k$ 是鍵 (Key) 的維度數。
-在這個計算中最嚴重的限制是矩陣乘法 $QK^T$ 所帶來的運算量。如果將輸入序列（標記數量）設為 $N$，則此運算量在時間與空間（記憶體）上都會以 $O(N^2)$ 的級別增加。
+在標準的密集自注意力中，$QK^T$ 乘法需要 $O(N^2 \cdot d)$ 等級的計算。若將完整的 $N \times N$ 注意力分數矩陣展開並儲存，可能需要 $O(N^2)$ 等級的記憶體。實際記憶體用量取決於實作；有些演算法不會儲存整個矩陣。
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-近年來，雖然像是 FlashAttention 這種硬體層級的最佳化、Sparse Attention，甚至是 Mamba ([State](https://kenji.blog/zh-tw/p/iac-infrastructure-as-code-terraform/) Space Models) 等能以線性時間 $O(N)$ 處理的替代架構研究正在進行，但要「完全理解無限的上下文，並生成整體最佳化的輸出」依然是非常困難的。
+[FlashAttention](https://arxiv.org/abs/2205.14135) 透過分塊減少 GPU 各級記憶體間的資料搬運，但密集注意力的計算量仍隨序列長度呈二次成長。Sparse Attention 可藉由限制互動來減少計算。[Mamba](https://arxiv.org/abs/2312.00752) 是另一種選擇性狀態空間架構；其論文研究的實作會隨序列長度線性擴展。效能比較取決於任務與資源。
 
-此外，即使物理上擴大了上下文視窗 (Context Window)，也會發生被稱為「Lost in the Middle（中間資訊流失）」的現象。[LLM](https://kenji.blog/zh-tw/p/large-language-models-llm-transformer-prompt-engineering/) 很容易受到提示詞 (Prompt) 開頭與結尾資訊的強烈影響，而傾向於忽略配置在中間的重要需求或限制。如果讓 [LLM](/zh-tw/p/large-language-models-llm-transformer-prompt-engineering/) 讀取高達數萬行的企業級系統完整原始碼，並指示它「進行最佳的重構」，最終往往會生成局部正確、但整體邏輯崩潰的程式碼，原因就在於此。
+一些長上下文檢索和問答測試發現，部分模型的表現會受資訊位置影響：相關資訊位於開頭或結尾時可能較好，位於中間時可能下降（[Lost in the Middle 研究](https://aclanthology.org/2024.tacl-1.9/)）。這不表示所有模型在所有任務中都會忽略中間資訊。
 
 ### 1.2 機率生成模型的特性與「幻覺 (Hallucination)」
 
@@ -51,7 +51,7 @@ $$ P(w_t | w_{1:t-1}) = \text{softmax}(W \cdot h_t) $$
 
 ### 1.3 缺乏現實世界接地 (Grounding)
 
-AI 缺乏能夠實際感受「物理限制」或「實際商業限制」的能力 (Grounding)。例如，「如果支付處理的延遲增加 100ms，轉換率就會下降 5%」這種商業現實，或者是「這個傳統資料庫在深夜 2 點會執行批次處理，因此那個時段的交易很容易超時 (Timeout)」這種環境特有的隱性知識，除非被明確地以文字提供，否則 AI 是無法考慮進去的。
+AI 不會自動取得物理限制以及業務與環境特有的資訊。例如，付款延遲對轉換率的影響，或舊資料庫夜間批次處理對交易的影響，都需要可信的量測資料與營運背景才能準確評估。
 
 基於這些技術與結構上的限制，我們可以看出，雖然 AI 作為「在定義明確且範圍狹窄（函式、類別、模組）的條件下高速生成程式碼的工具」非常優秀，但「從模糊的需求中設計整體系統，並使其與現實世界的限制保持一致」，依然是只有人類才能勝任的領域。
 
@@ -116,7 +116,7 @@ flowchart TD
 
 ## 4. 人類專屬技能③：分散式系統的架構設計與擴展
 
-現代軟體已經從運行於單一伺服器上的單體架構 (Monolith)，進化到雲端原生的[微服務架構](/zh-tw/p/microservices-architecture-bff-api-gateway/) ([Microservices](https://kenji.blog/zh-tw/p/microservices-architecture-bff-api-gateway/) Architecture) 及事件驅動架構 ([Event-Driven](https://kenji.blog/zh-tw/p/event-driven-architecture-async/) Architecture)。設計這種[分散式系統](/zh-tw/p/cap-theorem-distributed-systems-tradeoff/)，對於只能做到局部邏輯最佳化的 AI 來說，是一個非常困難的領域。
+分散式系統設計需要考量部分故障、網路分區、重試與資料一致性之間的相互作用。AI 工具可以協助分析與實作，但仍須依照系統需求驗證結果。
 
 ### 4.1 CAP 定理與取捨 (Trade-off) 判斷
 
@@ -126,7 +126,7 @@ CAP 定理並不表示系統隨時都能從三種特性中任選兩種。依 Gil
 - **Availability（可用性）**：分區期間，傳送至未故障節點的請求仍能得到回應
 - **Partition Tolerance（分區容忍性）**：即使節點間通訊遭到分區、延遲或遺失，系統仍有明確的行為定義
 
-分區期間，優先保證一致性的設計（CP）可能會延遲或拒絕部分請求，以維持一致性。優先保證可用性的設計（AP）可能從分區兩側回傳過期或衝突的值，之後再進行調和。CP 和 AP 描述的是分區期間的設計取捨；它們不是把所有系統或請求一概歸為固定二選一的絕對標籤。
+AI 可以協助比較方案並揭示風險，但要決定哪些風險可以接受，需要明確的業務準則和負責決策的人。工具應支援這項決策，而不能取代審查與責任機制。
 
 ### 4.2 非同步通訊與最終一致性 ([Eventual Consistency](https://kenji.blog/zh-tw/p/cap-theorem-distributed-systems-tradeoff/))
 
@@ -158,9 +158,9 @@ AI 生成的程式碼越多，在正式環境中運行「沒有人能完全理�
 
 ### 5.2 環境依賴的 Bug 與混沌工程 (Chaos Engineering)
 
-「在本地或測試環境無法重現，只在正式環境的尖峰時段才會發生的 Bug」——例如，記憶體流失 (Memory Leak)、資料庫死結 (Deadlock)、連線池耗盡、網路封包遺失等問題，絕對無法光靠原始碼的靜態分析就能發現。
+僅靠靜態分析可能無法發現這些執行期問題；營運遙測以及可重現測試或負載測試也很重要。
 
-人類工程師需要盯著正式環境的指標建立假說，分析執行緒傾印 (Thread Dump) 與堆積傾印 ([Heap](https://kenji.blog/zh-tw/p/c-language-pointers-memory-management-stack-heap/) Dump)，找出瓶頸所在。AI 無法直接敲終端機對正式伺服器的程序進行效能分析 (Profiling)（基於安全性要求，也不該被允許）。
+在具備合適工具且權限範圍受限時，AI 代理可以協助分析遙測資料或執行有限診斷。正式環境存取應遵循最小權限原則，經人工核准並可供稽核。
 系統越複雜，具備實體基礎設施、網路協定、作業系統核心調校等「底層知識」與「直覺假說推論能力」的工程師，其價值就越高。
 
 ---

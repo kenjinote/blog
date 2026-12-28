@@ -32,13 +32,13 @@ La formule de calcul de cette attention est exprimée comme suit :
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Ici, $Q$ (Query), $K$ (Key), $V$ (Value) sont des transformations linéaires de la séquence d'entrée, et $d_k$ est la dimension des clés.
-La contrainte la plus importante dans ce calcul est la complexité de calcul associée à la multiplication matricielle $QK^T$. Si la séquence d'entrée (nombre de jetons) est $N$, cette complexité augmente dans l'ordre de $O(N^2)$ tant sur le plan temporel que spatial (mémoire).
+Dans l’auto-attention dense standard, la multiplication $QK^T$ demande un nombre d’opérations de l’ordre de $O(N^2 \cdot d)$. La matérialisation de la matrice complète des scores d’attention $N \times N$ peut demander une mémoire de l’ordre de $O(N^2)$. L’usage mémoire dépend de l’implémentation ; certains algorithmes évitent de stocker cette matrice entière.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-Récemment, des recherches ont progressé sur des optimisations au niveau matériel telles que FlashAttention, ainsi que sur Sparse Attention et des architectures alternatives capables de traiter en temps linéaire $O(N)$ comme Mamba ([State](https://kenji.blog/fr/p/iac-infrastructure-as-code-terraform/) Space Models). Néanmoins, "comprendre parfaitement un contexte infini et générer une sortie globalement optimisée" reste extrêmement difficile.
+[FlashAttention](https://arxiv.org/abs/2205.14135) réduit les transferts entre niveaux de mémoire du GPU grâce au tiling, tandis que le calcul de l’attention dense reste quadratique en longueur de séquence. Sparse Attention peut réduire le calcul en limitant les interactions. [Mamba](https://arxiv.org/abs/2312.00752) est une architecture distincte à espace d’état sélectif, dont le coût évolue linéairement avec la longueur de séquence dans l’implémentation étudiée dans l’article ; la comparaison dépend de la tâche et des ressources.
 
-De plus, même si la fenêtre de contexte pouvait être physiquement agrandie, un phénomène appelé "Lost in the Middle (perte d'informations au milieu)" se produit. Les [LLM](https://kenji.blog/fr/p/large-language-models-llm-transformer-prompt-engineering/) sont fortement influencés par les informations au début et à la fin du prompt, et ont tendance à ignorer les exigences et contraintes importantes placées au milieu. C'est pourquoi, même si vous demandez à un LLM de lire l'intégralité du code source d'un système d'entreprise de plusieurs dizaines de milliers de lignes et de "faire un refactoring optimal", le code généré sera correct localement, mais s'effondrera dans son ensemble.
+Certains tests de recherche d’information et de réponse aux questions dans de longs contextes montrent que les performances de certains modèles dépendent de la position de l’information : elles peuvent être meilleures lorsque l’information se trouve au début ou à la fin, et diminuer lorsqu’elle est au milieu ([étude Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)). Cela ne signifie pas que tous les modèles ignorent le milieu pour toutes les tâches.
 
 ### 1.2 Caractéristiques des modèles génératifs probabilistes et "Hallucinations"
 
@@ -51,7 +51,7 @@ Les bugs tels que l'appel d'une fonction de bibliothèque inexistante ou la tran
 
 ### 1.3 Absence d'ancrage dans le monde réel (Grounding)
 
-L'IA n'a pas la capacité de comprendre intuitivement les "contraintes physiques" ou les "contraintes métier réelles" (Grounding). Par exemple, la réalité métier selon laquelle "si la latence du processus de paiement est retardée de 100 ms, le taux de conversion chute de 5 %", ou les connaissances tacites spécifiques à l'environnement telles que "cette base de données existante exécute un traitement par lots à 2 heures du matin, de sorte que les transactions à cette heure-là ont tendance à expirer", ne peuvent être prises en compte à moins d'être explicitement fournies sous forme de texte.
+L’IA n’a pas automatiquement accès aux contraintes physiques ni aux informations propres à l’activité et à l’environnement. Par exemple, l’effet de la latence des paiements sur les conversions ou celui d’un traitement nocturne par lots d’une base de données ancienne sur les transactions ne peut pas être évalué de façon fiable sans mesures fiables et contexte opérationnel.
 
 Compte tenu de ces limites techniques et structurelles, il est clair que l'IA est un outil extrêmement excellent pour "générer rapidement du code pour un périmètre restreint et clairement défini (fonctions, classes, modules)", mais que "concevoir un système entier à partir d'exigences ambiguës et l'aligner sur les contraintes du monde réel" est un domaine que seuls les humains peuvent accomplir.
 
@@ -116,7 +116,7 @@ Au lieu d'ordonner à l'IA de "créer le système entier", déléguer l'impléme
 
 ## 4. Compétence humaine n°3 : Conception de l'architecture des systèmes distribués et mise à l'échelle
 
-Les logiciels modernes ont évolué de monolithes fonctionnant sur un seul serveur à des architectures de microservices cloud natives et des architectures pilotées par les événements. La conception de tels [systèmes distribués](/fr/p/cap-theorem-distributed-systems-tradeoff/) est un domaine très difficile pour l'IA, qui ne peut optimiser que la logique locale.
+La conception de systèmes distribués exige d’examiner les interactions entre pannes partielles, partitions, nouvelles tentatives et cohérence des données. Les outils d’IA peuvent aider à l’analyse et à l’implémentation, mais leurs résultats doivent être vérifiés au regard des exigences du système.
 
 ### 4.1 Théorème CAP et décisions de compromis
 
@@ -126,7 +126,7 @@ Le théorème CAP ne signifie pas qu’un système peut toujours choisir deux pr
 - **Availability (disponibilité)** : les requêtes adressées aux nœuds non défaillants reçoivent une réponse pendant la partition
 - **Partition Tolerance (tolérance au partitionnement)** : le système a un comportement défini malgré une communication coupée, retardée ou perdue entre les nœuds
 
-Pendant une partition, une conception privilégiant la cohérence (CP) peut retarder ou refuser certaines requêtes pour la préserver. Une conception privilégiant la disponibilité (AP) peut répondre de chaque côté avec des valeurs périmées ou contradictoires, à réconcilier ensuite. CP et AP décrivent des choix de conception en cas de partition ; ce ne sont pas des étiquettes absolues qui imposent à tout système ou à toute requête de choisir deux propriétés.
+L’IA peut aider à comparer les options et à faire ressortir les risques, mais le choix des risques acceptables nécessite des critères métier explicites et une personne responsable. Les outils doivent appuyer cette décision, sans remplacer la revue ni la responsabilité.
 
 ### 4.2 Communication asynchrone et cohérence à terme ([Eventual Consistency](https://kenji.blog/fr/p/cap-theorem-distributed-systems-tradeoff/))
 
@@ -158,9 +158,9 @@ Les ingénieurs doivent intégrer de manière appropriée les "trois piliers de 
 
 ### 5.2 Bugs dépendants de l'environnement et ingénierie du chaos (Chaos Engineering)
 
-"Des bugs qui ne se reproduisent pas dans les environnements locaux ou de test, mais qui ne surviennent que pendant les heures de pointe dans l'environnement de production" - par exemple, des fuites de mémoire, des blocages de base de données (deadlocks), l'épuisement du pool de connexions ou la perte de paquets réseau, sont des problèmes qui ne peuvent jamais être trouvés par la seule analyse statique du code source.
+L’analyse statique seule peut ne pas révéler ces problèmes à l’exécution ; la télémétrie opérationnelle et les tests reproductibles ou de charge sont également importants.
 
-Les ingénieurs humains formulent des hypothèses en scrutant les métriques de l'environnement de production, analysent les thread dumps et les heap dumps, et identifient les goulots d'étranglement. L'IA ne peut pas taper dans un terminal pour profiler directement les processus sur un serveur de production (et cela ne devrait pas être autorisé, même pour des raisons de sécurité).
+Avec des outils adaptés et des autorisations limitées, un agent d’IA peut aider à analyser la télémétrie ou à effectuer des diagnostics restreints. L’accès à la production doit respecter le moindre privilège, être approuvé par une personne et être auditable.
 Plus les systèmes deviennent complexes, plus la valeur des ingénieurs possédant des "connaissances de bas niveau" - telles que l'infrastructure physique, les protocoles réseau et le réglage du noyau (kernel tuning) du système d'exploitation - ainsi que d'une "capacité de déduction d'hypothèses intuitive" monte en flèche.
 
 ---

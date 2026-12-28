@@ -32,13 +32,13 @@ La fórmula para calcular esta atención se expresa de la siguiente manera:
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Aquí, $Q$ (Consulta), $K$ (Clave) y $V$ (Valor) son transformaciones lineales de la secuencia de entrada, y $d_k$ es la dimensión de la clave.
-La limitación más significativa en este cálculo es el costo computacional asociado con la multiplicación de matrices $QK^T$. Si $N$ es la secuencia de entrada (número de tokens), esta complejidad computacional aumenta en el orden de $O(N^2)$ tanto temporal como espacialmente (memoria).
+En la autoatención densa estándar, la multiplicación $QK^T$ requiere un trabajo aritmético del orden de $O(N^2 \cdot d)$. Materializar la matriz completa de puntuaciones de atención $N \times N$ puede requerir memoria del orden de $O(N^2)$. El uso de memoria depende de la implementación; algunos algoritmos evitan almacenar la matriz completa.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-En años recientes, aunque avanzan investigaciones en optimizaciones a nivel de hardware como FlashAttention, Sparse Attention e incluso arquitecturas alternativas capaces de procesar en tiempo lineal $O(N)$ como Mamba ([State](https://kenji.blog/es/p/iac-infrastructure-as-code-terraform/) Space Models), sigue siendo extremadamente difícil "comprender perfectamente un contexto infinito y generar una salida optimizada globalmente".
+[FlashAttention](https://arxiv.org/abs/2205.14135) reduce el movimiento de datos entre niveles de memoria de la GPU mediante bloques, aunque el cálculo de la atención densa sigue siendo cuadrático respecto a la longitud de la secuencia. Sparse Attention puede reducir el trabajo al limitar las interacciones. [Mamba](https://arxiv.org/abs/2312.00752) es una arquitectura distinta de espacio de estados selectivo con escalado lineal respecto a la longitud de secuencia en la implementación estudiada en su artículo; la comparación depende de la tarea y los recursos.
 
-Además, incluso si la ventana de contexto pudiera expandirse físicamente, ocurre un fenómeno conocido como "Lost in the Middle" (Pérdida en el medio). Los [LLM](https://kenji.blog/es/p/large-language-models-llm-transformer-prompt-engineering/) están fuertemente influenciados por la información al principio y al final del prompt, y tienden a ignorar requisitos importantes o restricciones ubicadas en el medio. Esta es la razón por la que, si le pides a un LLM que lea todo el código fuente de un sistema empresarial de decenas de miles de líneas y le indicas "realiza la refactorización óptima", se generará un código que es localmente correcto pero que falla como un todo.
+Algunas pruebas de recuperación y respuesta a preguntas con contextos largos muestran que el rendimiento de ciertos modelos depende de la posición de la información: puede ser mayor cuando aparece al principio o al final y menor cuando está en el medio ([estudio Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/)). Esto no significa que todos los modelos ignoren siempre la información intermedia.
 
 ### 1.2 Características de los modelos generativos probabilísticos y "Alucinaciones"
 
@@ -51,7 +51,7 @@ Los errores como llamar a funciones de bibliotecas ficticias que no existen o pa
 
 ### 1.3 Falta de anclaje en el mundo real (Grounding)
 
-La IA carece de la capacidad (Grounding) de entender intuitivamente "restricciones físicas" o "restricciones de negocios reales". Por ejemplo, no puede considerar realidades de negocio como "si la latencia del procesamiento de pago se retrasa 100ms, la tasa de conversión cae un 5%", o conocimientos tácitos específicos del entorno como "esta base de datos heredada ejecuta procesamiento por lotes a las 2 a.m., por lo que las transacciones en ese momento son propensas a tiempos de espera", a menos que se le proporcione explícitamente como texto.
+La IA no recibe automáticamente las restricciones físicas ni los datos específicos del negocio y del entorno. Por ejemplo, no se puede evaluar con fiabilidad cómo afecta la latencia de los pagos a las conversiones o cómo influye un proceso nocturno por lotes de una base de datos heredada en las transacciones sin mediciones fiables y contexto operativo.
 
 Teniendo en cuenta estas limitaciones técnicas y estructurales, es evidente que la IA es una herramienta extremadamente excelente para "generar código rápidamente para ámbitos estrechos y claramente definidos (funciones, clases, módulos)", pero "diseñar todo un sistema a partir de requisitos ambiguos y alinearlo con las restricciones del mundo real" es un dominio exclusivo de los humanos.
 
@@ -116,7 +116,7 @@ En lugar de instruir a la IA para que "construya todo el sistema", se delega la 
 
 ## 4. Habilidad humana ③: Diseño de arquitectura de sistemas distribuidos y escalamiento
 
-El software moderno ha evolucionado desde monolitos que se ejecutan en un solo servidor hasta arquitecturas de [microservicios](/es/p/microservices-architecture-bff-api-gateway/) nativas de la nube y arquitecturas orientadas a eventos. Diseñar tales [sistemas distribuidos](/es/p/cap-theorem-distributed-systems-tradeoff/) es un dominio muy difícil para la IA, que solo puede optimizar lógica localizada.
+El diseño de sistemas distribuidos exige razonar sobre la interacción entre fallos parciales, particiones, reintentos y consistencia de datos. Las herramientas de IA pueden ayudar en el análisis y la implementación, pero sus resultados deben contrastarse con los requisitos del sistema.
 
 ### 4.1 Teorema CAP y juicio de compensaciones (trade-offs)
 
@@ -126,7 +126,7 @@ El teorema CAP no significa que un sistema pueda elegir siempre dos propiedades 
 - **Availability (disponibilidad)**: las solicitudes a nodos que no han fallado reciben respuesta durante una partición
 - **Partition Tolerance (tolerancia a particiones)**: el sistema tiene un comportamiento definido aunque la comunicación entre nodos se divida, se retrase o se pierda
 
-Durante una partición, un diseño que prioriza la consistencia (CP) puede retrasar o rechazar algunas solicitudes para conservarla. Uno que prioriza la disponibilidad (AP) puede responder desde cada lado con valores obsoletos o contradictorios, que se reconcilian después. CP y AP describen decisiones de diseño durante una partición; no son etiquetas absolutas que reduzcan todo sistema o solicitud a elegir siempre dos propiedades.
+La IA puede ayudar a comparar opciones y hacer visibles los riesgos, pero elegir cuáles son aceptables exige criterios de negocio explícitos y una persona responsable. Las herramientas deben apoyar esa decisión, no sustituir la revisión ni la responsabilidad.
 
 ### 4.2 Comunicación asíncrona y Consistencia Eventual ([Eventual Consistency](https://kenji.blog/es/p/cap-theorem-distributed-systems-tradeoff/))
 
@@ -158,9 +158,9 @@ Los ingenieros deben incorporar adecuadamente los "tres pilares de la observabil
 
 ### 5.2 Errores dependientes del entorno e Ingeniería del Caos
 
-"Un error que no se reproduce en los entornos locales o de prueba, pero solo ocurre durante las horas pico en el entorno de producción" — por ejemplo, fugas de memoria, interbloqueos de bases de datos, agotamiento de grupos de conexiones o pérdida de paquetes de red — son problemas que nunca se encontrarán solo mediante análisis estático del código fuente.
+El análisis estático por sí solo puede no detectar estos problemas de ejecución; también son importantes la telemetría operativa y las pruebas reproducibles o de carga.
 
-Los ingenieros humanos formulan hipótesis observando de cerca las métricas de producción, analizan los volcados de subprocesos y de memoria, e identifican los cuellos de botella. La IA no puede golpear la terminal para perfilar directamente los procesos del servidor de producción (ni se le debería permitir como requisito de seguridad).
+Con herramientas adecuadas y permisos limitados, un agente de IA puede ayudar a analizar telemetría o ejecutar diagnósticos acotados. El acceso a producción debe seguir el principio de mínimo privilegio, contar con aprobación humana y poder auditarse.
 A medida que los sistemas se vuelven más complejos, el valor de los ingenieros que poseen "conocimiento de bajo nivel" — como infraestructura física, protocolos de red y ajuste del kernel del sistema operativo — así como "capacidad intuitiva de razonamiento deductivo", se dispara rápidamente.
 
 ---

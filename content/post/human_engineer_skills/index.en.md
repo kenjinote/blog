@@ -32,13 +32,13 @@ This attention calculation formula is expressed as follows:
 $$ \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V $$
 
 Here, $Q$ (Query), $K$ (Key), and $V$ (Value) are linear transformations of the input sequence, and $d_k$ is the dimensionality of the keys.
-The most critical constraint in this calculation is the computational complexity associated with the matrix multiplication $QK^T$. If the input sequence (number of tokens) is $N$, this computational complexity grows on the order of $O(N^2)$ both in terms of time and space (memory).
+For standard dense self-attention, the $QK^T$ multiplication takes $O(N^2 \cdot d)$ arithmetic work. Materializing the full $N \times N$ attention-score matrix can require $O(N^2)$ memory. Memory use depends on the implementation; some algorithms avoid storing that full matrix.
 
 $$ \text{Complexity} = O(N^2 \cdot d) $$
 
-In recent years, research on hardware-level optimizations like FlashAttention, Sparse Attention, and even alternative architectures capable of linear time $O(N)$ processing such as Mamba ([State](https://kenji.blog/en/p/iac-infrastructure-as-code-terraform/) Space Models) has been advancing. Still, "perfectly comprehending an infinite context and generating globally optimized outputs" remains extremely difficult.
+[FlashAttention](https://arxiv.org/abs/2205.14135) uses tiling to reduce data movement between GPU memory levels, while dense attention arithmetic remains quadratic in sequence length. Sparse attention can reduce work by restricting interactions. [Mamba](https://arxiv.org/abs/2312.00752) is a separate selective state-space architecture with linear scaling in sequence length in the implementation studied in its paper; comparisons depend on the task and resources.
 
-Furthermore, even if the context window can be physically expanded, a phenomenon called "Lost in the Middle" occurs. LLMs are highly susceptible to information at the beginning and end of a prompt, and tend to ignore important requirements and constraints placed in the middle. This is why, if you load the entire source code of a tens-of-thousands-of-lines enterprise system into an [LLM](https://kenji.blog/en/p/large-language-models-llm-transformer-prompt-engineering/) and instruct it to "perform optimal refactoring", it generates code that is locally correct but globally broken.
+Some long-context retrieval and question-answering tests find position-sensitive performance in some models: performance can be higher when relevant information is near the beginning or end and lower when it is in the middle ([Lost in the Middle study](https://aclanthology.org/2024.tacl-1.9/)). This does not mean that every model ignores middle content in every task.
 
 ### 1.2 Characteristics of Probabilistic Generative Models and "Hallucinations"
 
@@ -51,7 +51,7 @@ Bugs such as calling imaginary library functions that do not exist, or passing v
 
 ### 1.3 Lack of Real-World Grounding
 
-AI lacks the ability to intuitively understand "physical constraints" or "real business constraints" (Grounding). For instance, it cannot consider the business reality that "a 100ms delay in payment processing latency reduces the conversion rate by 5%", or environment-specific tacit knowledge like "transactions are prone to time out during this time period because batch processing runs on this legacy DB at 2:00 AM", unless explicitly provided as text.
+AI does not automatically have access to physical constraints or business- and environment-specific facts. For example, the effect of payment latency on conversions or of a legacy database’s nightly batch job on transactions cannot be assessed reliably without trustworthy measurements and operational context.
 
 Given these technical and structural limitations, we can see that while AI is an extremely excellent tool for "rapidly generating code within a clearly defined, narrow scope (functions, classes, modules)", the act of "designing a whole system from ambiguous requirements and aligning it with real-world constraints" remains a uniquely human domain.
 
@@ -115,7 +115,7 @@ Rather than instructing AI to "build the entire system", humans will delegate im
 
 ## 4. Human-Specific Skill 3: [Distributed System](https://kenji.blog/en/p/cap-theorem-distributed-systems/) Architecture Design and Scaling
 
-Modern software is evolving from monoliths running on a single server to cloud-native microservices architectures and event-driven architectures. Designing such [distributed systems](/en/p/cap-theorem-distributed-systems-tradeoff/) is a profoundly difficult area for AI, which can only perform localized logic optimization.
+Distributed-system design requires reasoning about interactions among partial failures, partitions, retries, and data consistency. AI tools can assist with analysis and implementation, but their results still need to be checked against system requirements.
 
 ### 4.1 The [CAP Theorem](https://kenji.blog/en/p/cap-theorem-distributed-systems/) and Judging Trade-offs
 
@@ -125,7 +125,7 @@ The CAP theorem does not mean that a system can always choose any two of three p
 - **Availability**: requests to non-failing nodes receive responses during a partition
 - **Partition tolerance**: the system has defined behavior despite partitioned, delayed, or lost communication between nodes
 
-During a partition, a consistency-first design (CP) may delay or reject some requests to preserve consistency. An availability-first design (AP) may respond from each side with stale or conflicting values, which can be reconciled later. CP and AP describe partition-time design choices; they are not blanket labels that reduce every system or request to a fixed two-property choice.
+AI can help compare options and surface risks, but choosing acceptable risks requires explicit business criteria and an accountable owner. Tools should support that decision rather than replace review and accountability.
 
 ### 4.2 [Asynchronous](https://kenji.blog/en/p/event-driven-architecture-async/) Communication and Eventual [Consistency](https://kenji.blog/en/p/cap-theorem-distributed-systems-tradeoff/)
 
@@ -157,9 +157,9 @@ Engineers must appropriately build the "three pillars of observability"—Logs, 
 
 ### 5.2 Environment-Dependent Bugs and Chaos Engineering
 
-"Bugs that don't reproduce in local or test environments, but only occur during peak times in the production environment"—for instance, memory leaks, database deadlocks, connection pool exhaustion, or network packet loss—can never be found simply by static analysis of the source code.
+Static analysis alone may not reveal these runtime problems; operational telemetry and reproducible or load tests are also important.
 
-Human engineers form hypotheses while glaring at production environment metrics, analyze thread dumps and heap dumps, and identify bottlenecks. AI cannot tap away at a [terminal](/en/p/terminal-efficiency-powershell-bash-shortcuts/) to directly profile a production server process (nor should it be permitted to do so, as a security requirement).
+With suitable tools and narrowly scoped permissions, an AI agent may help analyze telemetry or run constrained diagnostics. Production access should follow least privilege and require human approval and auditability.
 As systems become more complex, the value of engineers possessing "low-level knowledge" of physical infrastructure, network protocols, and OS kernel tuning, along with "intuitive hypothesis-driven reasoning skills", will skyrocket.
 
 ---
