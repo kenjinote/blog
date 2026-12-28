@@ -5,25 +5,25 @@
     "post/abc-conjecture/index.en.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.en.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "df9cdfeef155cb9e76920137da8f8f870d0c90b69409baa683072a86be1bbcaf",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -77,25 +77,25 @@
     "post/abc-conjecture/index.zh-cn.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.zh-cn.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "295a17f7e52c6c26c1079e2d4914147009d0e6eba28e6ce89843486f8469390f",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -149,25 +149,25 @@
     "post/abc-conjecture/index.es.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.es.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "c4dfc88d25b066f8bc12907b86463da33b94641743eb1c42bb354face28b4a40",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -221,25 +221,25 @@
     "post/abc-conjecture/index.ko.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.ko.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "eee54923eab74c4bc6ab993684d1afb94b9a03e87dd9faab46274501e2b4467d",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
+      "translationHash": "d6a3ed4caba0980112d9a95779330a2a7326e4d6540605167da2b15bf9225289",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -293,25 +293,25 @@
     "post/abc-conjecture/index.pt.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.pt.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "67d6012a83dfbd9ce95124a90e201d5156cd10d75c585ffd13cbcf00ea5eea01",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -365,25 +365,25 @@
     "post/abc-conjecture/index.th.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.th.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "5140a898aac3f32b04920da5393b7db8e023674e4fafd18e4f62c8b93bc95965",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
+      "translationHash": "5fa172229f065e7bb6b46179ccc2cb66844a825f2768706220135bdfaaaa417f",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -437,25 +437,25 @@
     "post/abc-conjecture/index.zh-tw.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.zh-tw.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "428785bf1056fb01c05fe1d722dc144a47c0a49a1d725ed4244bbba186de3c49",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -509,25 +509,25 @@
     "post/abc-conjecture/index.hi.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.hi.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
-      "translationHash": "d4799b763b87e4fc6164cb6f874946b5be70b82edf75b48fb4080079f0e31353",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
+      "translationHash": "4da030d601062d9e20927b7fcf49606a5c1dce995051415998b19ad8c86ee6d7",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -581,25 +581,25 @@
     "post/abc-conjecture/index.fr.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.fr.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "5f28329edcb9e94c2fb42e5c5ddad11c5bfa3974c61bf9632b4fe5276ad096c5",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -653,25 +653,25 @@
     "post/abc-conjecture/index.de.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.de.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "ee836aa607eb1074ecfdfe9deeb11670b1e5f550a05989362faa028dad7cbfda",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -725,25 +725,25 @@
     "post/abc-conjecture/index.ar.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.ar.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "88785668fcf346edcf2519bc9f14f8d30cee6c28cc7a5040ef545026b6b115ad",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -797,25 +797,25 @@
     "post/abc-conjecture/index.ru.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.ru.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "d5e7f352e51975e5373205b14a8eea2de837116d4c814ce4151956ca0c3427b2",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
@@ -869,25 +869,25 @@
     "post/abc-conjecture/index.id.md": {
       "source": "post/abc-conjecture/index.md",
       "translation": "post/abc-conjecture/index.id.md",
-      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "sourceHash": "85e71533c35e083eb342c3b4e2fb184877ed26ce2341cf46b7c2df535694ac26",
       "translationHash": "9f9e7e9eeccc58a5a5f1cecc4ede9b445c87d3e05f80aa0e34c7149531f4de1b",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
       "scopeIncomplete": true,
-      "summary": "Partial AI review across the Japanese source and 13 translations: checked the ABC definition and Fermat implication, and line-by-line reviewed the Fermat section in every edition. Clarified pairwise coprimality and the addition-equation condition in the English, German, Spanish, French, Portuguese, and Russian translations. Also reviewed the December 2026 formalization account and aligned the display formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
+      "summary": "Partial AI review across the Japanese source and 13 translations: reviewed the ABC definition and Fermat implication in every edition, clarifying pairwise coprimality where needed; repaired ambiguous Fermat-triple wording in English, German, Spanish, French, Portuguese, and Russian; and checked the December 2026 formalization account and displayed formulas. Remaining sections, complete reference validation, diagram labels, and rendering review are outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Reviewed the Fermat implication in all 13 translations against the Japanese source, including the conditional status and the fixed-radical/unbounded-power contradiction. Clarified pairwise coprimality and the addition equation in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
+          "note": "Compared the ABC definition and Fermat implication in the Japanese source and all 13 translations. Made the pairwise-coprime condition explicit in Japanese, Korean, Hindi, and Thai and clarified the addition-equation condition in English, German, Spanish, French, Portuguese, and Russian. Other narrative sections remain unchecked."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Fermat’s Last Theorem, pairwise coprimality, positive-integer triples, the addition equation, radical, and the ABC bound in the Fermat section across all 13 translations. Full terminology review across the article remains outstanding."
+          "note": "Checked pairwise coprimality, positive integers, radical, addition equation, ABC bound, and Fermat implication in the reviewed sections across all 13 translations. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked the Fermat implication across all 13 editions: pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Both displayed ABC formulas also match across editions. Remaining mathematical prose has not been fully reviewed."
+          "note": "Checked the ABC definition and Fermat implication in all 13 editions. Pairwise coprimality is preserved by positive powers, the radical remains rad(xyz), and z^(nk) is unbounded, contradicting the ABC bound for fixed epsilon. Displayed formulas match the Japanese source. Remaining mathematical prose has not been fully reviewed."
         },
         "code": {
           "status": "not_applicable",
