@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+  "sourceHash": "09823f3363a3a8616672c5338f0f4f85645b70fcc22b5d97fd5d2bf31fd0b31d",
+  "translations": {
+    "index.ar.md": "f3eef3acc79c6204c27f4c65b6cbc79a726371a8298fbaa59c64bdb951d5b546",
+    "index.de.md": "9d062712383e876f2c7e52e6deec82e18d64a90e2af667a8944ec3dddd48357d",
+    "index.en.md": "c9e1660161245cc70b9e2fb4f92288da7baff537504281450e0ee96299ef62d1",
+    "index.es.md": "e5dd848c3ed7f6fa1b843032a1acc2a5cd1fd4d908378f0c86f2360f387ad623",
+    "index.fr.md": "163500bdca463a7534d4f44c9722df04fb7f8189cf694545bdb33a2e4041c788",
+    "index.hi.md": "4baf79596efb9b9803967993042b2dd02afe2f2eddff0fd8ba7211b35b2dffbc",
+    "index.id.md": "43faf74a56f45f41d64f19295cb8b0f62ed1592cfdee85c84aefb44a053482f9",
+    "index.ko.md": "1c7023ead4f8bb289b4cf0c1ddd2d97bbe904d94f37e87dbd4de531daab73be3",
+    "index.pt.md": "6a890ca05b38049b49f47a7651325d85695ec69017416b4f7f487ee425f31bb1",
+    "index.ru.md": "4b6cef3e11db8ad719a63caeb9fb141243af9b7705e8094ece2c0df319c5fe20",
+    "index.zh-cn.md": "bde4715ffaccb6020f84a4f691f092099bd556626d985164c4e9dd51bb82a10e",
+    "index.zh-tw.md": "ddeb756e7575df80633182646205d270836a6b18f51397a147d97169b1630870"
+  },
+  "scope": "Sections 3.1 and 3.3: source-to-translation comparison of the historical whole-animal seta count, the distinct density-area arithmetic, and the count-dependent normal and shear force extrapolations. Compared the Japanese source with all twelve translations.",
+  "evidence": [
+    {
+      "claim": "Autumn et al. (2000) reports nearly 500,000 setae for the gecko as a whole; the article body pairs about 5,000 setae/mm² with about 100 mm² of pad area, giving about 500,000 total.",
+      "source": "https://www.nature.com/articles/35015073",
+      "doi": "10.1038/35015073"
+    },
+    {
+      "claim": "The article’s separate 14,000 setae/mm² × 220 mm² arithmetic is about 3.08 million and is explicitly a different estimate, not the Autumn et al. count.",
+      "calculation": "14,000 × 220 = 3,080,000"
+    },
+    {
+      "claim": "With the corrected 500,000 total-count assumption, the stated 40 μN normal pull-off per-seta value gives 20 N; the 200 μN maximum shear assumption gives 100 N. Both are hypothetical simultaneous-engagement extrapolations.",
+      "calculation": "500,000 × 40 μN = 20 N; 500,000 × 200 μN = 100 N"
+    }
+  ],
+  "corrections": [
+    "Removed the erroneous 500,000-per-foot attribution and 2,000,000 four-foot count from Sections 3.1 and 3.3 in all editions.",
+    "Recomputed the conditional formulas and kgf equivalents."
+  ],
+  "limitations": [
+    "This audit covers these claims and formulas only. Full article-wide semantic, citation, diagram, link, native-language, and deployed-render checks remain incomplete."
+  ]
+}

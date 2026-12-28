@@ -63,7 +63,7 @@ In dieser Region wurden Seta-Längen von etwa 50–130 μm und Basisdurchmesser 
 
 Jeder Zeh trägt ungefähr 15–20 überlappende Lamellen; eine frühere Schätzung der projizierten Haftpolsterfläche an vier Füßen beträgt etwa $220\,\text{mm}^2$. Blutgefüllte Gefäßsinus und ein seitliches Sehnennetz helfen dem Polster, Unebenheiten im Millimeterbereich nachzufahren.
 
-Auf den Lamellen sitzen dichte Reihen von Setae. Sie sind etwa $30$–$130\,\mu\text{m}$ lang und $4{,}2$–$5\,\mu\text{m}$ dick; die geschätzte Dichte beträgt rund 14.000 pro $\text{mm}^2$. Autumn et al. (2000) schätzten etwa 500.000 Setae pro Fuß, also ungefähr $2\times10^6$ an vier Füßen. Fläche mal Dichte ergibt grob $3{,}08\times10^6$; die Gesamtzahl hängt von der Zählmethode ab.
+Auf den Lamellen sitzen dichte Reihen von Setae. Sie sind etwa $30$–$130\,\mu\text{m}$ lang und $4{,}2$–$5\,\mu\text{m}$ dick; die geschätzte Dichte beträgt rund 14.000 pro $\text{mm}^2$. Autumn et al. (2000) schätzten etwa 500.000 Setae für alle vier Zehenpolster zusammen. Fläche mal Dichte ergibt grob $3{,}08\times10^6$; die Gesamtzahl hängt von der Zählmethode ab.
 
 Jede Seta verzweigt sich über mehrere Stufen und endet in etwa 100–1.000 Spatulae. Der Stiel einer Spatula ist ungefähr $0{,}5\,\mu\text{m}$ lang; das dreieckige Endplättchen ist etwa $200\,\text{nm}$ breit und $5$–$10\,\text{nm}$ dick. Frühere Schätzungen für vier Füße lagen bei etwa $2\times10^8$ bis $2\times10^9$ Spatulae. Das sind Studienwerte, keine feste Zahl für jedes Tier.
 
@@ -85,10 +85,10 @@ In ihrer *Nature*-Arbeit von 2000 verwendeten Autumn, Liang (Y. A. Liang), Kenny
 
 - <strong>Maximale Scheradhäsion einer einzelnen Seta (Kraft parallel zur Oberfläche):</strong> Nach einer kleinen senkrechten Vorlast wurde die Seta etwa $5\,\mu\text{m}$ parallel zur Oberfläche gezogen. Dabei erreichte sie eine maximale Kraft von $F_{\parallel,\text{seta}} \approx 194 \pm 25\,\mu\text{N}$ (etwa $200\,\mu\text{N} \approx 20\,\text{mgf}$).
 - <strong>Normale Abzugshaftung einer einzelnen Seta:</strong> Autumn et al. (2002) maßen etwa $40\,\mu\text{N}$ normale Adhäsion, indem sie eine isolierte Seta an einen MEMS-Kragträger brachten und wieder abzogen. Das ist keine anfängliche Scherkraft und eine andere Messung als die maximale Scherkraft nach etwa $5\,\mu\text{m}$ Gleiten.
-- <strong>Theoretische Extrapolation der normalen Abzugshaftung auf vier Füße (abhängig von der geschätzten Seta-Zahl)</strong>: Mit $F_{\perp,\text{seta}} \approx 40\,\mu\text{N}$ und insgesamt $2 \times 10^6$ Setae ergibt sich:
-  $$F_{\perp,\text{total}} = (2 \times 10^6) \times (40 \times 10^{-6}\,\text{N}) = 80\,\text{N} \quad (\text{etwa } 8{,}2\,\text{kgf})$$
-  Autumn et al. (2000) schätzten etwa 500.000 Setae pro Fuß, also rund 2 Millionen an vier Füßen. Wenn jede Seta gleichzeitig die maximale Scherkraft von $200\,\mu\text{N}$ ausübte, läge die theoretische Obergrenze bei:
-  $$F_{\parallel,\text{total,max}} = (5 \times 10^5\,\text{Setae/Fuß} \times 4\,\text{Füße}) \times 200\,\mu\text{N} = 400\,\text{N} \quad (\text{etwa } 41\,\text{kgf})$$
+- <strong>Theoretische Extrapolation der normalen Abzugshaftung auf vier Füße (abhängig von der geschätzten Seta-Zahl)</strong>: Mit $F_{\perp,\text{seta}} \approx 40\,\mu\text{N}$ und insgesamt $5 \times 10^5$ Setae ergibt sich:
+  $$F_{\perp,\text{total}} = (5 \times 10^5) \times (40 \times 10^{-6}\,\text{N}) = 20\,\text{N} \quad (\text{etwa } 2{,}0\,\text{kgf})$$
+  Autumn et al. (2000) schätzten etwa 500.000 Setae für alle vier Zehenpolster zusammen. Wenn jede Seta gleichzeitig die maximale Scherkraft von $200\,\mu\text{N}$ ausübte, läge die theoretische Obergrenze bei:
+  $$F_{\parallel,\text{total,max}} = (5 \times 10^5) \times 200\,\mu\text{N} = 100\,\text{N} \quad (\text{etwa } 10{,}2\,\text{kgf})$$
   Eine separate Schätzung von Autumn und Peattie (2002) nennt $6{,}5 \times 10^6$ Setae pro Tokeh; unter derselben Annahme ergäbe das $1.300\,\text{N}$ (etwa $133\,\text{kgf}$). Die veröffentlichten Schätzungen der Seta-Zahl unterscheiden sich. Beide Ergebnisse sind theoretische Werte, bei denen angenommen wird, dass jede Seta gleichzeitig und optimal ausgerichtet Kontakt hat; es handelt sich nicht um gemessene Lasten.
 - <strong>Einordnung des einfachen Kraftvergleichs:</strong> Ein Tier mit $50\,\text{g}$ Masse wiegt etwa $0{,}5\,\text{N}$. Unter der Rechenannahme, dass jede Seta eine maximale Scherkraft von $200\,\mu\text{N}$ erzeugt, ergäben rund 2.500 Setae diese Kraft. Das ist weder ein gemessener Sicherheitsfaktor noch eine gemessene Kontaktzahl; die Kräfte müssen dafür gleichgerichtet addiert werden. Die normale Abzugshaftung von etwa $40\,\mu\text{N}$ ist eine andere Kraftrichtung und zählt nicht als Scherkraft zur Unterstützung des Körpergewichts.
 
