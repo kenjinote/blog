@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ar.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/index.ja.md",
+      "sourceHash": "ad1023b08c4d97b73f6871e6b155bc877a5da3d61176ce0ec05f38717f0b3ec8",
+      "translationHash": "06cbf5ab976390929188762721628878a8cf774d1242cb22f119191d06f91625",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Checked the Arabic problem statement, cycle-following rule, survival criterion, harmonic-number result, and the repaired history statement against Japanese and the linked 2003 paper. The Arabic edition is a compressed summary and omits substantial source sections."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked cycle-following, permutation cycles, colored slips, coupling, expected failure count, and the distinction between the 2003 related game and the modern numbered-slip puzzle."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Corrected the title scale, separated the n=50 value (31.1828%) from the limit (30.685%), corrected the expected-failures label, and removed the false guarantee against an adversarial fixed permutation. Target render passed with two diagrams and zero math/diagram errors."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "The Arabic edition contains no executable code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Added links to the primary 2003 BRICS paper and Curtin–Warshauer 2006 DOI. Target render returned HTTP 200 for all 13 available editions."
+        }
+      },
+      "summary": "Corrected the Arabic title and asymptotic percentage, clarified the historical source, fixed the expected-failure label, and corrected the claim about adversarial relabeling. Article-wide translation review remains incomplete.",
+      "limitations": [
+        "AI-authored; native Arabic proofreading remains needed.",
+        "The Arabic edition has three top-level chapters while the Japanese source has six; detailed optimality proof, simulation section, and other material are not present in this edition.",
+        "The remaining Arabic text and all other translations still require section-by-section comparison.",
+        "No deployed-page verification was performed."
+      ]
+    }
+  },
+  "renderReport": "docs/translation-review/post/hundred-prisoners-problem-permutation-cycles-harmonic-numbers-probability/render-2026-12-28-after-ar-correction.json"
+}
