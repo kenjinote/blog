@@ -153,15 +153,13 @@ As regiões associadas à DMN costumam participar do pensamento sobre si, da mem
 
 O cérebro adulto corresponde a cerca de 2% da massa corporal, mas estima-se que, em repouso, use aproximadamente 20% da energia e do oxigênio do organismo. Essa grande demanda não pode ser atribuída somente à DMN: a sinalização e a manutenção celular em todo o cérebro também consomem energia.
 
-### 2.4 Os qualia e o problema difícil da consciência
+### 2.4 Qualia e o problema difícil da consciência
 
-O grande enigma pendente das ciências naturais foi sintetizado pelo filósofo David Chalmers sob a fórmula de **«O problema difícil da consciência (The Hard Problem of Consciousness)»**.
+Na década de 1990, o filósofo David Chalmers cunhou a expressão “problema difícil da consciência” para uma questão filosófica: explicar o processamento de informações e o comportamento é diferente de explicar por que eles vêm acompanhados de experiência subjetiva. Ainda há divergências sobre se uma explicação física pode explicar as qualidades sentidas ao ver o vermelho ou sentir dor, e até que ponto. Não há consenso de que essa questão demonstre um limite da explicação científica.
 
-Os chamados «problemas fáceis» — o processamento de fótons pela retina, a codificação de episódios no hipocampo ou a regulação postural — vão sendo elucidados pela biologia mecanicista. Contudo, persiste um abismo epistemológico: *Por que razão e por qual via o fluxo de íons através de membranas úmidas gera uma experiência subjetiva em primeira pessoa — o vermelho vivo de uma pétala, o pungente desprazer da dor ou o enlevo causado por uma composição sinfônica?* Essas unidades irredutíveis da experiência senciente são os **«Qualia»**.
+A teoria da informação integrada (IIT) propõe uma explicação baseada em informação integrada, enquanto a teoria do espaço de trabalho neuronal global (GNWT) enfatiza o compartilhamento amplo de informações pelo cérebro. Ambas são teorias de pesquisa com previsões testáveis, mas nenhuma constitui uma explicação consensual estabelecida da consciência.
 
-Estruturas matemáticas contemporâneas — como a **Teoria da Informação Integrada (IIT)** de Giulio Tononi, que quantifica a consciência por meio do índice escalar (Phi / $\Phi$), e a **Teoria do Espaço de Trabalho Neuronal Global (GNWT)** de Stanislas Dehaene — tentam equacionar esse fenômeno. Nada obstante, o salto qualitativo da matéria inerte (os potenciais de ação) para o espírito senciente (a consciência fenomenal) persiste como o mistério supremo da vida.
-
----
+Uma colaboração pré-registrada em 2025 comparou previsões específicas das duas teorias em 256 participantes. Foram relatados resultados compatíveis com algumas previsões e outros que desafiaram afirmações centrais de ambas as teorias. O estudo não encerrou o debate; é um exemplo de investigação empírica de mecanismos propostos da consciência.
 
 ## 3. O primoroso sistema de defesa imunológico: Discriminação massivamente paralela do próprio e do não-próprio
 
@@ -540,18 +538,10 @@ As células iPS são usadas em pesquisas para modelar doenças e avaliar possív
 
 ---
 
-## 8. Conclusão: Os mistérios da vida e as fronteiras das biociências contemporâneas
+## 8. Conclusão: a vida e os horizontes da biociência moderna
 
-Nossa viagem através do microcosmo do corpo humano percorreu escalas que abrangem nove ordens de grandeza — desde átomos e macromoléculas subnanométricos, passando por organelas e malhas celulares, até os grandes sistemas fisiológicos e o microbioma simbiótico.
+Consideramos o corpo humano em várias escalas: moléculas, células, órgãos, o organismo como um todo e suas relações com micróbios. O corpo não é um conjunto fixo de peças. As células se renovam em ritmos diferentes conforme o tecido, enquanto os sistemas nervoso, imune, endócrino e outros interagem em um sistema biológico dinâmico.
 
-Aquilo que chamamos de «Nós mesmos» não é uma entidade material estática, mas um turbilhão em permanente equilíbrio dinâmico:
-- A cada segundo, milhões de células senescentes cometem suicídio celular programado (apoptose), enquanto milhões de células frescas nascem por mitose;
-- 86 bilhões de neurônios orquestram trilhões de descargas elétricas em 100 trilhões de sinapses, alimentando a chama sublime do pensamento e da consciência;
-- O sistema imunológico toma bilhões de decisões de vida ou morte a cada instante, distinguindo o próprio do não-próprio com precisão molecular;
-- Trilhões de nanomotores mitocondriais produzem diariamente nosso peso corporal em ATP com rendimento energético incomparável;
-Micróbios intestinais participam do processamento de nutrientes, da imunidade e da comunicação intestino-cérebro.
-- Dinâmicas modificações epigenéticas traduzem cotidianamente nossas vivências, dietas e ambientes na partitura viva de nossos genes.
+Os neurônios se comunicam por sinais elétricos e químicos, e o sistema imune responde a patógenos por mecanismos diversos. Os micróbios intestinais contribuem para o processamento de nutrientes e a imunidade; as interações entre intestino e cérebro continuam sendo objeto de pesquisa. A expressão gênica é regulada por fatores como o estágio de desenvolvimento e o contexto celular; mecanismos epigenéticos fazem parte dessa regulação. Esses processos não se reduzem a um único número ou caminho.
 
-Cada órgão, célula e mecanismo enzimático é o fruto mais maduro de quatro bilhões de anos de evolução biológica contínua e seleção natural. À medida que as ciências biomédicas e a neurobiologia desvendam essas engrenagens, o que transparece não é um reducionismo desprovido de encanto, mas um fascínio reverente pela suprema harmonia, ordem e beleza que governam a vida.
-
-Compreender o corpo humano é despertar para o privilégio da própria existência e reconhecer-se como elo consciente e ativo na corrente ininterrupta de quatro bilhões de anos da vida na Terra. A exploração desse microcosmo interior permanece como a aventura científica e filosófica mais apaixonante da humanidade.
+A história evolutiva moldou a vida, mas evolução não significa projeto ou otimização perfeitos. As características biológicas refletem adaptações, além de limitações históricas e compromissos. Compreender o corpo significa avançar com base em evidências e continuar investigando questões em aberto.

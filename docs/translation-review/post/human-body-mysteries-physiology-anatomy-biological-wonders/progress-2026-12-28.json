@@ -5,9 +5,9 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use.",
-  "sourceHash": "7e8c79c98b2d7660537884c71d8138ed7cb31f1a6ce6d483442728193fc98fbb",
-  "englishTranslationHash": "3eb324f11d6dec496c04583bdd3a5301f88b9c08a10c99dd798b9cf0041a4b37",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing.",
+  "sourceHash": "8fe370ddde0620ada803c234272272cb5e0249f04aa30493816dc2db5ec4a05e",
+  "englishTranslationHash": "faff8efc8e188c36c748196809ac93b1d1921a84f972f2dfe844f61e003c5313",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -36,7 +36,9 @@
     "Revised section 3.3 across all 13 editions: removed fixed 90%/2–3% thymic attrition figures; described positive and negative selection without treating thymic selection as a simple two-outcome filter; noted that AIRE and FEZF2 contribute to tissue-restricted antigen expression in medullary epithelial cells and that some self-reactive thymocytes may become Tregs; qualified Treg mechanisms and clarified that tolerance is not absolute.",
     "Revised section 1 across all editions: described total cell counts as model- and body-size-dependent (about 30 trillion in a commonly cited 70 kg reference model), aligned the ~25 trillion / ~84% erythrocyte estimate to that 30 trillion reference, qualified average body-water fraction by age and composition, and described ~200 cell types as a classical classification whose count depends on definitions. Removed the unsupported 'most complex in the known universe' framing and clarified that body regulation arises from interacting systems rather than a single central controller.",
     "Reviewed section 2.2 across the Japanese source and all 12 translations: clarified that LTP and LTD are families of activity-dependent plasticity with synapse- and region-dependent rules; illustrated one NMDA-dependent excitatory-synapse LTP pathway, including voltage-dependent Mg2+ block relief and Ca2+-linked changes in AMPA receptor function/number; and avoided treating LTP as a complete account of memory or the memory trace itself.",
-    "Revised section 2.3 across all 13 editions: replaced the oversimplified DMN-versus-TPN mutual-inhibition diagram and unsupported DMN-specific energy attribution; qualified DMN associations with internally oriented cognition and noted that network relationships depend on task, state, and analysis."
+    "Revised section 2.3 across all 13 editions: replaced the oversimplified DMN-versus-TPN mutual-inhibition diagram and unsupported DMN-specific energy attribution; qualified DMN associations with internally oriented cognition and noted that network relationships depend on task, state, and analysis.",
+    "Revised section 2.4 across all 13 editions: framed the hard problem as a contested philosophical question rather than a settled scientific limit; described IIT and GNWT as research theories rather than consensus explanations; and summarized a preregistered 2025 comparison as testing specific predictions without resolving the debate.",
+    "Revised the conclusion across all 13 editions: removed unsupported per-second cell and immune decision counts, unsupported synapse and ATP-efficiency claims, and deterministic epigenetic framing; removed a duplicated microbiome sentence; and described evolution with adaptation, constraints, and trade-offs rather than perfect optimization."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -91,7 +93,9 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10524518/",
     "https://www.nature.com/articles/s41583-019-0212-7",
     "https://physoc.onlinelibrary.wiley.com/doi/10.1113/jphysiol.2014.282517",
-    "https://journals.physiology.org/doi/10.1152/physrev.00032.2011"
+    "https://journals.physiology.org/doi/10.1152/physrev.00032.2011",
+    "https://iep.utm.edu/hard-problem-of-conciousness/",
+    "https://www.nature.com/articles/s41586-025-08888-1"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -106,17 +110,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "54736f6f3816cb0a99cf3bde1ee7e85a212c8d05e7b088a7f4f09375844c03ac",
-    "de": "2cf94b240a419087050d6ef658880743171802fccfa4284fe651a6cd7832cf00",
-    "en": "3eb324f11d6dec496c04583bdd3a5301f88b9c08a10c99dd798b9cf0041a4b37",
-    "es": "df59b47af990b379877286de0df79bce405f2557797f73caa09b80c47868a275",
-    "fr": "fd44f534846ee68592e16f5d4ff3f14c5a298051875867e232b45cf532703d53",
-    "hi": "1ee82431d45b6685ae3a6757a69b625ed5df938245a8ca2275fbeab1bce83312",
-    "id": "add2db87aeec1b4036d9564d3dfa01d539733f56d11e415f4c49e1d30ce1d077",
-    "ko": "1d2960cdc43c215cdcc3b9046f73c4ad004c9ca9a981a2525409ab64943fbc19",
-    "pt": "e72b5e113b9d8026e46917ccb30225b3d6fbd47a17ea20f58894c6aa217afb47",
-    "ru": "03b84fbf09a25de8caa1fd9c7cfda251acd030fdad8c331568e8b84c3ee15000",
-    "zh-cn": "676a52281eadbda481aa9224dc749643e6bade29bd647cad9b48d29e703720d9",
-    "zh-tw": "29a6b7389d0414cacb1fa0a1617ecf54c64e7db35b9c410cf8d3b0247b6e94c7"
+    "en": "faff8efc8e188c36c748196809ac93b1d1921a84f972f2dfe844f61e003c5313",
+    "ar": "df71d1a2bf78b761109fb2949628db7b98d77363f7dfbec6acd0d18c093d2770",
+    "de": "455f7d75135626cee09b058f25ed2ed6109906f2252c81081a48843cbe7c42e4",
+    "es": "69f06b14ae180bb4c6561fede008869ad77307be73be5c2374021034a2983c7e",
+    "fr": "03ac7e994685ad12f86002a2248444080b9e37b4598b734adbf86c2473e670fa",
+    "hi": "2a9dc3eceac52a4c1b516bc60dda5532943ec7a1ff365d31ed9b291f5a1dc3c2",
+    "id": "0b82eb6db6844467d418b7fbc2e9bc41e5a0bd3ce313fe01c167917e6a5f9c66",
+    "ko": "7945fe131adb55729d22c32edbea2515d40fa6262883f013f24fa34301907d14",
+    "pt": "c04d6405c1c86cb838b8480db22ad57659b876fc30378cd5f86f0670259ee932",
+    "ru": "c814de0ad95cabeb55cc66c887fe7455737ce52a16b9cc13efa043a7446a146e",
+    "zh-cn": "a0782132c29ca2d22aef3e18982698ac219753edfa9365e571ab539151698a24",
+    "zh-tw": "13b5d1a683b76133df2fb73128f85850998bffe1b02d3a8bfc083cf4397e88f3"
   }
 }

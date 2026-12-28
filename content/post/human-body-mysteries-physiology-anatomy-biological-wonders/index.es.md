@@ -153,15 +153,13 @@ Las regiones asociadas con la DMN suelen participar en el pensamiento sobre uno 
 
 El cerebro adulto representa aproximadamente el 2 % de la masa corporal, pero se estima que en reposo utiliza cerca del 20 % de la energía y el oxígeno del organismo. Este consumo elevado no puede atribuirse solo a la DMN: la señalización y el mantenimiento celular en todo el cerebro también consumen energía.
 
-### 2.4 Los qualia y el problema difícil de la consciencia
+### 2.4 Los qualia y el problema difícil de la conciencia
 
-La incógnita fundamental que desafía a la ciencia moderna es la planteada por el filósofo David Chalmers bajo el rótulo de **«El problema difícil de la consciencia (The Hard Problem of Consciousness)»**.
+El filósofo David Chalmers acuñó en la década de 1990 la expresión «problema difícil de la conciencia» para una cuestión filosófica: explicar el procesamiento de información y la conducta no es lo mismo que explicar por qué van acompañados de experiencia subjetiva. Sigue habiendo desacuerdo sobre si una explicación física puede dar cuenta de las cualidades sentidas al ver el rojo o al sentir dolor, y hasta qué punto. No existe consenso en que esta cuestión demuestre un límite de la explicación científica.
 
-Los «problemas fáciles» —cómo el cerebro procesa la luz en la retina, codifica recuerdos en el hipocampo o articula palabras— se van resolviendo mediante la neurobiología funcional. Sin embargo, persiste un abismo insalvable: *¿Por qué y cómo una serie de flujos electroquímicos a través de membranas celulares produce una vivencia subjetiva en primera persona —el rojo ardiente de una rosa, la desgarradora punzada del dolor o el estremecimiento que suscita una pieza musical?* Estas unidades elementales de la experiencia sensible se denominan **«Qualia»**.
+La teoría de la información integrada (IIT) propone explicar la conciencia a partir de la información integrada, mientras que la teoría del espacio de trabajo neuronal global (GNWT) destaca la difusión amplia de información por el cerebro. Ambas son teorías de investigación que hacen predicciones comprobables; ninguna es una explicación consensuada y establecida de la conciencia.
 
-Propuestas como la **Teoría de la Información Integrada (IIT)** de Giulio Tononi, que calcula el grado de consciencia mediante el coeficiente matemático (Phi / $\Phi$), o la **Teoría del Espacio de Trabajo Neuronal Global (GNWT)** de Stanislas Dehaene, intentan tender puentes formales. Con todo, la transición de fase entre la materia (los potenciales de acción) y el espíritu consciente (la subjetividad) sigue siendo el misterio más insondable de la naturaleza.
-
----
+Una colaboración prerregistrada en 2025 comparó predicciones concretas de ambas teorías con 256 participantes. Informó resultados compatibles con algunas predicciones y otros que cuestionaban afirmaciones centrales de las dos teorías. El estudio no zanjó el debate: es un ejemplo de investigación empírica que pone a prueba mecanismos propuestos de la conciencia.
 
 ## 3. La red defensiva del sistema inmunitario: Discriminación masivamente paralela de lo propio y lo extraño
 
@@ -540,18 +538,10 @@ Las células iPS se utilizan en investigación para modelar enfermedades y evalu
 
 ---
 
-## 8. Conclusión: Los misterios de la vida y los horizontes de las biociencias modernas
+## 8. Conclusión: la vida y los horizontes de la biociencia moderna
 
-Nuestra travesía por el microcosmos del cuerpo humano ha cubierto escalas a lo largo de nueve órdenes de magnitud: desde los átomos subnanométricos y las macromoléculas, pasando por los orgánulos y los tejidos celulares, hasta los grandes circuitos fisiológicos y la microbiota simbiótica.
+Hemos considerado el cuerpo humano en varias escalas: moléculas, células, órganos, el organismo completo y sus relaciones con los microbios. El cuerpo no es un conjunto fijo de piezas. Las células se renuevan a ritmos distintos según el tejido, mientras los sistemas nervioso, inmunitario, endocrino y otros interactúan en un sistema biológico cambiante.
 
-Eso que concebimos como «nuestro Yo» no es un monolito inerte, sino un deslumbrante equilibrio dinámico:
-- A cada segundo, millones de células envejecidas se autodestruyen por apoptosis mientras millones de células nuevas brotan por mitosis;
-- 86.000 millones de neuronas canalizan miles de millones de descargas a través de 100 billones de sinapsis, manteniendo encendida la llama de la consciencia;
-- El sistema inmunitario ejecuta cada instante miles de millones de veredictos discriminando lo propio de lo extraño con precisión molecular;
-- Billones de nanorotores mitocondriales sintetizan a diario nuestro propio peso corporal en ATP con un rendimiento casi perfecto;
-Los microbios intestinales participan en el metabolismo de nutrientes, la inmunidad y la comunicación intestino-cerebro.
-- Marcas epigenéticas maleables plasman día a día nuestras vivencias, dietas y emociones en la expresión viva de nuestros genes.
+Las neuronas se comunican mediante señales eléctricas y químicas, y el sistema inmunitario responde a los patógenos por distintos mecanismos. Los microbios intestinales contribuyen al procesamiento de nutrientes y a la inmunidad; las interacciones entre intestino y cerebro siguen siendo un campo activo de investigación. La expresión génica se regula según factores como la etapa del desarrollo y el contexto celular; los mecanismos epigenéticos forman parte de esa regulación. Estos procesos no se reducen a una cifra o una vía únicas.
 
-Cada órgano, cada célula y cada engranaje metabólico es el fruto cumbre de cuatro mil millones de años de evolución ininterrumpida y selección natural. A medida que la biología moderna y la neurociencia descorren los velos de estos enigmas, lo que brota no es una fría mecanicidad desprovista de sentido, sino una veneración más honda por el orden supremo, la belleza y la armonía que laten en el corazón de la vida.
-
-Comprender el cuerpo humano es despertar a la maravilla de la propia existencia y descubrirse como partícipe consciente en la inmensa corriente de la vida sobre la Tierra. El viaje hacia las entrañas de este microcosmos perdura como la más apasionante odisea intelectual de nuestra especie.
+La historia evolutiva ha dado forma a la vida, pero la evolución no implica un diseño ni una optimización perfectos. Los rasgos biológicos reflejan tanto adaptaciones como limitaciones históricas y compromisos. Comprender el cuerpo consiste en ampliar la evidencia y seguir poniendo a prueba las preguntas abiertas.

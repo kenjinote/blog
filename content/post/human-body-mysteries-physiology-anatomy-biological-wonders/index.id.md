@@ -142,15 +142,13 @@ Wilayah yang terkait dengan DMN sering terlibat dalam pikiran tentang diri, inga
 
 Otak orang dewasa mencakup sekitar 2% massa tubuh, tetapi perkiraan menunjukkan bahwa saat istirahat otak menggunakan sekitar 20% energi dan oksigen tubuh. Kebutuhan besar ini tidak dapat dikaitkan hanya dengan DMN: pensinyalan dan pemeliharaan sel di seluruh otak juga memakai energi.
 
-### 2.4 Qualia dan "Hard Problem" Kesadaran
+### 2.4 Qualia dan Masalah Sulit Kesadaran
 
-Teka-teki pamungkas yang belum terpecahkan di garis batas sains dan filsafat adalah apa yang diistilahkan oleh filsuf David Chalmers sebagai **"The Hard Problem of Consciousness (Masalah Sulit Kesadaran)"**.
+Pada 1990-an, filsuf David Chalmers memperkenalkan istilah “masalah sulit kesadaran” untuk sebuah pertanyaan filosofis: menjelaskan pemrosesan informasi dan perilaku berbeda dari menjelaskan mengapa keduanya disertai pengalaman subjektif. Apakah penjelasan fisik dapat menerangkan kualitas pengalaman saat melihat warna merah atau merasakan sakit, dan sejauh mana, masih diperdebatkan. Tidak ada kesepakatan bahwa pertanyaan ini membuktikan batas penjelasan ilmiah.
 
-Bagaimana impuls listrik merambat melalui sirkuit saraf dan bagaimana neurotransmiter dilepaskan (disebut sebagai "Easy Problems": pemrosesan visual, penyimpanan memori, kontrol gerak) telah dijelaskan dengan gamblang oleh biologi molekuler. Namun, "Mengapa proses-proses fisik dan elektrokimiawi tersebut harus disertai oleh pengalaman subjektif kualitatif——sensasi merah menyala saat melihat mawar, rasa sakit yang menyiksa saat terluka, atau getaran estetika saat mendengar simfoni yang disebut sebagai **'Qualia'**?" Pertanyaan ini belum mampu dijawab oleh penjelasan reduksionis fisiologi maupun fisika.
+Teori Informasi Terintegrasi (IIT) mengusulkan penjelasan berdasarkan informasi yang terintegrasi, sedangkan Teori Ruang Kerja Neuronal Global (GNWT) menekankan penyebaran informasi secara luas di otak. Keduanya merupakan teori penelitian dengan prediksi yang dapat diuji, bukan penjelasan kesadaran yang telah mapan dan disepakati.
 
-Upaya-upaya pemodelan matematis seperti "Integrated Information Theory (IIT)" oleh Giulio Tononi yang mengukur kemunculan kesadaran melalui derajat integrasi informasi (Φ: Phi), atau "Global Neuronal Workspace Theory (GNWT)" oleh Stanislas Dehaene, terus maju pesat. Namun demikian, bagaimana transformasi fase dari "aliran ion anorganik dingin (materi)" menjadi "pengalaman batin subjektif (kesadaran)" terjadi di dalam tubuh manusia tetap menjadi misteri terdalam sains modern.
-
----
+Kolaborasi yang dipreregistrasi pada 2025 membandingkan prediksi spesifik kedua teori pada 256 peserta. Hasilnya mencakup temuan yang sesuai dengan beberapa prediksi dan temuan yang menantang klaim utama kedua teori. Studi itu tidak mengakhiri perdebatan; studi tersebut merupakan salah satu contoh pengujian empiris atas mekanisme kesadaran yang diusulkan.
 
 ## 3. Jaringan Pertahanan Presisi Sistem Imun: Pembedaan Super-Paralel Diri dan Non-Diri
 
@@ -518,18 +516,10 @@ Sel iPS digunakan dalam penelitian untuk memodelkan penyakit dan mengevaluasi ca
 
 ---
 
-## 8. Kesimpulan: Misteri Kehidupan dan Cakrawala Ilmu Biologi Modern
+## 8. Kesimpulan: Kehidupan dan Cakrawala Biosains Modern
 
-Setelah menelusuri mikrokosmos tubuh manusia dari skala atom, molekul, organel, sel, jaringan, organ, organisme utuh, hingga ekosistem mikrobioma simbiotik, kita dapat menyaksikan keagungan arsitektur kehidupan ini.
+Kita telah meninjau tubuh manusia pada beberapa skala: molekul, sel, organ, organisme secara utuh, dan hubungannya dengan mikroba. Tubuh bukan kumpulan bagian yang tetap. Sel berganti dengan laju berbeda di tiap jaringan, sementara sistem saraf, imun, endokrin, dan sistem lain saling berinteraksi dalam sistem biologis yang dinamis.
 
-Eksistensi yang kita sebut sebagai "diri kita" bukanlah sebongkah materi statis yang kaku:
-- Setiap detik, jutaan sel tua mati secara terhormat melalui apoptosis sementara jutaan sel baru lahir membelah melalui mitosis;
-- 86 miliar neuron memercikkan badai elektrokimia melintasi 100 triliun sinaps, menyalakan api kesadaran dan pemikiran;
-- Sel-sel imun membuat ratusan miliar keputusan kritis membedakan "diri dan non-diri" setiap menit;
-- Triliunan motor nano mitokondria berputar tanpa lelah, mensintesis setara berat badan kita dalam bentuk ATP setiap hari;
-Mikroba usus berperan dalam pengolahan nutrisi, imunitas, dan komunikasi usus-otak.
-- Modifikasi epigenetik yang dinamis menerjemahkan pengalaman hidup dan fluktuasi lingkungan luar ke dalam ekspresi genomik secara real-time.
+Neuron berkomunikasi melalui sinyal listrik dan kimia, sedangkan sistem imun merespons patogen dengan beragam mekanisme. Mikroba usus berperan dalam pengolahan nutrisi dan kekebalan; interaksi antara usus dan otak masih menjadi bidang penelitian aktif. Ekspresi gen diatur oleh faktor seperti tahap perkembangan dan konteks sel; mekanisme epigenetik merupakan bagian dari pengaturan tersebut. Proses-proses ini tidak dapat diringkas menjadi satu angka atau satu jalur.
 
-Setiap struktur anatomis dan jalur biokimia di dalam tubuh manusia adalah mahakarya optimasi ekstrem yang ditempa oleh 4 miliar tahun evolusi, seleksi alam, dan trial-and-error biologi. Kemajuan pesat biologi molekuler, biokimia, dan neurosains modern terus menyingkap tirai misteri kehidupan; namun semakin dalam sains membongkarnya, yang terbentang bukanlah kesederhanaan mekanistis belaka, melainkan simfoni keteraturan dan keselarasan yang semakin agung dan memesona.
-
-Mempelajari tubuh manusia berarti terbangun pada keajaiban eksistensi kita sendiri dan menempatkan diri kita dalam kontinum sejarah kehidupan 4 miliar tahun yang agung. Penjelajahan mikrokosmos ini akan selamanya menjadi garis depan paling mendebarkan dalam sains dan filsafat manusia.
+Kehidupan dibentuk oleh sejarah evolusi, tetapi evolusi tidak berarti rancangan atau optimasi yang sempurna. Sifat biologis mencerminkan adaptasi sekaligus batasan sejarah dan kompromi. Memahami tubuh berarti membangun pengetahuan dari bukti sambil terus menguji pertanyaan yang belum terjawab.
