@@ -378,7 +378,7 @@ Panglima pengatur tertingginya berada di **"Hipotalamus (Hypothalamus)"** di das
             · Menekan fungsi non-esensial cerna   ──> Mencegah badai stres berlebih
 ```
 
-Pengaturan hormon tubuh tunduk pada **"Mekanisme Umpan Balik Negatif (Negative Feedback)"** yang sangat disiplin ini. Contohnya pada regulasi glukosa darah: hormon penurun gula darah satu-satunya dalam tubuh, "Insulin" yang diproduksi sel beta pulau Langerhans pankreas, bekerja antagonis seimbang melawan "Glukagon" dari sel alfa pankreas dan "Epinefrin" dari medula adrenal, mempertahankan rentang glukosa darah ketat pada 70 hingga 140 mg/dL. Ketiadaan hormon penurun gula darah alternatif menjadi saksi bisu bahwa sejarah evolusi manusia didominasi oleh pertarungan panjang melawan kelaparan ekstrem.
+Pengaturan glukosa darah merupakan salah satu contoh umpan balik negatif. Kadar glukosa berubah menurut makanan, aktivitas, dan waktu, sehingga tidak selalu berada dalam satu rentang sempit dari keadaan puasa hingga setelah makan. Insulin adalah hormon utama yang menurunkan glukosa darah; glukagon dan epinefrin terutama mendorong pelepasan glukosa dari hati. Hormon lain, termasuk somatostatin, juga memengaruhi pengaturan ini, sehingga insulin bukan satu-satunya hormon dengan efek penurunan glukosa.
 
 ### 5.3 Dinamika Kopling Sistem Sirkulasi dan Respirasi: Transportasi Oksigen dan Efek Bohr
 

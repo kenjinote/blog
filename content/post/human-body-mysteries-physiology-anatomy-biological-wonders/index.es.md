@@ -393,7 +393,7 @@ El núcleo maestro de integración es el **Hipotálamo**, en el diencéfalo, que
                                                          ──> Retorno a la normalidad
 ```
 
-Los desvíos de la estabilidad basal se corrigen mediante **bucles de retroalimentación negativa**. El paradigma universal es la glucemia (70 a 140 mg/dL): tras las comidas, las células beta pancreáticas liberan **insulina**, promoviendo la captación celular de glucosa vía GLUT4. En ayunas, las células alfa segregan **glucagón** y la médula suprarrenal libera **adrenalina** para movilizar glucógeno. La insulina es la única hormona hipoglucemiante del cuerpo humano, testimonio indeleble de un pasado evolutivo condicionado por la amenaza constante de la inanición.
+La regulación de la glucemia es un ejemplo de retroalimentación negativa. La glucosa en sangre varía según las comidas, la actividad y la hora del día; por ello no permanece en un único intervalo estrecho desde el ayuno hasta después de comer. La insulina es la principal hormona que la reduce; el glucagón y la adrenalina favorecen sobre todo la liberación hepática de glucosa. Otras hormonas, como la somatostatina, también intervienen, de modo que la insulina no es la única con efecto hipoglucemiante.
 
 ### 5.3 Dinámica acoplada de los sistemas cardiovascular y respiratorio: Transporte de O2 y efecto Bohr
 

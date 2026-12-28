@@ -393,7 +393,7 @@ O centro superior de integração é o **Hipotálamo**, situado na base do dienc
                                                          ──> Retorno à homeostase
 ```
 
-As variáveis fisiológicas são mantidas em faixa segura por meio de **alças de feedback negativo**. O melhor exemplo é a glicemia sanguínea (70 a 140 mg/dL): ao subir a glicose pós-prandial, as células beta das ilhotas de Langerhans secretam **insulina**, mobilizando os transportadores GLUT4 nos músculos e adipócitos. No jejum, as células alfa liberam **glucagon** e a medula adrenal verte **adrenalina** para liberar glicose a partir do glicogênio. A insulina é o único hormônio hipoglicemiante do corpo humano — espelho de um passado evolutivo moldado pelo espectro constante da inanição.
+A regulação da glicemia é um exemplo de retroalimentação negativa. A glicose no sangue varia com as refeições, a atividade e o horário; por isso, não permanece em uma única faixa estreita do jejum ao período após comer. A insulina é o principal hormônio que reduz a glicemia; glucagon e adrenalina promovem sobretudo a liberação de glicose pelo fígado. Outros hormônios, como a somatostatina, também participam da regulação, portanto a insulina não é o único hormônio com efeito de redução da glicose.
 
 ### 5.3 Dinâmica acoplada dos sistemas cardiovascular e respiratório: Transporte de O2 e efeito Bohr
 

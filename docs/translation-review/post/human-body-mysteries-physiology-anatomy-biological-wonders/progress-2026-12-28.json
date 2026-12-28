@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "68398b33d977d75e036080516737a323ebc29664cfb5c2ceae3fc094a97fb242",
-  "englishTranslationHash": "0a06a92e4b93a9fb4d866db268bb6d5e1db19146928f50683cbb9d5fb6d520a0",
+  "sourceHash": "df3a5f4c306e11b19c958413b25b6a300728e8880acd5782945cb81f9b234506",
+  "englishTranslationHash": "53235af7f9eea3d6eba35c775572e33d7cc8df064fe6493543bbf3f11f99fc2e",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -21,7 +21,8 @@
     "Updated the final telomerase paragraph in section 4.3 across all 13 editions: retained the reported reactivation in over 90% of human tumors, noted alternative lengthening of telomeres (ALT), and removed the claim that telomere attrition is a simple timer determining individual lifespan.",
     "Revised the ATP synthase explanation in all 13 editions: removed the unsupported near-100% efficiency comparison and the description of ATP as mechanically compressed, and clarified that proton-driven rotation promotes conformational changes that catalyze ATP synthesis. Added the 1997 single-molecule observation and qualified rate/efficiency as condition- and measurement-dependent.",
     "Revised the opening of section 5.1 in all editions: framed the reported 50–70 kg per-day ATP resynthesis as an estimate of repeated turnover, not stored ATP, and clarified that dividing by a pool estimate does not mean each molecule cycles identically. Clarified that mitochondrial abundance varies by cell type and state.",
-    "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis."
+    "Removed fixed, context-free ATP synthase rotation-rate claims from the 5.1 diagrams and text, and stated that rate depends on conditions. Earlier in the same section, removed the unsupported near-100% energy-efficiency claim and replaced the mechanical-compression account with proton-driven conformational catalysis.",
+    "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -40,7 +41,9 @@
     "https://doi.org/10.1038/386299a0",
     "https://www.nobelprize.org/prizes/chemistry/1997/summary/",
     "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105606",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988970/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4988970/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK545201/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK555976/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -55,17 +58,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "61171bf0c2ee1bc278dfcd676e69980c624579e6eebab1ea6be17ba2bb5bbc4e",
-    "de": "85bdd3a6a549ad386fe0dc91e43b697f8388a0063e373f0bb74726bc62d89a1c",
-    "en": "0a06a92e4b93a9fb4d866db268bb6d5e1db19146928f50683cbb9d5fb6d520a0",
-    "es": "7a8afbad13c0a26f813085f839af09d52c5625f1a7d84cff6dea6a3fadfb46f1",
-    "fr": "f37bfe7fc5faca90a09549157f1bfe1bf5b4983c5067184bc488d5edd78fd851",
-    "hi": "1c9ff095901f2867730ab3ca2ba23f0fa66b6d7cceabeff1b6f75e879af53a1b",
-    "id": "a3097b8c445b20adc0e7b5ec047093e6435cde2beefa9273ff5e13ae4503b042",
-    "ko": "398e16c03fdd0e932e23ea7702214865f6677dec66cf96c31209cf49bb0dc067",
-    "pt": "9b799aa31e69ba5e501a83996a7460ff6bf3db2075b20189abff35c526b5e6b4",
-    "ru": "0c5c5667618734c8daecf1d9598f1ef3f5014b5bd7a82cf2fd7f0677c41edcb1",
-    "zh-cn": "8ddda45f405fba238483350ef83b87a6560b60875c572d1ad29d1438e25b73e5",
-    "zh-tw": "58b9b7a0a758919bb5ddb110cc8bb1a1aa5088a309d4d526a31d21ad4eed4e4b"
+    "ar": "e0ced193cd9d53144efc2d54e009adde00700852de4279c8796a695d6378404e",
+    "de": "eaf1e5854cfe6886c518dec030dfc5234d46d9e67fc1cbd499e843f08923d14b",
+    "en": "53235af7f9eea3d6eba35c775572e33d7cc8df064fe6493543bbf3f11f99fc2e",
+    "es": "2b042edec1bab8c108fa3ec7ac3d627860d5f375f7e81add6d70928ef1a6a78d",
+    "fr": "c954c6bed8f1ba16a11e58f8bb46a808b6856f8e8f54cf01c415de660e7decc4",
+    "hi": "fc384d922406f146da4661a3236db5893d228787a5dbcc7c278bf1fc1a88c191",
+    "id": "523413f1284c3e7314a3d990702b1a36657274f60ce37be42559e7d5877820d0",
+    "ko": "9f8a597f9f25be16731c8d7cf850457faf756f5a8d015c6e10fe3848f95d289e",
+    "pt": "4f9de2d7ab21d8167be968ea50c4b8c555b123de3ad91702d2726f6920ad3116",
+    "ru": "15bd89eece385fba95b992a0f254e9821cdb28e6139b77c9b50eff677ae8a55b",
+    "zh-cn": "3bd4c01400e35af9bc6aed53194f3be975ac0fd01ff8e7e35b76b8e6d2cb135d",
+    "zh-tw": "3ecdd9ce2ac0dbc166b69303111161d7fbab507b0ded44820b2e7a1fb6f5fe55"
   }
 }

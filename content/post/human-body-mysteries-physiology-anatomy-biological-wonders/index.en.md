@@ -385,7 +385,7 @@ The master neuroendocrine coordinator is the **Hypothalamus**, situated at the b
                vigilance and cardiovascular output     ──> Restores homeostatic baseline
 ```
 
-Physiological stability is preserved through **negative feedback loops**. A quintessential example is blood glucose homeostasis (maintained tightly between 70 and 140 mg/dL). When glycemia rises, pancreatic beta cells in the islets of Langerhans secrete **Insulin**, which stimulates GLUT4 translocation in skeletal muscle and adipose tissue, promoting glucose uptake and glycogen storage. Conversely, fasting triggers pancreatic alpha cells to release **Glucagon**, which alongside adrenal **Epinephrine**, activates hepatic glycogenolysis and gluconeogenesis. Insulin is the solitary hormone in the human body dedicated to lowering blood glucose—a stark testament to evolutionary history, where survival was shaped by the constant threat of starvation rather than caloric excess.
+Blood glucose regulation is one example of negative feedback. Glucose levels vary with meals, activity, and time of day, so they do not stay within one narrow range from fasting through after-meal states. Insulin is the principal hormone that lowers blood glucose; glucagon and epinephrine mainly promote glucose release from the liver. Other hormones, including somatostatin, also affect regulation, so insulin is not the only hormone with a glucose-lowering effect.
 
 ### 5.3 Coupled Mechanics of the Cardiovascular and Respiratory Systems: Oxygen Transport and the Bohr Effect
 

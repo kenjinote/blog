@@ -392,7 +392,7 @@ Oberstes Integrationszentrum ist der **Hypothalamus** im Zwischenhirn. Er regist
                                                          ──> Rückkehr zum Ausgangswert
 ```
 
-Abweichungen physiologischer Parameter werden durch **negative Rückkopplungsschleifen** rasch korrigiert. Ein Paradebeispiel ist die Blutglukoseregulation (70 bis 140 mg/dL): Steigt der Blutzucker, schütten die Betazellen der Bauchspeicheldrüse **Insulin** aus, welches die Glukoseaufnahme in Muskel- und Fettgewebe via GLUT4 ankurbelt. Im Fastenzustand setzen die Alphazellen **Glukagon** und das Nebennierenmark **Adrenalin** frei, um den Glykogenabbau zu stimulieren. Insulin ist das einzige Hormon des menschlichen Körpers, das den Blutzuckerspiegel senken kann – ein evolutionäres Vermächtnis aus Epochen ständigen Nahrungsmangels.
+Die Blutzuckerregulation ist ein Beispiel für negative Rückkopplung. Der Blutzucker schwankt je nach Mahlzeiten, Bewegung und Tageszeit und bleibt daher nicht vom Nüchternzustand bis nach dem Essen in einem einheitlichen engen Bereich. Insulin ist das wichtigste blutzuckersenkende Hormon; Glukagon und Adrenalin fördern vor allem die Glukosefreisetzung aus der Leber. Auch andere Hormone wie Somatostatin wirken an der Regulation mit, daher ist Insulin nicht das einzige Hormon mit blutzuckersenkender Wirkung.
 
 ### 5.3 Gekoppelte Dynamik von Herz-Kreislauf- und Atmungssystem: Sauerstofftransport und Bohr-Effekt
 

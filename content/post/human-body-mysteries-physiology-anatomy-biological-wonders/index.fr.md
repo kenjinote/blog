@@ -392,7 +392,7 @@ Le centre intégrateur suprême est l'**Hypothalamus**, situé au cœur du dienc
                                                          et l'ACTH ──> Rétablissement
 ```
 
-Ce système de **rétrocontrôle négatif (feedback négatif)** stabilise les variables physiologiques. Un modèle d'école est la régulation de la glycémie (70 à 140 mg/dL) : l'élévation du glucose stimule la libération d'**insuline** par les cellules bêta des îlots de Langerhans, déclenchant l'internalisation du glucose dans les muscles via les transporteurs GLUT4. À l'inverse, le jeûne mobilise le **glucagon** (cellules alpha) et l'**adrénaline** surrénalienne pour dégrader le glycogène hépatique. L'insuline est l'unique hormone hypoglycémiante du corps humain, témoignant d'une évolution façonnée par la lutte contre la famine plutôt que contre l'abondance calorique.
+La régulation de la glycémie est un exemple de rétroaction négative. La glycémie varie selon les repas, l’activité et le moment de la journée ; elle ne reste donc pas dans une même plage étroite du jeûne à l’après-repas. L’insuline est la principale hormone qui la fait baisser ; le glucagon et l’adrénaline favorisent surtout la libération de glucose par le foie. D’autres hormones, dont la somatostatine, participent aussi à cette régulation : l’insuline n’est donc pas la seule hormone ayant un effet hypoglycémiant.
 
 ### 5.3 Dynamique couplée des systèmes cardiovasculaire et respiratoire : Transport d'O2 et effet Bohr
 
