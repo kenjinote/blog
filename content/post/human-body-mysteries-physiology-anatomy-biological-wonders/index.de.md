@@ -294,7 +294,7 @@ ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. F
                              Die Drehzahl hängt von den Bedingungen ab
                              │ - Zentrale Gamma-Achse verformt  │
                              │   zyklisch die F1-Katalysezentren│
-                             │ - ADP + Pi ──> ATP-Synthese!     │
+                             │  ADP + Pi → ATP-Synthese │
                              └──────────────────────────────────┘
 ```
 
@@ -303,12 +303,13 @@ ATP (Adenosintriphosphat) ist ein wichtiger Energieträger, den Zellen nutzen. F
 
 2. **Die Atmungskette und die protonenmotorische Kraft**:
    - Die Elektronen von NADH und FADH2 fließen kaskadenartig über die Komplexe I bis IV zum Sauerstoff (O2), der zu Wasser (H2O) reduziert wird (der biochemische Grund für unsere Atmung).
-   - Die freiwerdende Redoxenergie nutzen die Komplexe I, III und IV, um Protonen (H+) aus der Matrix in den Intermembranraum zu pumpen. Es baut sich eine starke elektrische Spannung (ca. 150 bis 200 mV) und ein pH-Gradient auf (**protonenmotorische Kraft**).
+   - Die protonenmotorische Kraft umfasst sowohl das Membranpotential als auch den pH-Gradienten; beide Größen hängen vom Zellzustand und von der Messmethode ab. Daher lässt sich kein einzelner Spannungswert verallgemeinern. Komplex II überträgt Elektronen aus Succinat auf Ubichinon, pumpt aber keine Protonen.
 
 3. **Der rotierende Nanomotor F1Fo-ATP-Synthase**:
    - Die Drehzahl hängt von den Bedingungen ab
-   - Die rotierende zentrale Gamma-Achse deformiert mechanisch die katalytischen Untereinheiten des F1-Kopfes und erzwingt so die Kondensation von ADP und anorganischem Phosphat (Pi) zu ATP.
 Der Protonenfluss durch Fo dreht den c-Ring und die γ-Achse. Dadurch ändern sich die Konformationen der katalytischen Zentren von F1, was die ATP-Synthese ermöglicht. Paul Boyer und John Walker erhielten 1997 den Nobelpreis für Chemie für die Aufklärung des ATP-Synthesemechanismus. Im selben Jahr beobachteten Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida und Kazuhiko Kinosita die Rotation von F1 direkt an einzelnen Molekülen. Rotationsgeschwindigkeit und Energieeffizienz hängen von Bedingungen und Messdefinition ab; deshalb wird hier kein allgemeiner Wert angegeben.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Abstimmung von endokrinem und autonomem Nervensystem: HPA-Achse und Rückkopplung
 

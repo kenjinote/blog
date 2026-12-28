@@ -297,7 +297,7 @@ O ATP (trifosfato de adenosina) é um dos principais transportadores de energia 
                              A velocidade de rotação varia conforme as condições
                              │ - Eixo gamma deforma ciclicamente│
                              │   os centros catalíticos F1      │
-                             │ - ADP + Pi ──> Síntese de ATP!   │
+                             │  ADP + Pi → síntese de ATP │
                              └──────────────────────────────────┘
 ```
 
@@ -306,12 +306,13 @@ O ATP (trifosfato de adenosina) é um dos principais transportadores de energia 
 
 2. **A cadeia transportadora de elétrons e a força próton-motriz**:
    - Os elétrons de alta energia de NADH e FADH2 percorrem os complexos I a IV até o oxigênio molecular (O2), que se reduz a água (H2O) — razão fundamental da nossa respiração pulmonar.
-   - Essa corrente redox impele os complexos I, III e IV a ejetar prótons (H+) da matriz para o espaço intermembranas, erigindo uma voltagem de 150 a 200 mV e uma assimetria de pH: a **força próton-motriz**.
+   - A força próton-motriz reúne componentes elétrico e de gradiente de pH, ambos variáveis conforme o estado celular e o método de medição; por isso, não há uma tensão única que possa ser generalizada. O complexo II transfere elétrons do succinato para a ubiquinona, mas não bombeia prótons.
 
 3. **O nanomotor molecular rotativo: F1Fo-ATP sintase**:
    - A velocidade de rotação varia conforme as condições
-   - Essa rotação torce o eixo central gamma, deformando periodicamente as subunidades catalíticas do domínio F1 pelos estados aberto, frouxo e apertado, condensando mecanicamente ADP e fosfato inorgânico (Pi) em ATP.
 O fluxo de prótons através de Fo gira o anel c e o eixo central, promovendo mudanças conformacionais nos sítios catalíticos de F1 que favorecem a síntese de ATP. Paul Boyer e John Walker receberam o Nobel de Química de 1997 por esclarecerem o mecanismo de síntese de ATP. Naquele ano, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida e Kazuhiko Kinosita observaram diretamente a rotação de F1 em molécula única. A velocidade de rotação e a eficiência energética dependem das condições e dos limites da medição; por isso, não se indica um valor universal.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Coordenação dos sistemas endócrino e nervoso autônomo: eixo HPA e retroalimentação
 

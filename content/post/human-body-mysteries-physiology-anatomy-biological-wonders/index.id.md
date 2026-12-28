@@ -283,7 +283,7 @@ ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Bebe
                              │  Proton meluncur melalui saluran Fo│
                              │  ──> Cincin-c berputar ratusan putaran/detik!
                              │  ──> Poros gamma memutar kepala katalitik F1
-                             │  ──> Memadatkan ADP + Pi ──> Sintesis ATP masif!
+                             │  ADP + Pi → sintesis ATP │
                              └─────────────────────────────────┘
 ```
 
@@ -293,11 +293,13 @@ ATP (adenosin trifosfat) merupakan pembawa energi utama yang digunakan sel. Bebe
 2. **Rantai Transpor Elektron dan Gradien Proton Elektrokimia**:
    - Kompleks protein I hingga IV yang tertanam pada membran dalam menyalurkan elektron menuruni gradien potensial redoks hingga diterima oleh akseptor akhir molekul oksigen (O2), mereduksinya menjadi air (H2O). Inilah alasan biologis mendasar mengapa manusia harus bernapas menghirup oksigen.
    - Energi bebas yang dilepaskan selama aliran elektron digunakan oleh Kompleks I, III, dan IV untuk memompa proton (H+) dari matriks ke ruang antarmembran.
-   - Hal ini menciptakan beda potensial membran sebesar 150 hingga 200 mV dan gradien pH yang curam melintasi membran dalam, mengumpulkan energi potensial elektrokimia raksasa yang disebut Gaya Gerak Proton (Proton-Motive Force).
+   - Gaya gerak proton mencakup komponen listrik dan gradien pH; keduanya berubah menurut keadaan sel dan metode pengukuran, sehingga tidak ada satu nilai tegangan yang berlaku umum. Kompleks II memindahkan elektron dari suksinat ke ubikuinon, tetapi tidak memompa proton.
 
 3. **Motor Nano Molekuler Berputar: F1Fo-ATP Sintase**:
    - Proton bertekanan tinggi di ruang antarmembran meluncur kembali ke matriks melalui saluran subunit Fo layaknya turbin pembangkit listrik tenaga air, memutar cincin rotor-c secara mekanis dengan kecepatan 100 hingga 300 putaran per detik.
 Aliran proton melalui Fo memutar cincin-c dan poros pusat, sehingga memicu perubahan konformasi pada situs katalitik F1 dan mendukung sintesis ATP. Paul Boyer dan John Walker menerima Nobel Kimia 1997 atas penjelasan mekanisme sintesis ATP. Pada tahun yang sama, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida, dan Kazuhiko Kinosita mengamati langsung rotasi F1 pada tingkat molekul tunggal. Kecepatan rotasi dan efisiensi energi bergantung pada kondisi serta batas pengukuran, sehingga tidak diberikan satu nilai universal.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Koordinasi Sistem Endokrin dan Saraf Otonom: Sumbu HPA dan Umpan Balik
 

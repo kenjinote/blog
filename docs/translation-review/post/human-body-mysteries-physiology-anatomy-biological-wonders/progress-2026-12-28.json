@@ -2,11 +2,11 @@
   "version": 1,
   "article": "post/human-body-mysteries-physiology-anatomy-biological-wonders",
   "status": "partial_review_in_progress",
-  "reviewedAt": "2026-12-29",
+  "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history. Also re-audited and rewrote section 6.1 across the Japanese source and 12 translations to remove taxonomy-based health generalizations and fixed SCFA effects, then updated per-edition hashes. Re-audited section 6.2 across all 13 editions, removing misleading schematic arrows and clarifying the denominator for the serotonin estimate and the scope of ENS autonomy. Also re-audited section 4.1 across all editions, correcting genome-copy scope and qualifying exome, gene-count, and non-coding-DNA claims. Also re-audited section 4.3 across the Japanese source and 12 translations, limiting the Hayflick observation and telomere mechanisms to their supported scope. Rechecked the introduction across all editions for cell-count consistency and the scope of homeostasis language.",
-  "sourceHash": "ea5d5dab494b6876f9f4c07309726853cfb8d1df45268cf3def474b5e351563c",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history. Also re-audited and rewrote section 6.1 across the Japanese source and 12 translations to remove taxonomy-based health generalizations and fixed SCFA effects, then updated per-edition hashes. Re-audited section 6.2 across all 13 editions, removing misleading schematic arrows and clarifying the denominator for the serotonin estimate and the scope of ENS autonomy. Also re-audited section 4.1 across all editions, correcting genome-copy scope and qualifying exome, gene-count, and non-coding-DNA claims. Also re-audited section 4.3 across the Japanese source and 12 translations, limiting the Hayflick observation and telomere mechanisms to their supported scope. Rechecked the introduction across all editions for cell-count consistency and the scope of homeostasis language. Also rechecked section 5.1 across all 13 editions: removed the unsupported universal 150–200 mV figure, described the electrical and pH components of proton-motive force as variable by condition and measurement, clarified that complex II transfers electrons but does not pump protons, corrected the Japanese electron-entry description, and removed stale duplicate ATP-synthase wording in Japanese and English. Also removed emphatic ATP synthesis wording from all diagrams and removed stale three-state ATP-synthase explanations in German, French, Spanish, Portuguese, and Russian that duplicated the corrected account.",
+  "sourceHash": "e478dc3d3174e224ddcc63e7656023e5b523397b711cbd72edeb025b21a0156e",
   "englishTranslationHash": "87f28ea80aef4bc6075b6c266d751f1564422019d7c7026eaaad0fecc5e13138",
   "findings": [
     "All 13 editions have 25 headings and 11 text-diagram blocks after removing outdated or directionally misleading schematics in sections 2.1, 5.2, 5.3, 6.1, and 6.2.",
@@ -49,7 +49,9 @@
     "Reframed the section 4.2 heading across all 13 editions to describe regulation of gene expression rather than deterministic control of cellular fate.",
     "Revised section 4.3 across all 13 editions: scoped the Hayflick observation to cultured fetal fibroblast strains; removed a universal fixed telomere-loss rate and deterministic cell-clock wording; qualified DNA-damage, senescence/apoptosis, and telomerase/ALT claims; added the original Hayflick–Moorhead paper and review sources.",
     "Revised the introduction across all 13 editions: removed the stale 37-trillion-cell headline; retained the qualified ~30-trillion reference-adult estimate; described homeostasis as dynamic regulation across context-dependent ranges rather than a static state or life/death boundary; and linked the 2016 cell-count estimate.",
-    "Updated the front-matter title and section-1 heading across all 13 editions to remove the stale 37-trillion-cell claim and align search/page titles with the qualified reference-model estimate."
+    "Updated the front-matter title and section-1 heading across all 13 editions to remove the stale 37-trillion-cell claim and align search/page titles with the qualified reference-model estimate.",
+    "Reviewed section 5.1 across all 13 editions. Replaced the universal 150–200 mV claim with a qualified description of the electrical and pH components of proton-motive force; clarified complex II electron transfer and lack of proton pumping; corrected the Japanese description of electron entry and removed duplicated/stale Japanese and English ATP-synthase text. The estimated daily ATP turnover remains explicitly qualified as an estimate.",
+    "Removed emphatic ATP synthesis wording from all 13 diagrams and removed stale duplicate three-state descriptions in German, French, Spanish, Portuguese, and Russian."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -124,7 +126,9 @@
     "https://www.jci.org/articles/view/196346",
     "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet",
     "https://doi.org/10.1016/0014-4827(61)90192-6",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK9885/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4625866/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -138,17 +142,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "1e4db58a47bb330c1c6168d974d0405d3a35d4679a821f0d071177b18327526d",
-    "de": "f1e138107894d55f012c94f41dd351c443563cf6705e198c5da548313fcd3eee",
-    "en": "87f28ea80aef4bc6075b6c266d751f1564422019d7c7026eaaad0fecc5e13138",
-    "es": "408102acf3c82332a7021f5d7afdadb574ce2198061284d533b9dd765c15f877",
-    "fr": "0f9f276b0f6fbd642a27f4a5166bdd1f96179ab0f1bca96842d664a79df1fe6f",
-    "hi": "931fe01eaa18b84ae4b3c2574a0d5cadfff646b9260d99bbe8d5cf5790904859",
-    "id": "6237385557854bbc4d09878985cecbaf9a02d5a0dee792715b39cb40b537c816",
-    "ko": "a8557f16f691b7289f24fa2c1d4502fb71dd83b21155c1bfcfee2b1ec4b74765",
-    "pt": "a7712612114ab3f677a9b7046a7e337d3529f0cc137d737c171616f337e33283",
-    "ru": "d11997e4a1cda4f77f049d13dee149554ea04fdf92c4a62a21bb0b6d4a02c575",
-    "zh-cn": "a39f9c5c66b4995f265fd20f886f69a276a31c03cc0b250835886873d988acf5",
-    "zh-tw": "707c376986aa08e95131fcf244612d657c86142653d535e0d02d1dfa5da05967"
+    "ar": "e1dc69ab662034db0370dc05d8643f5c125692fe0fb639e4d79c3fe2deed192c",
+    "de": "2ebcc1bee63148cdc66f1283ea9d11f8937a1a5b6fbd677f9898107033c3d3d6",
+    "en": "64e0e521a9f021a58491ef1638db6c9f90b90939ab6a92cdd087ccb1b6d51fba",
+    "es": "6a6629e4529206c32132c1da1f0fd26d375ccad2aa63adea11c528ddf87579ed",
+    "fr": "59ce211cecfd527c14fc10e94a3d6fa47ae03ba09fd052e00badda285e7fd0dd",
+    "hi": "18cfc82c3a8a60fd298316ffa89c4479eff5e2fb652edb7b7b5a8b24d9d4b769",
+    "id": "ee5d10b51f1d69b81bd557957db3786c2107ba9dc8aa01555c197d2f1d24763f",
+    "ko": "3478658f767a5ded1a3465bd6a3e088ea2f7e520219ecd716444160334b82b91",
+    "pt": "e05ebe195a0d36bd1e7def6bb9785b7b09f11102d059e8d8b107302800b2b7a3",
+    "ru": "9fabfe58e81f31a3bcb74c9e182fe2e207174ca8ed0b8636219861139c15e3fe",
+    "zh-cn": "56d3ef3ccbcb8f7454057a8bf4e3a7b7289454c46cc9a66918a4f8ee914e3d42",
+    "zh-tw": "74e3610de3cb1f34b8cd2a10413fe07b2a0966eebbd1a36810cd5f44c61a3ab6"
   }
 }

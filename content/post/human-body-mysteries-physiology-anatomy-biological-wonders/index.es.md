@@ -297,7 +297,7 @@ El ATP (trifosfato de adenosina) es un importante portador de energía que utili
                              La velocidad de giro varía según las condiciones
                              │ - Eje gamma deforma cíclicamente │
                              │   los centros catalíticos F1     │
-                             │ - ADP + Pi ──> ¡Síntesis de ATP! │
+                             │  ADP + Pi → síntesis de ATP │
                              └──────────────────────────────────┘
 ```
 
@@ -306,12 +306,13 @@ El ATP (trifosfato de adenosina) es un importante portador de energía que utili
 
 2. **La cadena respiratoria y la fuerza protón-motriz**:
    - Los electrones de NADH y FADH2 se canalizan a través de los complejos I a IV hasta el oxígeno (O2), que se reduce a agua (H2O), revelando el porqué último de nuestra respiración.
-   - Esta corriente impulsa a los complejos I, III y IV a bombear protones (H+) al espacio intermembrana, creando un gradiente de 150 a 200 mV y una diferencia de pH: la **fuerza protón-motriz**.
+   - La fuerza protón-motriz combina un componente eléctrico y otro asociado al gradiente de pH; ambos varían según el estado celular y el método de medición, por lo que no hay un voltaje único generalizable. El complejo II transfiere electrones del succinato a la ubiquinona, pero no bombea protones.
 
 3. **El nanomotor molecular rotatorio: F1Fo-ATP sintasa**:
    - La velocidad de giro varía según las condiciones
-   - El giro del eje central gamma impone sucesivas deformaciones a las subunidades catalíticas del dominio F1, alternando entre conformaciones abierta, laxa y apretada, fusionando mecánicamente ADP y fosfato inorgánico (Pi) en ATP.
 El flujo de protones por Fo hace girar el anillo c y el eje central, lo que induce cambios conformacionales en los sitios catalíticos de F1 y favorece la síntesis de ATP. Paul Boyer y John Walker recibieron el Nobel de Química de 1997 por esclarecer el mecanismo de síntesis de ATP. Ese año, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida y Kazuhiko Kinosita observaron directamente la rotación de F1 a escala de molécula única. La velocidad de giro y la eficiencia energética dependen de las condiciones y de cómo se midan; por ello no se da un valor universal.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Coordinación de los sistemas endocrino y nervioso autónomo: eje HPA y retroalimentación
 

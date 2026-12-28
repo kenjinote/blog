@@ -296,7 +296,7 @@ L’ATP (adénosine triphosphate) est un important vecteur d’énergie utilisé
                              La vitesse de rotation varie selon les conditions
                              │ - Axe central gamma déforme les  │
                              │   sites catalytiques F1          │
-                             │ - ADP + Pi ──> Synthèse d'ATP !  │
+                             │  ADP + Pi → synthèse ATP │
                              └──────────────────────────────────┘
 ```
 
@@ -305,12 +305,13 @@ L’ATP (adénosine triphosphate) est un important vecteur d’énergie utilisé
 
 2. **La chaîne de transport des électrons et la force proton-motrice** :
    - Les électrons à haut potentiel du NADH et du FADH2 transitent le long des complexes respiratoires I à IV jusqu'à l'oxygène moléculaire (O2), réduit en eau (H2O), expliquant ainsi l'impérieuse nécessité vitale de respirer.
-   - Ce flux d'électrons permet aux complexes I, III et IV de pomper des protons (H+) de la matrice vers l'espace intermembranaire, établissant une tension électrique d'environ 150 à 200 mV et un gradient de pH : la **force proton-motrice**.
+   - La force proton-motrice comporte une composante électrique et une composante liée au gradient de pH ; toutes deux varient selon la condition cellulaire et la méthode de mesure. Aucune valeur unique de tension ne peut donc être généralisée. Le complexe II transfère les électrons du succinate vers ubiquinone, mais ne pompe pas de protons.
 
 3. **Le moteur moléculaire rotatif : F1Fo-ATP synthase** :
    - Les protons refluent dans la matrice en s'écoulant à travers le canal Fo, faisant tournoyer l'anneau c à la vitesse de 100 à 300 tours par seconde.
-   - Cette force mécanique entraîne l'axe central gamma, dont la rotation déforme successivement les sous-unités catalytiques beta du domaine F1 selon trois états : ouvert, lâche et serré, condensant mécaniquement l'ADP et le phosphate inorganique (Pi) en ATP.
 Le flux de protons à travers Fo fait tourner l’anneau c et l’axe central, entraînant des changements de conformation des sites catalytiques de F1 qui favorisent la synthèse d’ATP. Paul Boyer et John Walker ont reçu le prix Nobel de chimie 1997 pour l’élucidation du mécanisme de synthèse de l’ATP. La même année, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida et Kazuhiko Kinosita ont observé directement la rotation de F1 à l’échelle d’une molécule unique. La vitesse de rotation et le rendement énergétique dépendent des conditions et des limites de mesure ; aucune valeur universelle n’est donc indiquée ici.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Coordination des systèmes endocrinien et nerveux autonome : axe HPA et rétroaction
 

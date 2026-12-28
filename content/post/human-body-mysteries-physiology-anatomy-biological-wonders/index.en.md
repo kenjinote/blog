@@ -284,11 +284,10 @@ ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates 
                              ┌──────────────────────────────────┐
                              │    F1Fo-ATP Synthase (Complex V) │
                              │ - Protons funnel down Fo rotor   │
-                             Rotation rate varies with conditions
                              │ - Central gamma shaft rotates,   │
                              │   driving cyclic conformations   │
                              │   in F1 beta-subunits            │
-                             │ - ADP + Pi ──> ATP synthesized!  │
+                             │  ADP + Pi → ATP synthesis │
                              └──────────────────────────────────┘
 ```
 
@@ -297,12 +296,12 @@ ATP (adenosine triphosphate) is a major energy carrier used by cells. Estimates 
 
 2. **The Electron Transport Chain and Proton-Motive Force**:
    - High-energy electrons from NADH and FADH2 are transferred down a redox cascade across respiratory Complexes I, II, III, and IV, terminating at molecular oxygen (O2), which is reduced to water (H2O). This electron flow provides the driving energy for Complexes I, III, and IV to pump protons (H+) from the matrix into the intermembrane space.
-   - This vector pumping generates a massive transmembrane electrical potential (~150 to 200 mV, inside negative) and a trans-bilayer pH differential, collectively establishing the **electrochemical proton gradient (proton-motive force)**.
+   - The proton-motive force has electrical and pH-gradient components, and both vary with cell state and measurement method, so there is no single voltage to generalize. Complex II transfers electrons from succinate to ubiquinone but does not pump protons.
 
 3. **The Rotary Nanomotor: F1Fo-ATP Synthase**:
-   - Rotation rate varies with conditions
-   - This rotation turns the asymmetrical central gamma shaft, which sequentially deforms the catalytic beta subunits of the soluble F1 headpiece through three successive conformational states: "Loose" (ADP and Pi bind), "Tight" (ATP forms), and "Open" (ATP is released).
 Proton flow through Fo rotates the c-ring and central shaft, driving conformational changes in F1 catalytic sites that promote ATP synthesis. Paul Boyer and John Walker received the 1997 Nobel Prize in Chemistry for elucidating the ATP synthesis mechanism. That year, Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida, and Kazuhiko Kinosita directly observed F1 rotation at the single-molecule level. Rotation rate and energy efficiency depend on conditions and measurement boundaries, so no universal value is given here.
+
+**References:** [The Mechanism of Oxidative Phosphorylation (NCBI Bookshelf)](https://www.ncbi.nlm.nih.gov/books/NBK9885/); [Noji et al. (1997)](https://doi.org/10.1038/386299a0).
 
 ### 5.2 Coordination of Endocrine and Autonomic Systems: The HPA Axis and Feedback
 
