@@ -304,6 +304,7 @@ Der Begriff Epigenetik wird je nach Fachgebiet unterschiedlich definiert. Hier b
 [Beispiele epigenetischer Regulation: DNA-Methylierung und Histonmodifikationen]
 - DNA-Methylierung: An Cytosin wird eine Methylgruppe angefügt. Bei Wirbeltieren tritt sie häufig an CpG-Stellen auf; Promotormethylierung ist oft mit geringerer Transkription verbunden, ihre Wirkung hängt jedoch von Region und Zellzustand ab.
 - Histonmodifikationen: Dazu gehören Acetylierung und Methylierung von Histonschwänzen. Ihr Zusammenhang mit der Transkription hängt von Art und Position der Modifikation sowie vom Zellzustand ab; eine allgemeine Ein-Aus-Regel gibt es nicht.
+
 ```
 
 Ernährung, Rauchen, Bewegung, Stress und Schlaf können mit Veränderungen bestimmter epigenetischer Markierungen zusammenhängen. Unterschiede in Gesundheit oder Merkmalen eineiiger Zwillinge lassen sich jedoch nicht allein dadurch erklären. Epigenetischer Drift wird mit dem Alter beobachtet; Umwelt, Zufall und genetische Faktoren können dazu beitragen, und der Zusammenhang mit Krankheiten unterscheidet sich je nach Merkmal.
@@ -454,6 +455,7 @@ Nach dieser Schätzung liegt die Bakterienzahl in derselben Größenordnung wie 
    - Fakultativ anaerobe Bakterien wie Escherichia coli, Salmonella und Klebsiella.
    - Im gesunden Darm in geringer Zahl vorhanden (<1-2%), proliferieren jedoch explosionsartig
      bei Schleimhautentzündungen (Kernelement der intestinalen Dysbiose).
+
 ```
 
 Kommensale Darmbakterien fermentieren unverdauliche Ballaststoffe zu **kurzkettigen Fettsäuren (SCFA: Butyrat, Propionat, Acetat)**:
@@ -531,36 +533,30 @@ Die Identität der Körpersegmente entlang der Längsachse (welches Segment bild
 
 ### 7.2 Pluripotente Stammzellen und die Yamanaka-Faktoren: Das Wunder der Reprogrammierung
 
-Über Jahrzehnte galt in der Entwicklungsbiologie – veranschaulicht in Conrad Hal Waddingtons berühmter "epigenetischer Landschaft" – das Dogma, dass die Ausdifferenzierung von Zellen eine irreversible Einbahnstraße sei. Wie eine Kugel, die vom Gipfel eines Hügels in ein tiefes Tal rollt, sollte eine reife Hautzelle ihre embryonale Plastizität für immer verloren haben.
-
-Dieses scheinbar unumstößliche Dogma widerlegte **Shinya Yamanaka** mit der Entdeckung der **induzierten pluripotenten Stammzellen (iPS-Zellen)** (Nobelpreis für Physiologie oder Medizin 2012).
+Lange galt die Zelldifferenzierung als Einbahnstraße: Eine ausgereifte Zelle könne nicht in einen früheren Entwicklungszustand zurückkehren. Shinya Yamanaka und seine Kollegen zeigten, dass somatische Zellen in einen pluripotenten Zustand reprogrammiert werden können, der embryonalen Stammzellen ähnelt. iPS-Zellen können Zelltypen aus den drei Keimblättern hervorbringen, sind aber nicht totipotent und bilden normalerweise keine extraembryonalen Gewebe wie die Plazenta.
 
 ```
-[Reprogrammierung adulter Körperzellen durch Shinya Yamanaka]
+[Reprogrammierung somatischer Zellen durch Shinya Yamanaka und Kollegen]
 
-   [Vollständig ausdifferenzierte adulte Hautzellen (Fibroblasten)]
-                     │
-                     ▼
-      Einschleusung von 4 Transkriptionsfaktoren (Yamanaka-Faktoren):
-      1. Oct3/4 (Pou5f1)
+  [Ausgereifte somatische Zelle (zum Beispiel ein Hautfibroblast)]
+                    │
+                    ▼
+      Einbringen von vier Transkriptionsfaktoren (Yamanaka-Faktoren):
+      1. Oct3/4
       2. Sox2
       3. Klf4
       4. c-Myc
-                     │
-                     ▼ (Vollständige Löschung epigenetischer Markierungen)
-   [Induzierte pluripotente Stammzellen (iPS-Zellen)]
-   - Unbegrenzte Teilungsfähigkeit in Zellkultur
-   - Wiedergewonnene Pluripotenz: Fähigkeit zur Differenzierung in alle drei
-     Keimblätter (Ektoderm, Mesoderm, Endoderm) – Neuronen, Kardiomyozyten,
-     Hepatozyten, Netzhautzellen und Gameten!
+                    │
+                    ▼ (Neugestaltung von Genexpression und epigenetischem Zustand)
+  [Induzierte pluripotente Stammzelle (iPS-Zelle)]
+  - Kann sich unter geeigneten Kulturbedingungen selbst erneuern
+  - Kann sich in unterschiedliche Zelltypen der drei Keimblätter differenzieren
+  - Pluripotent, nicht totipotent; bildet normalerweise keine extraembryonalen Gewebe wie die Plazenta
 ```
 
-Yamanaka und Kazutoshi Takahashi identifizierten aus Dutzenden Kandidatengenen embryonaler Stammzellen eine Kombination von lediglich **vier Transkriptionsfaktoren: Oct3/4, Sox2, Klf4 und c-Myc (OSKM)**. Werden diese vier Faktoren per Retrovirus in adulte Fibroblasten eingebracht, werden die repressiven DNA-Methylierungen und Histonmodifikationen vollständig zurückgesetzt. Die epigenetische Uhr wird auf null zurückgedreht – die Zelle kehrt in einen embryonalen pluripotenten Zustand zurück.
+2006 untersuchten Shinya Yamanaka und Kazutoshi Takahashi 24 Kandidatenfaktoren, die mit der Biologie embryonaler Stammzellen in Verbindung gebracht wurden, in Mausfibroblasten. Sie berichteten, dass vier Faktoren – Oct3/4, Sox2, Klf4 und c-Myc – iPS-Zellen induzieren konnten. Die Reprogrammierung verändert Genexpression und epigenetischen Zustand deutlich, löscht aber nicht immer alle Merkmale der Ausgangszelle; eine epigenetische Erinnerung kann teilweise bestehen bleiben.
 
-Dieser Meilenstein revolutionierte die regenerative Medizin:
-1. **Autologe Zelltherapien ohne Abstoßungsreaktion**: Patienteneigene Zelltransplantate für Morbus Parkinson (Dopamin-Neuronen), Makuladegeneration (Netzhaut-Epithel) oder Herzinsuffizienz (Herzmuskel-Patches).
-2. **In-vitro-Krankheitsmodelle und Wirkstoff-Screening**: Nachbildung genetischer und neurodegenerativer Krankheiten direkt in der Petrischale.
-3. **Epigenetische Verjüngung (partielle Reprogrammierung)**: Die kurzzeitige, zyklische Aktivierung der Yamanaka-Faktoren kann das epigenetische Alter von Geweben messbar verjüngen, ohne die zelluläre Identität zu löschen – ein völlig neues Paradigma der Altersforschung.
+iPS-Zellen werden in der Forschung zur Modellierung von Krankheiten und zur Prüfung möglicher Wirkstoffe eingesetzt. Patienteneigene Zellen können manche Probleme der Immunkompatibilität verringern, garantieren aber weder das Ausbleiben einer Abstoßung noch einen Behandlungserfolg. Anwendungen als Zelltherapie erfordern Belege für Sicherheit und Wirksamkeit; die partielle Reprogrammierung zur Beeinflussung altersbedingter Prozesse ist weiterhin ein Forschungsgebiet.
 
 ---
 

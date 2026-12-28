@@ -306,6 +306,7 @@ La definición de epigenética varía entre disciplinas. Aquí se refiere a la r
 [Ejemplos de regulación epigenética: metilación del ADN y modificaciones de histonas]
 - Metilación del ADN: adición de un grupo metilo a la citosina. En vertebrados es frecuente en sitios CpG; la metilación de promotores suele asociarse con menor transcripción, aunque el efecto depende de la región y del contexto celular.
 - Modificaciones de histonas: incluyen la acetilación y la metilación de sus colas. Su relación con la transcripción depende del tipo y la ubicación de la modificación y del contexto celular; no existe una regla universal de activación o apagado.
+
 ```
 
 La alimentación, el tabaco, la actividad física, el estrés y el sueño pueden asociarse con cambios en algunas marcas epigenéticas. Sin embargo, las diferencias de salud o de rasgos entre gemelos no se explican solo por diferencias epigenéticas. Se observa deriva epigenética con la edad, en la que pueden intervenir factores ambientales, aleatorios y genéticos; su relación con las enfermedades depende del rasgo.
@@ -456,6 +457,7 @@ Según esa estimación, el número de bacterias es del mismo orden que los aprox
    - Anaerobias facultativas como Escherichia coli, Salmonella y Klebsiella.
    - Minoritarias en el intestino sano (<1-2%), proliferan velozmente en situaciones de
      inflamación mucosa (marcador patognomónico de disbiosis).
+
 ```
 
 Las bacterias comensales fermentan fibras vegetales que escapan a nuestras enzimas, generando **ácidos grasos de cadena corta (AGCC: butirato, propionato y acetato)**:
@@ -533,36 +535,30 @@ Asimismo, la identidad longitudinal del cuerpo (delimitando las vértebras cervi
 
 ### 7.2 Células madre pluripotentes y los factores de Yamanaka: El milagro de la reprogramación
 
-Durante medio siglo, la embriología se rigió por el postulado formulado por Conrad Hal Waddington y su «paisaje epigenético»: la diferenciación era vista como una roca deslizándose ladera abajo desde la cumbre. Se consideraba incuestionable que una célula madura, como un fibroblasto dérmico, jamás podría retroceder hacia la totipotencia del cigoto.
-
-Este axioma fue derribado por **Shinya Yamanaka** al obtener las **células madre pluripotentes inducidas (iPSC)** (Premio Nobel de Fisiología o Medicina en 2012).
+Durante mucho tiempo se consideró que la diferenciación celular era un proceso unidireccional y que una célula madura no podía volver a un estado anterior del desarrollo. Shinya Yamanaka y sus colaboradores demostraron que las células somáticas pueden reprogramarse a un estado pluripotente similar al de las células madre embrionarias. Las iPSC pueden originar células de las tres capas germinales, pero no son totipotentes y normalmente no forman tejidos extraembrionarios como la placenta.
 
 ```
-[Reprogramación de células somáticas por Shinya Yamanaka]
+[Reprogramación de células somáticas por Shinya Yamanaka y sus colaboradores]
 
-   [Células adultas diferenciadas (Fibroblastos dérmicos)]
-                     │
-                     ▼
-      Inserción de 4 factores de transcripción (Factores de Yamanaka):
-      1. Oct3/4 (Pou5f1)
+  [Célula somática madura (por ejemplo, un fibroblasto de la piel)]
+                    │
+                    ▼
+      Introducción de cuatro factores de transcripción (factores de Yamanaka):
+      1. Oct3/4
       2. Sox2
       3. Klf4
       4. c-Myc
-                     │
-                     ▼ (Borrado total de los bloqueos epigenéticos somáticos)
-   [Células madre pluripotentes inducidas (iPSC)]
-   - Capacidad infinita de autorrenovación
-   - Readquisición plena de pluripotencia: facultad de diferenciarse en
-     cualquiera de las tres capas germinales (neuronas, cardiomiocitos,
-     hepatocitos, epitelio retiniano, gametos)!
+                    │
+                    ▼ (Reorganización de la expresión génica y del estado epigenético)
+  [Célula madre pluripotente inducida (iPSC)]
+  - Puede autorrenovarse en condiciones de cultivo adecuadas
+  - Puede diferenciarse en diversos tipos celulares de las tres capas germinales
+  - Es pluripotente, no totipotente; normalmente no forma tejidos extraembrionarios como la placenta
 ```
 
-Yamanaka y Kazutoshi Takahashi seleccionaron entre decenas de genes específicos de células madre una combinación de tan solo **cuatro factores de transcripción: Oct3/4, Sox2, Klf4 y c-Myc (OSKM)**. Al transferirlos mediante vectores retrovirales a fibroblastos de piel adulta, los cerrojos epigenéticos de metilación y las histonas represivas se disiparon. Las manecillas del reloj epigenético retrocedieron, retornando a las células a un estado embrionario pluripotente.
+En 2006, Shinya Yamanaka y Kazutoshi Takahashi probaron en fibroblastos de ratón 24 factores candidatos relacionados con la biología de las células madre embrionarias. Informaron que cuatro —Oct3/4, Sox2, Klf4 y c-Myc— podían inducir células iPS. La reprogramación modifica ampliamente la expresión génica y el estado epigenético, pero no siempre borra todos los rasgos de la célula de origen: puede persistir cierta memoria epigenética.
 
-Este hallazgo inauguró nuevos horizontes médicos:
-1. **Medicina regenerativa autóloga sin rechazo inmune**: Terapia con neuronas dopaminérgicas para el Parkinson, láminas de epitelio pigmentario retiniano para la degeneración macular, y parches de cardiomiocitos para fallos cardíacos graves.
-2. **Modelización in vitro de patologías y cribado farmacológico**: Recreación de patologías raras en organoides derivados de pacientes para probar fármacos.
-3. **Rejuvenecimiento epigenético (reprogramación parcial)**: La activación temporal y cíclica de los factores OSKM reinicia la edad biológica celular sin borrar la especialización del tejido, abriendo un campo inédito en la medicina antienvejecimiento.
+Las células iPS se utilizan en investigación para modelar enfermedades y evaluar posibles fármacos. Las células del propio paciente pueden reducir algunos problemas de compatibilidad inmunológica, pero no garantizan que no haya rechazo ni que el tratamiento sea eficaz. Las aplicaciones como terapia celular requieren pruebas de seguridad y eficacia, y la reprogramación parcial para abordar efectos del envejecimiento sigue siendo un área de investigación.
 
 ---
 

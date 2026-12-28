@@ -5,9 +5,9 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "8cfe73263713ca2c0ba33ea4b44a0aa7eebdfcd6b9ddd6e4e4809459b8dd4efd",
-  "englishTranslationHash": "6eaf412bb89985d030b38f224b73b4dbe38eb279323dd6c1d7a4f6ea8e71ad1f",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats.",
+  "sourceHash": "94e637e78aa3ccaf0c167ad344e06bcd67ffcf869f9ef2527267ebf8bbdbed32",
+  "englishTranslationHash": "dadae27fead33182dff3c76541694313cac13fef7904d100ee2868b158be3fe8",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -25,7 +25,11 @@
     "Revised section 5.2 in all 13 editions: removed the fixed 70–140 mg/dL fasting-to-post-meal range and the claim that insulin is the only glucose-lowering hormone. The text now notes normal variation with meals, activity, and time, identifies insulin as the principal glucose-lowering hormone, and describes glucagon/epinephrine and somatostatin roles.",
     "Revised section 5.3 across all 13 editions: qualified lifetime heartbeat totals as estimates depending on heart rate and lifespan, removed the unsupported 200-million-liter lifetime figure, and replaced the often repeated 100,000 km vessel-length figure with a caveat that it is based on an older model and likely too high. Included the newer model-based 9,000–19,000 km microvessel estimate and labeled it as an estimate, not direct measurement.",
     "Updated section 6.1 across all 13 editions: replaced the outdated 100-trillion/1.5–2 kg claim with the 2016 estimate of about 38 trillion bacteria and 0.2 kg for a 70 kg reference man; described bacteria and human-cell counts as the same order of magnitude; qualified species richness and gene-catalog comparisons by methods and sampled populations; and presented the holobiont as a research framework rather than settled universal consensus. Updated summaries, diagram label, and conclusion accordingly.",
-    "Revised section 6.2 across all 13 editions: qualified vagal afferent fibers at about 80%; distinguished peripheral gut serotonin from brain serotonin and noted peripheral serotonin does not cross the blood–brain barrier; limited claims about microbial neurotransmitters to indirect, still-studied pathways; and replaced the direct LPS-to-brain/disease causal claim with the current evidence that human causal chains are unestablished and LPS does not cross the BBB in significant amounts."
+    "Revised section 6.2 across all 13 editions: qualified vagal afferent fibers at about 80%; distinguished peripheral gut serotonin from brain serotonin and noted peripheral serotonin does not cross the blood–brain barrier; limited claims about microbial neurotransmitters to indirect, still-studied pathways; and replaced the direct LPS-to-brain/disease causal claim with the current evidence that human causal chains are unestablished and LPS does not cross the BBB in significant amounts.",
+    "Revised section 7.2 in the Japanese source and all 12 translations: distinguished pluripotency from totipotency and clarified that iPS cells can produce cells from the three germ layers but do not normally form extraembryonic tissues such as the placenta.",
+    "Corrected the history of factor selection across all 13 editions: the 2006 mouse study examined 24 candidate factors linked to embryonic stem-cell biology and reported that Oct3/4, Sox2, Klf4, and c-Myc could induce iPS cells; removed claims of screening thousands of genes.",
+    "Removed claims that reprogramming completely erases epigenetic marks or memory. The revised text notes that reprogramming substantially changes gene expression and epigenetic state, while residual epigenetic memory can remain.",
+    "Qualified section 7.2's medical-application claims across all editions: patient-derived cells may reduce some immune-compatibility concerns but do not guarantee no rejection or clinical benefit; cell-therapy use needs safety and efficacy evidence, and partial reprogramming remains a research area."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -57,7 +61,11 @@
     "https://doi.org/10.1152/physrev.00018.2018",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234057/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10316519/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829548/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11829548/",
+    "https://doi.org/10.1016/j.cell.2006.07.024",
+    "https://doi.org/10.1016/j.cell.2007.11.019",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4665075/",
+    "https://stemcells.nih.gov/info/basics/stc-basics/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -72,17 +80,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "2e8245ebe1d618f9542830893df22b7d2f33298d7f2493b07803091c22b859b2",
-    "de": "928974f51b4b6ff204c12dfd239ff64b90ee398ae3851579b2ffae1217ce69f3",
-    "en": "6eaf412bb89985d030b38f224b73b4dbe38eb279323dd6c1d7a4f6ea8e71ad1f",
-    "es": "7ab2fca090b4cf0230782407646b8d05523fbb6a43c06ec6f520e606ff98f8f9",
-    "fr": "8f59d057a84d6bbb7a0b0c2f450faf6408fd952e4dc516e9ace901f6a7c83d95",
-    "hi": "28b23851d0a90fb46d40c965ff5cb48938a222293aab932a5ae44637ec6c0ac1",
-    "id": "cccb005314e84fe2d75b452384d3ba9923cfbe007e38e1e8ba2cbfcf2d480506",
-    "ko": "7708f8bc2c14638f7a4c5ce6b7204894b6c1538343dcf192d5c4f9ac5cb0f727",
-    "pt": "bc1e36873ef3b421f380af81c7927d26772e2dc0089e2806ac479fe2231fa08b",
-    "ru": "8a2c01d5fe2a5d5e32ec8716a9c4ef1136990b2018dc2341b61367089ba82795",
-    "zh-cn": "9cf393a20e0af60b67186a4fc82e79a4c10519d00d35ef92da9418e7eb7f7cce",
-    "zh-tw": "1f03c0483d59e1664833f38223c0f3bd77e6385c22cc5ca70f7256d808c1a3ae"
+    "ar": "199f39dc39aad07c9398ec6dd447dcb229071b90dcd0879166d40b43cc37c877",
+    "de": "392073a800d7f295dfccf1c8843b135ff8c5102d6285d7e9b71849f2c7a87724",
+    "en": "dadae27fead33182dff3c76541694313cac13fef7904d100ee2868b158be3fe8",
+    "es": "f10f8923e246655e991a332fdfec970c2cf7b7cb6b88c59f90f404e9642a4c8e",
+    "fr": "b12edf143ba6593dd8f8c7a5fc361a19a99dede4b52d796e3c8b16b7736e41e3",
+    "hi": "7cd1621533bb989acda2eccae792f0550f8db49672d35bb16144cdf17445f04a",
+    "id": "8995c8515abd203119639e2a3544d29ed3542c559e814240ad9ca665efea8662",
+    "ko": "39eee81774a8e29932477aabc038378a2bf6d8f713d2b08427f7e4f0afa3077f",
+    "pt": "db274359cd03f307f5ac0a6bbe43ea063ab8682a174ddde7702438d803ff4365",
+    "ru": "5a97ca5463a487e98ff95d7e79cec518dab6fb3e82f016cdc85f751f8a43aebf",
+    "zh-cn": "cfb33ea6c81fc88b1c6abeab3ea4fd594ab402a8dd0d6b0655df0a5b78e8f269",
+    "zh-tw": "daafb8a224de159f7041b74191df2f31f67bf90c0874fcc4e254b5debbaaef6c"
   }
 }

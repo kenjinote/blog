@@ -305,6 +305,7 @@ La définition de l’épigénétique varie selon les disciplines. Ici, elle dé
 [Exemples de régulation épigénétique : méthylation de l’ADN et modifications des histones]
 - Méthylation de l’ADN : ajout d’un groupe méthyle à la cytosine. Chez les vertébrés, elle est fréquente aux sites CpG ; la méthylation des promoteurs est souvent associée à une transcription réduite, mais son effet dépend de la région et du contexte cellulaire.
 - Modifications des histones : elles comprennent notamment l’acétylation et la méthylation de leurs queues. Leur lien avec la transcription dépend du type et de l’emplacement de la modification ainsi que du contexte cellulaire ; il n’existe pas de règle universelle marche/arrêt.
+
 ```
 
 L’alimentation, le tabac, l’activité physique, le stress et le sommeil peuvent être associés à des changements de certaines marques épigénétiques. Toutefois, les différences de santé ou de traits entre jumeaux ne s’expliquent pas uniquement par des différences épigénétiques. Une dérive épigénétique est observée avec l’âge; des facteurs environnementaux, aléatoires et génétiques peuvent y contribuer, et son lien avec les maladies varie selon le caractère.
@@ -455,6 +456,7 @@ Selon cette estimation, le nombre de bactéries est du même ordre que celui des
    - Anaérobies facultatives (Escherichia coli, Salmonella, Klebsiella).
    - Minoritaires chez l'adulte sain (<1-2 %), mais proliférant massivement lors des états
      inflammatoires intestinaux (marqueur clé de la dysbiose).
+
 ```
 
 Les bactéries commensales fermentent les fibres alimentaires indigestibles pour former des **acides gras à chaîne courte (AGCC : butyrate, propionate, acétate)** :
@@ -532,36 +534,30 @@ Parallèlement, la régionalisation de l'axe longitudinal (déterminant l'identi
 
 ### 7.2 Cellules souches pluripotentes et facteurs de Yamanaka : Le miracle de la reprogrammation
 
-Pendant plus d'un demi-siècle, la biologie du développement est restée dominée par le dogme de Conrad Hal Waddington et son « paysage épigénétique » : la différenciation cellulaire était vue comme une bille dévalant inexorablement une pente depuis le sommet jusqu'au fond des vallées. Une cellule adulte était réputée avoir scellé son destin à jamais, privée de toute possibilité de remonter vers l'état totipotent de l'œuf.
-
-Ce dogme central a été renversé par **Shinya Yamanaka**, pionnier des **cellules souches pluripotentes induites (iPSC)** (prix Nobel de physiologie ou médecine en 2012).
+La différenciation cellulaire a longtemps été considérée comme un processus à sens unique, empêchant une cellule mature de revenir à un état antérieur du développement. Shinya Yamanaka et ses collègues ont montré que des cellules somatiques peuvent être reprogrammées vers un état pluripotent comparable à celui des cellules souches embryonnaires. Les cellules iPS peuvent produire des cellules des trois feuillets embryonnaires, mais elles ne sont pas totipotentes et ne forment normalement pas de tissus extra-embryonnaires comme le placenta.
 
 ```
-[Reprogrammation de cellules somatiques par Shinya Yamanaka]
+[Reprogrammation de cellules somatiques par Shinya Yamanaka et ses collègues]
 
-   [Cellules adultes différenciées (Fibroblastes cutanés)]
-                     │
-                     ▼
-      Introduction de 4 facteurs de transcription (Facteurs de Yamanaka) :
-      1. Oct3/4 (Pou5f1)
+  [Cellule somatique mature (par exemple, un fibroblaste de la peau)]
+                    │
+                    ▼
+      Introduction de quatre facteurs de transcription (facteurs de Yamanaka) :
+      1. Oct3/4
       2. Sox2
       3. Klf4
       4. c-Myc
-                     │
-                     ▼ (Effacement total des verrous épigénétiques)
-   [Cellules souches pluripotentes induites (iPSC)]
-   - Capacité infinie d'auto-renouvellement
-   - Recouvrement de la pluripotence : aptitude à reformer tous les tissus des
-     trois feuillets embryonnaires (neurones, cardiomyocytes, hépatocytes,
-     épithélium rétinien, cellules germinales) !
+                    │
+                    ▼ (Réorganisation de l’expression des gènes et de l’état épigénétique)
+  [Cellule souche pluripotente induite (cellule iPS)]
+  - Peut s’auto-renouveler dans des conditions de culture adaptées
+  - Peut se différencier en divers types cellulaires des trois feuillets embryonnaires
+  - Pluripotente, mais non totipotente ; ne forme normalement pas de tissus extra-embryonnaires comme le placenta
 ```
 
-Yamanaka et Kazutoshi Takahashi ont passé au crible des dizaines de gènes embryonnaires pour identifier un cocktail de seulement **quatre facteurs de transcription : Oct3/4, Sox2, Klf4 et c-Myc (OSKM)**. Leur introduction par vecteur rétroviral dans des fibroblastes adultes efface les méthylations de l'ADN et les marques d'histones qui cadenassaient l'état différencié. L'horloge épigénétique est remise à zéro, ramenant la cellule à un état embryonnaire pluripotent.
+En 2006, Shinya Yamanaka et Kazutoshi Takahashi ont testé 24 facteurs candidats associés à la biologie des cellules souches embryonnaires dans des fibroblastes de souris. Ils ont rapporté que quatre facteurs — Oct3/4, Sox2, Klf4 et c-Myc — pouvaient induire des cellules iPS. La reprogrammation modifie fortement l’expression des gènes et l’état épigénétique, sans toujours effacer toutes les caractéristiques de la cellule de départ : une mémoire épigénétique résiduelle peut persister.
 
-Cette avancée bouleverse la médecine moderne :
-1. **Thérapies cellulaires autologues sans rejet immunitaire** : Greffes de neurones dopaminergiques pour la maladie de Parkinson, feuillets d'épithélium pigmentaire rétinien pour la DMLA, ou patchs de cardiomyocytes pour l'insuffisance cardiaque post-infarctus.
-2. **Modélisation in vitro de maladies et criblage pharmacologique** : Reproduction d'affections génétiques rares sur des organoïdes en laboratoire.
-3. **Rajeunissement épigénétique (reprogrammation partielle)** : L'induction cyclique et transitoire des facteurs OSKM in vivo permet de réinitialiser l'âge épigénétique des tissus sans perdre l'identité cellulaire somatique, ouvrant une ère nouvelle pour la médecine anti-âge.
+Les cellules iPS servent à modéliser des maladies et à évaluer des médicaments potentiels en recherche. Des cellules provenant du patient peuvent réduire certains problèmes de compatibilité immunitaire, sans garantir l’absence de rejet ni un bénéfice thérapeutique. Toute application en thérapie cellulaire doit démontrer son innocuité et son efficacité ; la reprogrammation partielle visant les effets du vieillissement reste un domaine de recherche.
 
 ---
 

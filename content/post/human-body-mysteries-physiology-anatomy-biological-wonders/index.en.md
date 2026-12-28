@@ -296,6 +296,7 @@ The definition of epigenetics varies across fields. Here, it refers to regulatio
 [Examples of epigenetic regulation: DNA methylation and histone modifications]
 - DNA methylation: addition of a methyl group to cytosine. In vertebrates it is common at CpG sites; promoter methylation is often associated with lower transcription, but its effect depends on genomic region and cellular context.
 - Histone modifications: examples include acetylation and methylation of histone tails. Their relationship to transcription depends on the modification, its location, and cellular context; there is no universal on/off rule.
+
 ```
 
 Diet, tobacco exposure, physical activity, stress, and sleep can be associated with changes in some epigenetic marks. However, differences in the health or traits of twins cannot be explained by epigenetic differences alone. Epigenetic drift is observed with age, with environmental, stochastic, and genetic factors potentially contributing; its relationship to disease varies by trait.
@@ -448,6 +449,7 @@ Under this estimate, bacterial cells are of the same order as the roughly 30 tri
    - Facultative anaerobes including Escherichia coli, Salmonella, and Klebsiella.
    - Represent a minor fraction (<1-2%) in a healthy intestine, but bloom dramatically during mucosal
      inflammation, serving as a signature biomarker of gut dysbiosis.
+
 ```
 
 Commensal gut bacteria ferment non-digestible dietary fibers and resistant starches that escape human digestive enzymes, yielding **Short-Chain Fatty Acids (SCFAs: butyrate, propionate, and acetate)**. These SCFAs are pivotal physiological signaling molecules:
@@ -525,36 +527,30 @@ Furthermore, the regional identity of body segments along the anteroposterior ax
 
 ### 7.2 Pluripotent Stem Cells and the Yamanaka 4 Factors: The Miracle of Reprogramming
 
-For over half a century, the reigning dogma in developmental biology—immortalized in Conrad Hal Waddington's metaphor of the "Epigenetic Landscape"—held that cellular differentiation was an irreversible, downhill journey. Like a marble rolling from the summit of a hill down into deep developmental valleys, a cell that matured into a terminal skin fibroblast or erythrocyte was thought permanently stripped of its developmental plasticity, incapable of ever returning to the totipotent summit of the zygote.
-
-This long-standing paradigm was overturned by **Shinya Yamanaka**, who pioneered the generation of **induced Pluripotent Stem Cells (iPSCs)** (2012 Nobel Prize in Physiology or Medicine).
+Cell differentiation was long viewed as a one-way process, with mature cells unable to return to an earlier developmental state. Shinya Yamanaka and colleagues showed that somatic cells can be reprogrammed to a pluripotent state resembling that of embryonic stem cells. iPS cells can give rise to cells from the three germ layers, but they are not totipotent and do not normally form extraembryonic tissues such as the placenta.
 
 ```
-[Somatic Cell Nuclear Reprogramming Pioneered by Shinya Yamanaka]
+[Somatic-cell reprogramming by Shinya Yamanaka and colleagues]
 
-   [Terminally Differentiated Adult Somatic Cells (Dermal Fibroblasts)]
-                     │
-                     ▼
-      Transduction of 4 Core Reprogramming Factors (The Yamanaka Factors):
-      1. Oct3/4 (Pou5f1)
+  [Mature somatic cell (for example, a skin fibroblast)]
+                    │
+                    ▼
+      Introduce four transcription factors (Yamanaka factors):
+      1. Oct3/4
       2. Sox2
       3. Klf4
       4. c-Myc
-                     │
-                     ▼ (Complete erasure and rewinding of somatic epigenetic marks)
-   [induced Pluripotent Stem Cells (iPSCs)]
-   - Unlimited self-renewal capacity in culture
-   - Full re-acquisition of pluripotency: capable of differentiating into all three
-     embryonic germ layers (ectoderm, mesoderm, endoderm), yielding neurons,
-     cardiomyocytes, hepatocytes, retinal pigment cells, and functional gametes!
+                    │
+                    ▼ (Reorganization of gene expression and epigenetic state)
+  [Induced pluripotent stem cell (iPSC)]
+  - Can self-renew under suitable culture conditions
+  - Can differentiate into diverse cell types from the three germ layers
+  - Pluripotent, not totipotent; not expected to form extraembryonic tissues such as placenta
 ```
 
-Yamanaka and Kazutoshi Takahashi systematically screened dozens of candidate genes exclusively active in embryonic stem cells, pinpointing a cocktail of just **four master transcription factors: Oct3/4, Sox2, Klf4, and c-Myc (OSKM)**. Introducing these four factors into adult dermal fibroblasts via retroviral transduction systematically stripped away the repressive DNA methylation and histone modifications locking the differentiated chromatin state. The epigenetic clock was wound backward, restoring adult cells to an embryonic-like pluripotent ground state.
+In 2006, Shinya Yamanaka and Kazutoshi Takahashi tested 24 candidate factors linked to embryonic stem-cell biology in mouse fibroblasts and reported that four—Oct3/4, Sox2, Klf4, and c-Myc—could induce iPS cells. Reprogramming substantially changes gene expression and epigenetic state, but it does not always erase every feature of the starting cell: residual epigenetic memory can remain.
 
-This discovery transformed the landscape of modern medicine:
-1. **Autologous Cell and Tissue Replacement**: Enabling patient-derived, rejection-free cellular therapies—such as dopamine progenitor transplantation for Parkinson's disease, retinal pigment epithelium sheets for age-related macular degeneration, and engineered cardiomyocyte patches for severe ischemic heart failure.
-2. **In Vitro Disease Modeling and High-Throughput Drug Discovery**: Recreating patient-specific neuropathologies and genetic disorders in petri dishes using patient-derived iPSCs to screen pharmacological compounds.
-3. **Epigenetic Rejuvenation (Partial Reprogramming)**: Transient, cyclical activation of OSKM factors in vivo resets the epigenetic age of mammalian cells without erasing somatic cellular identity, opening an extraordinary frontier in systemic anti-aging and regenerative medicine.
+iPS cells are used in research to model disease and evaluate potential drugs. Patient-derived cells may reduce some immune-compatibility concerns, but they do not guarantee freedom from rejection or a therapeutic benefit. Cell-therapy applications require evidence of safety and efficacy, and partial reprogramming for age-related effects remains a research area.
 
 ---
 

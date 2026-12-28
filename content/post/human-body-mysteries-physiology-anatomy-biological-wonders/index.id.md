@@ -292,6 +292,7 @@ Definisi epigenetika dapat berbeda antarbidang. Di sini, istilah ini merujuk pad
 [Contoh regulasi epigenetik: metilasi DNA dan modifikasi histon]
 - Metilasi DNA: penambahan gugus metil pada sitosin. Pada vertebrata, proses ini umum terjadi di situs CpG; metilasi promotor sering berkaitan dengan transkripsi yang lebih rendah, tetapi dampaknya bergantung pada wilayah genom dan keadaan sel.
 - Modifikasi histon: contohnya asetilasi dan metilasi pada ekor histon. Hubungannya dengan transkripsi bergantung pada jenis dan lokasi modifikasi serta keadaan sel; tidak ada aturan ON/OFF yang berlaku universal.
+
 ```
 
 Pola makan, paparan tembakau, aktivitas fisik, stres, dan tidur dapat berkaitan dengan perubahan pada sebagian penanda epigenetik. Namun, perbedaan kesehatan atau sifat pada kembar tidak dapat dijelaskan oleh perbedaan epigenetik saja. Pergeseran epigenetik teramati seiring usia; faktor lingkungan, acak, dan genetik dapat berkontribusi, sementara kaitannya dengan penyakit berbeda menurut sifat yang diteliti.
@@ -436,6 +437,7 @@ Menurut perkiraan tersebut, jumlah bakteri berada pada orde yang sama dengan sek
 4. Filum Proteobacteria:
    · Mencakup Escherichia coli, Salmonella, dan bakteri patogen oportunistik lainnya.
    · Dalam mikrobioma yang sehat proporsinya sangat sedikit (< beberapa persen); dapat meledak tidak terkendali saat ekosistem usus terganggu (Disbiosis).
+
 ```
 
 Mikroba usus memfermentasi serat larut dan oligosakarida yang tidak dapat dipecah oleh enzim pencernaan manusia, memproduksi metabolit penting: **"Asam Lemak Rantai Pendek (SCFA: Short-Chain Fatty Acids, terutama butirat, propionat, dan asetat)"**. SCFA bukan sekadar sumber energi bagi sel epitel kolon (butirat menyuplai lebih dari 70% energi epitel usus besar), tetapi juga memperkokoh taut kedap seluler (tight junctions) untuk menjaga integritas sawar usus, merangsang sekresi inkretin GLP-1 untuk metabolisme glukosa, dan menghambat enzim HDAC secara epigenetik guna mendorong diferensiasi sel T regulator (Treg), mencegah autoimunitas dan alergi sistemik.
@@ -510,32 +512,30 @@ Selain itu, master pengendali yang menentukan identitas segmen tubuh di sepanjan
 
 ### 7.2 Sel Punca Pluripoten dan 4 Faktor Yamanaka: Keajaiban Pemrograman Ulang (Reprogramming)
 
-Dalam biologi perkembangan tradisional selama setengah abad, metafora "Epigenetic Landscape" yang diajukan biolog Inggris Conrad Waddington diyakini sebagai dogma mutlak: diferensiasi sel diibaratkan batu besar yang menggelinding dari puncak bukit ke dasar lembah sebagai proses satu arah yang ireversibel; sekali sel matang menjadi fibroblas kulit atau sel darah, ia tidak akan pernah bisa kembali menjadi sel telur embrionik yang pluripoten.
-
-Dogma separuh abad ini diruntuhkan hingga ke akar-akarnya oleh ilmuwan sel punca Jepang **Shinya Yamanaka** melalui keberhasilannya menciptakan **"Induced Pluripotent Stem Cells (Sel Punca Pluripoten Terinduksi / Sel iPS)"** yang dianugerahi Hadiah Nobel Fisiologi atau Kedokteran pada tahun 2012.
+Diferensiasi sel lama dipandang sebagai proses satu arah, sehingga sel matang dianggap tidak dapat kembali ke tahap perkembangan sebelumnya. Shinya Yamanaka dan rekan-rekannya menunjukkan bahwa sel somatik dapat diprogram ulang ke keadaan pluripoten yang menyerupai sel punca embrionik. Sel iPS dapat menghasilkan sel dari ketiga lapisan germinal, tetapi bukan totipoten dan biasanya tidak membentuk jaringan ekstraembrionik seperti plasenta.
 
 ```
-【Pemrograman Ulang Sel Somatik Matang oleh Prof. Shinya Yamanaka】
+[Pemrograman ulang sel somatik oleh Shinya Yamanaka dan rekan-rekannya]
 
-  [Fibroblas Kulit Manusia Dewasa yang Telah Terdiferensiasi Penuh]
+  [Sel somatik matang (misalnya fibroblas kulit)]
                     │
                     ▼
-     Transfeksi 4 Faktor Transkripsi Inti (Faktor Yamanaka)!
-     1. Oct3/4
-     2. Sox2
-     3. Klf4
-     4. c-Myc
+      Masukkan empat faktor transkripsi (faktor Yamanaka):
+      1. Oct3/4
+      2. Sox2
+      3. Klf4
+      4. c-Myc
                     │
-                    ▼ (Penghapusan total & reset gembok metilasi epigenetik somatik)
-  [Sel Punca Pluripoten Terinduksi (Sel iPS)]
-  · Memperoleh kemampuan proliferasi tanpa batas di cawan laboratorium
-  · Membuka kembali potensi perkembangan pluripotensi: dapat diarahkan menjadi
-    neuron, kardiomiosit jantung, hepatosit hati, epitel retina, hingga sel germinal!
+                    ▼ (Penataan ulang ekspresi gen dan keadaan epigenetik)
+  [Sel punca pluripoten terinduksi (sel iPS)]
+  - Dapat memperbarui diri dalam kondisi kultur yang sesuai
+  - Dapat berdiferensiasi menjadi beragam jenis sel dari tiga lapisan germinal
+  - Pluripoten, bukan totipoten; biasanya tidak membentuk jaringan ekstraembrionik seperti plasenta
 ```
 
-Dari ribuan gen kandidat yang diekspresikan secara khusus pada sel punca embrionik, tim Yamanaka melalui penapisan bertahap yang ketat berhasil mengidentifikasi kombinasi ajaib dari hanya **"4 faktor transkripsi utama (Oct3/4, Sox2, Klf4, c-Myc)"**. Dengan memasukkan keempat gen ini ke dalam fibroblas kulit dewasa menggunakan vektor retrovirus, belenggu metilasi DNA dan deasetilasi histon yang mengunci kromatin berhasil dibuka kembali, memutar balik jarum jam takdir sel kembali ke status embrionik awal yang pluripoten.
+Pada 2006, Shinya Yamanaka dan Kazutoshi Takahashi menguji 24 faktor kandidat yang terkait dengan biologi sel punca embrionik pada fibroblas tikus. Mereka melaporkan bahwa empat faktor—Oct3/4, Sox2, Klf4, dan c-Myc—dapat menginduksi sel iPS. Pemrograman ulang sangat mengubah ekspresi gen dan keadaan epigenetik, tetapi tidak selalu menghapus seluruh ciri sel asal; sebagian memori epigenetik dapat tersisa.
 
-Penemuan sel iPS tidak hanya menuntaskan dilema etika seputar penghancuran embrio manusia, tetapi juga membuka gerbang pengobatan regeneratif berbasis sel autologus pasien sendiri tanpa risiko penolakan imunologis (seperti transplantasi neuron dopaminergik untuk Parkinson, transplantasi lembar epitel pigmen retina untuk degenerasi makula, lembaran otot jantung untuk gagal jantung iskemik). Di samping itu, "Sel iPS spesifik penyakit" yang dibuat dari sel pasien memungkinkan pemodelan patologi penyakit langka di cawan laboratorium untuk penapisan obat baru berskala besar, bahkan melahirkan cabang kedokteran anti-penuaan mutakhir "Pemrograman Ulang Parsial (Partial Reprogramming)" yang bertujuan meremajakan usia molekuler organ tubuh tanpa menghilangkan identitas selulernya.
+Sel iPS digunakan dalam penelitian untuk memodelkan penyakit dan mengevaluasi calon obat. Sel yang berasal dari pasien sendiri dapat mengurangi sebagian masalah kecocokan imun, tetapi tidak menjamin bebas dari penolakan atau memberikan manfaat terapi. Penggunaan sebagai terapi sel memerlukan bukti keamanan dan efektivitas, sementara pemrograman ulang parsial untuk mengatasi dampak penuaan masih menjadi bidang penelitian.
 
 ---
 

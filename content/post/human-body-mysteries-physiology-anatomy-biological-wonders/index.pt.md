@@ -306,6 +306,7 @@ A definição de epigenética varia entre áreas. Aqui, ela se refere à regula�
 [Exemplos de regulação epigenética: metilação do DNA e modificações de histonas]
 - Metilação do DNA: adição de um grupo metil à citosina. Em vertebrados, é comum em sítios CpG; a metilação de promotores costuma estar associada à redução da transcrição, mas o efeito depende da região e do contexto celular.
 - Modificações de histonas: incluem acetilação e metilação das caudas das histonas. A relação com a transcrição depende do tipo e da localização da modificação e do contexto celular; não há uma regra universal de ligar ou desligar.
+
 ```
 
 Alimentação, tabagismo, atividade física, estresse e sono podem estar associados a mudanças em algumas marcas epigenéticas. No entanto, diferenças de saúde ou de características entre gêmeos não podem ser explicadas apenas por diferenças epigenéticas. Observa-se deriva epigenética com a idade, à qual fatores ambientais, aleatórios e genéticos podem contribuir; sua relação com doenças varia conforme a característica.
@@ -456,6 +457,7 @@ Nessa estimativa, a quantidade de bactérias está na mesma ordem de grandeza qu
    - Anaeróbias facultativas como Escherichia coli, Salmonella e Klebsiella.
    - Residuais no cólon sadio (<1-2%), proliferam desordenadamente durante a inflamação
      mucosa (marcador patognomônico de disbiose).
+
 ```
 
 Bactérias comensais digerem polissacarídeos resistentes às enzimas humanas, produzindo **Ácidos Graxos de Cadeia Curta (AGCC: butirato, propionato e acetato)**:
@@ -533,36 +535,30 @@ Ademais, a identidade dos segmentos ao longo do eixo corporal crânio-caudal (de
 
 ### 7.2 Células-tronco pluripotentes e os fatores de Yamanaka: O milagre da reprogramação
 
-Durante décadas, a embriologia obedeceu ao cânone formulado por Conrad Hal Waddington e sua metáfora da «paisagem epigenética»: a diferenciação celular era comparada a uma rocha rolando morro abaixo até o fundo de vales profundos. Dava-se como certo que uma célula adulta madura, como um fibroblasto dérmico, jamais poderia reconquistar a totipotência do zigoto.
-
-Esse dogma secular foi superado por **Shinya Yamanaka** com a obtenção das **células-tronco pluripotentes induzidas (iPSCs)** (Prêmio Nobel de Fisiologia ou Medicina de 2012).
+Durante muito tempo, a diferenciação celular foi vista como um processo de mão única, no qual uma célula madura não poderia voltar a um estado anterior do desenvolvimento. Shinya Yamanaka e seus colegas demonstraram que células somáticas podem ser reprogramadas para um estado pluripotente semelhante ao das células-tronco embrionárias. As células iPS podem originar células dos três folhetos embrionários, mas não são totipotentes e normalmente não formam tecidos extraembrionários, como a placenta.
 
 ```
-[Reprogramação celular somática por Shinya Yamanaka]
+[Reprogramação de células somáticas por Shinya Yamanaka e colegas]
 
-   [Células somáticas adultas diferenciadas (Fibroblastos da pele)]
-                     │
-                     ▼
-      Introdução de 4 fatores de transcrição (Fatores de Yamanaka):
-      1. Oct3/4 (Pou5f1)
+  [Célula somática madura (por exemplo, um fibroblasto da pele)]
+                    │
+                    ▼
+      Introdução de quatro fatores de transcrição (fatores de Yamanaka):
+      1. Oct3/4
       2. Sox2
       3. Klf4
       4. c-Myc
-                     │
-                     ▼ (Apagamento integral das marcas epigenéticas somáticas)
-   [Células-tronco pluripotentes induzidas (iPSCs)]
-   - Auto-renovação ilimitada
-   - Reconquista da pluripotência: capacidade de diferenciar-se em todos os
-     folhetos embrionários (neurônios, cardiomiócitos, hepatócitos,
-     epitélio retiniano e gametas funcionais)!
+                    │
+                    ▼ (Reorganização da expressão gênica e do estado epigenético)
+  [Célula-tronco pluripotente induzida (célula iPS)]
+  - Pode se autorrenovar em condições adequadas de cultura
+  - Pode se diferenciar em diversos tipos celulares dos três folhetos embrionários
+  - É pluripotente, não totipotente; normalmente não forma tecidos extraembrionários como a placenta
 ```
 
-Yamanaka e Kazutoshi Takahashi rastrearam genes embrionários até isolarem uma combinação de apenas **quatro fatores de transcrição: Oct3/4, Sox2, Klf4 e c-Myc (OSKM)**. Ao inserirem esses fatores em fibroblastos de pele adulta via vetores retrovirais, os bloqueios epigenéticos de metilação e histonas repressivas foram desfeitos. O relógio epigenético retrocedeu no tempo, revertendo a célula madura ao estado embrionário pluripotente.
+Em 2006, Shinya Yamanaka e Kazutoshi Takahashi testaram 24 fatores candidatos relacionados à biologia das células-tronco embrionárias em fibroblastos de camundongo. Eles relataram que quatro — Oct3/4, Sox2, Klf4 e c-Myc — podiam induzir células iPS. A reprogramação altera amplamente a expressão gênica e o estado epigenético, mas nem sempre apaga todas as características da célula de origem; pode restar memória epigenética.
 
-Esse feito revolucionou a medicina contemporânea:
-1. **Medicina regenerativa autóloga sem rejeição imune**: Enxertos de neurônios dopaminérgicos para o Parkinson, lâminas de epitélio pigmentar retiniano para a degeneração macular e placas de cardiomiócitos para insuficiência cardíaca grave.
-2. **Modelagem de patologias in vitro e triagem farmacológica**: Reprodução de doenças complexas em placas de cultura a partir de células do próprio paciente.
-3. **Rejuvenescimento epigenético (reprogramação parcial)**: A expressão transitória e pulsada dos fatores OSKM em organismos vivos restaura a juventude biológica das células sem apagar sua identidade tecidual, inaugurando uma nova era no combate ao envelhecimento.
+As células iPS são usadas em pesquisas para modelar doenças e avaliar possíveis medicamentos. Células do próprio paciente podem reduzir alguns problemas de compatibilidade imunológica, mas não garantem ausência de rejeição nem benefício terapêutico. Aplicações em terapia celular exigem comprovação de segurança e eficácia, e a reprogramação parcial voltada aos efeitos do envelhecimento ainda é uma área de pesquisa.
 
 ---
 
