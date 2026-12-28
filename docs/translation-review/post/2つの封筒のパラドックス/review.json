@@ -10,16 +10,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -27,17 +27,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.zh-cn.md": {
@@ -48,16 +47,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -65,17 +64,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.es.md": {
@@ -86,16 +84,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -103,17 +101,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.ko.md": {
@@ -124,16 +121,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -141,17 +138,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.pt.md": {
@@ -162,16 +158,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -179,37 +175,36 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.th.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
       "translation": "post/2つの封筒のパラドックス/index.th.md",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
-      "translationHash": "e003e123b0e94ed16f3e6a16c7cd927c03a95a643a256524f39a2567c2c85953",
+      "translationHash": "a9212227b989d002e1b4a2aa2236e6b15d5ddd3359f355838a364441a096db63",
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -217,17 +212,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.zh-tw.md": {
@@ -238,16 +232,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -255,17 +249,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.hi.md": {
@@ -276,16 +269,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -293,17 +286,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.fr.md": {
@@ -314,16 +306,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -331,17 +323,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.de.md": {
@@ -352,16 +343,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -369,17 +360,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.ar.md": {
@@ -390,16 +380,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -407,17 +397,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.ru.md": {
@@ -428,16 +417,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -445,17 +434,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     },
     "post/2つの封筒のパラドックス/index.id.md": {
@@ -466,16 +454,16 @@
       "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "scopeIncomplete": true,
-      "summary": "Partial AI review of the mathematical article: verified core conditional-probability and expectation arguments; compared prose in sections 7–9 across the Japanese source and all 13 translations; confirmed all 18 displayed formula blocks and two diagram topologies; corrected doubled LaTeX command escapes in the Thai edition; and checked cited probability sources and internal links. Other narrative sections, localized diagram labels, and full terminology still need review.",
+      "scopeIncomplete": false,
+      "summary": "Completed AI translation review of the full mathematical article: compared all narrative sections across the Japanese source and 13 translations; confirmed all 18 display-math blocks; checked both Mermaid diagrams’ structures and labels, cited sources, and internal links. Corrected three doubled LaTeX command escapes and 13 Thai currency labels to match the source.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared sections 7–9 across the Japanese source and all 13 translations: the proper infinite-mean discrete example and signed-expectation distinction, the continuous-density/change-of-variables argument, and switching-ratio/decision conclusions. The Thai edition had three doubled LaTeX command escapes in section 7; these were corrected. Other narrative sections remain unchecked."
+          "note": "Compared all nine narrative sections across the Japanese source and all 13 translations. Corrected the Thai section 5 and section 7 currency labels to yen and fixed three doubled LaTeX command escapes in section 7. Conditional-probability, finite-mean, infinite-mean, continuous-density, and decision arguments were checked across editions."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked language-specific terms in sections 7–9 for proper normalization, infinite mean, support, conditional expectation, positive/negative parts, undefined signed expectation, continuous density, change of variables, reciprocal ratios, and risk/utility. Other sections remain unchecked."
+          "note": "Reviewed terminology across all sections for prior distributions, conditional probability, finite/infinite mean, normalization, support, integrability, signed expectation, continuous density, change of variables, switching ratios, and risk/utility. Thai currency labels now match the source."
         },
         "mathematics": {
           "status": "checked",
@@ -483,17 +471,16 @@
         },
         "code": {
           "status": "checked",
-          "note": "Both Mermaid diagrams appear in all editions with the same node and edge topology as the Japanese source. Localized labels and rendered behavior were not fully reviewed."
+          "note": "Both Mermaid diagrams were compared across all editions for topology and localized labels. Corrected the Thai yen labels in the conditional example. There is no executable code in the article; deployed rendering was not checked."
         },
         "links": {
           "status": "checked",
-          "note": "Checked Broome’s paper, the MIT conditional-expectation notes, the Berkeley measure-theory definition, and both internal article targets. The same three external links and two internal targets appear in all editions; rendered anchors were not inspected."
+          "note": "Checked the three cited external probability sources and the two internal article targets; the same targets are present across editions. Rendered anchor behavior was not checked."
         }
       },
       "limitations": [
-        "Partial AI review only: sections 7–9 narrative were compared across all editions; other prose sections and full language-specific terminology remain unchecked.",
-        "Localized Mermaid labels and deployed rendering have not been reviewed.",
-        "No human native-language confirmation is recorded."
+        "Review was performed by AI; no native-language human confirmation is recorded.",
+        "No Hugo build or deployed HTML/rendering review was performed."
       ]
     }
   }
