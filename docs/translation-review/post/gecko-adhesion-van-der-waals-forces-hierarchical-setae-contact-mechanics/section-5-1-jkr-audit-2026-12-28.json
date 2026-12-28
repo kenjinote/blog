@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 5.1 equation and assumption parity across all 13 editions; includes JKR equilibrium, finite zero-load contact radius, instability/pull-off, DMT limit, Maugis-Dugdale transition caveat, and bibliography links.",
+  "derivationCheck": {
+    "zeroLoadRadius": "Substituting P=0 into the JKR equilibrium equation gives a0^3=9πW_ad R^2/(2E*).",
+    "jkrPullOff": "The JKR instability gives the pull-off magnitude (3/2)πW_ad R; the signed critical applied load is -(3/2)πW_ad R.",
+    "dmtPullOff": "The DMT limiting coefficient is 2πW_ad R; the transition model is not represented by one coefficient across regimes."
+  },
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.de.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.en.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.es.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.fr.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.hi.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.id.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.ja.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.ko.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.pt.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.ru.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "sectionPresent": true,
+      "equilibriumEquation": true,
+      "zeroLoadContactRadius": true,
+      "criticalLoadAndPullOff": true,
+      "dmtAndMaugisLimits": true,
+      "bibliographyEntryCount": 28,
+      "jkrDoi": true,
+      "dmtDoi": true
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1098/rspa.1971.0141",
+    "https://doi.org/10.1016/0021-9797(75)90018-1",
+    "https://doi.org/10.1016/0021-9797(92)90285-T"
+  ],
+  "limitations": [
+    "Section-scoped AI audit; full article audit and independent native-language review remain incomplete."
+  ]
+}

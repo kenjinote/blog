@@ -17,7 +17,7 @@ draft: false
 ---
 ## 1. من مقارنة قديمة إلى ميكانيكا الالتصاق الحديثة
 
-في الكتاب التاسع، الفصل التاسع من *Historia Animalium*، يصف أرسطو (384–322 ق.م.) نقّار خشب يصعد الشجرة وينزلها، حتى ورأسه إلى الأسفل، ويشبّهه بالسحلية الوزغية. نقّار الخشب هو موضوع هذا المقطع؛ فهو لا يصف مباشرةً وزغًا يركض مقلوبًا. نورد المقطع هنا بوصفه مقارنة قديمة ([الترجمة الإنجليزية للكتاب التاسع، الفصل التاسع](https://penelope.uchicago.edu/aristotle/histanimals9.html)).
+في الكتاب التاسع، الفصل التاسع من *Historia Animalium*، يصف أرسطو (384–322 ق.م.) نقّار خشب يصعد الشجرة وينزلها، حتى ورأسه إلى الأسفل، ويشبّهه بالسحلية الوزغية. نقّار الخشب هو موضوع هذا المقطع؛ فهو لا يصف مباشرةً وزغًا يركض مقلوبًا. نورد المقطع هنا بوصفه مقارنة قديمة ([الترجمة الإنجليزية للكتاب التاسع، الفصل التاسع](https://classics.mit.edu/Aristotle/history_anim.9.ix.html)).
 
 وزغ توكاي (*Gekko gecko*) نوع كبير من الوزغ، ويختلف حجم الجسم باختلاف الجنس والفرد. أبلغت دراسة للتسلق العمودي لنوع آخر هو *Hemidactylus garnotii* عن سرعة قصوى قدرها $0.77\,	ext{m/s}$ وتواتر خطوات قدره $15\,	ext{Hz}$. وتذكر دراسة أخرى أن الفواصل المعتادة بين خطوات الوزغ تقارب $20\,	ext{ms}$. تختلف السرعة والمشية حسب النوع والظروف؛ لذا فهذه ليست قيمًا عامة ([التسلق العمودي](https://pubmed.ncbi.nlm.nih.gov/16391348/)، [التصاق الأصابع وانفصالها](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)).
 
@@ -176,8 +176,8 @@ $$A_{132}\approx\frac34k_BT\left(\frac{\varepsilon_1-\varepsilon_3}{\varepsilon_
 
 - على GaAs الكاره للماء، يكون معامل الانكسار مرتفعاً ($n_2\approx3.3\text{–}3.8$)، لذا قد يبقى ثابت هاماكر كبيراً ويكون الالتصاق قوياً، رغم زاوية تماس الماء التي تقارب $110^\circ$.
 - على الزجاج، يكون معامل الانكسار نحو $1.46$؛ وقد أظهرت قياسات الالتصاق استجابة قوية أيضاً.
-- لوحظ ضعف الالتصاق القصّي للوزغ على PTFE الجاف. وقد يسهم معامل الانكسار المنخفض في إضعاف تآثر التشتت ضمن هذا التقريب البصري المبسط، لكن هذا الحساب وحده لا يثبت السبب ولا يتنبأ بالالتصاق في جميع الظروف؛ فقد رُصد سلوك مختلف على PTFE المبلل.
-- في الماء قد يقل التباين البصري بين الكيراتين والزجاج، فيضعف الالتصاق على السطح المحب للماء. وعلى الأسطح الكارهة للماء قد تساعد طبقة هواء محبوسة أو تماس مباشر بين الواجهات الكارهة للماء على الاحتفاظ بالالتصاق.
+- لوحظ ضعف الالتصاق القصّي للوزغ على PTFE الجاف. وقد يسهم معامل الانكسار المنخفض في إضعاف تآثر التشتت ضمن هذا التقريب البصري المبسط، لكن هذا الحساب وحده لا يثبت السبب ولا يتنبأ بالالتصاق في جميع الظروف؛ فقد رُصد سلوك مختلف على PTFE المبلل ([دراسة 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/)، [دراسة 2015](https://doi.org/10.1098/rsif.2015.0464)).
+- في الماء قد يقل التباين البصري بين الكيراتين والزجاج، فيضعف الالتصاق على السطح المحب للماء. وعلى الأسطح الكارهة للماء قد تساعد طبقة هواء محبوسة أو تماس مباشر بين الواجهات الكارهة للماء على الاحتفاظ بالالتصاق ([دراسة 2014](https://pubmed.ncbi.nlm.nih.gov/24944119/)).
 
 معامل الانكسار مؤشر بصري تقريبي، ولا يكفي وحده لترتيب الالتصاق أو تحديد ثابت هاماكر الفعال بين مواد تفصلها بيئة معينة. قاست دراسة Autumn وزملائه إجهاد قص للوزغ على GaAs وSiO₂ مقداره $0.213\pm0.007$ و$0.218\pm0.008\,\text{N/mm}^2$ على التوالي، ولم تجد فرقاً معنوياً ($P>0.5$). وأبلغت دراسات أخرى عن ضعف الالتصاق على PTFE الجاف واختلافه عند البلل؛ ولا تحدد هذه النتائج ثابتاً دقيقاً لكل سطح أو سبباً وحيداً للانزلاق.
 
@@ -268,10 +268,21 @@ $$\left(\frac{F_{\text{peel}}}{b}\right)^2\frac{1}{2dE}+\frac{F_{\text{peel}}}{b
 
 ## 7. التنظيف الذاتي الجاف والتطبيقات الهندسية الحيوية (ملاقط الفضاء في NASA JPL)
 
-1. <strong>التنظيف الذاتي بالتلامس (Hansen & Autumn, 2005)</strong>: استخدمت الدراسة كرات سيليكا-ألومينا نصف قطرها المتوسط $2.5\,\mu\text{m}$. بعد ثماني ملامسات محاكاة استعادت أصابع الوزغ الحية في المتوسط $35.65\%$ من القوة المفقودة بسبب التلوث (SD $34.09\%$)، وبقيت القوة كافية لإسناد وزن الجسم بإصبع واحد. استعادت صفائف السيتا المعزولة $51.00\%$ من القوة المفقودة بعد أربع ملامسات. يظل تفسير انتقال الجسيم إلى السطح النظيف نموذجاً مشروطاً بتقارب ثوابت Hamaker وفجوات التلامس؛ والفجوات لم تُقَس.
-4. <strong>ملاقط NASA JPL واختبار Astrobee على محطة الفضاء الدولية</strong>: يذكر مشروع JPL أن اللاصق اختُبر على أكثر من 30 نوعاً من أسطح المركبات الفضائية وفي حجرة تفريغ باردة. ويحدد تقرير JPL لعام 2014 درجة اختبار الحجرة الحرارية المفرغة عند −60 °C، لكنه لا يذكر نسبة الاحتفاظ بالأداء. وأعلنت NASA عام 2021 عن اختبار منفصل للمادة اللاصقة مع Astrobee على المحطة ([مشروع JPL](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/)، [تقرير JPL لعام 2014](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/)، [تقرير NASA عن اختبار Astrobee](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)).
+### 7.1 التنظيف الذاتي الجاف بالتلامس (Hansen & Autumn, 2005)
 
----
+استخدم Hansen وAutumn كرات مجهرية من السيليكا والألومينا بمتوسط نصف قطر $2.5\,\mu\text{m}$ لتلويث أصابع أقدام وزغ حيّة وصفائف سيتا معزولة، ثم قاسا قوة القص أثناء تكرار ملامسة زجاج نظيف. بعد ثماني خطوات محاكاة استعادت الأصابع الحية في المتوسط $35.65\%$ من القوة التي فقدتها بسبب التلوث (الانحراف المعياري $34.09\%$)، وهي قوة تكفي لإسناد وزن الجسم بإصبع واحد. وبعد أربع ملامسات استعادت صفائف السيتا المعزولة في المتوسط $51.00\%$ من القوة المفقودة (الانحراف المعياري $23.64\%$).
+
+قارن المؤلفان طاقات التفاعل بين الجسيم الكروي والجدار وبين الجسيم والسيتات. في نموذج لجسيم نصف قطره $R_p=2.5\,\mu\text{m}$ وسيتا نصف قطر انحنائها $R_s=0.1\,\mu\text{m}$، يلزم أكثر من 26 تلامساً متزامناً بالسيتات كي يصبح فصل الجسيم عنها أصعب من فصله عن الجدار، بافتراض تقارب ثوابت Hamaker ومسافات الفجوة؛ وإذا اختلفت الثوابت بما يصل إلى عامل اثنين يصبح الحد 13 تلامساً. لم تُقَس مسافة الفجوة، ويذكر المؤلفان أن عدداً قليلاً نسبياً من السيتات يلامس الجسيم الواحد. لذلك يظل انتقال الجسيم إلى سطح نظيف تفسيراً قائماً على نموذج. وفي تقديرهما لجسيم نصف قطره $2.5\,\mu\text{m}$ على الصفيحة الأبعد عند تردد خطوات قدره 30 هرتز، كانت قوة القصور المؤثرة في الجسيم أضعف بأكثر من مرتبتين عشريتين من التصاق سيتا واحدة. لذلك لا تكفي حركة القدم وحدها لتفسير آلية التنظيف الأساسية. وقد تساعد حركات الإصبع، مثل فرط البسط، على إزاحة الجسيمات أو تدويرها، لكن تفاعلات الجسيم مع السطح تفسر الآلية الأساسية.
+
+### 7.2 مواد لاصقة مستوحاة من الوزغ وتطبيقات المقابض الفضائية
+
+1. <strong>أعمدة دقيقة مصنّعة ميكروياً (Geim et al., 2003)</strong>: صنع أندريه غايم وزملاؤه أعمدة دقيقة من البولي إيميد، وعرضوا دمية صغيرة لشخصية Spider-Man مثبتة على الزجاج.
+
+2. <strong>تسلق البشر جداراً زجاجياً (Hawkes et al., 2015)</strong>: جمع باحثو Stanford رقعاً لاصقة مستوحاة من الوزغ مع آلية لتوزيع الحمل؛ فتسلق شخص وزنه 70 kg زجاجاً عمودياً باستخدام مساحة لاصقة قدرها $140\,\text{cm}^2$ لكل يد ([الدراسة](https://doi.org/10.1098/rsif.2014.0675)). وبشكل منفصل، تذكر JPL أن أهدافاً عائمة أُطلقت بقوة «قريبة من الصفر» في اختبار بطائرة منعدمة الجاذبية؛ وهذا وصف الوكالة، لا ادعاء بأن القوة المقاسة كانت صفراً تماماً ([مشروع JPL](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/)). وفي عرض DARPA Z-Man منفصل، صعد متسلق يزن نحو 99 kg جداراً زجاجياً ارتفاعه نحو 7.6 m ونزل عنه، وحمل في تجربة واحدة حمولة إضافية تقارب 23 kg ([تقرير DARPA](https://www.darpa.mil/news/2014/z-man-program-demonstration)).
+
+3. <strong>صفائف الأنابيب النانوية الكربونية (Qu et al., 2008)</strong>: حققت الأنابيب النانوية الكربونية المصطفة عمودياً، ذات الأطراف العلوية الملتفة والمتشابكة، التصاقاً قصّياً يقارب $100\,\text{N/cm}^2$ والتصاقاً عمودياً أضعف بكثير، مما سهّل نزعها. ويذكر ملخص المقالة أن قيمة الالتصاق القصّي تقارب عشرة أمثال قيمة قدم الوزغ ([الدراسة](https://doi.org/10.1126/science.1159503)).
+
+4. <strong>مقابض NASA JPL وAstrobee على محطة الفضاء الدولية</strong>: تذكر JPL أن المادة اللاصقة اختُبرت على أكثر من 30 نوعاً من أسطح المركبات الفضائية، وفي حجرة حرارية مفرغة عند $-60\,^{\circ}\text{C}$، من دون ذكر نسبة الأداء المحتفظ به ([تقرير JPL لعام 2014](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/)). وفي 2021، أعلنت NASA عن اختبار منفصل للمادة اللاصقة مع Astrobee على متن المحطة ([تقرير NASA](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)).
 
 ## 8. الخلاصة: التصاق الوزغ عبر مقاييس متعددة
 
@@ -288,28 +299,33 @@ $$\left(\frac{F_{\text{peel}}}{b}\right)^2\frac{1}{2dE}+\frac{F_{\text{peel}}}{b
 ## المراجع
 
 1. Aristotle (c. 350 BCE). *Historia Animalium* (*History of Animals*), Book IX, Part 9.
-2. Dellit, W.-D. (1934). “Zur Anatomie und Physiologie der Geckozehe.” *Jenaische Zeitschrift für Naturwissenschaft*, 68, 613–656.
-3. Ruibal, R., & Ernst, V. (1965). “The structure of the digital setae of lizards.” *Journal of Morphology*, 117(3), 271–293.
-4. London, F. (1930). “Zur Theorie und Systematik der Molekularkräfte.” *Zeitschrift für Physik*, 63(3–4), 245–279.
-5. Hamaker, H. C. (1937). “The London–van der Waals attraction between spherical particles.” *Physica*, 4(10), 1058–1072.
-6. Lifshitz, E. M. (1956). “The theory of molecular attractive forces between solids.” *Soviet Physics JETP*, 2(1), 73–83.
-7. Dahlquist, C. A. (1966). “Tack.” In *Adhesion: Fundamentals and Practice* (pp. 143–151). McLaren and Sons, London.
-8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). “Surface energy and the contact of elastic solids.” *Proceedings of the Royal Society of London A*, 324(1558), 301–313.
-9. Kendall, K. (1971). “The adhesion and surface energy of elastic solids.” *Journal of Physics D: Applied Physics*, 4(8), 1186–1195. https://doi.org/10.1088/0022-3727/4/8/320.
-10. Autumn, K., et al. (2000). “Adhesive force of a single gecko foot-hair.” *Nature*, 405(6787), 681–685.
-11. Autumn, K., et al. (2002). “Evidence for van der Waals adhesion in gecko setae.” *Proceedings of the National Academy of Sciences*, 99(19), 12252–12256.
-12. Arzt, E., Gorb, S., & Spolenak, R. (2003). “From micro to nano contacts in biological attachment devices.” *Proceedings of the National Academy of Sciences*, 100(19), 10603–10606.
-13. Geim, A. K., et al. (2003). “Microfabricated adhesive mimicking gecko foot-hair.” *Nature Materials*, 2(7), 461–463.
-14. Gao, H., & Yao, H. (2004). “Shape insensitive optimal adhesion of nanoscale fibrillar structures.” *Proceedings of the National Academy of Sciences*, 101(21), 7851–7856.
-15. Hansen, W. R., & Autumn, K. (2005). “Evidence for self-cleaning in gecko setae.” *Proceedings of the National Academy of Sciences*, 102(2), 385–389.
-16. Huber, G., et al. (2005). “Evidence for capillarity contributions to gecko adhesion from single spatula nanomechanical measurements.” *Proceedings of the National Academy of Sciences*, 102(45), 16293–16296.
-17. Autumn, K., et al. (2006). “Frictional adhesion: a new angle on gecko attachment.” *Journal of Experimental Biology*, 209(18), 3569–3579.
-18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). “Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off.” *Science*, 322(5899), 238–242.
+2. Dellit, W.-D. (1934). "Zur Anatomie und Physiologie der Geckozehe." *Jenaische Zeitschrift für Naturwissenschaft*, 68, 613–656.
+3. Ruibal, R., & Ernst, V. (1965). "The structure of the digital setae of lizards." *Journal of Morphology*, 117(3), 271–293.
+4. London, F. (1930). "Zur Theorie und Systematik der Molekularkräfte." *Zeitschrift für Physik*, 63(3–4), 245–279.
+5. Hamaker, H. C. (1937). "The London–van der Waals attraction between spherical particles." *Physica*, 4(10), 1058–1072.
+6. Lifshitz, E. M. (1956). "The theory of molecular attractive forces between solids." *Soviet Physics JETP*, 2(1), 73–83.
+7. Dahlquist, C. A. (1966). "Tack." In *Adhesion: Fundamentals and Practice* (pp. 143–151). McLaren and Sons, London.
+8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). "Surface energy and the contact of elastic solids." *Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences*, 324(1558), 301–313. [DOI: 10.1098/rspa.1971.0141](https://doi.org/10.1098/rspa.1971.0141).
+9. Kendall, K. (1971). "The adhesion and surface energy of elastic solids." *Journal of Physics D: Applied Physics*, 4(8), 1186–1195. https://doi.org/10.1088/0022-3727/4/8/320.
+10. Autumn, K., Liang, Y. A., Hsieh, S. T., Zesch, W., Chan, W. P., Kenny, T. W., Fearing, R., & Full, R. J. (2000). "Adhesive force of a single gecko foot-hair." *Nature*, 405(6787), 681–685.
+11. Autumn, K., Sitti, M., Liang, Y. A., Peattie, A. M., Hansen, W. R., Sponberg, S., Kenny, T. W., Fearing, R., Israelachvili, J. N., & Full, R. J. (2002). "Evidence for van der Waals adhesion in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 99(19), 12252–12256. [DOI: 10.1073/pnas.192252799](https://doi.org/10.1073/pnas.192252799).
+12. Arzt, E., Gorb, S., & Spolenak, R. (2003). "From micro to nano contacts in biological attachment devices." *Proceedings of the National Academy of Sciences (PNAS)*, 100(19), 10603–10606. [DOI: 10.1073/pnas.1534701100](https://doi.org/10.1073/pnas.1534701100).
+13. Geim, A. K., Dubonos, S. V., Grigorieva, I. V., Novoselov, K. S., Zhukov, A. A., & Shapoval, S. Y. (2003). "Microfabricated adhesive mimicking gecko foot-hair." *Nature Materials*, 2(7), 461–463. https://doi.org/10.1038/nmat917.
+14. Gao, H., & Yao, H. (2004). "Shape insensitive optimal adhesion of nanoscale fibrillar structures." *Proceedings of the National Academy of Sciences (PNAS)*, 101(21), 7851–7856. https://doi.org/10.1073/pnas.0400757101.
+15. Hansen, W. R., & Autumn, K. (2005). "Evidence for self-cleaning in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 102(2), 385–389. https://doi.org/10.1073/pnas.0408304102.
+16. Huber, G., Mantz, H., Spolenak, R., Mecke, K., Jacobs, K., Gorb, S. N., & Arzt, E. (2005). "Evidence for capillarity contributions to gecko adhesion from single spatula nanomechanical measurements." *Proceedings of the National Academy of Sciences (PNAS)*, 102(45), 16293–16296.
+17. Autumn, K., Dittmore, A., Santos, D., Spenko, M., & Cutkosky, M. (2006). "Frictional adhesion: a new angle on gecko attachment." *Journal of Experimental Biology*, 209(18), 3569–3579. https://doi.org/10.1242/jeb.02486.
+18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). "Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off." *Science*, 322(5899), 238–242. https://doi.org/10.1126/science.1159503.
 19. Hawkes, E. W., Eason, E. V., Christensen, D. L., & Cutkosky, M. R. (2015). "Human climbing with efficiently scaled gecko-inspired dry adhesives." *Journal of the Royal Society Interface*, 12(102), 20140675. https://doi.org/10.1098/rsif.2014.0675.
-20. Jiang, H., et al. (2017). “Actuation-controlled gecko adhesive grippers for robotic manipulation on orbital debris.” *Science Robotics*, 2(7), eaan4545.
-21. Irschick, D. J., Austin, C. C., Petren, K., Fisher, R. N., Losos, J. B., & Ellers, O. (1996). "A comparative analysis of clinging ability among pad-bearing lizards." *Biological Journal of the Linnean Society*, 59(1), 21–35. https://doi.org/10.1111/j.1095-8312.1996.tb01451.x.
-22. Yao, H., & Gao, H. (2006). "Mechanics of robust and releasable adhesion in biology: Bottom–up designed hierarchical structures of gecko." *Journal of the Mechanics and Physics of Solids*, 54(6), 1120–1146. https://doi.org/10.1016/j.jmps.2006.01.002.
-23. Maugis, D. (1992). "Adhesion of spheres: The JKR-DMT transition using a Dugdale model." *Journal of Colloid and Interface Science*, 150(1), 243–269. https://doi.org/10.1016/0021-9797(92)90285-T.
-24. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
-25. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+20. Jiang, H., Hawkes, E. W., Fuller, C., Estrada, M. A., Suresh, S. A., Abcouwer, N., Han, A. K., Wang, S., Ploch, C. J., Parness, A., & Cutkosky, M. R. (2017). "Actuation-controlled gecko adhesive grippers for robotic manipulation on orbital debris." *Science Robotics*, 2(7), eaan4545.
+21. Yao, H., & Gao, H. (2006). "Mechanics of robust and releasable adhesion in biology: Bottom–up designed hierarchical structures of gecko." *Journal of the Mechanics and Physics of Solids*, 54(6), 1120–1146. https://doi.org/10.1016/j.jmps.2006.01.002.
+22. Maugis, D. (1992). "Adhesion of spheres: The JKR-DMT transition using a Dugdale model." *Journal of Colloid and Interface Science*, 150(1), 243–269. https://doi.org/10.1016/0021-9797(92)90285-T.
+23. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
+24. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+25. Stark, A. Y., Badge, I., Wucinich, N. A., Sullivan, T. W., Niewiarowski, P. H., & Dhinojwala, A. (2013). “Surface wettability plays a significant role in gecko adhesion underwater.” *Proceedings of the National Academy of Sciences (PNAS)*, 110(16), 6340–6345. https://doi.org/10.1073/pnas.1219317110.
 26. Stark, A. Y., Dryden, D. M., Olderman, J., Peterson, K. A., Niewiarowski, P. H., French, R. H., & Dhinojwala, A. (2015). “Adhesive interactions of geckos with wet and dry fluoropolymer substrates.” *Journal of the Royal Society Interface*, 12(108), 20150464. https://doi.org/10.1098/rsif.2015.0464.
+27. Russell, A. P., Delannoy, S. M., & Garner, A. M. (2026). “Integrative architecture and structural boundaries of the subdigital adhesive toe pads of Gekko gecko (Linnaeus, 1758) and guidelines for toe pad demarcation in other geckos.” *Journal of Anatomy*. First published online September 27, 2026. https://doi.org/10.1111/joa.70251.
+28. Derjaguin, B. V., Muller, V. M., & Toporov, Y. P. (1975). "Effect of contact deformations on the adhesion of particles." *Journal of Colloid and Interface Science*, 53(2), 314–326. [DOI: 10.1016/0021-9797(75)90018-1](https://doi.org/10.1016/0021-9797(75)90018-1).
+29. Tabor, D. (1977). “Surface forces and surface interactions.” *Journal of Colloid and Interface Science*, 58(1), 2–13. https://doi.org/10.1016/0021-9797(77)90366-6.
+30. Rasmussen, M. H., Holler, K. R., Baio, J. E., Jaye, C., Fischer, D. A., Gorb, S. N., & Weidner, T. (2022). "Evidence that gecko setae are coated with an ordered nanometre-thin lipid film." *Biology Letters*, 18(7), 20220093. https://doi.org/10.1098/rsbl.2022.0093.
+31. Holler, K. R., Rasmussen, M. A., Baio, J. E., Jaye, C., Fischer, D. A., Gorb, S. N., & Weidner, T. (2022). "Structure of keratins in adhesive gecko setae determined by near-edge X-ray absorption fine structure spectromicroscopy." *The Journal of Physical Chemistry Letters*, 13(9), 2193–2196. https://doi.org/10.1021/acs.jpclett.2c00004.

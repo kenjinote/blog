@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "section": "5.2 contact-splitting square-root scaling",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+  "sourceHash": "1f68629f19cc9c0a7cc32871a0f2631a42d1c6dcb70005286cacf639a8f41185",
+  "translationHashes": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "5aabb43ff723a1c69292e589dbe1c04e2bdf19c39e95584cf12fd68ef074db44",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "e9c43093cae2821a5293b4e3becf9d4f9771aab44451964cd5df7007d69c6aad",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "be15edf93bdad6f52223fd0c5ab4eedb9dd55584a6ca3c2544bb28561c09ab50",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "230f3b8f43400f606e30bc41257e1b4cf68e076dc6b22b61effb28afc7e3e3cb",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "81af07e06ff4039915c7c2575c14ad7089273300211ec72dd17af406613a3976",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "0f1dbbd293ca0ca9c956ebc18acc80fd3bb66eec7c138b412cd2367878e4bf97",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "2bfa42ae508bf457a3883b44a1300f7d96ad502d548181b812b9f1ab378bf3fa",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "62f98a7d2d6915e8d8f22859216a9090edc7afb020d47d9befb41ad590034c4a",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "a8ba55e3603f0f7e1b73617ff4f4c17a12a9620fecbcdc696ff39ab94c0d53a4",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "724bb2cad42f0f9d82b75b5c23591a68d11feda9eb1026e288d90801c02f3908",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "02bdce13bef9476b32dbebd6e46124daac5622d70166c77bebde15c220d000a5",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "d8e5193eb5331f016b2fbb3f5fbdb180a6865b60626638da32433fa7cd40983c"
+  },
+  "scope": "Compared the Japanese derivation with all 12 available translations: assumptions, radius/area relation, per-contact and total JKR pull-off equations, examples, perimeter interpretation, and model limitations.",
+  "findings": [
+    "For equal projected area and similar spherical contacts, r_N=R_0/sqrt(N), each contact pull-off is the single-contact value divided by sqrt(N), and N contacts in parallel give the idealized sqrt(N) total factor.",
+    "The N=100, N=10,000, and N approximately 10^9 examples are arithmetically consistent; number grouping follows each locale.",
+    "Equal load sharing and remaining within the same JKR regime are necessary assumptions. The estimates do not demonstrate simultaneous maximum loading by all real gecko structures.",
+    "Removed the English parenthetical equating idealized spherical subcontacts with literal setae or spatulae; the source describes an abstract model, and this mapping could misstate the geometry."
+  ],
+  "scopeIncomplete": true,
+  "limitations": [
+    "This audit covers Section 5.2 only. Other article sections and final rendering/live checks remain outstanding."
+  ]
+}

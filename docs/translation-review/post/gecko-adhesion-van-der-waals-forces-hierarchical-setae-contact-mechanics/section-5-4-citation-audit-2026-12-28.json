@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 5.4 citation audit across the Japanese source and all 12 translations. Publisher/primary records checked for Gao and Yao (2004) and Tabor (1977); Yao and Gao (2006) DOI also confirmed.",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.de.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.en.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.es.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.fr.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.hi.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.id.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.ja.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.ko.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.pt.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.ru.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "gaoYao2004DOI": true,
+      "yaoGao2006DOI": true,
+      "tabor1977DOI": true,
+      "taborReferenceCount": 1
+    }
+  ],
+  "primarySources": [
+    "https://doi.org/10.1073/pnas.0400757101",
+    "https://doi.org/10.1016/0021-9797(77)90366-6",
+    "https://doi.org/10.1016/j.jmps.2006.01.002"
+  ]
+}

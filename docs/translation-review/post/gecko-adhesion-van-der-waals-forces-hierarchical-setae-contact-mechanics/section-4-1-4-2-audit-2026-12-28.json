@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "section": "4.1–4.2 selected claims and equations",
+  "reviewedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+  "sourceHash": "1f68629f19cc9c0a7cc32871a0f2631a42d1c6dcb70005286cacf639a8f41185",
+  "translationHashes": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "5aabb43ff723a1c69292e589dbe1c04e2bdf19c39e95584cf12fd68ef074db44",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "e9c43093cae2821a5293b4e3becf9d4f9771aab44451964cd5df7007d69c6aad",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "d13a9fa33efe3c2a9a58cf71f2bc1333887cfc90a61ac76617e4bd1528f98436",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "230f3b8f43400f606e30bc41257e1b4cf68e076dc6b22b61effb28afc7e3e3cb",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "81af07e06ff4039915c7c2575c14ad7089273300211ec72dd17af406613a3976",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "0f1dbbd293ca0ca9c956ebc18acc80fd3bb66eec7c138b412cd2367878e4bf97",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "2bfa42ae508bf457a3883b44a1300f7d96ad502d548181b812b9f1ab378bf3fa",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "62f98a7d2d6915e8d8f22859216a9090edc7afb020d47d9befb41ad590034c4a",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "a8ba55e3603f0f7e1b73617ff4f4c17a12a9620fecbcdc696ff39ab94c0d53a4",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "724bb2cad42f0f9d82b75b5c23591a68d11feda9eb1026e288d90801c02f3908",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "02bdce13bef9476b32dbebd6e46124daac5622d70166c77bebde15c220d000a5",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "d8e5193eb5331f016b2fbb3f5fbdb180a6865b60626638da32433fa7cd40983c"
+  },
+  "scope": [
+    "Compared the Section 4.2 closing interpretation in Japanese with all twelve translations.",
+    "Corrected the overgeneralized claim that gecko adhesion as a whole is a macroscopic manifestation of zero-point fluctuations in English, German, Spanish, French, Hindi, Indonesian, Korean, Portuguese, and Russian.",
+    "Clarified in those nine versions that London dispersion is one quantum-mechanical contribution and that a pair-potential result alone does not determine macroscopic adhesion or climbing ability.",
+    "Clarified in those nine versions that an attractive, orientation-independent term in the isotropic oscillator model does not imply equal adhesion across material pairs.",
+    "Verified the canonical equal-frequency London potential and C coefficient are present in all thirteen editions: U(r)=-(3/4) ħω0 α1α2/((4πε0)^2 r^6), C=(3/4) ħω0 α1α2/(4πε0)^2.",
+    "Checked the London (1930) primary-paper identity and its distinction among Keesom, Debye, and London contributions.",
+    "Corrected the unsupported description of the gecko spatula outer surface as uniformly non-polar β-keratin across all thirteen editions. Distinguished the generic non-polar molecular-pair model from the unresolved outer-surface chemistry, added primary studies on keratin structure, the ordered lipid film, and live-toe adhesion to polar and non-polar polarizable surfaces, and aligned DOI references across editions."
+  ],
+  "findings": [
+    "The Japanese source and Arabic, Simplified Chinese, and Traditional Chinese summaries already included the needed macroscopic-adhesion caveat; no change was required there.",
+    "Equation text was not changed. The equal-frequency equation and coefficient were present in all thirteen editions.",
+    "Removed the claim that the gecko spatula surface consists of hydrophobic β-keratin with non-polar hydrocarbon chains. Current primary studies report a thin ordered lipid film at spatula surfaces and leave aspects of molecular surface chemistry under study; the 2002 live-toe experiments also found comparable adhesion to strongly hydrophobic and hydrophilic polarizable surfaces."
+  ],
+  "references": [
+    {
+      "title": "Autumn et al. (2002), Evidence for van der Waals adhesion in gecko setae",
+      "url": "https://doi.org/10.1073/pnas.192252799"
+    },
+    {
+      "title": "Rasmussen et al. (2022), Evidence that gecko setae are coated with an ordered nanometre-thin lipid film",
+      "url": "https://doi.org/10.1098/rsbl.2022.0093"
+    },
+    {
+      "title": "Holler et al. (2022), Structure of keratins in adhesive gecko setae",
+      "url": "https://doi.org/10.1021/acs.jpclett.2c00004"
+    },
+    {
+      "title": "London (1930), Zur Theorie und Systematik der Molekularkräfte",
+      "url": "https://doi.org/10.1007/BF01421741"
+    }
+  ],
+  "limitations": [
+    "This is a section-specific AI review, not a complete review of Sections 4.1–4.2 or the full article.",
+    "No independent native-language proofreading was performed.",
+    "Rendered and deployed-page verification remains pending."
+  ]
+}

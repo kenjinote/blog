@@ -17,9 +17,9 @@ draft: false
 ---
 ## 1. 古代の記述から現代の接着機構へ
 
-アリストテレス（紀元前384–322年）は『動物誌』第9巻第9章で、キツツキが頭を下にして木を登り降りすると記し、その動きを「ヤモリのように」と比較しています。この箇所の主語はキツツキで、ヤモリが逆さまに走る様子を直接記述したものではありません。ここでは古代の比較表現として紹介します（[『動物誌』第9巻第9章の英訳](https://penelope.uchicago.edu/aristotle/histanimals9.html)）。
+アリストテレス（紀元前384–322年）は『動物誌』第9巻第9章で、キツツキが頭を下にして木を登り降りすると記し、その動きを「ヤモリのように」と比較しています。この箇所の主語はキツツキで、ヤモリが逆さまに走る様子を直接記述したものではありません。ここでは古代の比較表現として紹介します（[『動物誌』第9巻第9章の英訳](https://classics.mit.edu/Aristotle/history_anim.9.ix.html)）。
 
-トッケイヤモリ（*Gekko gecko*）は大型のヤモリで、体の大きさには性別や個体による差があります。別種 *Hemidactylus garnotii* の垂直登攀を測定した研究では、最高速度 $0.77\,	ext{m/s}$、歩行周期 $15\,	ext{Hz}$ が報告されています。別の研究では典型的な歩行間隔が約 $20\,	ext{ms}$ とされますが、速度や歩行周期は種・条件で変わり、すべてのヤモリに共通する値ではありません（[垂直登攀](https://pubmed.ncbi.nlm.nih.gov/16391348/)、[足裏接着・剥離](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)）。
+トッケイヤモリ（*Gekko gecko*）は大型のヤモリで、体の大きさには性別や個体による差があります。別種 *Hemidactylus garnotii* の垂直登攀を測定した研究では、最高速度 $0.77\,\text{m/s}$、歩行周期 $15\,\text{Hz}$ が報告されています。別の研究では典型的な歩行間隔が約 $20\,\text{ms}$ とされますが、速度や歩行周期は種・条件で変わり、すべてのヤモリに共通する値ではありません（[垂直登攀](https://pubmed.ncbi.nlm.nih.gov/16391348/)、[足裏接着・剥離](https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/)）。
 
 ヤモリの足裏は、分泌液で接着する湿式ではなく、ケラチン質の剛毛（セタ）による乾式凝着で、分子間力がその機構に関与する。よく引用される約 $130\,\text{kgf}$ という値は、トッケイヤモリの約650万本のセタがすべて同時に最大の力を発揮すると仮定した理論上の推定であり、ヤモリが実際にその荷重を支えた実験結果ではない。実際の力は接触できるセタの数や向きなどに左右される（[Autumn & Peattie, 2002](https://academic.oup.com/icb/article-abstract/42/6/1081/698253)）。
 
@@ -37,29 +37,38 @@ draft: false
 
 これらの研究から、吸盤や単純摩擦だけでは観察された接着を説明できず、分泌液も主要機構として支持されないと言えます。静電気や毛細管力が必須という予測も支持されません。一方、摩擦は接着と同時に働き得ますし、粗い面での機械的な寄与や湿度の影響が常にゼロだと結論することもできません。試験された条件では、乾式接着にファンデルワールス相互作用が大きく寄与することが示されています。
 
-## 3. トッケイヤモリ足裏の7段階マルチスケール階層構造（マクロからナノへ）
+## 3. トッケイヤモリ足裏のマルチスケール階層構造（マクロからナノへ）
 
 ここで一つの重大な疑問が浮かび上がる。もしファンデルワールス力がすべての物質間に普遍的に働いているのであれば、<strong>なぜ私たち人間は手のひらをガラス壁に押し付けてもヤモリのように張り付くことができないのか？</strong>
 
 ファンデルワールス相互作用による接着は、表面同士が原子スケールに近づいたときに強く働く。皮膚やゴムは肉眼では滑らかに見えても微細な凹凸があり、接触の広がりは表面形状、荷重、材料の変形しやすさで変わる。そのため、特定の実接触面積をすべての皮膚やゴムに共通する割合として示すことはできない。
 
-この「表面粗さの障壁」を突破し、あらゆる壁面に対して足裏全体の原子を $0.3\text{〜}0.4\,\text{nm}$ の距離まで密着させるために、ヤモリが進化の過程で獲得した究極の機械的アーキテクチャが、ミリメートルからナノメートルまで<strong>7桁の空間スケールを貫く階層的ナノ毛構造（Hierarchical Fibrillar Structure）</strong>である。
+
 
 ```mermaid
 flowchart TD
-    L1["Level 1: トッケイヤモリ個体 (Gekko gecko)"] --> L2["Level 2: 四肢の趾（指）と趾下薄板（ラメラ / Scansors）<br/>4足 × 5指 = 20本の指 / 各指に約15–20枚の薄板（総面積 ~ 220 mm²）"]
-    L2 --> L3["Level 3: 剛毛（セタ / Setae）の配列<br/>長さ ~ 100 μm, 直径 ~ 4.2–5 μm / 密度 ~ 14,000本/mm²（4足合計 約200万〜300万本）"]
-    L3 --> L4["Level 4: セタ先端の多段階分岐（Branches）<br/>直径 1–2 μm の中間枝へ数段階に分岐し柔軟性を付与"]
-    L4 --> L5["Level 5: へら状ナノ突起（スパチュラ / Spatulae）<br/>1本のセタ先端に 100–1,000個 / 幅 ~ 200 nm, 先端厚 ~ 5 nm（4足合計 約10億〜20億個！）"]
-    L5 --> L6["Level 6: β-ケラチン分子鎖と量子双極子相互作用<br/>ギャップ D₀ ~ 0.3–0.4 nm で基板原子とロンドン分散力により凝着"]
+    L1["トッケイヤモリ<br/>（Gekko gecko）"] --> L2["趾下薄板（ラメラ）<br/>4足・20本の趾<br/>各趾に約15–20枚"]
+    L2 --> L3["剛毛（セタ）<br/>Setaeの配列"]
+    L3 --> L4["階層的に分岐<br/>中間枝の直径<br/>約1–2 μm"]
+    L4 --> L5["へら状ナノ突起<br/>スパチュラ"]
+    L5 --> L6["β-ケラチン鎖<br/>量子双極子<br/>D₀：約0.3–0.4 nm<br/>ロンドン分散力が<br/>基板原子を引く"]
 ```
+
+この階層構造は、趾下薄板からセタ、枝分かれ構造、スパチュラまでをつなぐ。図では主要な構成要素を大分類で示している。枝分かれを何段として数えるかは、研究やモデルの定義によって異なる。
+
+
+Russellら（2026）は腱で定義するLDT領域を足裏の境界とし、全20趾への外挿から総面積約402 mm²、セタ約573万本、スパチュラ先端約23.36億個と推定した。これは標本に基づく推定であり、従来値と異なるのは足裏の境界定義や外挿方法にもよる。総数は直接数えた値ではない（[Russell et al., 2026](https://doi.org/10.1111/joa.70251)）。
+
+同研究は腱で定義したLDT領域のセタ密度を約16,000〜24,000本/mm²と報告し、趾下パッド内で密度が変化することも示した。
+
+同領域で報告されたセタの長さは約50〜130 μm、基部直径は3.5〜4.5 μmである。これは全てのセタに共通する値ではなく、腱で定義されたLDT領域の測定範囲である。
 
 ### 3.1 ラメラ（薄板）からセタ（剛毛）、そしてスパチュラ（ナノへら）へ
 
 トッケイヤモリの足裏をマクロからナノへとズームインしていくと、以下のような精緻な階層構造が現れる（Ruibal & Ernst, 1965; Russell, 1975; Autumn et al., 2000）。
 
 1. <strong>趾下薄板（Scansors / Lamellae：ミリメートル領域 $\sim 1\text{〜}10\,\text{mm}$）</strong>
-   ヤモリの4本の足にはそれぞれ5本の指（趾）があり、各指の裏側には屋根瓦のように重なり合った約 $15\text{〜}20$ 枚の柔らかいひだ——<strong>趾下薄板（ラメラ）</strong>が並んでいる。4足すべての足裏パッドの総見かけ面積は $A_{\text{total}} \approx 220\,\text{mm}^2$（$2.2\,\text{cm}^2$）である。ラメラの内部には<strong>血管洞（血洞：Vascular sinus）</strong>と呼ばれる血液のクッションと、指の屈伸と連動する精巧な<strong>側方腱ネットワーク</strong>が張り巡らされており、ミリメートル単位の大きな壁面のうねりに足裏全体を柔らかく追従させる。
+   ヤモリの4本の足にはそれぞれ5本の指（趾）があり、各指の裏側には屋根瓦のように重なり合った約 $15\text{〜}20$ 枚の柔らかいひだ——<strong>趾下薄板（ラメラ）</strong>が並んでいる。従来の投影面積による推定では、4足の足裏パッド合計は $A_{\text{total}} \approx 220\,\text{mm}^2$（$2.2\,\text{cm}^2$）とされた。ラメラの内部には<strong>血管洞（血洞：Vascular sinus）</strong>と呼ばれる血液のクッションと、指の屈伸と連動する精巧な<strong>側方腱ネットワーク</strong>が張り巡らされており、ミリメートル単位の大きな壁面のうねりに足裏全体を柔らかく追従させる。
 2. <strong>剛毛：セタ（Setae：マイクロメートル領域 $\sim 100\,\mu\text{m}$）</strong>
    各ラメラの表面を走査型電子顕微鏡（SEM）で拡大すると、ビロードの絨毯のようにびっしりと生え揃った微細な毛——<strong>セタ（Seta、複数形 Setae）</strong>の格子状配列が現れる。
    - 1本のセタの長さは $L_s \approx 30\text{〜}130\,\mu\text{m}$（代表値 $100\,\mu\text{m}$）、太さ（直径）は $d_s \approx 4.2\text{〜}5\,\mu\text{m}$（人間の髪の毛の約20分の1の細さ）である。
@@ -67,7 +76,9 @@ flowchart TD
 3. <strong>へら状終端：スパチュラ（Spatulae：ナノメートル領域 $\sim 200\,\text{nm}$）</strong>
    さらに倍率を上げて1本のセタの先端を拡大すると、セタは数段階にわたって細い枝（Branches）へと枝分かれし、その最先端には<strong>1本のセタあたり $100\text{〜}1,000$ 個</strong>もの極小の三角形の「へら（しゃもじ）」のような構造——<strong>スパチュラ（Spatula、複数形 Spatulae）</strong>がついている。
    - スパチュラの柄の長さは約 $0.5\,\mu\text{m}$（$500\,\text{nm}$）、先端の三角形パドル部分の幅は $b_s \approx 200\,\text{nm}$（可視光の波長よりも小さい！）、そして<strong>先端の厚みはわずか $t_s \approx 5\text{〜}10\,\text{nm}$</strong> しかない。
-   - 4足全体で計算すると、ヤモリは実に<strong>約 $2\times 10^8\text{〜}2\times 10^9$ 個（数億〜20億個）ものナノスケールのへら</strong>を足裏に備えていることになる。
+   - 以前のセタ総数と1本あたりの先端数を組み合わせた外挿では、4足のスパチュラ先端数は<strong>$2\times 10^8$〜$2\times 10^9$個</strong>と見積もられていた。新しい境界定義に基づく推定値は直前の段落に示す。
+
+Russellら（2026）は、腱で区切ったLDT領域でセタ1本あたり約250〜560個のへら状先端を推定し、その数は趾パッドの近位側から遠位側に増えると報告した。個々のセタに属する先端だけを分離して数えるのは難しく、この値も近似である。
 
 ### 3.2 実効弾性率とダールキスト基準：モデル値と実測値
 
@@ -79,22 +90,19 @@ $$E_{\mathrm{eff}} = \frac{3\pi}{4\sin\alpha_0} E_{\mathrm{bulk}} \left(\frac{r}
 
 E_bulk=2 GPa、r=2.1 μm、L=100 μm、s=8.5 μm、α₀=45°を代入すると約179 kPaです。これはモデル推定で、実測値ではありません。Autumn et al. (2006) は単離セタ配列で、垂直圧縮83 ± 4.0 kPa、自然なドラッグ方向の+45°圧縮86 ± 4.4 kPa、逆向き−45°圧縮110 ± 4.7 kPaを測定しました。配列は方向依存の剛性をもつ弾性体で、粘弾性テープとは異なります。「基準に全方向で完全一致」とは言えません（[Autumn et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16943496/)）。
 
-### 3.3 単一スパチュラ・単一セタの測定と個体全体への理論外挿
+### 3.3 単一セタの測定と個体全体への理論外挿
 
 2000年の『Nature』論文において、オータム、リャン（Y. A. Liang）、ケニー、フルらは、半導体微細加工技術で作製した超高感度の二軸ピエゾ抵抗型MEMSカンチレバーセンサーを用い、ピンセットで切り出した<strong>たった1本のセタ</strong>が発生させる凝着力を世界で初めて直接測定した。
 
 - <strong>単一セタの最大せん断凝着力（壁面に沿って引っ張る力）</strong>：
   微小な垂直予荷重（Preload）を与えて壁面に平行に約 $5\,\mu\text{m}$ 引きずったとき、1本のセタは最大で <strong>$F_{\parallel,\text{seta}} \approx 194 \pm 25\,\mu\text{N}$（約 $200\,\mu\text{N} \approx 20\,\text{mgf}$）</strong>もの力を発生させた。
-- <strong>単一セタの標準的な引張・凝着力</strong>：
-  典型的な条件下での1本のセタの引き剥がし力は <strong>$F_{\text{seta}} \approx 40\,\mu\text{N}$</strong> である。
-- <strong>4足全体での理論的最大凝着力（個体数の推定値による違い）</strong>：
-  控えめに $F_{\text{seta}} = 40\,\mu\text{N}$ として4足合計 $2 \times 10^6$ 本を掛け合わせても、
-  $$F_{\text{total, conservative}} = (2 \times 10^6) \times (40 \times 10^{-6}\,\text{N}) = 80\,\text{N} \quad (\text{約 } 8.2\,\text{kgf})$$
+- <strong>単一セタの法線方向引き離し凝着力：</strong>Autumn et al. (2002) は、単一セタをMEMSカンチレバーに接触させて引き離す測定で、約 $40\,\mu\text{N}$ の法線方向凝着力を測定した。これは初期せん断力ではなく、約 $5\,\mu\text{m}$ 滑らせた後の最大せん断力とは別の測定量である。
+- <strong>4足の法線方向凝着力の理論外挿（セタ数の推定に依存）</strong>：法線方向の引き離し凝着力を $F_{\perp,\text{seta}} \approx 40\,\mu\text{N}$、4足の合計を $2 \times 10^6$ 本と仮定した積は、
+  $$F_{\perp,\text{total}} = (2 \times 10^6) \times (40 \times 10^{-6}\,\text{N}) = 80\,\text{N} \quad (\text{約 } 8.2\,\text{kgf})$$
   Autumn et al. (2000) が示した「1足あたり約50万本」という見積もりを4足に当てはめると、合計は約200万本となる。各セタが最大せん断力 $200\,\mu\text{N}$ を同時に発揮するという理論上限は、
-  $$F_{\text{total,max}} = (5 \times 10^5\,\text{本/足} \times 4\,\text{足}) \times 200\,\mu\text{N} = 400\,\text{N} \quad (約 41\,\text{kgf})$$
+  $$F_{\parallel,\text{total,max}} = (5 \times 10^5\,\text{本/足} \times 4\,\text{足}) \times 200\,\mu\text{N} = 400\,\text{N} \quad (約 41\,\text{kgf})$$
   一方、Autumn と Peattie (2002) が示した別の推定は、トッケイヤモリ1個体あたり $6.5 \times 10^6$ 本であり、同じ仮定では $1,300\,\text{N}$（約 $133\,\text{kgf}$）となる。個体数の推定は文献間で異なるため、どちらも全セタが最適配向で同時に接触すると仮定した理論値であり、実測された荷重ではない。
-- <strong>安全率（Safety Factor）の意味</strong>：
-  体重 $50\,\text{g}$ の個体の重力は約 $0.5\,\text{N}$ である。計算上、通常条件の $40\,\mu\text{N}$ を使うと約12,500本、最大せん断力の $200\,\mu\text{N}$ を使うと約2,500本のセタが同時に有効なら、この重さに相当する。これは2百万本または650万本という個体数推定と、各セタが同じ力を出す仮定に基づく算術上の目安であり、実際に接触している割合の測定ではない。表面、向き、荷重で力は変わるため、濡れた面や粗い面で必ず保持できるという意味でもない。
+- <strong>単純な力の比較の読み方：</strong>質量 $50\,\text{g}$ の個体の重力は約 $0.5\,\text{N}$ である。最大せん断力 $200\,\mu\text{N}$ を各セタが出すと仮定した算術では、同じ大きさに約2,500本が必要になる。これは実測の安全率や接触本数ではなく、力が同じ向きに加算されるとする単純比較である。法線方向の約 $40\,\mu\text{N}$ は別の測定なので、体重を支えるせん断力として数えない。
 
 ## 4. ファンデルワールス力とロンドン分散力の量子電気力学（ミクロからマクロへの積分）
 
@@ -106,6 +114,8 @@ E_bulk=2 GPa、r=2.1 μm、L=100 μm、s=8.5 μm、α₀=45°を代入すると�
 
 $$U_{\text{vdW}}(r) = -\frac{C_{\text{total}}}{r^6} = -\frac{C_{\text{Keesom}} + C_{\text{Debye}} + C_{\text{London}}}{r^6}$$
 
+この $r^{-6}$ 則は、分子の代表的な電子遷移波長より十分短い距離における非遅延領域の近似である。距離がその波長に比べて大きくなると、光速が有限であることによる遅延効果で漸近的な距離依存性は $r^{-7}$ に変わる（Casimir–Polder相互作用）。
+
 1. <strong>ケーソム配向力（Keesom Orientation Force：永久双極子 — 永久双極子）</strong>
    水分子（$\text{H}_2\text{O}$）のように永久電気双極子モーメント $p_1, p_2$ を持つ極性分子同士が、熱運動（温度 $T$）の中で互いに引力が働く向きに統計力学的に優先配向することで生じる引力：
    $$U_{\text{Keesom}}(r) = -\frac{2}{3 k_B T} \frac{p_1^2 p_2^2}{(4\pi\varepsilon_0)^2 r^6} \implies C_{\text{Keesom}} = \frac{2 p_1^2 p_2^2}{3 (4\pi\varepsilon_0)^2 k_B T}$$
@@ -113,9 +123,7 @@ $$U_{\text{vdW}}(r) = -\frac{C_{\text{total}}}{r^6} = -\frac{C_{\text{Keesom}} +
    片方の分子の永久双極子 $p_1$ が作る電場によって、もう片方の分子（分極率 $\alpha_2$）に双極子が誘起されることで生じる引力：
    $$U_{\text{Debye}}(r) = -\frac{p_1^2 \alpha_2 + p_2^2 \alpha_1}{(4\pi\varepsilon_0)^2 r^6} \implies C_{\text{Debye}} = \frac{p_1^2 \alpha_2 + p_2^2 \alpha_1}{(4\pi\varepsilon_0)^2}$$
 3. <strong>ロンドン分散力（London Dispersion Force：瞬時量子双極子 — 誘起双極子）</strong>
-   ヤモリのスパチュラを構成する$\beta$-ケラチン表面は疎水性の炭化水素鎖（非極性、$p_1 \approx 0$）で覆われている。もし古典電磁気学しか存在しなければ、永久双極子を持たない非極性分子同士（$p_1 = p_2 = 0$）では $C_{\text{Keesom}} = C_{\text{Debye}} = 0$ となり、引力は一切働かないはずである。
-   1930年、フリッツ・ロンドンは誕生したばかりの<strong>量子力学の2次摂動論</strong>を用いることで、非極性分子同士の間にも<strong>「零点振動（Zero-point fluctuation）に伴う瞬時双極子」</strong>によって強力な普遍的引力が生じることを証明した。
-
+   ヤモリの剛毛はケラチンを基礎とするが、最外表面を一様な非極性βケラチンとみなすことはできない。表面分析ではスパチュラ上の秩序化したナノメートル厚の脂質膜が報告されており、分子レベルの表面化学は現在も研究されている（Rasmussen et al., 2022; Holler et al., 2022）。生きたヤモリの趾は高い疎水性を示す一方、強い疎水性・親水性の分極可能な表面に同程度に接着した（Autumn et al., 2002）。仮に非極性分子対を考えると、永久双極子に由来するKeesom項とDebye項は消えるが、London分散項は残り得る。この分子対のモデルだけから、ヤモリの接着がLondon相互作用だけで生じるとは結論できない。
 ### 4.2 ロンドン分散力の量子力学的導出（結合調和振動子の2次摂動論）
 
 2つの中性原子（または分子）1, 2が距離 $r$ だけ離れて置かれているとする。ドルーデ（Drude）モデルに従い、各分子の電子雲（電荷 $-e$、有効質量 $m_e$）が原子核の周りで角振動数 $\omega_1, \omega_2$ の3次元等方調和振動子として束縛されているとモデル化しよう。静電場 $\mathbf{E}$ 中での分子の電子分極率 $\alpha_i$（SI単位系で誘起双極子 $\mathbf{p}_{\text{ind}} = \alpha_i \mathbf{E}$ と定義、または分極体積 $\alpha_i' = \alpha_i / (4\pi\varepsilon_0)$）は、フックの法則 $m_e \omega_i^2 \mathbf{u}_i = e\mathbf{E}$ より $\alpha_i = \frac{e^2}{m_e \omega_i^2}$ と表される。
@@ -152,9 +160,7 @@ $$U_{\text{London}}(r) = -\frac{3}{2} \frac{\hbar \omega_1 \omega_2}{\omega_1 + 
 
 $$U_{\text{London}}(r) = -\frac{3}{4} \frac{\hbar \omega_0 \alpha_1 \alpha_2}{(4\pi\varepsilon_0)^2 r^6} \implies C_{\text{London}} = \frac{3}{4} \frac{\hbar \omega_0 \alpha_1 \alpha_2}{(4\pi\varepsilon_0)^2}$$
 
-この式が持つ物理学的な意味は計り知れない。
-- 第一に、ロンドン分散力はプランク定数 $\hbar$ に比例する<strong>純粋な量子力学的効果</strong>であり、絶対零度（$T \to 0\,\text{K}$）の宇宙空間でも一切衰えることなく働き続ける。
-- 第二に、極性の有無や化学結合の種類を問わず、<strong>電子を持つあらゆる物質（ガラス、金属、半導体、プラスチック、岩石）に対して例外なく引力を生み出す</strong>。これこそが、ヤモリが自然界のほぼあらゆる壁面を登れる根本的な理由である。
+この理想化モデルから、ロンドン分散項はプランク定数 $\hbar$ に比例する量子効果であり、単純な $1/T$ 依存性を持たないことが分かる。ただし、これは工学的な接着材が極低温でも性能を維持することを意味しない。実際の接着は材料全体と接触状態を試験して確かめる必要がある。等方的なロンドンモデルでは、分極可能な原子・分子間の分散寄与は引力となるが、そのことだけで巨視的な表面間接着の大きさや、ヤモリが任意の壁面を登れることまでは示されない。
 
 ### 4.3 ハマカー（Hamaker 1937）の体積積分とマクロ物体の凝着力公式
 
@@ -177,8 +183,8 @@ $$U_{\text{London}}(r) = -\frac{3}{4} \frac{\hbar \omega_0 \alpha_1 \alpha_2}{(4
    $$P_{\text{vdW}}(D_0) = \frac{A_H}{6\pi D_0^3}$$
    さらに、距離 $D_0$ にある2つの平面を無限遠（$D \to \infty$）まで引き離すのに必要な単位面積あたりの仕事（熱力学的凝着仕事 $W_{\text{ad}} = 2\gamma$）は、この圧力を $D_0$ から $\infty$ まで積分することで直ちに求まる：
    $$W_{\text{ad}} = \int_{D_0}^{\infty} P_{\text{vdW}}(D)\,dD = \int_{D_0}^{\infty} \frac{A_H}{6\pi D^3}\,dD = \frac{A_H}{12\pi D_0^2}$$
-   ここに $A_H = 1.0 \times 10^{-19}\,\text{J}$、$D_0 = 0.35\,\text{nm}$ を代入すると、$W_{\text{ad}} \approx 21.6\,\text{mJ/m}^2$（表面エネルギー $\gamma = W_{\text{ad}}/2 \approx 10.8\,\text{mJ/m}^2$）、また理論的な最大引張凝着応力（理論凝着強度 $\sigma_{\text{th}}$）はレナード＝ジョーンズ（Lennard-Jones 6-12）ポテンシャル $w(D) = -\frac{A_H}{12\pi D_0^2}\left[\left(\frac{D_0}{D}\right)^2 - \frac{1}{4}\left(\frac{D_0}{D}\right)^8\right]$ の変曲点 $D_{\text{inst}} = (2)^{1/6} D_0 \approx 1.122 D_0$ において、
-   $$\sigma_{\text{th}} \approx \frac{16}{9\sqrt{3}} \frac{W_{\text{ad}}}{D_0} \approx \frac{W_{\text{ad}}}{D_0} \approx 60\,\text{MPa} \quad (\text{約 } 600\,\text{気圧！})$$
+   ここに $A_H = 1.0 \times 10^{-19}\,\text{J}$、$D_0 = 0.35\,\text{nm}$ を代入すると、$W_{\text{ad}} \approx 21.6\,\text{mJ/m}^2$（表面エネルギー $\gamma = W_{\text{ad}}/2 \approx 10.8\,\text{mJ/m}^2$）、また理論的な最大引張凝着応力（理論凝着強度 $\sigma_{\text{th}}$）はレナード＝ジョーンズ（Lennard-Jones 6-12）ポテンシャル $w(D) = -\frac{A_H}{12\pi D_0^2}\left[\left(\frac{D_0}{D}\right)^2 - \frac{1}{4}\left(\frac{D_0}{D}\right)^8\right]$ の変曲点 $D_{\text{inst}}=3^{1/6}D_0\approx1.201D_0$ において、
+   $$\sigma_{\text{th}}\approx\frac{4}{3\sqrt{3}}\frac{W_{\text{ad}}}{D_0}\approx0.770\frac{W_{\text{ad}}}{D_0}\approx47.5\,\text{MPa} \quad (\text{約 } 470\,\text{気圧})$$
    という途方もない局所引張強度に達することが分かる。
 
 <strong>【数値検証：ヤモリのスパチュラ1個の引力を計算する】</strong>
@@ -193,62 +199,66 @@ HuberらはAFMで単一スパチュラの接着力を約 $10\,\text{nN}$ と報�
 
 ### 4.4 カシミール＝リフシッツ理論（1956）とPTFE上の接着
 
-ハマカーの積分は2体相互作用の単純な足し合わせ（加法性）を仮定しているが、実際の凝縮系（固体や液体）の中では、周囲の原子による電場の遮蔽効果（多体効果）が働く。1956年、旧ソ連の理論物理学者エフゲニー・リフシッツ（Evgeny Lifshitz）は、ヘンドリック・カシミール（Hendrik Casimir, 1948）の量子電磁場零点エネルギー理論を一般化し、媒質3を介して対向する媒質1（ヤモリのケラチン）と媒質2（壁面基板）の間のハマカー定数 $A_{132}$ を、松原振動数（虚数周波数 $\xi_n = \frac{2\pi n k_B T}{\hbar}$）に沿った周波数依存誘電関数 $\varepsilon_i(i\xi)$ の積分として厳密に導出した。さらにジェイコブ・イスラエルアシュヴィリ（Jacob N. Israelachvili）は、各媒質の<strong>マクロな静電誘電率 $\varepsilon_i$ と可視光屈折率 $n_i$</strong> を用いた実用的な近似表現を次のように定式化した：
+ハマカーの積分は分子間の二体相互作用を単純に足し合わせる近似であり、固体や液体の凝縮系で起きる多体電磁効果を完全には扱わない。1956年、エフゲニー・リフシッツ（Evgeny Lifshitz）は、媒質3を介して向かい合う媒質1（ケラチン）と媒質2（基板）の相互作用を、松原振動数（虚数周波数 $\xi_n=\frac{2\pi n k_B T}{\hbar}$）に沿った周波数依存誘電関数 $\varepsilon_i(i\xi)$ で表した。Israelachviliは静的誘電率 $\varepsilon_i$ と可視光屈折率 $n_i$ を使う実用的な光学近似を示している：
 
 $$A_{132} \approx \frac{3}{4} k_B T \left(\frac{\varepsilon_1 - \varepsilon_3}{\varepsilon_1 + \varepsilon_3}\right)\left(\frac{\varepsilon_2 - \varepsilon_3}{\varepsilon_2 + \varepsilon_3}\right) + \frac{3\hbar \omega_e}{8\sqrt{2}} \frac{(n_1^2 - n_3^2)(n_2^2 - n_3^2)}{\sqrt{n_1^2 + n_3^2}\sqrt{n_2^2 + n_3^2}\left(\sqrt{n_1^2 + n_3^2} + \sqrt{n_2^2 + n_3^2}\right)}$$
 
-ここで第1項はゼロ周波数（静電・極性成分：Keesom + Debye）、第2項は紫外領域の主電子吸収振動数 $\omega_e \approx 3 \times 10^{16}\,\text{rad/s}$ における光学分散項（London分散力成分）である。非極性の$\beta$-ケラチン（$n_1 \approx 1.55$）が空気中（$n_3 = 1.00, \varepsilon_3 = 1.00$）で凝着する場合、ハマカー定数の<strong>$90\text{〜}95\%$ 以上は第2項（屈折率 $n_2$ で決まる量子分散項）が支配している</strong>。
+第1項はゼロ周波数の静電・極性成分（Keesom、Debye）、第2項は主な電子吸収周波数 $\omega_e\approx3\times10^{16}\,\text{rad/s}$ に基づく光学分散成分（London）を近似する。この二項近似は周波数依存性を単純化したモデルであり、材料の全誘電応答を置き換えるものではない。したがって、屈折率だけから実際の接着力を一意に予測することはできない。
 
-このリフシッツの公式は、ヤモリに関する3つの興味深い現象を見事に説明する：
-1. <strong>なぜ強疎水性の半導体 $\text{GaAs}$ にガラスと同等以上に強く張り付くのか？</strong>
-   $\text{GaAs}$ は水を弾くが、電子分極率が極めて高く屈折率が $n_2 \approx 3.3\text{〜}3.8$ と非常に大きいため、第2項の $(n_2^2 - 1)/(n_2^2 + 1)$ が大きくなり、ガラス（$\text{SiO}_2, n_2 \approx 1.46$）と同等以上の大きなハマカー定数 $A_H$ を生み出す。
-2. <strong>なぜヤモリは乾燥PTFE上で接着しにくいのか？</strong>
-   乾燥PTFE上でヤモリのせん断接着が弱いことは実験で報告されている。一方、PTFEの低い屈折率・分極応答からHamaker定数が小さくなるという説明は、単純化した理論モデルに基づく一つの寄与候補であり、観察された滑りの唯一の原因を確定するものではない。接着は湿度や表面状態にも依存し、PTFEを水中で試した研究では乾燥時とは異なる挙動も報告されている。
-3. <strong>水中での凝着はどうなるのか？</strong>
-   媒質3が空気（$n_3 = 1.0$）から水（$n_3 \approx 1.333$）に変わると、親水性のガラス（$n_2 \approx 1.46$）上では $(n_2^2 - n_3^2) = 2.13 - 1.78 = 0.35$ へと激減し、水の侵入によって凝着力は大きく低下する。しかし、疎水性の基板上ではヤモリのセタ配列自身が超疎水性（ロータス効果）を示して足裏に薄い空気層（プラストロン）を保持するか、または疎水界面間で水を排除して直接接触するため、水中でも高い凝着力を維持できることが実証されている（Stark et al., 2012, 2013）。
+この枠組みで考えられる現象と、実験で確認された範囲を分けて見る必要がある：
+1. <strong>疎水性のGaAsでなぜ接着が生じるのか？</strong>
+   GaAsは水をはじくが、屈折率は可視域で概ね $n_2\approx3.3\text{〜}3.8$ と高い。この光学近似では大きな屈折率差がLondon分散成分に寄与し得る。ただし、これはモデル上の説明である。Autumnら（2002）が比較したのはGaAsとSiであり、両基板の趾せん断応力に有意差はなかった；この実験はGaAsとガラスを直接比較したものではない（[一次研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/)）。
+2. <strong>乾燥PTFEで接着が弱いのはなぜか？</strong>
+   乾燥PTFE上で接着が弱いことは報告されている。低い屈折率・分極応答は一つの寄与候補だが、原因をそれだけに決めることはできない。Starkら（2013）は、Tokay geckoの全個体試験で乾燥PTFE上のせん断接着が弱く、水中のPTFEではより強くなる結果を報告した（[一次研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/); [2015年の研究](https://doi.org/10.1098/rsif.2015.0464)）。
+3. <strong>水中で接着はどう変わるのか？</strong>
+   空気から水へ媒質3が変わると、誘電応答と界面エネルギーも変わる。Starkら（2013）は、親水性表面では水中のせん断接着が乾燥時より低下し、中間的または疎水性の試験面では差が見られず、PTFEでは水中の接着が乾燥時より強いという結果を報告した。2014年の研究は、超疎水性の趾パッド周囲にできる空気層（plastron）が水を界面から押しのける仕組みを検討している（[一次研究](https://pubmed.ncbi.nlm.nih.gov/24944119/)）。これらの結果は水中での接着が表面と条件に依存することを示し、すべての疎水性面で同じ機構や強さが得られるとは限らない。
 
-光学屈折率は分散相互作用を考えるための粗い指標にすぎず、媒質3を含む全材料の周波数依存誘電応答なしに、有効Hamaker定数や接着力を一意に順位づけることはできない。Autumnらの測定では、GaAsとSiO₂上の趾のせん断応力はそれぞれ $0.213\pm0.007$ と $0.218\pm0.008\,\text{N/mm}^2$ で、有意差はなかった（$P>0.5$）。一方、乾燥PTFE上で接着が弱いことや、湿潤時に挙動が変わることも別の実験で報告されている。これらの実験結果は、表面ごとの正確なHamaker定数や滑りの単一原因を決めるものではない。
+光学屈折率は分散相互作用を考える粗い指標である。媒質3を含む全材料の周波数依存誘電応答を扱わずに、Hamaker定数や接着力を表面間で一意に順位づけることはできない。Autumnら（2002）はGaAs上で $0.213\pm0.007\,\text{N/mm}^2$、Si上で $0.218\pm0.008\,\text{N/mm}^2$ の趾せん断応力を測定し、有意差を認めなかった（$P>0.5$；[一次研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/)）。2013年の全個体実験ではPTFEの乾湿で異なる結果が得られている。これらの観測だけで、各表面の正確なHamaker定数や滑りの唯一の原因が決まるわけではない。
 
----
+## 5. 接触分割で接着が強まることがある理由：JKR接触力学と接触分割の原理
 
-## 5. 「細かく分けるほど強くなる」：JKR接触力学と接触分割の原理（Contact Splitting Principle）
-
-ここで、バイオミメティクスおよび接触力学における最も美しい定理へと進もう。
+ここでは、接触を細分化すると接着が強まる場合がある理由を、接触力学から見ていく。
 「ヤモリの足裏の総面積 $A_0$ が同じであるならば、なぜ1枚の滑らかな柔らかいパッドにするのではなく、わざわざ<strong>約10億〜20億個ものナノサイズのスパチュラに細かく分割（細分化）</strong>しているのか？」
 
-もちろん、前述のように壁面のミクロな凹凸に追従するためという幾何学的な理由もある。しかし2003年、マックス・プランク金属研究所の<strong>エドゥアルト・アルツト（Eduard Arzt）</strong>、<strong>スタニスラフ・ゴルブ（Stanislav N. Gorb）</strong>、<strong>ラルフ・スポレナク（Ralph Spolenak）</strong>の3名は『PNAS』誌に発表した歴史的論文（*"From micro to nano contacts in biological attachment devices"*, PNAS 100:10603–10606, 2003）において、<strong>「たとえ壁面が完全に平坦であっても、1つの接触面を $N$ 個の微小な接触点に分割するだけで、全体の引き剥がし凝着力は $\sqrt{N}$ 倍に増幅される」</strong>という驚くべき物理法則——<strong>接触分割の原理（Contact Splitting Principle）</strong>を導出した。
+壁面の微細な凹凸に追従できることは、接触を細分化する幾何学的な利点の一つである。もう一つは、Arzt、Gorb、Spolenak（2003）の理想化モデルが示す力学的な効果だ。総投影面積を保ち、各接触の表面条件と接触力学の領域が同じで、すべての接触が荷重を分担すると仮定すると、面積を $N$ 個の類似した接触に分けた際の総引き剥がし力は $\sqrt{N}$ に比例して増える。ただし、これはモデルの結論であり、現実の接触点すべてが同時に荷重を支えることや、異なる接触領域をまたいでも同じ倍率が得られることを意味しない。
 
-### 5.1 JKR接触力学（Johnson-Kendall-Roberts Theory, 1971）の厳密導出
+### 5.1 JKR理論による接触半径と引き剥がし力の導出（Johnson, Kendall, Roberts, 1971）
 
 古典的なヘルツの接触力学（Hertzian contact mechanics, 1882）では表面間の分子間引力（凝着エネルギー）を無視するため、半径 $R$ の弾性球を平面に押し付けたときの接触円の半径 $a_{\text{Hertz}}$ は $a_{\text{Hertz}}^3 = \frac{3 R P}{4 E^*}$ となり、引張荷重（$P < 0$）を支えることはできない。
 
 1971年、ケンブリッジ大学のケネス・ジョンソン（Kenneth L. Johnson）、ケヴィン・ケンドール（Kevin Kendall）、アラン・ロバーツ（Alan D. Roberts）の3名は、弾性変形エネルギーと表面凝着エネルギー（グリフィスの破壊力学）を融合させた<strong>JKR接触力学理論</strong>（*Proc. R. Soc. Lond. A* 324:301–313, 1971）を打ち立てた。
 
-半径 $R$ の弾性半球が平面基板と接触し、半径 $a$ の円形接触面を形成しているとする。複合ヤング率を $E^* = \left(\frac{1-\nu_1^2}{E_1} + \frac{1-\nu_2^2}{E_2}\right)^{-1}$ とし、単位面積あたりの熱力学的凝着仕事（Dupré work of adhesion、接触面を剥がして2つの自由表面を作るのに必要なエネルギー）を $W_{\text{ad}} = \gamma_1 + \gamma_2 - \gamma_{12}$（ファンデルワールス接触では $W_{\text{ad}} \approx \frac{A_H}{12\pi D_0^2} \approx 30\text{〜}60\,\text{mJ/m}^2$）とする。
+半径 $R$ の弾性球が平面基板と接触し、半径 $a$ の円形接触面を形成しているとする。複合ヤング率を $E^* = \left(\frac{1-\nu_1^2}{E_1} + \frac{1-\nu_2^2}{E_2}\right)^{-1}$ とし、単位面積あたりの熱力学的凝着仕事（Dupré work of adhesion、接触面を剥がして2つの自由表面を作るのに必要なエネルギー）を $W_{\text{ad}} = \gamma_1 + \gamma_2 - \gamma_{12}$（ファンデルワールス接触では $W_{\text{ad}} \approx \frac{A_H}{12\pi D_0^2} \approx 30\text{〜}60\,\text{mJ/m}^2$）とする。
 
 系の全エネルギー $U_{\text{total}}(a)$ は、弾性ひずみエネルギー $U_E$、外力 $P$ のポテンシャルエネルギー $U_M$、そして接触によって得をする表面エネルギー $U_S = -\pi a^2 W_{\text{ad}}$ の和で表される。全エネルギーを接触半径 $a$ で極小化（$\frac{\partial U_{\text{total}}}{\partial a} = 0$）すると、外力 $P$ と接触半径 $a$ の間に成り立つ<strong>JKR基本方程式</strong>が得られる：
 
 $$a^3 = \frac{3 R}{4 E^*} \left( P + 3\pi W_{\text{ad}} R + \sqrt{6\pi W_{\text{ad}} R P + (3\pi W_{\text{ad}} R)^2} \right)$$
+
+外力がない場合（$P=0$）でも、凝着によって接触半径は有限となる：
+
+$$a_0 = \left(\frac{9\pi W_{\text{ad}} R^2}{2E^*}\right)^{1/3}$$
 
 ここで、球を基板から引き剥がすために逆向きの引張荷重（$P < 0$）を加えていく状況を考えよう。引張力を大きくしていくと、上式のルートの中身 $6\pi W_{\text{ad}} R P + (3\pi W_{\text{ad}} R)^2$ がゼロに達した瞬間に実数解が消滅し（$\frac{\partial P}{\partial a} = 0$ の力学的不安定点）、接触面が一気に破断して球が剥がれる（Pull-off）。
 ルートの中身がゼロになる条件：
 
 $$6\pi W_{\text{ad}} R P_{\text{crit}} + (3\pi W_{\text{ad}} R)^2 = 0 \implies P_{\text{crit}} = -\frac{3}{2}\pi W_{\text{ad}} R$$
 
-すなわち、半径 $R$ の単一の半球状接触を引き剥がすのに必要な<strong>JKR最大引き剥がし力（Pull-off force） $F_{\text{JKR}}^{(1)}$</strong> は次式で与えられる：
+すなわち、半径 $R$ の単一の球状接触を引き剥がすのに必要な<strong>JKR最大引き剥がし力（Pull-off force） $F_{\text{JKR}}^{(1)}$</strong> は次式で与えられる：
 
 $$F_{\text{JKR}}^{(1)} = \frac{3}{2}\pi W_{\text{ad}} R$$
 
 （※なお、より硬く曲率半径が小さい極限を扱うDMT理論［Derjaguin-Muller-Toporov, 1975］では係数がわずかに変わり $F_{\text{DMT}}^{(1)} = 2\pi W_{\text{ad}} R$ となるが、JKR理論でもDMT理論でも、<strong>引き剥がし力は接触面積 $\pi R^2$ ではなく、曲率半径 $R$ の1乗（長さスケール）に比例する</strong>という本質は全く同じである！）
 
+なお、JKRとDMTは接触力学の両極限であり、中間のMaugis–Dugdale領域では係数が遷移パラメータに依存する（Maugis, 1992）。したがって、接触が同じモデル領域に留まる範囲でのみ、同じ係数とスケーリングを用いる。
+
 ### 5.2 アルツト・ゴルブ・スポレナクの「$\sqrt{N}$ 倍スケーリング則」の証明
 
 この $F_{\text{JKR}}^{(1)} \propto R$（面積 $R^2$ ではなく半径 $R$ に比例する！）という非直感的な性質こそが、接触分割の魔法を生み出す源泉である。
-いま、見かけの半径が $R_0$（見かけの総面積 $A_0 = \pi R_0^2$）の1つの大きなパッドがあるとする。これを分割せずに1個の半球状パッドとして壁に貼り付けた場合、引き剥がし力は次の通りである：
+いま、見かけの半径が $R_0$（見かけの総面積 $A_0 = \pi R_0^2$）の1つの大きなパッドがあるとする。これを分割せずに1個の球状パッドとして壁に貼り付けた場合、引き剥がし力は次の通りである：
 
 $$F_{\text{JKR}}^{(1)} = \frac{3}{2}\pi W_{\text{ad}} R_0$$
 
-次に、この同じ見かけ面積 $A_0 = \pi R_0^2$ を、<strong>$N$ 個の小さな自己相似な半球状サブコンタクト（それぞれ曲率半径 $r_N$）</strong>に均等に分割してみよう。総投影面積が保存されるとすると（充填率を定数として）：
+次に、この同じ見かけ面積 $A_0 = \pi R_0^2$ を、<strong>$N$ 個の小さな自己相似な球状サブコンタクト（それぞれ曲率半径 $r_N$）</strong>に均等に分割してみよう。総投影面積が保存されるとすると（充填率を定数として）：
 
 $$N \cdot \pi r_N^2 = \pi R_0^2 \implies r_N = \frac{R_0}{\sqrt{N}}$$
 
@@ -265,13 +275,13 @@ $$\boxed{F_{\text{total}}(N) = \sqrt{N} \, F_{\text{JKR}}^{(1)}}$$
 この数式が示す衝撃的な結論を味わってほしい。
 - 接触面を $N = 100$ 個に分割すれば、同じ面積・同じ素材でありながら凝着力は $\sqrt{100} = 10$ 倍になる。
 - 接触面を $N = 10,000$ 個に分割すれば、凝着力は $\sqrt{10^4} = 100$ 倍になる。
-- そしてヤモリのように、足裏の接触面を <strong>$N \approx 10^9$ 個（10億個）のナノスケール・スパチュラに分割すると、総凝着力は単一パッドに比べて実に $\sqrt{10^9} \approx 31,623$ 倍（約3万倍！）に増幅される</strong>のである！
+- 同じ理想化モデルで $N \approx 10^9$ 個の接触に分割した例では、単一パッドに対する総引き剥がし力は $\sqrt{10^9} \approx 31,623$ 倍と予測される。この倍率はモデル上の比較であり、実際のヤモリの足がその力を発揮するという測定結果ではない。
 
-なぜ物理的にこのような増幅が起きるのか？ 1つの大きな接触面を剥がすとき、剥離（界面き裂）は外周の「輪郭線（ペリメーター、長さ $\propto R_0$）」に沿って応力が集中し、ファスナーを開けるように簡単に進行してしまう。しかし接触を $N$ 個のナノ突起に分割すると、引き剥がすために破断しなければならない<strong>「接触境界の総周長（Total perimeter length）」が $N \times 2\pi (R_0/\sqrt{N}) = \sqrt{N} \times 2\pi R_0$ へと $\sqrt{N}$ 倍に増大する</strong>からである。GaoとYao（2004）のモデルでは、接触サイズを小さくすると形状への接着強度の感度が下がり、特定の仮定のもとで欠陥を含む形状と最適形状の予測値が近づく。ただし、これは全ての実際のスパチュラで亀裂が発生しないことや、進化がスパチュラ幅を臨界値に合わせたことを証明するものではない。臨界半径はモデルと材料パラメータに依存し、実際のスパチュラ幅と直接同一視できない。
+この理想化モデルの結果は幾何学的には次のように捉えられる。単一の円形接触の周長は $2\pi R_0$ である。接触を、半径 $R_0/\sqrt{N}$ の同じ大きさの円形接触 $N$ 個に分けると、周長の合計は $N \times 2\pi (R_0/\sqrt{N}) = \sqrt{N} \times 2\pi R_0$ となる。これは同面積の円形接触を仮定した幾何学的な説明であり、実際の剥離き裂が常に周長に比例して進むという一般則を示すものではない。GaoとYao（2004）のモデルでは、接触サイズを小さくすると形状への接着強度の感度が下がり、特定の仮定のもとで欠陥を含む形状と最適形状の予測値が近づく。ただし、これは全ての実際のスパチュラで亀裂が発生しないことや、進化がスパチュラ幅を臨界値に合わせたことを証明するものではない。臨界半径はモデルと材料パラメータに依存し、実際のスパチュラ幅と直接同一視できない。
 
-### 5.3 生物界の進化スケーリング則：ハエ $\to$ 甲虫 $\to$ クモ $\to$ アノールトカゲ $\to$ ヤモリ
+### 5.3 接着構造の比較データに見られるアロメトリック・スケーリング
 
-この「接触分割の原理」は、進化生物学における長年の謎も見事に解き明かした。
+接触分割モデルは、異なる動物群の接着構造を比べる際のスケーリングを考える手掛かりの一つになる。
 動物の代表的な体長を $L$ とすると、幾何学的相似性から<strong>体重（質量） $m$ は体長の3乗（$m \propto L^3$）</strong>に比例して増大する一方、<strong>足裏の面積 $A_0$ は体長の2乗（$A_0 \propto L^2 \propto m^{2/3}$）</strong>にしか比例しない。したがって、動物が大型化して体重が重くなるほど、単位足裏面積あたりに支えなければならない荷重 $m / A_0 \propto m^{1/3}$ は厳しくなっていく。
 
 体重 $m$ を支えるために必要な凝着力 $F_{\text{total}} \propto \sqrt{N} R_0 = \sqrt{\rho_A A_0} \sqrt{A_0} = \sqrt{\rho_A} A_0 \propto m$（ここで $\rho_A = N / A_0$ は単位面積あたりの毛先の本数密度）を満たすためには、毛先の密度 $\rho_A$ と毛先の直径 $d_{\text{tip}} \propto 1/\sqrt{\rho_A}$ は体重 $m$ に対して以下の<strong>アロメトリー（相対成長）スケーリング則</strong>に従わなければならない：
@@ -289,9 +299,9 @@ $$\rho_A \propto \left(\frac{m}{A_0}\right)^2 \propto m^{2/3}, \qquad d_{\text{t
 さらに、接触をナノメートル領域（半径 $r_N \approx 50\text{〜}100\,\text{nm}$）まで細分化することには、単純な $\sqrt{N}$ 倍スケーリング則を超えた<strong>3つの本質的な破壊力学的メリット</strong>が存在する。
 
 1. <strong>テイバー・パラメータ（Tabor Parameter）とJKR–DMT遷移</strong>：
-   接触力学において、弾性球の凝着挙動はデヴィッド・テイバー（David Tabor, 1977）が導入した無次元数<strong>テイバー・パラメータ $\mu_T$</strong> によって支配される：
+   接触力学において、弾性球の凝着挙動は接触領域を整理する無次元数<strong>テイバー・パラメータ $\mu_T$</strong> によって支配される：
    $$\mu_T = \left( \frac{R W_{\text{ad}}^2}{E^{*2} D_0^3} \right)^{1/3}$$
-   マクロな軟質ゴム球（$\mu_T \gg 5$）はJKR極限（$F_{\text{pull}} = \frac{3}{2}\pi W_{\text{ad}} R$）に、ナノスケールの硬質チップ（$\mu_T \ll 0.1$）はDMT極限（$F_{\text{pull}} = 2\pi W_{\text{ad}} R$）に近づく。これらの極限では、全接触が同じモデル領域にとどまり、総投影面積と表面条件を保つ理想化接触分割に対して $\sqrt{N}$ 則を導ける。一方、中間のMaugis–Dugdale領域では係数が遷移パラメータに依存し、そのパラメータは接触サイズにも依存するため、領域をまたいで同じ係数や普遍的な $\sqrt{N}$ 則を仮定することはできない。
+   マクロな軟質ゴム球（$\mu_T \gg 5$）はJKR極限（$F_{\text{pull}} = \frac{3}{2}\pi W_{\text{ad}} R$）に、ナノスケールの硬質チップ（$\mu_T \ll 0.1$）はDMT極限（$F_{\text{pull}} = 2\pi W_{\text{ad}} R$）に近づく。これらの極限では、全接触が同じモデル領域にとどまり、総投影面積と表面条件を保つ理想化接触分割に対して $\sqrt{N}$ 則を導ける。一方、中間のMaugis–Dugdale (1992)領域では係数が遷移パラメータに依存し、そのパラメータは接触サイズにも依存するため、領域をまたいで同じ係数や普遍的な $\sqrt{N}$ 則を仮定することはできない。
 
 2. <strong>接触形状への感度低下と「欠陥鈍感性（Flaw Insensitivity）」（Gao & Yao, 2004）</strong>：
    マクロな接触面を引き剥がす際、界面の外周や内部の微小な未接触欠陥（クラック）の先端に激しい応力集中が生じ、理論的なファンデルワールス凝着強度 $\sigma_{\text{th}} \approx \frac{W_{\text{ad}}}{D_0} \approx 20\text{〜}100\,\text{MPa}$ より何桁も低い応力で界面き裂が伝播して破断してしまう。
@@ -361,14 +371,17 @@ Autumn et al. (2006) は孤立したセタ配列と生きたヤモリの趾を�
 
 HansenとAutumnは、半径 $2.5\,\mu\text{m}$ のシリカ・アルミナ微粒子で生体ヤモリの趾下パッドと孤立セタ配列を汚染し、清浄なガラスとの接触を繰り返してせん断力を測定した。生体の趾では、8回の模擬歩行後に汚染で失われたせん断力の平均 $35.65\%$（SD $34.09\%$）が回復し、1本の趾で体重を支えるのに十分な力となった。孤立セタ配列では、4回の模擬接触後に失われた力の平均 $51.00\%$（SD $23.64\%$）が回復した。
 
-著者らは、球状粒子と壁、粒子とスパチュラの相互作用エネルギーを比較した。半径 $R_p=2.5\,\mu\text{m}$ の粒子と曲率半径 $R_s=0.1\,\mu\text{m}$ のスパチュラというモデルでは、球状粒子が壁から離れるよりも、複数のスパチュラから離れる方が難しくなるには26本超の同時接触が必要と推定された（Hamaker定数とすき間距離が同程度との仮定。Hamaker定数の差を最大2倍とする場合は13本）。すき間距離は未測定であり、実際には一粒子に接触するスパチュラは比較的少ないと著者らは述べる。したがって、清浄な基板との接触で粒子が壁側へ移るという説明はモデルに基づく。足全体の慣性力は単一スパチュラの付着力より2桁以上小さいと推定され、過伸展などの足指の動きが自己洗浄の主因とはされていない。
+著者らは、球状粒子と壁、粒子とスパチュラの相互作用エネルギーを比較した。半径 $R_p=2.5\,\mu\text{m}$ の粒子と曲率半径 $R_s=0.1\,\mu\text{m}$ のスパチュラというモデルでは、球状粒子が壁から離れるよりも、複数のスパチュラから離れる方が難しくなるには26本超の同時接触が必要と推定された（Hamaker定数とすき間距離が同程度との仮定。Hamaker定数の差を最大2倍とする場合は13本）。すき間距離は未測定であり、実際には一粒子に接触するスパチュラは比較的少ないと著者らは述べる。したがって、清浄な基板との接触で粒子が壁側へ移るという説明はモデルに基づく。足の動きが毎秒30回で、半径2.5\,\mu\text{m}の粒子が最遠位のラメラ上にあるとした著者らの概算では、粒子に働く慣性力は単一スパチュラの付着力より2桁以上小さい。したがって、足の動きだけでは基本的な自己洗浄機構を説明できない。一方、過伸展などの動きが粒子を滑らせたり転がしたりして、除去を助ける可能性はある。
 
 ### 7.2 ヤモリ着想の接着技術と宇宙用グリッパー
 
 1. <strong>人工微細柱（Geim et al., 2003）</strong>：マンチェスター大学のAndre Geimらはポリイミド製微細柱を作製し、小型Spider-Man人形をガラス面に保持する実演を報告した。
-2. <strong>人間のガラス壁登攀（Hawkes et al., 2015）</strong>：Stanfordの研究者らは接着パッチに荷重を分配する仕組みを組み合わせ、70 kgの人が片手あたり $140\,\text{cm}^2$ の接着面で垂直ガラス面を登る実演を報告した。接着を外すには小さな力で済むが、ゼロ力で外れるという意味ではない（DOI: 10.1098/rsif.2014.0675）。別のDARPA Z-Man実演では、約99 kgの登攀者が約7.6 mのガラス壁を登降し、別の試行では約23 kgの荷重も運んだ。
-3. <strong>カーボンナノチューブ配列（Qu et al., 2008）</strong>：曲がって絡み合う先端を持つ垂直配向CNT配列は、せん断方向に約 $100\,\text{N/cm}^2$ の付着力を示し、垂直方向には比較的容易に外れた。論文の要旨はヤモリ足の値のおよそ10倍と報告する。
-4. <strong>NASA JPLのグリッパーとISS Astrobee</strong>：JPLのプロジェクトページは、接着材を30種類超の宇宙機表面で試験し、低温の真空チャンバーでも評価したと説明している。JPLの2014年報告は熱真空試験の温度を−60 °Cと記すが、性能保持率は示していない。NASAは2021年、ISS上のAstrobeeで別の試験を報告した（[JPLプロジェクト](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/)、[JPLの2014年報告](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/)、[NASAのAstrobee試験報告](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)）。
+
+2. <strong>人間のガラス壁登攀（Hawkes et al., 2015）</strong>：Stanfordの研究者らは接着パッチに荷重分配機構を組み合わせ、70 kgの人が片手あたり $140\,\text{cm}^2$ の接着面で垂直ガラス面を登る実演を報告した（[研究論文](https://doi.org/10.1098/rsif.2014.0675)）。JPLは別の無重力飛行機試験で、浮遊目標を「ほぼゼロの力」で解放したと説明する。これは機関の表現であり、実測値が厳密にゼロだったという意味ではない（[JPLプロジェクト](https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/)）。さらに別のDARPA Z-Man実演では、約99 kgの登攀者が約7.6 mのガラス壁を登降し、別の試行では約23 kgの荷重も運んだ（[DARPA報告](https://www.darpa.mil/news/2014/z-man-program-demonstration)）。
+
+3. <strong>カーボンナノチューブ配列（Qu et al., 2008）</strong>：先端が曲がって絡み合う垂直配向CNT配列は、せん断方向に約 $100\,\text{N/cm}^2$ の付着力を示し、垂直方向の付着力は弱く、剥離しやすかった。論文の要旨は、このせん断付着力をヤモリ足の値のおよそ10倍と報告している（[研究論文](https://doi.org/10.1126/science.1159503)）。
+
+4. <strong>NASA JPLのグリッパーとISS Astrobee</strong>：JPLは接着材を30種類超の宇宙機表面で試験し、熱真空チャンバー内で $-60\,^{\circ}\text{C}$ でも評価したと報告しているが、性能保持率は示していない（[JPLの2014年報告](https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/)）。NASAは2021年、ISS上のAstrobeeで別の試験を報告した（[NASAの報告](https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/)）。
 
 ---
 
@@ -376,8 +389,8 @@ HansenとAutumnは、半径 $2.5\,\mu\text{m}$ のシリカ・アルミナ微粒
 
 ヤモリの付着は、分子間相互作用、階層構造、接触力学、歩行時の運動が組み合わさる現象である。乾燥条件で行われた実験は、ファンデルワールス相互作用が付着に重要な寄与をすることを支持する。ただし、粗さや湿度など表面・環境の影響がすべて無視できることを示したわけではない。
 
-1. 球‐平面のHamakerモデルに仮定値を入れると、単一スパチュラについて約 $13.6\,	ext{nN}$ という概算になる。Huberらは単一スパチュラのAFM接着力を約 $10\,	ext{nN}$ と報告した。これは桁の整合性であり、モデルが実際の接触形状や環境を再現したことを意味しない。
-2. セタ配列の有効弾性率は測定方向によって異なる。約 $100\,	ext{kPa}$ のDahlquist値は感圧接着剤に関する経験的な目安であり、ヤモリの全接触や表面への密着を保証する普遍条件ではない。
+1. 球‐平面のHamakerモデルに仮定値を入れると、単一スパチュラについて約 $13.6\,\text{nN}$ という概算になる。Huberらは単一スパチュラのAFM接着力を約 $10\,\text{nN}$ と報告した。これは桁の整合性であり、モデルが実際の接触形状や環境を再現したことを意味しない。
+2. セタ配列の有効弾性率は測定方向によって異なる。約 $100\,\text{kPa}$ のDahlquist値は感圧接着剤に関する経験的な目安であり、ヤモリの全接触や表面への密着を保証する普遍条件ではない。
 3. 等しい総面積を理想化したJKRモデルでは、接触を $N$ 個に分割すると引き離し力は $\sqrt{N}$ に比例する。この関係はモデルの条件付き結果で、実際の全スパチュラが同時に荷重を担うことや最大支持荷重を直接示すものではない。
 4. 実験ではせん断力に応じた摩擦凝着と、剥離時の足指の過伸展が観察されている。接触による自己洗浄も試験条件下で確認された。一方、Kendallの薄膜剥離式は一般モデルであり、ヤモリの剥離力や剥離時間を直接与える実測則ではない。
 
@@ -393,21 +406,27 @@ HansenとAutumnは、半径 $2.5\,\mu\text{m}$ のシリカ・アルミナ微粒
 5. Hamaker, H. C. (1937). "The London–van der Waals attraction between spherical particles." *Physica*, 4(10), 1058–1072.
 6. Lifshitz, E. M. (1956). "The theory of molecular attractive forces between solids." *Soviet Physics JETP*, 2(1), 73–83.
 7. Dahlquist, C. A. (1966). "Tack." In *Adhesion: Fundamentals and Practice* (pp. 143–151). McLaren and Sons, London.
-8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). "Surface energy and the contact of elastic solids." *Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences*, 324(1558), 301–313.
+8. Johnson, K. L., Kendall, K., & Roberts, A. D. (1971). "Surface energy and the contact of elastic solids." *Proceedings of the Royal Society of London. A. Mathematical and Physical Sciences*, 324(1558), 301–313. [DOI: 10.1098/rspa.1971.0141](https://doi.org/10.1098/rspa.1971.0141).
 9. Kendall, K. (1971). "The adhesion and surface energy of elastic solids." *Journal of Physics D: Applied Physics*, 4(8), 1186–1195. https://doi.org/10.1088/0022-3727/4/8/320.
 10. Autumn, K., Liang, Y. A., Hsieh, S. T., Zesch, W., Chan, W. P., Kenny, T. W., Fearing, R., & Full, R. J. (2000). "Adhesive force of a single gecko foot-hair." *Nature*, 405(6787), 681–685.
-11. Autumn, K., Sitti, M., Liang, Y. A., Peattie, A. M., Hansen, W. R., Sponberg, S., Kenny, T. W., Fearing, R., Israelachvili, J. N., & Full, R. J. (2002). "Evidence for van der Waals adhesion in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 99(19), 12252–12256.
-12. Arzt, E., Gorb, S., & Spolenak, R. (2003). "From micro to nano contacts in biological attachment devices." *Proceedings of the National Academy of Sciences (PNAS)*, 100(19), 10603–10606.
-13. Geim, A. K., Dubonos, S. V., Grigorieva, I. V., Novoselov, K. S., Zhukov, A. A., & Shapoval, S. Y. (2003). "Microfabricated adhesive mimicking gecko foot-hair." *Nature Materials*, 2(7), 461–463.
-14. Gao, H., & Yao, H. (2004). "Shape insensitive optimal adhesion of nanoscale fibrillar structures." *Proceedings of the National Academy of Sciences (PNAS)*, 101(21), 7851–7856.
-15. Hansen, W. R., & Autumn, K. (2005). "Evidence for self-cleaning in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 102(2), 385–389.
+11. Autumn, K., Sitti, M., Liang, Y. A., Peattie, A. M., Hansen, W. R., Sponberg, S., Kenny, T. W., Fearing, R., Israelachvili, J. N., & Full, R. J. (2002). "Evidence for van der Waals adhesion in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 99(19), 12252–12256. [DOI: 10.1073/pnas.192252799](https://doi.org/10.1073/pnas.192252799).
+12. Arzt, E., Gorb, S., & Spolenak, R. (2003). "From micro to nano contacts in biological attachment devices." *Proceedings of the National Academy of Sciences (PNAS)*, 100(19), 10603–10606. [DOI: 10.1073/pnas.1534701100](https://doi.org/10.1073/pnas.1534701100).
+13. Geim, A. K., Dubonos, S. V., Grigorieva, I. V., Novoselov, K. S., Zhukov, A. A., & Shapoval, S. Y. (2003). "Microfabricated adhesive mimicking gecko foot-hair." *Nature Materials*, 2(7), 461–463. https://doi.org/10.1038/nmat917.
+14. Gao, H., & Yao, H. (2004). "Shape insensitive optimal adhesion of nanoscale fibrillar structures." *Proceedings of the National Academy of Sciences (PNAS)*, 101(21), 7851–7856. https://doi.org/10.1073/pnas.0400757101.
+15. Hansen, W. R., & Autumn, K. (2005). "Evidence for self-cleaning in gecko setae." *Proceedings of the National Academy of Sciences (PNAS)*, 102(2), 385–389. https://doi.org/10.1073/pnas.0408304102.
 16. Huber, G., Mantz, H., Spolenak, R., Mecke, K., Jacobs, K., Gorb, S. N., & Arzt, E. (2005). "Evidence for capillarity contributions to gecko adhesion from single spatula nanomechanical measurements." *Proceedings of the National Academy of Sciences (PNAS)*, 102(45), 16293–16296.
-17. Autumn, K., Dittmore, A., Santos, D., Spenko, M., & Cutkosky, M. (2006). "Frictional adhesion: a new angle on gecko attachment." *Journal of Experimental Biology*, 209(18), 3569–3579.
-18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). "Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off." *Science*, 322(5899), 238–242.
+17. Autumn, K., Dittmore, A., Santos, D., Spenko, M., & Cutkosky, M. (2006). "Frictional adhesion: a new angle on gecko attachment." *Journal of Experimental Biology*, 209(18), 3569–3579. https://doi.org/10.1242/jeb.02486.
+18. Qu, L., Dai, L., Stone, M., Xia, Z., & Wang, Z. L. (2008). "Carbon nanotube arrays with strong shear binding-on and easy normal lifting-off." *Science*, 322(5899), 238–242. https://doi.org/10.1126/science.1159503.
 19. Hawkes, E. W., Eason, E. V., Christensen, D. L., & Cutkosky, M. R. (2015). "Human climbing with efficiently scaled gecko-inspired dry adhesives." *Journal of the Royal Society Interface*, 12(102), 20140675. https://doi.org/10.1098/rsif.2014.0675.
 20. Jiang, H., Hawkes, E. W., Fuller, C., Estrada, M. A., Suresh, S. A., Abcouwer, N., Han, A. K., Wang, S., Ploch, C. J., Parness, A., & Cutkosky, M. R. (2017). "Actuation-controlled gecko adhesive grippers for robotic manipulation on orbital debris." *Science Robotics*, 2(7), eaan4545.
 21. Yao, H., & Gao, H. (2006). "Mechanics of robust and releasable adhesion in biology: Bottom–up designed hierarchical structures of gecko." *Journal of the Mechanics and Physics of Solids*, 54(6), 1120–1146. https://doi.org/10.1016/j.jmps.2006.01.002.
 22. Maugis, D. (1992). "Adhesion of spheres: The JKR-DMT transition using a Dugdale model." *Journal of Colloid and Interface Science*, 150(1), 243–269. https://doi.org/10.1016/0021-9797(92)90285-T.
-24. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
-25. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+23. Kendall, K. (1975). "Thin-film peeling—the elastic term." *Journal of Physics D: Applied Physics*, 8(13), 1449–1452. https://doi.org/10.1088/0022-3727/8/13/005.
+24. Huber, G., Gorb, S. N., Spolenak, R., & Arzt, E. (2005). “Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy.” *Biology Letters*, 1(1), 2–4. https://doi.org/10.1098/rsbl.2004.0254.
+25. Stark, A. Y., Badge, I., Wucinich, N. A., Sullivan, T. W., Niewiarowski, P. H., & Dhinojwala, A. (2013). “Surface wettability plays a significant role in gecko adhesion underwater.” *Proceedings of the National Academy of Sciences (PNAS)*, 110(16), 6340–6345. https://doi.org/10.1073/pnas.1219317110.
 26. Stark, A. Y., Dryden, D. M., Olderman, J., Peterson, K. A., Niewiarowski, P. H., French, R. H., & Dhinojwala, A. (2015). “Adhesive interactions of geckos with wet and dry fluoropolymer substrates.” *Journal of the Royal Society Interface*, 12(108), 20150464. https://doi.org/10.1098/rsif.2015.0464.
+27. Russell, A. P., Delannoy, S. M., & Garner, A. M. (2026). “Integrative architecture and structural boundaries of the subdigital adhesive toe pads of Gekko gecko (Linnaeus, 1758) and guidelines for toe pad demarcation in other geckos.” *Journal of Anatomy*. First published online September 27, 2026. https://doi.org/10.1111/joa.70251.
+28. Derjaguin, B. V., Muller, V. M., & Toporov, Y. P. (1975). "Effect of contact deformations on the adhesion of particles." *Journal of Colloid and Interface Science*, 53(2), 314–326. [DOI: 10.1016/0021-9797(75)90018-1](https://doi.org/10.1016/0021-9797(75)90018-1).
+29. Tabor, D. (1977). “Surface forces and surface interactions.” *Journal of Colloid and Interface Science*, 58(1), 2–13. https://doi.org/10.1016/0021-9797(77)90366-6.
+30. Rasmussen, M. H., Holler, K. R., Baio, J. E., Jaye, C., Fischer, D. A., Gorb, S. N., & Weidner, T. (2022). "Evidence that gecko setae are coated with an ordered nanometre-thin lipid film." *Biology Letters*, 18(7), 20220093. https://doi.org/10.1098/rsbl.2022.0093.
+31. Holler, K. R., Rasmussen, M. A., Baio, J. E., Jaye, C., Fischer, D. A., Gorb, S. N., & Weidner, T. (2022). "Structure of keratins in adhesive gecko setae determined by near-edge X-ray absorption fine structure spectromicroscopy." *The Journal of Physical Chemistry Letters*, 13(9), 2193–2196. https://doi.org/10.1021/acs.jpclett.2c00004.

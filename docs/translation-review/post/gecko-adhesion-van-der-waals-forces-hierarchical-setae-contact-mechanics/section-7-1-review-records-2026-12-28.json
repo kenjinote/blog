@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "990def6501f0b20838eb4d6f5ca9fcd6ba4f64abf6d51ed67bbf50e7eed5002c",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "c378e5b77264d0826c0f06e5947ddf68d3a6981a724f0d90a41e4d7489824462",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "1a005edc80d487e040ac21414a584ac751d768ed390e2220597b654538612b20",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "53dd8b0414a963e821f4a6187f1cd1b2e38b68faed556a98dc1916cbca00b740",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "85da8da3c3027c7e6871f84261fc88cfadf02fe0b042f9b2649f9248d386ee7a",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "9d627da3bd14c835435b00329cc25f880242c7d0a0458448b8336fa7e36cf941",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "6170467b9fda7dc9d5d7e38d096ce3d21a96dea529b8ebfc31fc66e8f881967a",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "84299fe7b6db4e4d1c2062a36e983942a65842bb78e9945ef8d084523b0cebdd",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "50c2ce2f33d03e66cfdb50bab3677cfaa3e984a01cfab0be10237a69ccf0e8e4",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "ccde61f0ef2a7746440c694c287f44ef8a286595bcc681f80241d3a99939d8c4",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "d35a95d90013db1a54ec679a494764cb3317f7b25ce3fa1f0b32c7a8cc65aca0",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c152c37aa64103c06962739c8aec9ad9fdf60347a34cc8589d7b0c7e63ea2e2f",
+      "translationHash": "d1c5ed2cffe8b60f2ae92000da3e2b8c9c7b285281a1a687df57401a9b342ccb",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 7.1 experiment and interpretation with Japanese and the primary PNAS paper; recovery results, model limits, and the distinction between measured findings and proposed mechanism are aligned."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked gecko toe/digit, seta, spatula, particle, substrate, shear force, and model terminology in this edition."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked 2.5 µm particle radius, 0.1 µm spatula curvature radius, 26 and 13 contact thresholds, recovery percentages and standard deviations, and the qualified 30 Hz particle-inertia estimate."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 7.1 contains no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Confirmed the section cites Hansen and Autumn (2005), DOI 10.1073/pnas.0408304102, and the translation preserves its citation target."
+        }
+      },
+      "summary": "Revised and compared Section 7.1 against the Japanese source and Hansen and Autumn (2005). Restored both recovery standard deviations, the conditional 26/13-contact model result, the unmeasured-gap and few-contact caveats, and the particle-level inertia estimate. The article-wide review remains incomplete.",
+      "limitations": [
+        "AI-authored review; native-language proofreading is still needed.",
+        "This record covers Section 7.1 only. Other article sections and final full-site/deployment checks remain pending."
+      ]
+    }
+  }
+}

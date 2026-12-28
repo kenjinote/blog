@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "Structural presence of core equations in Section 4.2 and Section 5.2 across all editions. The idealized numerical example in Section 5.2 is not identical in every locale; this audit checks the scaling relation, not example-number parity. Added a structural check for Section 5.1 pull-off terms and Section 5.3 reported regression numbers. ",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.de.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.en.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.es.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.fr.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.hi.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.id.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.ja.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": false,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.ko.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.pt.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.ru.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "checks": {
+        "oscillator_hamiltonian": true,
+        "polarizability": true,
+        "first_and_second_order_terms": true,
+        "london_energy_and_coefficient": true,
+        "equal_area_radius_scaling": true,
+        "individual_and_total_force_scaling": true
+      },
+      "section51_core": {
+        "zero_load_contact_and_pull_off": true,
+        "critical_pull_off_condition": true,
+        "JKR_pull_off_force": true,
+        "DMT_limit": true
+      },
+      "section53_key_numbers": {
+        "regression_slope_0_699": true,
+        "correlation_0_919": true
+      }
+    }
+  ],
+  "limitations": [
+    "Presence checks do not finish every derivation, prose claim, source-reference match, or rendered-page check. Section 5.1 derivation assumptions and Section 5.3 comparative-study interpretation remain under detailed review.",
+    "The 5.2 illustrative N value varies by locale; the equal-area scaling equation is present across editions."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 7.2 citations and near-zero-force attribution across all 13 editions. Primary records checked for Geim et al. (2003), Qu et al. (2008), and Hawkes et al. (2015); NASA/DARPA claims use linked agency pages.",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.de.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.en.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.es.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.fr.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.hi.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.id.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.ja.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.ko.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.pt.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.ru.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "geim2003DOI": true,
+      "qu2008DOI": true,
+      "hawkes2015DOI": true,
+      "nearZeroClaimAttributedToJPL": true
+    }
+  ],
+  "primarySources": [
+    "https://doi.org/10.1038/nmat917",
+    "https://doi.org/10.1126/science.1159503",
+    "https://doi.org/10.1098/rsif.2014.0675",
+    "https://www.darpa.mil/news/2014/z-man-program-demonstration",
+    "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/",
+    "https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/"
+  ],
+  "findings": [
+    "Geim (2003), Qu (2008), and Hawkes (2015) DOI parity was verified in all editions.",
+    "The near-zero-force release statement is attributed to the JPL zero-gravity-airplane project page, not the Hawkes human climbing paper.",
+    "“Near-zero force” is presented as JPL’s wording and not as a measurement of exactly zero force."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "scope": "External link availability and target identity for URLs present in all 13 language editions; this is not an article-wide citation-placement or content review.",
+  "urlCount": 20,
+  "results": [
+    {
+      "url": "https://academic.oup.com/icb/article-abstract/42/6/1081/698253",
+      "status": "verified_via_publisher_page",
+      "evidence": "403 direct fetch; browser extraction returned article metadata via publisher redirect to Silverchair."
+    },
+    {
+      "url": "https://doi.org/10.1016/0021-9797(92)90285-T",
+      "status": "resolved",
+      "evidence": "200; resolves to Elsevier record for Maugis 1992, pages/volume and DOI match."
+    },
+    {
+      "url": "https://doi.org/10.1016/j.jmps.2006.01.002",
+      "status": "resolved",
+      "evidence": "200; resolves to Elsevier record."
+    },
+    {
+      "url": "https://doi.org/10.1088/0022-3727/4/8/320",
+      "status": "resolved",
+      "evidence": "200; resolves to IOPscience."
+    },
+    {
+      "url": "https://doi.org/10.1088/0022-3727/8/13/005",
+      "status": "resolved",
+      "evidence": "200; resolves to IOPscience."
+    },
+    {
+      "url": "https://doi.org/10.1098/rsbl.2004.0254",
+      "status": "verified_via_search",
+      "evidence": "403 at publisher, but DOI search result resolves to the Royal Society article page."
+    },
+    {
+      "url": "https://doi.org/10.1098/rsif.2014.0675",
+      "status": "verified_via_pubmed_record",
+      "evidence": "403 at publisher; PubMed/PMC indexed record confirms DOI and article."
+    },
+    {
+      "url": "https://doi.org/10.1098/rsif.2015.0464",
+      "status": "verified_via_pubmed_record",
+      "evidence": "403 at publisher; PubMed record confirms DOI and article."
+    },
+    {
+      "url": "https://doi.org/10.1111/joa.70251",
+      "status": "verified_via_pubmed_record",
+      "evidence": "403 at Wiley; PubMed indexed record confirms DOI and Russell et al. 2026 article."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "browser fetch hit reCAPTCHA; NCBI ESearch mapped PMCID to PMID 12198184, ESummary title matches."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1748224/",
+      "status": "resolved",
+      "evidence": "200; PMC page loaded with matching title and PMID 17148600."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631644/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "browser fetch hit reCAPTCHA; NCBI ESearch mapped PMCID to PMID 23576727, ESummary title matches."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10864324/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "403 direct fetch; NCBI ESummary API returned PMID 10864324 and title Adhesive force of a single gecko foot-hair."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16391348/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "403 direct fetch; NCBI ESummary API returned PMID 16391348."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16943496/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "403 direct fetch; NCBI ESummary API returned PMID 16943496."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24944119/",
+      "status": "verified_via_ncbi_api",
+      "evidence": "403 direct fetch; NCBI ESummary API returned PMID 24944119."
+    },
+    {
+      "url": "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/",
+      "status": "resolved",
+      "evidence": "200; official JPL task page loaded with matching title and description."
+    },
+    {
+      "url": "https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/",
+      "status": "resolved",
+      "evidence": "200; official JPL news page loaded with matching title and date."
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/",
+      "status": "resolved",
+      "evidence": "200; official NASA article response confirmed."
+    },
+    {
+      "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html",
+      "status": "resolved_and_content_verified",
+      "evidence": "HTTPS page loaded in the browser tool; identifies D’Arcy Wentworth Thompson and Book IX and includes the relevant text."
+    },
+    {
+      "url": "https://penelope.uchicago.edu/aristotle/histanimals9.html",
+      "status": "replaced",
+      "evidence": "Removed from all 13 article editions due to TLS certificate validation failure in this environment; HTTP target itself had returned the matching page."
+    }
+  ],
+  "summary": "No confirmed dead URL remains in the current 20 distinct destinations. Nine destinations returned HTTP 200 directly; anti-bot blocked targets were corroborated through publisher pages or official NCBI records. The University of Chicago target that failed HTTPS certificate validation was replaced across all editions with the verified HTTPS MIT Book IX page.",
+  "limitations": [
+    "Automated HTTP status is not equivalent to browser reachability for anti-bot protected hosts.",
+    "This report checks availability and record identity, not every citation placement or claim-to-source match."
+  ],
+  "parity": {
+    "editions": 13,
+    "distinctExternalDestinationsPerEdition": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "sourceDestinationCoverage": "Each of the 12 translations has the same 20 distinct external destinations as the Japanese source after normalizing balanced DOI parentheses; no missing or additional external destinations found."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 6 equation and experimental results across all 13 editions checked against Kendall (1975) and Autumn et al. (2006).",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.de.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.en.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.es.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.fr.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.hi.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.id.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.ja.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.ko.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.pt.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.ru.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "autumn2006DOI": true,
+      "peelEquation": true,
+      "liveToeAngle": true,
+      "arrayAngle": true,
+      "singleSetaAngle": true,
+      "sampleSizeN181": true,
+      "shearDependentConclusion": true
+    }
+  ],
+  "primarySources": [
+    "https://doi.org/10.1088/0022-3727/8/13/005",
+    "https://doi.org/10.1242/jeb.02486"
+  ],
+  "findings": [
+    "The Kendall equation is kept as a generic elastic-film model and explicitly separated from toe-release measurements.",
+    "All editions include the live-toe, isolated-array, and single-seta detachment angles; N=181 for the live-toe measurements.",
+    "The 2006 study reports shear-dependent adhesion and rejects the macroscopic tape-peeling explanation for gecko toes."
+  ]
+}

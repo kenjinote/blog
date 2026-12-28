@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 7.1 content parity across the Japanese source and all 12 translations, including recovery measurements and SDs, the particle–spatula energy model and its assumptions, the unmeasured gap, and the qualified particle-inertia estimate.",
+  "primarySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+  "primarySourceDOI": "10.1073/pnas.0408304102",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.de.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.en.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.es.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.fr.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.hi.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.id.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.ko.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.pt.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.ru.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "liveToeRecoveryAndSD": true,
+      "isolatedArrayRecoveryAndSD": true,
+      "particleAndSpatulaRadii": true,
+      "26And13ContactThresholdsQualifiedAsModel": true,
+      "gapDistanceUnmeasured": true,
+      "fewSpatulaContactsCaveat": true,
+      "particleInertiaEstimateAt30Hz": true,
+      "footMotionNotSufficientButMayAssist": true
+    }
+  ],
+  "findings": [
+    "Restored the isolated-array recovery SD (23.64%) and made the measured live-toe recovery SD (34.09%) explicit across the translated editions.",
+    "Aligned the model particle radius (2.5 µm), spatula curvature radius (0.1 µm), greater-than-26-contact threshold, and 13-contact worst-case threshold; each is described as model-dependent and conditional on comparable gap distances and Hamaker constants.",
+    "Made clear in every edition that gap distance was not measured and that relatively few spatulae contact a particle.",
+    "Reframed the inertia comparison as the force acting on a 2.5 µm-radius particle in the authors’ 30 Hz estimate, rather than an undifferentiated force of the whole foot. Preserved the distinction that toe motion may assist particle removal while substrate–particle interactions explain the basic mechanism."
+  ],
+  "limitations": [
+    "The review is AI-authored and does not replace native-language proofreading.",
+    "The rest of the article, final full-site rendering, and deployed-page checks remain pending."
+  ]
+}

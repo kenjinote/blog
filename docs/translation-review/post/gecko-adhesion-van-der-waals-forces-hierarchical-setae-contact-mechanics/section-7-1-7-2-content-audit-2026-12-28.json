@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Sections 7.1 and 7.2 compared between the Japanese source and all 12 translations. Checked experimental results, model assumptions, demonstrations, technology claims, bibliography, and exact external URL target parity.",
+  "primarySources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC544316/",
+    "https://www.nature.com/articles/nmat917",
+    "https://pubmed.ncbi.nlm.nih.gov/25411404/",
+    "https://pubmed.ncbi.nlm.nih.gov/18845750/",
+    "https://www.darpa.mil/news/2014/z-man-program-demonstration",
+    "https://www.jpl.nasa.gov/news/gecko-grippers-get-a-microgravity-test-flight/",
+    "https://www-robotics.jpl.nasa.gov/what-we-do/research-tasks/gecko-like-adhesives-for-orbital-debris-applications/",
+    "https://www.nasa.gov/image-article/sticking-around-astrobee-tests-gecko-inspired-adhesives-space/"
+  ],
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.de.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.en.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.es.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.fr.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.hi.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.id.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.ja.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.ko.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.pt.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.ru.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "section71Checked": true,
+      "section72Checked": true,
+      "bibliographyEntries": 31,
+      "externalHttpsTargets": 34,
+      "urlTargetsMatchJapanese": true,
+      "bibliographyEntriesMatchJapanese": true
+    }
+  ],
+  "findings": [
+    "Section 7.1 recovery means and both standard deviations match the primary PNAS article. The 26/13 simultaneous-contact results are stated as conditional model estimates; the unmeasured gap and relatively few contacts are explicit.",
+    "Clarified that the inertia estimate concerns force on a 2.5 µm-radius particle at a 30 Hz step frequency; toe motion may assist, but does not alone explain the basic cleaning mechanism.",
+    "Aligned Section 7.2 around Geim micro-pillars, human and agency demonstrations, carbon-nanotube arrays, and NASA/JPL space grippers. Separated the JPL zero-gravity test and DARPA Z-Man demonstration from the Hawkes human-climbing study.",
+    "Restored the five omitted bibliography entries in Arabic; all 13 editions now have 31 references and 34 matching HTTPS targets.",
+    "Compared all 31 numbered reference entries exactly against Japanese in each translation; author lists, years, titles, publication data, and DOI text match.",
+    "Compared all 31 numbered reference entries exactly against Japanese in each translation, including authors, year, title, publication details, and DOI text."
+  ],
+  "limitations": [
+    "AI-authored review; native-language proofreading remains needed.",
+    "Other article sections, current full-site rendering, and deployed-page checks remain pending."
+  ]
+}

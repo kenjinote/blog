@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "date": "2026-12-24",
+  "reviewer": "Codex (AI)",
+  "build": {
+    "hugo": "0.139.0 extended",
+    "environment": "production",
+    "baseURL": "https://kenji.blog/",
+    "contentScope": "one article bundle containing the Japanese source and 12 translations",
+    "result": "success",
+    "warnings": "Existing missing Portuguese theme UI-string warnings appeared; build completed."
+  },
+  "browserCheck": {
+    "tool": "scripts/check_reviewed_article_render.py with headless Microsoft Edge",
+    "result": "13 pages passed",
+    "expectedMermaidDiagramsPerPage": 2,
+    "equations": "at least one rendered equation per page",
+    "visualScreenshotLanguagesInspected": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ja",
+      "ko",
+      "pt",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "pages": [
+      {
+        "lang": "ar",
+        "path": "ar/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 172,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "de",
+        "path": "de/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 186,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "en",
+        "path": "en/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 295,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "es",
+        "path": "es/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 186,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "fr",
+        "path": "fr/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 186,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "hi",
+        "path": "hi/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 185,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "id",
+        "path": "id/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 185,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "ko",
+        "path": "ko/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 203,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "ja",
+        "path": "p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 276,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "pt",
+        "path": "pt/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 185,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "ru",
+        "path": "ru/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 197,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "zh-cn",
+        "path": "zh-cn/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 220,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      },
+      {
+        "lang": "zh-tw",
+        "path": "zh-tw/p/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.html",
+        "httpStatus": 200,
+        "diagrams": 2,
+        "equations": 220,
+        "mathErrors": 0,
+        "diagramErrors": 0,
+        "duplicateIds": 0,
+        "pageErrors": []
+      }
+    ]
+  },
+  "limitations": [
+    "This isolated article build does not verify the full site, assistive technology, external links, deployment, or post-publication behavior."
+  ]
+}

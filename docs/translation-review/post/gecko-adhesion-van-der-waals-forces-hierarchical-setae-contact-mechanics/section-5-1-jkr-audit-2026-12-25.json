@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "section": "5.1 JKR sphere-plane contact and pull-off",
+  "reviewedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "source": "index.ja.md",
+  "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+  "primarySource": "https://doi.org/10.1098/rspa.1971.0141",
+  "finding": "The JKR relation and P_crit = -(3/2)πW_ad R (pull-off magnitude (3/2)πW_ad R) match in the source and all twelve translations. The model describes a spherical elastic body against a flat substrate. Corrected translations that called it hemispherical. The idealized sqrt(N) contact-splitting result retains its assumptions and is not a measured maximum for real gecko contacts.",
+  "translationHashes": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "540b68b0aa71838c3d75ed447d93c9d82f3270d988ebac8dc36ee32692dffac4",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "83e0704c19efdb682473209d37552d8878cb245e324eaa2f4e201ba992347681",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "27cb0ca0284ff8685301336a99123b9ed699991ccfd2973c37c1073e00e91f21",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "e46df5d37b6b27544a1e81310bf7cdde88d49a1f406f9a49acf1f80e0baf8ee6",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "d143d98700e7d2ca859ab59e560feca4fdb5c8d83de213ee122f6e66dc117d52",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "4e7e7c5a66ed7137f42e70667cb9892287966d1b721bac50bc9b5c9139dc0ca5",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "c3301d7fee2347256910a234395221c5753f79f9fac2e07e55505a566cba10f8",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "c70f713ab4fda3d1f67f320448fa1162ecdc1613f81e570e48911c86b57da161",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "2163bc72ab1ef2966f262f25b050cde7cb3a2bab76e01ac07aea540a7f2ee5cf",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "ff18be1a9e5b579dc62ef9ce674c33940154767076103d5e763cf95452a71d3a",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "85f89b28e7ed24af61da9a944f248f494797faa930a8eb51b72f0d6f4d9b0ed2",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "93fc0b5de3255b793976e37995e1170d70aecece36d8a8b5b4d72b6c8eb8577d"
+  },
+  "reviews": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "540b68b0aa71838c3d75ed447d93c9d82f3270d988ebac8dc36ee32692dffac4",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "83e0704c19efdb682473209d37552d8878cb245e324eaa2f4e201ba992347681",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "27cb0ca0284ff8685301336a99123b9ed699991ccfd2973c37c1073e00e91f21",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "e46df5d37b6b27544a1e81310bf7cdde88d49a1f406f9a49acf1f80e0baf8ee6",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "d143d98700e7d2ca859ab59e560feca4fdb5c8d83de213ee122f6e66dc117d52",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "4e7e7c5a66ed7137f42e70667cb9892287966d1b721bac50bc9b5c9139dc0ca5",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "c3301d7fee2347256910a234395221c5753f79f9fac2e07e55505a566cba10f8",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "c70f713ab4fda3d1f67f320448fa1162ecdc1613f81e570e48911c86b57da161",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "2163bc72ab1ef2966f262f25b050cde7cb3a2bab76e01ac07aea540a7f2ee5cf",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "ff18be1a9e5b579dc62ef9ce674c33940154767076103d5e763cf95452a71d3a",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "85f89b28e7ed24af61da9a944f248f494797faa930a8eb51b72f0d6f4d9b0ed2",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "b25e88cd42308f3feb8d3fed5de923f23d1eed9103e0a4dbb831ad6c4f3a43dc",
+      "translationHash": "93fc0b5de3255b793976e37995e1170d70aecece36d8a8b5b4d72b6c8eb8577d",
+      "reviewedAt": "2026-12-25",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Compared the Section 5.1 JKR load-contact-radius equation and pull-off relation with the Japanese source; corrected spherical-body/flat-substrate geometry wording that had been described as hemispherical."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        },
+        "links": {
+          "status": "not_applicable",
+          "note": "Section 5.1 contains no code samples or outbound citations to audit."
+        }
+      },
+      "summary": "Section 5.1 equation and pull-off relationship checked against the Japanese source and primary JKR paper; corrected the inaccurate hemispherical-contact wording.",
+      "limitations": "Partial AI review. No native-language reviewer or deployed rendering verification has been completed; remaining sections of the article still require review. A separate Section 4.3 heading correction is present in this exact translation revision but was not part of this Section 5.1 audit."
+    }
+  }
+}

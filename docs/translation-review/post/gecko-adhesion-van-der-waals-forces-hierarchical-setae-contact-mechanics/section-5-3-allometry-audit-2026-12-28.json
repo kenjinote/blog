@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 5.3 model derivation and published comparative regression checked across all 13 editions against the primary 2003 PNAS paper.",
+  "mathCheck": {
+    "isometricAssumption": "A0∝L²∝m^(2/3), R0∝m^(1/3). From idealized F∝√N R0∝m, N∝m^(4/3); therefore ρA=N/A0∝m^(2/3) and d_tip∝ρA^(-1/2)∝m^(-1/3).",
+    "publishedFit": "log N_A=13.8 + 0.699 log m; m in kg, N_A in m^-2, R=0.919; terminal diameter range 0.2–5.0 μm.",
+    "caveat": "All editions state this is a comparative-sample trend under model assumptions, not a universal law or proof of a particular evolutionary path."
+  },
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.de.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.en.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.es.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.fr.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.hi.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.id.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.ja.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.ko.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.pt.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.ru.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "sectionPresent": true,
+      "regressionSlope699": true,
+      "reportedCorrelation919": true,
+      "terminalDiameterRange02to50": true,
+      "modelDensityExponent2thirds": true,
+      "modelTipSizeExponentMinus1third": true,
+      "bibliographyHasPrimaryPNASDOI": true
+    }
+  ],
+  "primaryReference": "https://doi.org/10.1073/pnas.1534701100",
+  "sourceEvidence": "The 2003 PNAS paper reports the fit, correlation, and terminal-element diameter range; it presents the scaling as an interpretation of comparative data."
+}

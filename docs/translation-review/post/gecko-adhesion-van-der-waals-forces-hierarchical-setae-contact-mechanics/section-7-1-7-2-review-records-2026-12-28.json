@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "reviews": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "396fd8737fde347c696b07de6755e721aa4a536f585685dec82d97fb050b016f",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "9fca807fe160c0ee85ee2d3e85d4917ca0f0fd9251a3f742f677168686801a52",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "6b5843e3289b7a45ff5120555906a920e8421e860f1be060e4c62795b6a770ac",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "327c20136014cebce2a350f18212ceb0971998030282846c743399af5f1fc366",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "0b2f08ca4f4580a4d8cd0e498fe600757ec9db82255f0ad2793834e52a819643",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "c4d36f1d47419090789fbbb1329ccdc8834d4da23859e5fc48a093a1aa3ce8c6",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "159054924c465c24d2b693565908d40664479c39e809a7189fade33ddfe2720d",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "1404c36718cc8a46add52ef07f5d787e6fa92dec8d7f24660df66ff312a63ddc",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "b7857854d259bdafef632c9f7488ddc4518a4ce8d1c472a991905c3833210cce",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "b419a08adaa25b0821364086d66daca4752d11a9e01caf8eb89b77906aeef757",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "977d8b1802c40e6cd42414c688dc5825a82e005c6f75e55194d53568b02639ab",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    },
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": {
+      "reviewKind": "ai",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "source": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ja.md",
+      "sourceHash": "c1c0b1913330eb035cf010f3e23fe4e3d9b1ea051b11081dcd8d929cfccc7aa5",
+      "translationHash": "84d0df58d5879639c169d181d13ca0a923c0194f5911a0518d5b72b6b275b537",
+      "scopeIncomplete": true,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared Sections 7.1–7.2 with Japanese and primary sources; measurements, model limits, demonstrations, and distinctions between separate experiments match."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked setae/spatulae, dry self-cleaning, shear adhesion, model terms, climbing demonstrations, and space-gripper terminology."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked recovery percentages and SDs, particle/spatula radii, 26/13 contact thresholds, inertia assumptions, 70 kg and 140 cm² per hand, 99 kg/7.6 m/23 kg, ~100 N/cm², 30+ surfaces, and −60 °C."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "Sections 7.1–7.2 contain no code."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified all 34 external HTTPS destinations match Japanese and compared all 31 bibliography entries exactly, including DOI links and publication metadata."
+        }
+      },
+      "summary": "Compared and revised Sections 7.1 and 7.2, preserved source caveats, and checked citations and URL-target parity. Article-wide scope remains incomplete.",
+      "limitations": [
+        "AI-authored; native-language proofreading remains needed.",
+        "This record covers Sections 7.1–7.2 only; other article sections and final rendering/deployment checks remain pending."
+      ]
+    }
+  }
+}

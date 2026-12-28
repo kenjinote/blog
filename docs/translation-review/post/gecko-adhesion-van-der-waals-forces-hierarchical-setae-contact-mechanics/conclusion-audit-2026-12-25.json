@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "section": "8 conclusion parity",
+  "reviewedAt": "2026-12-25",
+  "reviewer": "Codex (AI)",
+  "source": "index.ja.md",
+  "sourceHash": "f39b961d6e331c6455c76e1ade367f1b6d60756708827b81a9bb0dba6aeabbee",
+  "finding": "All twelve translations omitted the Japanese conclusion sentence that the findings cannot be explained by one equation or one material property alone. Added a localized equivalent to each translated conclusion.",
+  "checks": {
+    "all_12_have_localized_conclusion_sentence": true,
+    "conclusion_values_present_in_all_editions": [
+      "Hamaker sphere-plane estimate ~13.6 nN",
+      "Huber et al. individual-spatula AFM result ~10 nN",
+      "Dahlquist ~100 kPa empirical guideline",
+      "ideal fixed-total-area JKR pull-off scaling proportional to sqrt(N)",
+      "shear-dependent frictional adhesion and toe hyperextension",
+      "contact self-cleaning under specified test conditions",
+      "Kendall equation is a general model, not a gecko detachment measurement"
+    ],
+    "primary_source_checked": "Huber et al. (2005), Resolving the nanoscale adhesion of individual gecko spatulae by atomic force microscopy; the abstract reports ~10 nN for individual spatulae.",
+    "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1629055/"
+  },
+  "translationHashes": {
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ar.md": "540b68b0aa71838c3d75ed447d93c9d82f3270d988ebac8dc36ee32692dffac4",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.de.md": "f276c2ccf02154473d0e67b622224f2af45dbdbafa105915da237b1cb5152f9e",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.en.md": "8bea870e3227b55a0d1cb91e7349e2a74c36221fa9517302771afb58798b6d21",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.es.md": "ceef04836a361fe4285fd982897f97bbb73e090ddfe12628fa57b9d8d44f0f2b",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.fr.md": "6e705b4690f93ff15553b5c0f4ae06a4803d63cbcea004a6e893fbf00bad47c5",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.hi.md": "281ac29d525f7f5067b9dbb2f03ecfa909b24488d4c7f3c118650d8988950239",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.id.md": "f84af5c3056f4311439b16dc7db9b6967f54dc7e8de534ab91004e7832dc308e",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ko.md": "d90c78236e0e81ab2136de6e750503a91603db0ae9dfa882306b76a8c24131b4",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.pt.md": "aafee376024194431ef913d2550f15dde4027b97fbe53e39a6f748649627470c",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.ru.md": "ce1485bbb30c5b5d5d472c98d20ea8b1ca7718619506ce73a37f891e1fb46c63",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-cn.md": "6c9084121660407b50a3aefb1c2fa9cb88ab40717cc8492ca02ae09bf752b423",
+    "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics/index.zh-tw.md": "379f3753f6724a9915fcef27d87e4c2648b26fc9c977cd0d6c4c927e5fa32092"
+  },
+  "limitations": [
+    "AI language review only; native-speaker review remains outstanding.",
+    "This covers conclusion-level parity only; full article, citations, assumptions, and rendered output review remain incomplete."
+  ]
+}

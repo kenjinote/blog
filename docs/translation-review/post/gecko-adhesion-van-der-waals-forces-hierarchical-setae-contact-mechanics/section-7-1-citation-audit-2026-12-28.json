@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Section 7.1 citation audit across the source and 12 translations. Primary PNAS record verified for Hansen and Autumn (2005).",
+  "editions": [
+    {
+      "edition": "index.ar.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.de.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.en.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.es.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.fr.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.hi.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.id.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.ja.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.ko.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.pt.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.ru.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": false,
+      "cleaningArrayRecovery": false,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.zh-cn.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    },
+    {
+      "edition": "index.zh-tw.md",
+      "hansenAutumn2005DOI": true,
+      "cleaningLiveRecovery": true,
+      "cleaningArrayRecovery": true,
+      "modelContactThresholds": true
+    }
+  ],
+  "primarySource": "https://doi.org/10.1073/pnas.0408304102",
+  "notes": [
+    "DOI 10.1073/pnas.0408304102 is included in every edition.",
+    "The section distinguishes measured recovery after repeated clean-glass contacts from the authors’ particle-transfer model and states that gap distance was not measured."
+  ]
+}

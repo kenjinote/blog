@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "article": "post/gecko-adhesion-van-der-waals-forces-hierarchical-setae-contact-mechanics",
+  "checkedAt": "2026-12-28",
+  "reviewer": "Codex (AI)",
+  "scope": "Targeted render of the current Japanese article and 12 translations after incremental Sections 5.1, 5.3, 5.4, 6, and 7.1–7.2 corrections and restored 6.1/6.2/7.1/7.2 headings; not a full-site visual or article-wide audit.",
+  "build": {
+    "status": "passed",
+    "hugoVersion": "0.139.0 extended",
+    "configuration": "hugo.yaml plus temporary 5m timeout overlay",
+    "content": "13 article editions",
+    "outputDirectory": ".tmp/gecko-review-build",
+    "durationSeconds": 44.76,
+    "warnings": [
+      "The target-only build reports missing search/archive and home JSON layouts because their content pages are outside this isolated bundle.",
+      "Portuguese interface translation strings are missing in the isolated build; these are site-wide strings outside this article."
+    ],
+    "defaultTimeoutAttempt": "failed after 30s in article-list and article render partials; successful retry used the existing 5m timeout overlay."
+  },
+  "multilingual": {
+    "status": "passed",
+    "pages": 146,
+    "checks": [
+      "unique hreflang",
+      "reciprocal localized hreflang",
+      "matching sidebar URLs"
+    ]
+  },
+  "articleChecks": {
+    "renderedEditions": 13,
+    "diagramsPerEdition": 2,
+    "mathSectionsPresent": true,
+    "doiBibliographyParity": true,
+    "duplicateUnheadedJKRBlocksRemoved": [
+      "ko",
+      "ru",
+      "zh-cn",
+      "zh-tw"
+    ],
+    "section51EquationsParity": true,
+    "bibliographyEntriesPerEdition": 29,
+    "jkrAndDmtPrimaryDoisPerEdition": true,
+    "gaoYao2004Tabor1977AndYaoGao2006DoisPerEdition": true,
+    "autumn2006PrimaryDOIPerEdition": true,
+    "section6EquationAndAnglesParity": true,
+    "jkrDmtGaoYaoTaborAndAutumnPrimaryDoisPerEdition": true,
+    "hansenAutumn2005PrimaryDOIPerEdition": true,
+    "primaryDOIParityForReviewedSections": true,
+    "geim2003Qu2008AndHawkes2015PrimaryDOIPerEdition": true,
+    "jplNearZeroReleaseWordingAttributedAcrossEditions": true,
+    "section6And7SubsectionHeadingParity": true
+  },
+  "limitations": [
+    "Targeted build only; full-site visual/accessibility review and deployed-page verification remain pending.",
+    "The broader article-wide section-by-section translation audit remains incomplete."
+  ]
+}
