@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. Leistungsbewertung anhand eines mathematischen Modells
 
-Einer der größten Vorteile der Migration von WordPress zu Hugo ist die Verbesserung der Leistung (Ladegeschwindigkeit). Um dies quantitativ zu verstehen, wollen wir es mit einem einfachen mathematischen Modell ausdrücken.
+Dies sind vereinfachte Modelle, keine Messwerte oder Leistungsgarantien. Ohne Full-Page-Cache hängt die WordPress-TTFB von Netzwerk, Warteschlangen, PHP, Datenbank und weiteren Faktoren ab. Eine vom CDN zwischengespeicherte statische Datei benötigt auf ihrem Auslieferungspfad keine PHP- oder Datenbankverarbeitung; TTFB hängt aber weiter von Netzwerk und Edge-Verarbeitung ab, und ein Cache-Miss kann eine Origin-Anfrage erfordern. Der vollständige Seitenaufbau umfasst außerdem Ressourcen und Browserarbeit. Nehmen Sie keine allgemeine `O(N^k)`- oder `O(1)`-Skalierung und keinen festen Millisekundenwert an; messen Sie die konkrete Last.
 
-Die Zeit bis zum Abschluss des Ladens einer Seite (Load Time: $T_{load}$) lässt sich grob in die Antwortzeit des Servers (TTFB: Time To First Byte) und die Zeit für Rendering und Ressourcenbeschaffung durch den Browser ($T_{render}$) unterteilen.
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-Bei einem dynamischen CMS (WordPress) ist $T_{ttfb}$ die Summe der folgenden Faktoren: Netzwerkverzögerung ($T_{network}$), Skriptausführungszeit auf der Serverseite ($T_{php}$) und Abfrageverarbeitungszeit der Datenbank ($T_{db}$).
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-Bei hoher Zugriffsrate (hoher Last) steigen $T_{php}$ und $T_{db}$ nichtlinear an, und das gesamte System kann zum Engpass werden. Mathematisch ausgedrückt zeigt sich bei einer Anzahl von Anfragen ($N$) die folgende Verschlechterung der Antwortzeit ($k$ ist der Overhead-Koeffizient der Verarbeitung).
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-Andererseits gibt es bei einer Architektur, die einen Static Site Generator (Hugo) mit einem CDN kombiniert, keine serverseitige dynamische Verarbeitung (PHP oder DB-Abfragen). Da die Inhalte auf weltweit verteilten Edge-Servern zwischengespeichert werden, hängt $T_{ttfb}$ rein von der Netzwerkverzögerung zum nächstgelegenen Edge-Server des Clients ab ($T_{edge}$).
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-Dadurch gilt $T_{edge} \ll (T_{network} + T_{php} + T_{db})$, und die TTFB wird drastisch auf wenige bis einige Dutzend Millisekunden verkürzt. Darüber hinaus bleibt die Antwortzeit aufgrund der Lastausgleichsfunktion der Edge-Server nahezu konstant ($O(1)$), selbst wenn die Anzahl der Anfragen $N$ steigt.
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Konstant} $$
-
-Dies ist die mathematische Grundlage dafür, warum Hugo (eine statische Website) extrem robust gegenüber Traffic-Spitzen (z. B. wenn ein Beitrag viral geht) ist.
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Grundstruktur und Funktionsprinzip von Hugo
 
@@ -187,7 +167,7 @@ Um WordPress-Daten für Hugo auszugeben, ist die Verwendung eines dedizierten Pl
 1. **Verwendung des Jekyll Exporter-Plugins**
    Da Hugo eine sehr ähnliche Datenstruktur wie Jekyll, ein anderer SSG, aufweist, ist die Verwendung des "Jekyll Exporter"-Plugins für WordPress eine gängige Methode. Wenn Sie dieses Plugin installieren und ausführen, werden alle Beiträge und statischen Seiten in Markdown-Dateien mit Front Matter konvertiert und können zusammen mit den Bilddateien als ZIP-Datei heruntergeladen werden.
 2. **Eigenes Skript mit der WordPress API**
-   Dies ist eine Methode, bei der Sie mit Python, Node.js usw. auf die WordPress [REST API](https://kenji.blog/de/p/graphql-vs-rest-api-[overfetching](https://kenji.blog/de/p/graphql-vs-rest-api-overfetching-type-safety/)-type-safety/) (`/wp-json/wp/v2/posts`) zugreifen, die JSON-Daten parsen und Ihr eigenes Skript erstellen, um die Markdown-Dateien selbst zu generieren. Dies ist effektiv für Websites, die intensiv komplexe benutzerdefinierte Felder (wie ACF) verwenden, die nicht vollständig von Plugins verarbeitet werden können.
+   Dies ist eine Methode, bei der Sie mit Python, Node.js usw. auf die WordPress [REST API](https://kenji.blog/de/p/graphql-vs-rest-api-overfetching-type-safety/) (`/wp-json/wp/v2/posts`) zugreifen, die JSON-Daten parsen und Ihr eigenes Skript erstellen, um die Markdown-Dateien selbst zu generieren. Dies ist effektiv für Websites, die intensiv komplexe benutzerdefinierte Felder (wie ACF) verwenden, die nicht vollständig von Plugins verarbeitet werden können.
 3. **Nutzung des wp2hugo-Tools**
    Es gibt auch einen Ansatz, ein in [Go](https://kenji.blog/de/p/programming-languages-history-paradigm-evolution/) geschriebenes CLI-Tool zu verwenden, um direkt von einer WordPress-Export-XML-Datei (WXR) in das Hugo-Format zu konvertieren.
 
@@ -243,7 +223,6 @@ Es ist ineffizient, jedes Mal statische Dateien auf einem lokalen PC zu generier
 Die Grundform einer Konfiguration (YAML-Datei) für die Bereitstellung auf Cloudflare Pages oder GitHub Pages mithilfe von [GitHub Actions](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/) sieht beispielsweise wie folgt aus.
 
 ```yaml
-# Beispiel für .github/workflows/hugo.yml
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # Wenn Themes als Submodule verwaltet werden
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 Durch diese Einrichtung wird eine automatisierte [Pipeline](https://kenji.blog/de/p/cicd-pipeline-github-actions-best-practices/) erstellt, bei der allein die Aktion "Einen Artikel in Markdown schreiben und zu GitHub pushen" ausreicht, um die neueste Website in wenigen Minuten in der Produktionsumgebung zu veröffentlichen.
 
 ---
 
-## 6. SEO und betriebliche Vorteile nach der Migration
+## 6. Änderungen im Betrieb nach der Migration
 
-Website-Betreiber, die die Migration von WordPress zu Hugo abgeschlossen haben, erleben in den meisten Fällen die folgenden drei signifikanten Vorteile.
+Bei einer Migration zu einer statischen Website ändern sich vor allem Auslieferung und Aktualisierung öffentlicher Seiten. Die Auswirkungen hängen von Website und Betriebsabläufen ab.
 
-### 6.1 Drastische Verbesserung der Website-Geschwindigkeit und Core [Web Vitals](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
-Durch den Wegfall von Datenbankabfragen und serverseitigem Rendering wird die Ladezeit von Seiten auf Millisekunden reduziert. Dies führt direkt zu einer deutlichen Verbesserung der "[Core Web Vitals](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)"-Werte (LCP, FID/INP, [CLS](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)), die Google als Ranking-Faktoren verwendet. Ein Rückgang der Absprungrate der Nutzer und eine Verbesserung der SEO-Bewertung sind zu erwarten.
+### 6.1. Ladezeit und Core Web Vitals
 
-### 6.2 Befreiung von Sicherheitsbedrohungen
-Da WordPress weltweit weit verbreitet ist, ist es ein ständiges Ziel von Angriffen. Es bestehen immer Risiken wie Verfälschungen durch das Ausnutzen von Plugin-Schwachstellen oder das Knacken von Logins durch Brute-Force-Angriffe.
-Auf einer mit Hugo generierten statischen Website gibt es jedoch weder eine Datenbank noch eine PHP-Umgebung oder gar einen Verwaltungsbildschirm (Login-Formular). Hacker haben keine Möglichkeit, in den Server einzudringen und die Datenbank umzuschreiben, sodass das Sicherheitsrisiko extrem nahe an Null herankommt.
+Die Auslieferung statischer Dateien über ein CDN kann bei zwischengespeicherten öffentlichen Seiten PHP- und Datenbankarbeit pro Anfrage vermeiden. Ladezeit sowie LCP, INP und CLS hängen jedoch von Netzwerk, Cache, Umfang von Bildern und JavaScript sowie den Endgeräten ab. Die Migration allein garantiert weder bessere Messwerte noch bessere Rankings; messen Sie die Website nach dem Deployment.
 
-### 6.3 Wartungsfreier Betrieb
-Der Betrieb von WordPress erfordert ständige Wartungsarbeiten, einschließlich Updates des Core-Systems, Plugin-Aktualisierungen und das Nachverfolgen von PHP-Versionen. Sie müssen immer die Angst haben, dass die Website aufgrund von Kompatibilitätsproblemen zusammenbricht.
-Bei Hugo müssen Updates des Tools selbst nur bei Bedarf durchgeführt werden, und da der Code der Website selbst aus einer Reihe unabhängiger Textdateien besteht, herrscht das überwältigende Gefühl der Sicherheit, dass "es nicht kaputt geht, selbst wenn man es in Ruhe lässt".
+### 6.2. Sicherheit
 
----
+Wenn WordPress-Laufzeit und Admin-Oberfläche nicht mehr an der Auslieferung öffentlicher Seiten beteiligt sind, kann sich die Angriffsfläche für CMS und Plugins verringern. Risiken bleiben in Build-Umgebung, Abhängigkeiten, Themes, JavaScript, externen APIs und Hosting-Konfiguration. Auch clientseitige Probleme wie XSS und geleakte Zugangsdaten müssen berücksichtigt werden.
+
+### 6.3. Wartung
+
+Der Aufwand für ein ständig laufendes CMS und seine Datenbank kann sinken; Hugo, Themes, Abhängigkeiten, CI/CD-Workflows, Hosting-Konfiguration und Inhalte müssen dennoch gepflegt werden. Eine statische Website ist nicht wartungsfrei; die Arbeit verschiebt sich.
 
 ## 7. Zusammenfassung
 

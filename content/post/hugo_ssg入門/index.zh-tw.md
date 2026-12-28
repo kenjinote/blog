@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. 透過數理模型進行效能評估
 
-從 WordPress 移轉到 Hugo 的最大優勢之一就是效能（顯示速度）的提升。為了定量地理解這一點，我們試著用簡單的數學模型來表現。
+以下是簡化模型，不是實測結果或效能保證。未使用整頁快取時，WordPress 的 TTFB 取決於網路、排隊、PHP、資料庫等因素。由 CDN 快取的靜態檔案可從其交付路徑中移除 PHP 和資料庫處理，但 TTFB 仍受網路和邊緣處理影響；快取未命中時可能需要請求來源站。完整頁面載入還包括資源下載和瀏覽器處理。不要假設普遍適用的 `O(N^k)` 或 `O(1)` 增長關係，也不要假設固定的毫秒數；應測量實際負載。
 
-頁面讀取完成所需的時間（Load Time: $T_{load}$），主要可分為伺服器的回應時間（TTFB: Time To First Byte）與瀏覽器的渲染及資源獲取時間（$T_{render}$）。
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-在動態 CMS（WordPress）的情況下，$T_{ttfb}$ 是以下要素的總和：網路延遲（$T_{network}$）、伺服器端腳本執行時間（$T_{php}$）、資料庫查詢處理時間（$T_{db}$）。
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-在存取集中的狀態（高負載時），$T_{php}$ 與 $T_{db}$ 會呈非線性增加，可能成為整個系統的瓶頸。以數學公式表示，相對於請求數（$N$），會出現如下的回應時間惡化（$k$ 為處理的負擔係數）。
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-另一方面，結合了靜態網站產生器（Hugo）與 CDN 的架構中，不存在伺服器端的動態處理（PHP 或 DB 查詢）。由於內容已被快取在分散於世界各地的邊緣伺服器中，$T_{ttfb}$ 純粹只取決於從客戶端到最近邊緣伺服器的網路延遲（$T_{edge}$）。
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-藉此，$T_{edge} \ll (T_{network} + T_{php} + T_{db})$ 成立，TTFB 將劇烈縮短至幾毫秒到幾十毫秒左右。此外，即使請求數 $N$ 增加，得益於邊緣伺服器的負載平衡功能，回應時間也能保持幾乎固定（$O(1)$）。
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Constant} $$
-
-這就是 Hugo（靜態網站）對流量突增（如爆紅時）具有極高穩健性的數理依據。
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Hugo 的基本結構與運作原理
 
@@ -187,7 +167,7 @@ flowchart LR
 1. **使用 Jekyll Exporter 外掛**
    由於 Hugo 與同為 SSG 的 Jekyll 在資料結構上非常相似，因此使用 WordPress 專用的「Jekyll Exporter」外掛是常見的做法。安裝並執行此外掛後，所有的文章與固定頁面都會被轉換成帶有 Front Matter 的 Markdown 檔案，並與圖片檔案群一起打包成 ZIP 檔供下載。
 2. **利用 WordPress API 自製腳本**
-   這是一種透過 Python 或 Node.js 等呼叫 WordPress 的 [REST API](https://kenji.blog/zh-tw/p/graphql-vs-rest-api-[overfetching](https://kenji.blog/zh-tw/p/graphql-vs-rest-api-overfetching-type-safety/)-type-safety/) (`/wp-json/wp/v2/posts`)，解析 JSON 資料並自行產生 Markdown 檔案的腳本方法。這對大量使用外掛無法完全支援的複雜自訂欄位（如 ACF 等）的網站非常有效。
+   這是一種透過 Python 或 Node.js 等呼叫 WordPress 的 [REST API](https://kenji.blog/zh-tw/p/graphql-vs-rest-api-overfetching-type-safety/) (`/wp-json/wp/v2/posts`)，解析 JSON 資料並自行產生 Markdown 檔案的腳本方法。這對大量使用外掛無法完全支援的複雜自訂欄位（如 ACF 等）的網站非常有效。
 3. **活用 wp2hugo 工具**
    也有利用 [Go](https://kenji.blog/zh-tw/p/programming-languages-history-paradigm-evolution/) 語言等撰寫的 CLI 工具，直接從 WordPress 的匯出 XML 檔（WXR）轉換成 Hugo 格式的方法。
 
@@ -243,7 +223,6 @@ hugo --minify
 例如，使用 [GitHub Actions](https://kenji.blog/zh-tw/p/cicd-pipeline-github-actions-best-practices/) 部署至 Cloudflare Pages 或 GitHub Pages 的設定檔（YAML 檔案）基本形式如下：
 
 ```yaml
-# .github/workflows/hugo.yml 的範例
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # 若透過子模組管理主題時
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 透過這樣的設定，只需執行「用 Markdown 寫文章並 Push 到 GitHub」的動作，幾分鐘後最新的網站就會公開到正式環境，完成了自動化管線。
 
 ---
 
-## 6. 移轉後的 SEO 與營運面的優勢
+## 6. 遷移後的維運變化
 
-完成從 WordPress 移轉至 Hugo 的網站營運者，大多能感受到以下三個顯著的優勢。
+遷移至靜態網站主要改變公開頁面的交付與更新方式。實際效果取決於網站結構和維運方式。
 
-### 6.1 網站速度與 Core [Web Vitals](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) 的劇烈提升
-排除了資料庫查詢與伺服器端渲染後，頁面載入時間縮短至毫秒等級。這將直接帶動 Google 排名因素「[Core Web Vitals](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)」（LCP、FID/INP、[CLS](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)）分數的大幅提升。可以期待使用者跳出率的降低以及 SEO 評價的提升。
+### 6.1. 頁面速度與 Core Web Vitals
 
-### 6.2 擺脫安全威脅
-因為 WordPress 在全世界被廣泛使用，所以總是成為攻擊目標。伴隨著被利用外掛漏洞進行竄改，或是遭到暴力破解突破登入等風險。
-然而，由 Hugo 產生的靜態網站，既沒有資料庫也沒有 PHP 環境，甚至連管理介面（登入表單）都不存在。駭客根本沒有入侵伺服器篡改資料庫的餘地，安全風險幾乎降至極限的零。
+透過 CDN 交付靜態檔案，可以避免快取中的公開頁面每次請求都執行 PHP 和資料庫處理。但速度以及 LCP、INP、CLS 仍取決於網路、快取、圖片和 JavaScript 的大小以及裝置。僅靠遷移不能保證指標或搜尋排名改善；發布後應進行測量。
 
-### 6.3 免維護的營運
-在 WordPress 的營運中，需要不斷進行核心程式升級、外掛更新、跟進 PHP 版本等永無止盡的維護作業。總是需要擔心因相容性問題導致網站崩壞的風險。
-而在 Hugo 的情況，只需要視需求進行工具本身的更新即可，網站程式碼本身是獨立的文字檔案群，因此擁有「放著不管也不會壞」的壓倒性安心感。
+### 6.2. 安全性
 
----
+從公開頁面的交付路徑中移除 WordPress 執行環境和管理介面，可以減少針對 CMS 和外掛的直接攻擊面。但建置環境、相依套件、主題、JavaScript、外部 API 和託管設定仍有風險。XSS 等用戶端問題和憑證外洩也需要處理。
+
+### 6.3. 維護
+
+常駐執行的 CMS 和資料庫維護工作可能減少，但 Hugo、主題、相依套件、CI/CD 工作流程、託管設定和內容仍需維護。靜態網站並非免維護，只是維護內容有所改變。
 
 ## 7. 總結
 

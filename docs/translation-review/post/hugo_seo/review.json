@@ -1,0 +1,918 @@
+{
+  "version": 1,
+  "article": "post/hugo_seo",
+  "reviews": {
+    "post/hugo_seo/index.ar.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.ar.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "8316ed7056386bc9ee7ba6819ab58e0f90297cbd00be2e9b3fd6c15a4a037528",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.de.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.de.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "3f394c8d3c5273c7437c20e6050cf0ee9499c02fb1d89566b40984df2744fbff",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.en.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.en.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "d786214835529d34210d46eaa83653ca3aa084e81b2fca16c9dfae94fa5810b3",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.es.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.es.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "edd5d6e94226824112ef22c06b6341d298986d025789b87553c8d61c19f42c74",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.fr.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.fr.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "9b8dfa5680c0abeab65ff2872895e14df19ae3822dba0f35b12dd216a7a6a20f",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.hi.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.hi.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "9472c16a01613ddec4399eceede191d5b877cdbe33b5ff426637810c39f9bfc8",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.id.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.id.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "eb0fffcdce6b59ab52f8db27416207bbe0b53692e653063eea3b8534de9cd9ae",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.ko.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.ko.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "8af11d43e8b5d3a9c6899531331daa241f960fd24f51604bf92c1c34eb2f56f3",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.pt.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.pt.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "039a29e4629fbb1c02ba102e9c158f96e92ac4c37ad86cf94292e0d238174e6a",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.ru.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.ru.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "3e473ec6e4e7f1e7bb1331c631d64984eb164eed9f81497cafe4b89ea6d64d3c",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.zh-cn.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.zh-cn.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "f213301f3f4b7623d710324fe325ffdf010de23cd59bb0b9953ac878b7f940b9",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    },
+    "post/hugo_seo/index.zh-tw.md": {
+      "source": "post/hugo_seo/index.md",
+      "translation": "post/hugo_seo/index.zh-tw.md",
+      "sourceHash": "bf263c4a2de70e7c2125429d659c59c5b3a4ceaf7aafedca064fa6038a1243d2",
+      "translationHash": "766a5426edd115f6d3c91b59c58135253c67d7b1681f85ba1a047fa7cc662ba7",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Corrected canonicalization, title/snippet and structured-data guarantees, robots defaults, JSON-LD string encoding, aliases versus HTTP redirects, expiry behavior, current Core Web Vitals terminology, and static-hosting TTFB claims. Qualified the traffic model and identified the PageRank equation as an early simplified model. This is not a sentence-by-sentence review of the complete article.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the meaning of the corrected claim blocks in sections 1, 3, and 5–7 across the source and all 12 translations. Prose outside those targeted blocks remains unchecked."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked the translated terms and claims for canonical URLs, snippets, structured data, noindex, aliases, expiryDate, PageRank, and LCP/INP/CLS in the reviewed blocks. Other terminology is not fully audited."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Verified that the traffic estimate and early PageRank equations, symbols, and variable labels are present consistently in all editions. Clarified that the traffic expression is a simplified estimate and PageRank expression is an early simplified model. No numerical examples were executed."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Compared the JSON-LD template and formulas across all editions. Replaced HTML escaping inside JSON strings with jsonify, removed extra quote wrapping, and removed index/follow defaults. Template output was not rendered or executed; other code samples were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Consulted the official Google and Hugo references listed in this evidence for the corrected claims. Local links and the remaining external links in the article were not exhaustively checked."
+        }
+      },
+      "limitations": [
+        "Partial review only: prose outside the corrected claim blocks was not compared sentence by sentence.",
+        "JSON-LD and Hugo templates were not rendered or executed; site build and visual rendering were not performed.",
+        "Local link targets, all article links, code behavior outside the JSON-LD snippet, and image-processing examples remain unverified."
+      ],
+      "references": [
+        {
+          "title": "Google: URL canonicalization",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/canonicalization"
+        },
+        {
+          "title": "Google: Title links",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "title": "Google: Snippets and meta descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "title": "Google: General structured data guidelines",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        },
+        {
+          "title": "Google: Block Search indexing with noindex",
+          "url": "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        },
+        {
+          "title": "Hugo: Aliases",
+          "url": "https://gohugo.io/methods/page/aliases/"
+        },
+        {
+          "title": "Hugo: Page expiry date",
+          "url": "https://gohugo.io/methods/page/expirydate/"
+        },
+        {
+          "title": "Hugo: jsonify",
+          "url": "https://gohugo.io/functions/encoding/jsonify/"
+        }
+      ]
+    }
+  }
+}

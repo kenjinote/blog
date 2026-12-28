@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. Evaluasi Kinerja Menggunakan Model Matematis
 
-Salah satu keuntungan terbesar bermigrasi dari WordPress ke Hugo adalah peningkatan kinerja (kecepatan tampilan). Untuk memahami ini secara kuantitatif, mari kita nyatakan dengan model matematika sederhana.
+Ini model sederhana, bukan hasil pengukuran atau jaminan kinerja. Tanpa cache halaman penuh, TTFB WordPress bergantung pada jaringan, antrean, PHP, basis data, dan faktor lain. Berkas statis yang di-cache CDN menghilangkan pekerjaan PHP dan basis data dari jalur penyajiannya, tetapi TTFB tetap bergantung pada jaringan dan pemrosesan edge; cache miss dapat memerlukan permintaan ke origin. Pemuatan penuh juga mencakup resource dan pekerjaan browser. Jangan menganggap skala universal `O(N^k)` atau `O(1)` maupun nilai milidetik yang tetap; ukur beban sebenarnya.
 
-Waktu hingga pemuatan halaman selesai (Load Time: $T_{load}$) pada dasarnya dibagi menjadi waktu respons server (TTFB: Time To First Byte) dan waktu rendering serta pengambilan sumber daya oleh browser ($T_{render}$).
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-Dalam kasus CMS dinamis (WordPress), $T_{ttfb}$ adalah jumlah dari elemen-elemen berikut: Penundaan jaringan ($T_{network}$), waktu eksekusi skrip di sisi server ($T_{php}$), dan waktu pemrosesan kueri database ($T_{db}$).
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-Dalam kondisi di mana akses terkonsentrasi (beban tinggi), $T_{php}$ dan $T_{db}$ meningkat secara non-linier, dan seluruh sistem dapat menjadi leher botol (bottleneck). Dinyatakan dalam rumus, penurunan waktu respons berikut terjadi sehubungan dengan jumlah permintaan ($N$) (dengan $k$ adalah koefisien overhead pemrosesan).
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-Di sisi lain, dalam arsitektur yang menggabungkan generator situs statis (Hugo) dan CDN, tidak ada pemrosesan dinamis di sisi server (PHP atau kueri DB). Karena konten di-cache di server edge yang didistribusikan di seluruh dunia, $T_{ttfb}$ murni hanya bergantung pada latensi jaringan ($T_{edge}$) dari klien ke server edge terdekat.
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-Sebagai hasilnya, $T_{edge} \ll (T_{network} + T_{php} + T_{db})$ berlaku, dan TTFB dipersingkat secara dramatis dari beberapa milidetik hingga sekitar puluhan milidetik. Selain itu, bahkan jika jumlah permintaan $N$ meningkat, fungsi penyeimbangan beban dari server edge menjaga waktu respons tetap konstan ($O(1)$).
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Constant} $$
-
-Inilah dasar matematis mengapa Hugo (situs statis) sangat kuat terhadap lonjakan lalu lintas (misalnya, ketika menjadi viral).
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Struktur Dasar dan Prinsip Kerja Hugo
 
@@ -187,7 +167,7 @@ Untuk mengeluarkan data WordPress untuk Hugo, cara termudah dan paling dapat dia
 1. **Menggunakan plugin Jekyll Exporter**
    Karena Hugo memiliki struktur data yang sangat mirip dengan Jekyll (yang juga merupakan SSG), merupakan metode umum untuk menggunakan plugin "Jekyll Exporter" untuk WordPress. Saat Anda menginstal dan menjalankan plugin ini, semua postingan dan halaman statis akan diubah menjadi file Markdown dengan Front Matter, dan dapat diunduh sebagai file ZIP bersama dengan kumpulan file gambar.
 2. **Skrip buatan sendiri menggunakan API WordPress**
-   Ini adalah metode untuk membuat skrip sendiri menggunakan Python atau Node.js dll. untuk memanggil [REST API](https://kenji.blog/id/p/graphql-vs-rest-api-[overfetching](https://kenji.blog/id/p/graphql-vs-rest-api-overfetching-type-safety/)-type-safety/) WordPress (`/wp-json/wp/v2/posts`), mengurai data JSON, dan membuat file Markdown sendiri. Ini efektif untuk situs yang banyak menggunakan bidang khusus kompleks (seperti ACF) yang tidak dapat ditangani oleh plugin.
+   Ini adalah metode untuk membuat skrip sendiri menggunakan Python atau Node.js dll. untuk memanggil [REST API](https://kenji.blog/id/p/graphql-vs-rest-api-overfetching-type-safety/) WordPress (`/wp-json/wp/v2/posts`), mengurai data JSON, dan membuat file Markdown sendiri. Ini efektif untuk situs yang banyak menggunakan bidang khusus kompleks (seperti ACF) yang tidak dapat ditangani oleh plugin.
 3. **Memanfaatkan alat wp2hugo**
    Ada juga pendekatan yang menggunakan alat CLI yang ditulis dalam bahasa [Go](https://kenji.blog/id/p/programming-languages-history-paradigm-evolution/) dll. untuk mengubah secara langsung dari file XML ekspor WordPress (WXR) ke format Hugo.
 
@@ -243,7 +223,6 @@ Menghasilkan file statis setiap kali di PC lokal dan mengunggahnya melalui FTP d
 Sebagai contoh, bentuk dasar pengaturan (file YAML) untuk men-deploy ke Cloudflare Pages atau GitHub Pages menggunakan [GitHub Actions](https://kenji.blog/id/p/cicd-pipeline-github-actions-best-practices/) adalah sebagai berikut.
 
 ```yaml
-# Contoh .github/workflows/hugo.yml
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # Jika tema dikelola sebagai submodul
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 Dengan mengatur seperti ini, pipeline otomatisasi telah selesai di mana situs terbaru dipublikasikan ke lingkungan produksi hanya dalam beberapa menit hanya dengan tindakan "menulis artikel di Markdown dan Push ke GitHub".
 
 ---
 
-## 6. Keuntungan SEO dan Operasional setelah Migrasi
+## 6. Perubahan operasional setelah migrasi
 
-Operator situs yang telah menyelesaikan migrasi dari WordPress ke Hugo sering menyadari tiga keuntungan signifikan berikut:
+Migrasi ke situs statis terutama mengubah cara halaman publik disajikan dan diperbarui. Dampaknya bergantung pada situs dan praktik operasionalnya.
 
-### 6.1 Peningkatan Drastis pada Kecepatan Situs dan Core [Web Vitals](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
-Sebagai hasil dari penghapusan kueri database dan rendering sisi server, waktu pemuatan halaman berkurang hingga hitungan milidetik. Ini secara langsung mengarah pada peningkatan skor "[Core Web Vitals](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)" (LCP, FID/INP, [CLS](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) yang substansial yang merupakan faktor peringkat Google. Anda dapat mengharapkan penurunan rasio pentalan (bounce rate) pengguna dan peningkatan penilaian SEO.
+### 6.1. Kecepatan halaman dan Core Web Vitals
 
-### 6.2 Bebas dari Ancaman Keamanan
-Karena WordPress digunakan secara luas di seluruh dunia, ia sering menjadi target serangan. Selalu ada risiko kerusakan dengan memanfaatkan kerentanan plugin, maupun pembobolan login melalui serangan brute force.
-Namun, situs statis yang dihasilkan oleh Hugo tidak memiliki database, tidak ada lingkungan PHP, bahkan tidak memiliki dasbor manajemen (formulir login). Tidak ada ruang bagi peretas (hacker) untuk menyusup ke server dan memodifikasi database, sehingga risiko keamanan diturunkan mendekati nol hingga batas maksimal.
+Penyajian berkas statis melalui CDN dapat menghilangkan pekerjaan PHP dan basis data pada setiap permintaan untuk halaman publik yang di-cache. Namun, kecepatan serta LCP, INP, dan CLS bergantung pada jaringan, perilaku cache, ukuran gambar dan JavaScript, serta perangkat. Migrasi saja tidak menjamin metrik atau peringkat pencarian yang lebih baik; ukur situs setelah deployment.
 
-### 6.3 Operasi Bebas Pemeliharaan (Maintenance-free)
-Dalam menjalankan WordPress, pekerjaan pemeliharaan yang konstan sangat diperlukan, seperti memutakhirkan inti WordPress, memperbarui plugin, dan mengikuti versi PHP. Anda harus selalu khawatir akan risiko situs menjadi rusak karena masalah kompatibilitas.
-Dalam kasus Hugo, alat itu sendiri hanya perlu diperbarui jika perlu, dan kode situs itu sendiri adalah kumpulan file teks independen, yang memberikan rasa aman yang luar biasa bahwa situs "tidak akan rusak bahkan jika dibiarkan".
+### 6.2. Keamanan
 
----
+Mengeluarkan runtime dan antarmuka admin WordPress dari jalur penyajian halaman publik dapat mengurangi paparan terhadap serangan pada CMS dan pluginnya. Risiko tetap ada pada lingkungan build, dependensi, tema, JavaScript, API eksternal, dan konfigurasi hosting. Masalah sisi klien seperti XSS dan kredensial yang bocor juga perlu ditangani.
+
+### 6.3. Pemeliharaan
+
+Pemeliharaan CMS yang selalu berjalan dan basis datanya mungkin berkurang, tetapi Hugo, tema, dependensi, alur kerja CI/CD, konfigurasi hosting, dan konten tetap harus dirawat. Situs statis bukan berarti bebas pemeliharaan; jenis pekerjaannya berubah.
 
 ## 7. Kesimpulan
 

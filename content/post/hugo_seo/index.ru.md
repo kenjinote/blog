@@ -26,6 +26,8 @@ Hugo — это один из самых быстрых в мире генера
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+Это упрощённая оценка: она предполагает оценочные значения объёма поиска и CTR для каждой позиции и не предсказывает и не гарантирует реальный трафик.
+
 - $V_i$ : Ежемесячный объем поиска для ключевого слова $i$
 - $R_i$ : Позиция в поиске для ключевого слова $i$
 - $CTR(R_i)$ : Показатель кликабельности на позиции $R_i$
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 Среди них позиция в поиске $R_i$ зависит от многих факторов, таких как качество контента и обратные ссылки (PageRank), но первоначальный алгоритм PageRank от Google моделируется следующим образом:
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+Это упрощённая форма ранней модели PageRank, а не описание современных систем ранжирования Google.
 
 - $PR(u)$ : PageRank страницы $u$
 - $d$ : Коэффициент затухания (обычно 0.85)
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. Настройка базовых метаданных: Title, Description, Canonical URL
 
-Самыми основными тегами, помогающими поисковым системам понять содержимое страницы, являются `<title>` и `<meta name="description">`. Кроме того, во избежание штрафов за дублирование контента обязателен тег `<link rel="canonical">`.
+Используйте `<title>` и `<meta name="description">`, чтобы описать страницу для поисковых систем. Google может переписать ссылку заголовка и сниппет. `<link rel="canonical">` может обозначить предпочтительный URL среди похожих или дублирующихся страниц; он не обязателен для предотвращения санкции за дублирование контента.
 
 ### 3.1. Пример настройки Frontmatter
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # Явный
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- Управление роботами (например, запрет индексации) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- Схема BreadcrumbList -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-При развертывании строк в JSON-LD важно использовать `htmlEscape` (или `jsonify`), чтобы предотвратить поломку двойных кавычек. Это позволяет избежать синтаксических ошибок JSON независимо от того, какие символы используются во Frontmatter.
+Для каждой динамической строки JSON используйте jsonify и не заключайте результат в дополнительные кавычки. Одного HTML-экранирования недостаточно для корректного JSON; проверьте сформированный JSON.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. Производительность сайта и Core [Web Vitals](https://kenji.blog/ru/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-В SEO **скорость загрузки страницы** так же важна, как и оптимизация тегов. Google учитывает показатели [Core Web Vitals](https://kenji.blog/ru/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) (LCP, FID/INP, [CLS](https://kenji.blog/ru/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) в качестве факторов ранжирования.
+Core Web Vitals относятся к сигналам качества страницы, которые учитывают системы Google, но не гарантируют определённую позицию. Текущие показатели — LCP, INP и CLS.
 
 Хотя Hugo, будучи статическим сайтом, изначально обладает отличным показателем TTFB (Time to First Byte), для блогов с большим количеством изображений их оптимизация обязательна. Используя мощные функции обработки изображений (Image Processing) Hugo в сочетании с Frontmatter, вы можете автоматизировать изменение размера и конвертацию в форматы нового поколения (например, WebP) во время сборки.
 
 Например, можно создать шорткод, который автоматически генерирует изображение в формате WebP на стороне шаблона из пути к изображению, указанного во Frontmatter. Это может значительно повысить SEO-оценку.
 
 ---
+
+### Важные ограничения
+
+Google может сформировать ссылки заголовков и сниппеты по содержимому страницы и не использовать метаописание в исходном виде.
+
+Заголовки страниц, метаописания и структурированные данные могут помочь поисковым системам, но не гарантируют более высоких позиций, расширенных результатов или роста числа кликов. Тег canonical служит сигналом для объединения похожих URL; дублированный контент обычно не является нарушением, за которое полагается санкция. По умолчанию Hugo создаёт для aliases страницы с meta-refresh, а не HTTP-ответы 301 или 308. Если нужен код перенаправления, настройте редирект на стороне хостинга. expiryDate по умолчанию исключает страницу из последующих сборок Hugo, но уже опубликованный файл может остаться, если процесс развёртывания его не удаляет. Старый контент сам по себе не снижает общую оценку сайта. Текущие Core Web Vitals — LCP, INP и CLS; хорошие показатели не гарантируют более высоких позиций. Статический сайт также не гарантирует низкий TTFB: важны хостинг, маршрутизация и кэширование.
 
 ## 8. Заключение
 

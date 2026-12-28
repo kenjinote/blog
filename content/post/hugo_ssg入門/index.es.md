@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. Evaluación del rendimiento mediante modelos matemáticos
 
-Uno de los mayores beneficios de migrar de WordPress a Hugo es la mejora en el rendimiento (velocidad de carga). Para entender esto cuantitativamente, expresémoslo con un modelo matemático simple.
+Son modelos simplificados, no mediciones ni garantías de rendimiento. Sin caché de página completa, la TTFB de WordPress depende de la red, las colas, PHP, la base de datos y otros factores. Un archivo estático almacenado en una CDN elimina PHP y la base de datos de su ruta de entrega, pero la TTFB sigue dependiendo de la red y del nodo de borde; un fallo de caché puede requerir una solicitud al origen. La carga completa también incluye recursos y trabajo del navegador. No suponga escalas universales `O(N^k)` o `O(1)` ni un valor fijo en milisegundos; mida la carga real.
 
-El tiempo hasta que se completa la carga de una página (Load Time: $T_{load}$) se divide principalmente en el tiempo de respuesta del servidor (TTFB: Time To First Byte) y el tiempo de renderizado y obtención de recursos por parte del navegador ($T_{render}$).
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-En el caso de un CMS dinámico (WordPress), $T_{ttfb}$ es la suma de los siguientes elementos: latencia de la red ($T_{network}$), tiempo de ejecución del script del lado del servidor ($T_{php}$) y tiempo de procesamiento de consultas a la base de datos ($T_{db}$).
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-En un estado de accesos concentrados (alta carga), $T_{php}$ y $T_{db}$ aumentan de manera no lineal, y el sistema en su conjunto puede convertirse en un cuello de botella. Expresado en una fórmula, con respecto al número de solicitudes ($N$), se observa el siguiente deterioro en el tiempo de respuesta ($k$ es el coeficiente de sobrecarga de procesamiento).
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-Por otro lado, en una arquitectura que combina un generador de sitios estáticos (Hugo) y una CDN, no existe un procesamiento dinámico del lado del servidor (PHP o consultas DB). Dado que el contenido se almacena en caché en servidores de borde distribuidos por todo el mundo, $T_{ttfb}$ depende puramente de la latencia de la red desde el cliente hasta el servidor de borde más cercano ($T_{edge}$).
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-Con esto, se cumple $T_{edge} \ll (T_{network} + T_{php} + T_{db})$, y el TTFB se reduce drásticamente desde varios cientos de milisegundos a unas pocas decenas de milisegundos. Además, incluso si aumenta el número de solicitudes $N$, el tiempo de respuesta se mantiene casi constante ($O(1)$) debido a la función de equilibrio de carga de los servidores de borde.
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Constant} $$
-
-Esta es la base matemática por la cual Hugo (un sitio estático) es extremadamente robusto contra picos de tráfico (como cuando el contenido se vuelve viral).
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Estructura básica y principios de funcionamiento de Hugo
 
@@ -243,7 +223,6 @@ Generar archivos estáticos localmente cada vez y subirlos por FTP, etc., es ine
 Por ejemplo, la forma básica de una configuración (archivo YAML) para implementar en Cloudflare Pages o GitHub Pages usando [GitHub Actions](https://kenji.blog/es/p/cicd-pipeline-github-actions-best-practices/) es la siguiente:
 
 ```yaml
-# Ejemplo de .github/workflows/hugo.yml
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # Si los temas se administran como submódulos
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 Configurándolo de esta manera, se completará un canal de automatización en el que solo con "escribir un artículo en Markdown y hacer Push a GitHub", el sitio más reciente se publicará en el entorno de producción en unos pocos minutos.
 
 ---
 
-## 6. Beneficios de SEO y operativos tras la migración
+## 6. Cambios operativos tras la migración
 
-Los administradores de sitios que han completado la migración de WordPress a Hugo a menudo notan los tres siguientes beneficios significativos.
+La migración a un sitio estático cambia principalmente la forma de servir y actualizar las páginas públicas. Los efectos dependen del sitio y de su operación.
 
-### 6.1 Mejora drástica de la velocidad del sitio y los Core [Web Vitals](https://kenji.blog/es/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
-Como resultado de eliminar las consultas a la base de datos y la renderización en el servidor, el tiempo de carga de la página se reduce a milisegundos. Esto se traduce directamente en una mejora masiva de las puntuaciones de "[Core Web Vitals](https://kenji.blog/es/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)" (LCP, FID/INP, [CLS](https://kenji.blog/es/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)), que son factores de clasificación de Google. Se puede esperar una reducción en la tasa de rebote de los usuarios y una mejora en la evaluación del SEO.
+### 6.1. Velocidad y Core Web Vitals
 
-### 6.2 Liberación de amenazas de seguridad
-Dado que WordPress se usa ampliamente en todo el mundo, siempre es objeto de ataques. Siempre existe el riesgo de manipulación de vulnerabilidades de plugins e intentos de inicio de sesión por ataques de fuerza bruta.
-Sin embargo, un sitio estático generado por Hugo no tiene base de datos, entorno PHP ni pantalla de administración (formulario de inicio de sesión). No hay espacio para que un hacker ingrese al servidor y reescriba la base de datos, con lo que los riesgos de seguridad se acercan a cero al máximo.
+Servir archivos estáticos desde una CDN puede eliminar el trabajo de PHP y de la base de datos por solicitud en páginas públicas almacenadas en caché. Sin embargo, la velocidad y LCP, INP y CLS dependen de la red, la caché, el peso de imágenes y JavaScript, y los dispositivos. La migración por sí sola no garantiza mejores métricas ni posiciones; mida el sitio después de publicarlo.
 
-### 6.3 Operación libre de mantenimiento
-La operación de WordPress requiere tareas de mantenimiento continuas, como la actualización del propio núcleo, la actualización de plugins y el seguimiento de las versiones de PHP. Siempre hay que temer el riesgo de que el sitio se rompa debido a problemas de compatibilidad.
-En el caso de Hugo, solo necesitas actualizar la herramienta en sí cuando sea necesario, y dado que el código del sitio está compuesto de archivos de texto independientes, ofrece la abrumadora tranquilidad de saber que "no se romperá aunque lo dejes desatendido".
+### 6.2. Seguridad
 
----
+Retirar el entorno de ejecución y la interfaz de administración de WordPress de la entrega de páginas públicas puede reducir la exposición a ataques contra el CMS y sus plugins. Persisten riesgos en el entorno de compilación, las dependencias, los temas, JavaScript, las API externas y la configuración del alojamiento. También hay que atender problemas del lado del cliente, como XSS, y las credenciales expuestas.
+
+### 6.3. Mantenimiento
+
+Puede reducirse el mantenimiento de un CMS en ejecución y su base de datos, pero Hugo, los temas, las dependencias, los flujos CI/CD, la configuración del alojamiento y el contenido siguen necesitando mantenimiento. Un sitio estático no está libre de mantenimiento; cambia el tipo de trabajo.
 
 ## 7. Resumen
 

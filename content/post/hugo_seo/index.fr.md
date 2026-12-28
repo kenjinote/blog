@@ -26,6 +26,8 @@ Ceci peut être exprimé par la formule suivante :
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+Il s’agit d’une estimation simplifiée : elle suppose des estimations du volume de recherche et du CTR pour chaque position, et ne prédit ni ne garantit le trafic réel.
+
 - $V_i$ : Volume de recherche mensuel pour le mot-clé $i$
 - $R_i$ : Classement de recherche pour le mot-clé $i$
 - $CTR(R_i)$ : Taux de clics au classement $R_i$
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 Parmi ces éléments, le classement de recherche $R_i$ dépend de nombreux facteurs tels que la qualité du contenu et les backlinks (PageRank), mais l'algorithme initial de PageRank de Google est modélisé comme suit :
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+Il s’agit d’une forme simplifiée d’un ancien modèle PageRank, et non d’une description des systèmes de classement actuels de Google.
 
 - $PR(u)$ : PageRank de la page $u$
 - $d$ : Facteur d'amortissement (généralement 0,85)
@@ -66,7 +70,7 @@ Ainsi, les valeurs définies dans le frontmatter sont transmises à `head.html` 
 
 ## 3. Configuration des métadonnées de base : Titre, Description, URL canonique
 
-Les balises les plus fondamentales pour que les moteurs de recherche comprennent le contenu de la page sont `<title>` et `<meta name="description">`. De plus, `<link rel="canonical">` est essentiel pour éviter les pénalités de contenu dupliqué.
+Utilisez `<title>` et `<meta name="description">` pour décrire la page aux moteurs de recherche. Google peut réécrire le lien de titre et l’extrait. `<link rel="canonical">` peut indiquer l’URL préférée parmi des pages similaires ou dupliquées ; il n’est pas nécessaire pour éviter une pénalité liée au contenu dupliqué.
 
 ### 3.1. Exemple de configuration du frontmatter
 
@@ -109,10 +113,9 @@ Nous créons un template HTML pour afficher correctement ces variables.
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- Contrôle des robots (ex. désactivation de l'indexation) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ Nous utilisons des variables telles que `.Date` et `.Lastmod` du frontmatter pou
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- Schéma BreadcrumbList -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ Nous utilisons des variables telles que `.Date` et `.Lastmod` du frontmatter pou
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ Nous utilisons des variables telles que `.Date` et `.Lastmod` du frontmatter pou
 {{ end }}
 ```
 
-Lors du déploiement de chaînes de caractères dans JSON-LD, il est important d'utiliser `htmlEscape` (ou `jsonify`) pour éviter la destruction par des guillemets doubles. Cela permet d'éviter les erreurs de syntaxe JSON, quels que soient les symboles utilisés dans le frontmatter.
+Utilisez jsonify pour chaque chaîne JSON dynamique, sans ajouter de guillemets autour du résultat. L’échappement HTML seul ne garantit pas un JSON valide ; validez le JSON rendu.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. Performances du site et Core [Web Vitals](https://kenji.blog/fr/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-En SEO, la **vitesse de chargement de la page** est tout aussi importante que l'optimisation des balises. Google a intégré les [Core Web Vitals](https://kenji.blog/fr/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) (LCP, FID/INP, [CLS](https://kenji.blog/fr/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) en tant que facteurs de classement.
+Les Core Web Vitals font partie des signaux d’expérience de page pris en compte par les systèmes de Google, mais ne garantissent pas un classement précis. Les métriques actuelles sont LCP, INP et CLS.
 
 Hugo, en tant que site statique, a naturellement un excellent TTFB (Time to First Byte), mais pour les blogs utilisant beaucoup d'images, l'optimisation de ces dernières est indispensable. En combinant les puissantes fonctionnalités de traitement d'images de Hugo (Image Processing) avec le frontmatter, vous pouvez automatiser la conversion vers des formats de nouvelle génération (comme WebP) et le redimensionnement lors de la compilation.
 
 Par exemple, il est possible de créer un shortcode qui génère automatiquement des images WebP du côté du template à partir du chemin de l'image spécifié dans le frontmatter. Cela peut améliorer considérablement l'évaluation SEO.
 
 ---
+
+### Limites importants
+
+Google peut générer les liens de titre et les extraits à partir du contenu de la page et ne pas reprendre la méta-description telle quelle.
+
+Les titres, les méta-descriptions et les données structurées peuvent aider les moteurs de recherche, mais ne garantissent ni un meilleur classement, ni des résultats enrichis, ni davantage de clics. Une balise canonical est un signal de regroupement d’URL similaires ; les contenus dupliqués ne constituent généralement pas une infraction entraînant une pénalité. Par défaut, Hugo génère pour les aliases des pages avec meta-refresh, et non des réponses HTTP 301 ou 308. Utilisez une redirection côté hébergeur si un code d’état est nécessaire. expiryDate exclut une page des prochaines compilations Hugo par défaut, mais un fichier déjà déployé peut rester en ligne si le déploiement ne le supprime pas. Un contenu ancien ne réduit pas automatiquement une note globale du site. Les Core Web Vitals actuels sont LCP, INP et CLS ; de bons résultats ne garantissent pas un meilleur classement. Un site statique ne garantit pas non plus un TTFB faible : l’hébergement, le routage et le cache comptent.
 
 ## 8. Conclusion
 

@@ -26,6 +26,8 @@ Mathematisch ausgedrückt sieht dies wie folgt aus:
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+Dies ist ein vereinfachtes Schätzmodell. Es setzt geschätztes Suchvolumen und eine CTR je Position voraus und sagt den tatsächlichen Traffic nicht zuverlässig voraus.
+
 - $V_i$ : Monatliches Suchvolumen für Keyword $i$
 - $R_i$ : Suchranking für Keyword $i$
 - $CTR(R_i)$ : Klickrate beim Ranking $R_i$
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 Dabei hängt das Suchranking $R_i$ von vielen Faktoren wie der Qualität des Inhalts und Backlinks (PageRank) ab. Der frühe PageRank-Algorithmus von Google wird jedoch wie folgt modelliert:
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+Dies ist eine vereinfachte Form des frühen PageRank-Modells und keine Beschreibung des heutigen Google-Rankings.
 
 - $PR(u)$ : PageRank von Seite $u$
 - $d$ : Dämpfungsfaktor (normalerweise 0,85)
@@ -66,7 +70,7 @@ Auf diese Weise werden die im Frontmatter festgelegten Werte als Variablen wie `
 
 ## 3. Grundlegende Metadaten-Einstellungen: Title, Description, Canonical URL
 
-Die grundlegendsten Tags für Suchmaschinen zum Verständnis des Seiteninhalts sind `<title>` und `<meta name="description">`. Darüber hinaus ist auch `<link rel="canonical">` unerlässlich, um Abstrafungen für doppelten Content (Duplicate Content) zu vermeiden.
+`<title>` und `<meta name="description">` beschreiben die Seite für Suchmaschinen. Google kann Titel-Link und Snippet neu formulieren. `<link rel="canonical">` kann die bevorzugte URL unter ähnlichen oder doppelten Seiten signalisieren, ist aber nicht erforderlich, um eine Strafe für doppelte Inhalte zu vermeiden.
 
 ### 3.1. Beispiel für Frontmatter-Einstellungen
 
@@ -109,10 +113,9 @@ Wir erstellen ein HTML-Template, um diese Variablen korrekt auszugeben.
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- Roboter-Steuerung (z.B. Indexierungsverbot) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ Unter Verwendung von Variablen aus dem Frontmatter wie `.Date` und `.Lastmod` wi
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ Unter Verwendung von Variablen aus dem Frontmatter wie `.Date` und `.Lastmod` wi
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ Unter Verwendung von Variablen aus dem Frontmatter wie `.Date` und `.Lastmod` wi
 {{ end }}
 ```
 
-Beim Ersetzen von Zeichenfolgen innerhalb von JSON-LD ist es wichtig, `htmlEscape` (oder `jsonify`) zu verwenden, um zu verhindern, dass doppelte Anführungszeichen beschädigt werden. Dadurch werden JSON-Syntaxfehler vermieden, unabhängig davon, welche Symbole im Frontmatter verwendet werden.
+Verwenden Sie jsonify für jeden dynamischen JSON-String und setzen Sie dessen Ausgabe nicht zusätzlich in Anführungszeichen. HTML-Escaping allein garantiert kein gültiges JSON; prüfen Sie das gerenderte JSON.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. Website-Leistung und Core [Web Vitals](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-In der SEO ist die **Seitenladezeit** genauso wichtig wie die Optimierung von Tags. Google bezieht die [Core Web Vitals](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) (LCP, FID/INP, [CLS](https://kenji.blog/de/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) als Ranking-Faktoren mit ein.
+Core Web Vitals gehören zu den Signalen zur Seitenerfahrung, die Googles Systeme berücksichtigen; sie garantieren jedoch kein bestimmtes Ranking. Die aktuellen Messwerte sind LCP, INP und CLS.
 
 Da Hugo eine statische Website ist, ist die TTFB (Time to First Byte) von Natur aus hervorragend, aber bei Blogs, die viele Bilder verwenden, ist eine Bildoptimierung unerlässlich. Durch die Kombination von Hugos leistungsstarken Bildverarbeitungsfunktionen (Image Processing) mit dem Frontmatter können Konvertierungen in Next-Gen-Formate (wie WebP) und Größenänderungen während des Builds automatisiert werden.
 
 Beispielsweise können Sie einen Shortcode erstellen, der auf der Vorlagenseite automatisch ein WebP-Bild aus dem im Frontmatter angegebenen Bildpfad generiert. Dadurch kann die SEO-Bewertung dramatisch gesteigert werden.
 
 ---
+
+### Wichtige Einschränkungen
+
+Google kann Titel und Snippet aus dem Seiteninhalt neu erstellen und die Meta-Beschreibung unverändert ignorieren.
+
+Seitentitel, Meta-Beschreibungen und strukturierte Daten können Suchmaschinen helfen, garantieren aber weder bessere Rankings noch Rich Results oder mehr Klicks. Ein Canonical-Link ist ein Signal zur Zusammenführung ähnlicher URLs; doppelte Inhalte sind normalerweise kein Verstoß, der eine Strafe auslöst. Hugo erzeugt für Aliases standardmäßig Seiten mit Meta-Refresh, keine HTTP-Weiterleitung mit Status 301 oder 308. Für einen Statuscode ist eine Weiterleitung beim Hosting nötig. expiryDate schließt eine Seite standardmäßig aus späteren Builds aus; bereits veröffentlichte Dateien können jedoch bestehen bleiben, wenn der Deployment-Schritt sie nicht entfernt. Alte Inhalte senken nicht automatisch die Bewertung der gesamten Website. Die aktuellen Core Web Vitals sind LCP, INP und CLS; gute Werte garantieren kein höheres Ranking. Eine statische Website garantiert außerdem keine niedrige TTFB, da Hosting, Routing und Cache eine Rolle spielen.
 
 ## 8. Zusammenfassung
 

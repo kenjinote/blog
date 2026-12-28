@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. 数理モデルによるパフォーマンス評価
 
-WordPressからHugoへの移行における最大のメリットの一つはパフォーマンス（表示速度）の向上です。これを定量的に理解するために、簡単な数式モデルで表現してみましょう。
+以下は構成を考えるための簡略モデルで、実測値や性能保証ではありません。フルページキャッシュがないWordPressのTTFBは、ネットワーク、待ち行列、PHP、DBなどに左右されます。CDNにキャッシュされた静的ファイルではPHP/DB処理を配信経路から除けますが、TTFBはネットワーク、エッジ処理、キャッシュミス時のオリジン応答にも左右されます。ページ全体の読込にはリソース取得やブラウザー処理も影響します。一般的な`O(N^k)`や`O(1)`の増加則、固定のミリ秒値は仮定せず、対象環境で測定してください。
 
-ページの読み込みが完了するまでの時間（Load Time: $T_{load}$）は、主にサーバーの応答時間（TTFB: Time To First Byte）と、ブラウザによるレンダリング・リソース取得時間（$T_{render}$）に大別されます。
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-動的CMS（WordPress）の場合、$T_{ttfb}$ は以下の要素の和になります。ネットワーク遅延（$T_{network}$）、サーバー側のスクリプト実行時間（$T_{php}$）、データベースのクエリ処理時間（$T_{db}$）です。
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-アクセスが集中した状態（高負荷時）においては、$T_{php}$ と $T_{db}$ は非線形に増加し、システム全体がボトルネックとなる可能性があります。数式で表すと、リクエスト数（$N$）に対して以下のような応答時間の悪化が見られます（$k$ は処理のオーバーヘッド係数）。
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-一方、静的サイトジェネレーター（Hugo）とCDNを組み合わせたアーキテクチャでは、サーバーサイドの動的処理（PHPやDBクエリ）が存在しません。コンテンツは世界中に分散配置されたエッジサーバーにキャッシュされているため、$T_{ttfb}$ は純粋にクライアントから最も近いエッジサーバーまでのネットワーク遅延（$T_{edge}$）のみに依存します。
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-これにより、$T_{edge} \ll (T_{network} + T_{php} + T_{db})$ が成立し、TTFBは数ミリ秒から数十ミリ秒程度へと劇的に短縮されます。また、リクエスト数 $N$ が増加してもエッジサーバーの負荷分散機能により応答時間はほぼ一定（$O(1)$）を保ちます。
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Constant} $$
-
-これが、Hugo（静的サイト）がトラフィックのスパイク（バズった時など）に対して極めて堅牢である数理的な根拠となります。
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Hugoの基本構造と動作原理
 
@@ -187,7 +167,7 @@ WordPressのデータをHugo用に出力するためには、専用のプラグ�
 1. **Jekyll Exporterプラグインの利用**
    Hugoは同じSSGであるJekyllとデータ構造が非常に似ているため、WordPress用の「Jekyll Exporter」プラグインを使用するのが一般的な手法です。このプラグインをインストールして実行すると、すべての投稿・固定ページがFront Matter付きのMarkdownファイルに変換され、画像ファイル群と共にZIPファイルとしてダウンロードできます。
 2. **WordPress APIを利用した自作スクリプト**
-   PythonやNode.js等でWordPressの[REST API](https://kenji.blog/p/graphql-vs-rest-api-[overfetching](https://kenji.blog/p/graphql-vs-rest-api-overfetching-type-safety/)-type-safety/) (`/wp-json/wp/v2/posts`) を叩き、JSONデータを解析して自前でMarkdownファイルを生成するスクリプトを作成する方法です。プラグインでは対応しきれない複雑なカスタムフィールド（ACF等）を多用しているサイトで有効です。
+   PythonやNode.js等でWordPressの[REST API](https://kenji.blog/p/graphql-vs-rest-api-overfetching-type-safety//) (`/wp-json/wp/v2/posts`) を叩き、JSONデータを解析して自前でMarkdownファイルを生成するスクリプトを作成する方法です。プラグインでは対応しきれない複雑なカスタムフィールド（ACF等）を多用しているサイトで有効です。
 3. **wp2hugo ツールの活用**
    [Go](https://kenji.blog/p/programming-languages-history-paradigm-evolution/)言語などで書かれたCLIツールを利用して、WordPressのエクスポートXMLファイル（WXR）から直接Hugo形式へ変換するアプローチもあります。
 
@@ -243,7 +223,6 @@ hugo --minify
 例えば、[GitHub Actions](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)を利用してCloudflare PagesやGitHub Pagesへデプロイする設定（YAMLファイル）の基本形は以下のようになります。
 
 ```yaml
-# .github/workflows/hugo.yml の例
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # テーマをサブモジュールで管理している場合
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 このように設定することで、「Markdownで記事を書いてGitHubへPushする」というアクションだけで、数分後には最新のサイトが本番環境へ公開される自動化[パイプライン](https://kenji.blog/p/cicd-pipeline-github-actions-best-practices/)が完成します。
 
 ---
 
-## 6. 移行後のSEOと運用面のメリット
+## 6. 移行後の運用上の変化
 
-WordPressからHugoへの移行を完了したサイト運営者は、多くの場合、以下の3つの顕著なメリットを実感します。
+静的サイトへの移行で変わるのは、主に公開ページの配信と更新の仕組みです。効果はサイト構成や運用方法によって異なります。
 
-### 6.1 サイトスピードとCore [Web Vitals](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)の劇的な向上
-データベースクエリやサーバーサイドのレンダリングが排除された結果、ページのロード時間はミリ秒単位まで短縮されます。これはGoogleのランキング要因である「[Core Web Vitals](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)」（LCP, FID/INP, [CLS](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)）スコアの大幅な向上に直結します。ユーザーの直帰率の低下と、SEO評価の向上が期待できます。
+### 6.1. 表示速度とCore Web Vitals
 
-### 6.2 セキュリティ脅威からの解放
-WordPressは世界中で広く使われているため、常に攻撃対象となっています。プラグインの[脆弱性](https://kenji.blog/p/web-application-vulnerability-owasp-top-10/)を突かれた改ざんや、ブルートフォース攻撃によるログイン突破などのリスクがつきまといます。
-しかし、Hugoによって生成された静的サイトにはデータベースもPHP環境も、管理画面（ログインフォーム）すら存在しません。ハッカーがサーバーに侵入してデータベースを書き換える余地がなく、セキュリティリスクは極限までゼロに近づきます。
+静的ファイルをCDNから配信すると、キャッシュされた公開ページではリクエストごとのPHPやDB処理を省けます。ただし、表示速度やLCP・INP・CLSは、ネットワーク、キャッシュ、画像やJavaScriptの量、端末などに左右されます。移行だけで指標や検索順位が改善するとは限らないため、公開後に実測してください。
 
-### 6.3 メンテナンスフリーな運用
-WordPressの運用では、本体のバージョンアップ、プラグインの更新、PHPバージョンの追従など、絶え間ないメンテナンス作業が必要です。互換性問題によりサイトが壊れるリスクに常に怯える必要があります。
-Hugoの場合、ツール自体のアップデートは必要に応じて行うだけで良く、サイトのコード自体は独立したテキストファイル群であるため、「放置していても壊れない」という圧倒的な安心感があります。
+### 6.2. セキュリティ
 
----
+公開ページの配信からWordPressの実行環境や管理画面を外すことで、CMS本体やプラグインを直接狙う攻撃面を減らせる場合があります。一方で、ビルド環境、依存パッケージ、テーマ、JavaScript、外部API、ホスティング設定のリスクは残ります。XSSなどのクライアント側の問題や、認証情報の漏えいにも対策が必要です。
+
+### 6.3. メンテナンス
+
+WordPressのような常時稼働CMSの更新やデータベース運用は減らせますが、Hugo本体、テーマ、依存関係、CI/CDワークフロー、ホスティング設定、コンテンツの保守は続きます。静的サイトはメンテナンス不要ではなく、保守対象が変わります。
 
 ## 7. まとめ
 

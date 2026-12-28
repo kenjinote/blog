@@ -26,6 +26,8 @@ Ini dapat dinyatakan dalam rumus berikut:
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+Ini adalah perkiraan sederhana: model ini mengasumsikan estimasi volume pencarian dan CTR untuk tiap posisi, serta tidak memprediksi atau menjamin trafik sebenarnya.
+
 - $V_i$ : Volume pencarian bulanan untuk kata kunci $i$
 - $R_i$ : Peringkat pencarian untuk kata kunci $i$
 - $CTR(R_i)$ : Rasio klik-tayang (CTR) pada peringkat $R_i$
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 Dari faktor-faktor ini, peringkat pencarian $R_i$ bergantung pada banyak faktor seperti kualitas konten dan backlink (PageRank), tetapi algoritma PageRank awal Google dimodelkan sebagai berikut:
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+Ini adalah bentuk sederhana dari model PageRank awal, bukan gambaran sistem pemeringkatan Google saat ini.
 
 - $PR(u)$ : PageRank dari halaman $u$
 - $d$ : Faktor redaman (Damping factor, biasanya 0.85)
@@ -66,7 +70,7 @@ Dengan cara ini, nilai yang ditetapkan di frontmatter diteruskan ke `head.html` 
 
 ## 3. Pengaturan Metadata Dasar: Title, Description, Canonical URL
 
-Tag paling dasar agar mesin pencari memahami konten halaman Anda adalah `<title>` dan `<meta name="description">`. Selain itu, `<link rel="canonical">` juga wajib ada untuk menghindari hukuman karena konten duplikat.
+Gunakan `<title>` dan `<meta name="description">` untuk menjelaskan halaman kepada mesin pencari. Google dapat menulis ulang tautan judul dan cuplikan. `<link rel="canonical">` dapat memberi sinyal URL pilihan di antara halaman serupa atau duplikat; tag ini tidak wajib untuk menghindari penalti konten duplikat.
 
 ### 3.1. Contoh Pengaturan Frontmatter
 
@@ -109,10 +113,9 @@ Kami akan membuat template HTML untuk mengeluarkan variabel-variabel ini dengan 
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- Kontrol Robot (mis. pengaturan tolak indeks) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ Memanfaatkan variabel frontmatter seperti `.Date` dan `.Lastmod`, JSON-LD dihasi
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- Skema BreadcrumbList -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ Memanfaatkan variabel frontmatter seperti `.Date` dan `.Lastmod`, JSON-LD dihasi
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Beranda",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ Memanfaatkan variabel frontmatter seperti `.Date` dan `.Lastmod`, JSON-LD dihasi
 {{ end }}
 ```
 
-Saat memperluas string di dalam JSON-LD, poin pentingnya adalah menggunakan `htmlEscape` (atau `jsonify`) untuk mencegah rusaknya tanda kutip ganda. Dengan demikian, simbol apa pun yang digunakan dalam frontmatter, Anda dapat mencegah kesalahan sintaks JSON.
+Gunakan jsonify untuk setiap string JSON dinamis dan jangan tambahkan tanda kutip di luar hasilnya. Escape HTML saja tidak menjamin JSON valid; validasi JSON hasil render.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. Kinerja Situs dan Core [Web Vitals](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-Dalam SEO, **kecepatan memuat halaman** sama pentingnya dengan optimasi tag. Google memasukkan [Core Web Vitals](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) (LCP, FID/INP, [CLS](https://kenji.blog/id/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) sebagai faktor peringkat.
+Core Web Vitals termasuk sinyal pengalaman halaman yang dipertimbangkan sistem Google, tetapi tidak menjamin peringkat tertentu. Metrik saat ini adalah LCP, INP, dan CLS.
 
 Sebagai situs statis, Hugo pada dasarnya memiliki TTFB (Time to First Byte) yang sangat baik, tetapi untuk blog yang menggunakan banyak gambar, optimasi gambar adalah suatu keharusan. Dengan menggabungkan fitur pemrosesan gambar Hugo yang kuat (Image Processing) dengan frontmatter, Anda dapat mengotomatiskan konversi ke format generasi berikutnya (seperti WebP) dan mengubah ukuran saat proses build.
 
 Misalnya, Anda dapat membuat shortcode yang secara otomatis menghasilkan gambar WebP di sisi template dari jalur gambar yang ditentukan di frontmatter. Ini dapat secara dramatis meningkatkan penilaian SEO Anda.
 
 ---
+
+### Batasan penting
+
+Google dapat membuat ulang tautan judul dan cuplikan dari konten halaman, dan mungkin tidak menggunakan deskripsi meta persis seperti yang ditulis.
+
+Judul halaman, deskripsi meta, dan data terstruktur dapat membantu mesin pencari, tetapi tidak menjamin peringkat lebih tinggi, hasil kaya, atau lebih banyak klik. Tautan canonical adalah sinyal untuk menggabungkan URL yang mirip; konten duplikat biasanya bukan pelanggaran kebijakan yang dikenai penalti. Secara default, Hugo membuat halaman meta-refresh untuk aliases, bukan respons HTTP 301 atau 308. Gunakan pengalihan di sisi hosting bila memerlukan kode status. expiryDate mengecualikan halaman dari build Hugo berikutnya secara default, tetapi berkas yang sudah diterbitkan dapat tetap ada jika proses deployment tidak menghapusnya. Konten lama tidak otomatis menurunkan penilaian seluruh situs. Core Web Vitals saat ini adalah LCP, INP, dan CLS; skor baik tidak menjamin peringkat lebih tinggi. Situs statis juga tidak menjamin TTFB rendah karena hosting, routing, dan cache berpengaruh.
 
 ## 8. Kesimpulan
 

@@ -60,31 +60,11 @@ flowchart TD
 
 ## 2. 수리 모델을 통한 성능 평가
 
-WordPress에서 Hugo로의 마이그레이션에 있어서 가장 큰 이점 중 하나는 성능(표시 속도)의 향상입니다. 이를 정량적으로 이해하기 위해, 간단한 수식 모델로 표현해 봅시다.
+이는 단순 모델이며 측정값이나 성능 보장이 아닙니다. 전체 페이지 캐시가 없으면 WordPress TTFB는 네트워크, 대기열, PHP, 데이터베이스 등의 영향을 받습니다. CDN에 캐시된 정적 파일은 전달 경로에서 PHP와 데이터베이스 작업을 제거하지만 TTFB는 여전히 네트워크와 엣지 처리에 좌우되며, 캐시 미스 시 원본 요청이 발생할 수 있습니다. 전체 페이지 로드에는 리소스와 브라우저 작업도 포함됩니다. 보편적인 `O(N^k)` 또는 `O(1)` 증가율이나 고정된 밀리초 값을 가정하지 말고 실제 부하를 측정하세요.
 
-페이지 로딩이 완료될 때까지의 시간(Load Time: $T_{load}$)은 크게 서버의 응답 시간(TTFB: Time To First Byte)과 브라우저에 의한 렌더링 및 리소스 취득 시간($T_{render}$)으로 나눌 수 있습니다.
+$$ T_{ttfb\_wp} \approx T_{network} + T_{queue} + T_{php} + T_{db} $$
 
-$$ T_{load} = T_{ttfb} + T_{render} $$
-
-동적 CMS(WordPress)의 경우, $T_{ttfb}$ 는 다음 요소들의 합이 됩니다. 네트워크 지연($T_{network}$), 서버 측의 스크립트 실행 시간($T_{php}$), 데이터베이스의 쿼리 처리 시간($T_{db}$)입니다.
-
-$$ T_{ttfb\_wp} = T_{network} + T_{php} + T_{db} $$
-
-접속이 집중된 상태(고부하 시)에서는 $T_{php}$ 와 $T_{db}$ 가 비선형적으로 증가하여 시스템 전체의 병목 현상이 발생할 수 있습니다. 수식으로 나타내면, 요청 수($N$)에 대해 다음과 같은 응답 시간의 악화가 나타납니다($k$ 는 처리의 오버헤드 계수).
-
-$$ T_{php}(N) \approx O(N^k), \quad T_{db}(N) \approx O(N^k) \quad \text{where } k > 1 $$
-
-반면, 정적 사이트 생성기(Hugo)와 CDN을 결합한 아키텍처에서는 서버 사이드의 동적 처리(PHP나 DB 쿼리)가 존재하지 않습니다. 콘텐츠는 전 세계에 분산 배치된 에지 서버에 캐시되어 있기 때문에, $T_{ttfb}$ 는 순수하게 클라이언트에서 가장 가까운 에지 서버까지의 네트워크 지연($T_{edge}$)에만 의존합니다.
-
-$$ T_{ttfb\_hugo} = T_{edge} $$
-
-이로 인해, $T_{edge} \ll (T_{network} + T_{php} + T_{db})$ 가 성립하며, TTFB는 수 밀리초에서 수십 밀리초 정도로 극적으로 단축됩니다. 또한, 요청 수 $N$ 이 증가하더라도 에지 서버의 부하 분산 기능에 의해 응답 시간은 거의 일정($O(1)$)하게 유지됩니다.
-
-$$ \lim_{N \to \infty} T_{ttfb\_hugo}(N) \approx \text{Constant} $$
-
-이것이 Hugo(정적 사이트)가 트래픽 급증(입소문을 탔을 때 등)에 대해 매우 견고한 수리적인 근거가 됩니다.
-
----
+$$ T_{ttfb\_static} \approx T_{network} + T_{edge/cache} $$
 
 ## 3. Hugo의 기본 구조와 동작 원리
 
@@ -187,7 +167,7 @@ WordPress의 데이터를 Hugo용으로 출력하기 위해서는 전용 플러�
 1. **Jekyll Exporter 플러그인의 사용**
    Hugo는 같은 SSG인 Jekyll과 데이터 구조가 매우 비슷하기 때문에, WordPress용 'Jekyll Exporter' 플러그인을 사용하는 것이 일반적인 방법입니다. 이 플러그인을 설치하고 실행하면, 모든 포스트 및 고정 페이지가 Front Matter가 포함된 Markdown 파일로 변환되며, 이미지 파일들과 함께 ZIP 파일로 다운로드할 수 있습니다.
 2. **WordPress API를 이용한 자체 제작 스크립트**
-   Python이나 Node.js 등으로 WordPress의 [REST API](https://kenji.blog/ko/p/graphql-vs-rest-api-[overfetching](https://kenji.blog/ko/p/graphql-vs-rest-api-overfetching-type-safety/)-type-safety/) (`/wp-json/wp/v2/posts`) 를 호출하고 JSON 데이터를 분석하여 자체적으로 Markdown 파일을 생성하는 스크립트를 작성하는 방법입니다. 플러그인으로는 다 대응할 수 없는 복잡한 커스텀 필드(ACF 등)를 많이 사용하는 사이트에서 유효합니다.
+   Python이나 Node.js 등으로 WordPress의 [REST API](https://kenji.blog/ko/p/graphql-vs-rest-api-overfetching-type-safety/) (`/wp-json/wp/v2/posts`) 를 호출하고 JSON 데이터를 분석하여 자체적으로 Markdown 파일을 생성하는 스크립트를 작성하는 방법입니다. 플러그인으로는 다 대응할 수 없는 복잡한 커스텀 필드(ACF 등)를 많이 사용하는 사이트에서 유효합니다.
 3. **wp2hugo 도구의 활용**
    [Go](https://kenji.blog/ko/p/programming-languages-history-paradigm-evolution/) 언어 등으로 작성된 CLI 도구를 이용하여 WordPress의 내보내기 XML 파일(WXR)에서 직접 Hugo 형식으로 변환하는 접근법도 있습니다.
 
@@ -243,7 +223,6 @@ hugo --minify
 예를 들어, [GitHub Actions](https://kenji.blog/ko/p/cicd-pipeline-github-actions-best-practices/)를 이용하여 Cloudflare Pages나 GitHub Pages에 배포하는 설정(YAML 파일)의 기본 형태는 다음과 같습니다.
 
 ```yaml
-# .github/workflows/hugo.yml 의 예
 name: Deploy Hugo site to GitHub Pages
 
 on:
@@ -251,67 +230,65 @@ on:
     branches: ["main"]
   workflow_dispatch:
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
-          submodules: recursive # 테마를 서브모듈로 관리하는 경우
+          submodules: recursive
           fetch-depth: 0
-
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3.3.0
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.160.1'
           extended: true
-
       - name: Build
         run: hugo --minify
-
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./public
-
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
 ```
 
 이와 같이 설정함으로써, 'Markdown으로 기사를 작성하고 GitHub에 Push한다'는 동작만으로 몇 분 후에는 최신 사이트가 운영 환경에 공개되는 자동화 파이프라인이 완성됩니다.
 
 ---
 
-## 6. 마이그레이션 후의 SEO와 운영 측면의 이점
+## 6. 마이그레이션 후 운영 변화
 
-WordPress에서 Hugo로의 마이그레이션을 완료한 사이트 운영자는 대부분 다음과 같은 3가지 현저한 이점을 체감합니다.
+정적 사이트로 이전하면 주로 공개 페이지의 제공 및 업데이트 방식이 바뀝니다. 효과는 사이트와 운영 방식에 따라 다릅니다.
 
-### 6.1 사이트 속도와 Core [Web Vitals](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)의 극적인 향상
-데이터베이스 쿼리나 서버 사이드 렌더링이 배제된 결과, 페이지 로드 시간은 밀리초 단위까지 단축됩니다. 이는 Google의 랭킹 요소인 '[Core Web Vitals](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)'(LCP, FID/INP, [CLS](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) 점수의 대폭적인 향상으로 직결됩니다. 사용자의 이탈률 감소와 SEO 평가의 향상을 기대할 수 있습니다.
+### 6.1. 페이지 속도와 Core Web Vitals
 
-### 6.2 보안 위협으로부터의 해방
-WordPress는 전 세계에서 널리 사용되기 때문에 항상 공격 대상이 됩니다. 플러그인의 취약점을 악용한 변조나 무차별 대입 공격(Brute-force attack)에 의한 로그인 돌파 등의 위험이 따라다닙니다.
-하지만 Hugo로 생성된 정적 사이트에는 데이터베이스도 PHP 환경도, 관리 화면(로그인 폼)조차 존재하지 않습니다. 해커가 서버에 침입해 데이터베이스를 변조할 여지가 없어, 보안 위험은 극한까지 0에 가까워집니다.
+CDN에서 정적 파일을 제공하면 캐시된 공개 페이지의 요청마다 PHP와 데이터베이스를 처리하지 않아도 됩니다. 그러나 속도와 LCP, INP, CLS는 네트워크, 캐시 동작, 이미지와 JavaScript의 용량, 기기에 따라 달라집니다. 마이그레이션만으로 지표나 검색 순위 개선이 보장되지는 않으므로 배포 후 측정하세요.
 
-### 6.3 유지보수가 필요 없는 운영
-WordPress의 운영에서는 본체의 버전 업, 플러그인 업데이트, PHP 버전 추적 등 끊임없는 유지보수 작업이 필요합니다. 호환성 문제로 사이트가 망가질 위험에 항상 불안해해야 합니다.
-Hugo의 경우, 도구 자체의 업데이트는 필요에 따라 수행하면 될 뿐이며, 사이트의 코드 자체는 독립된 텍스트 파일들이기 때문에 '방치해 두어도 망가지지 않는다'는 압도적인 안심감이 있습니다.
+### 6.2. 보안
 
----
+공개 페이지 제공 경로에서 WordPress 런타임과 관리자 화면을 제거하면 CMS와 플러그인을 직접 노리는 공격 노출을 줄일 수 있습니다. 빌드 환경, 의존성, 테마, JavaScript, 외부 API, 호스팅 설정의 위험은 남습니다. XSS 같은 클라이언트 측 문제와 유출된 자격 증명도 관리해야 합니다.
+
+### 6.3. 유지보수
+
+상시 실행되는 CMS와 데이터베이스의 유지보수는 줄어들 수 있지만 Hugo, 테마, 의존성, CI/CD 워크플로, 호스팅 설정, 콘텐츠는 계속 관리해야 합니다. 정적 사이트도 유지보수가 필요하며 작업의 종류가 달라집니다.
 
 ## 7. 정리
 

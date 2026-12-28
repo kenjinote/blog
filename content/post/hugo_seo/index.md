@@ -26,6 +26,8 @@ Hugoは、[Go](https://kenji.blog/p/programming-languages-history-paradigm-evolu
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+この式は、検索量と順位ごとのCTRを推定値として使う簡易モデルです。実際の流入を正確に予測したり、保証したりするものではありません。
+
 - $V_i$ : キーワード $i$ の月間検索ボリューム
 - $R_i$ : キーワード $i$ における検索順位
 - $CTR(R_i)$ : 順位 $R_i$ におけるクリック率
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 このうち、検索順位 $R_i$ はコンテンツの質や被リンク（PageRank）など多くの要因に依存しますが、Googleの初期のページランクアルゴリズムは以下のようにモデル化されています。
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+これは初期PageRankモデルの簡略形であり、現在のGoogleのランキングシステムを表すものではありません。
 
 - $PR(u)$ : ページ $u$ のページランク
 - $d$ : ダンピングファクター（通常0.85）
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. 基本的なメタデータの設定：Title, Description, Canonical URL
 
-検索エンジンがページの内容を理解するための最も基本的なタグが、`<title>` と `<meta name="description">` です。また、重複コンテンツのペナルティを避けるために `<link rel="canonical">` も必須です。
+`<title>` と `<meta name="description">` は、検索エンジンにページの内容を伝えるために使います。Googleはタイトルリンクやスニペットを書き換えることがあります。`<link rel="canonical">` は類似または重複するページの優先URLを示すシグナルになりますが、重複コンテンツのペナルティを避けるために必須ではありません。
 
 ### 3.1. フロントマターの設定例
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # 明示的�
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- ロボット制御（インデックス拒否設定など） -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-JSON-LD内で文字列を展開する際は、ダブルクォーテーションの破壊を防ぐために `htmlEscape`（または `jsonify`）を使用することがポイントです。これにより、フロントマターでどのような記号が使われていても、JSONの構文エラーを防ぐことができます。
+JSONに動的な文字列を埋め込むときは、すべてにjsonifyを使い、出力をさらに引用符で囲まないでください。HTMLエスケープだけでは有効なJSONを保証できないため、レンダリング後のJSONを検証してください。
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. サイトパフォーマンスとCore [Web Vitals](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-SEOにおいて、タグの最適化と同じくらい重要なのが **ページの読み込み速度** です。Googleは[Core Web Vitals](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)（LCP, FID/INP, [CLS](https://kenji.blog/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)）をランキング要因として組み込んでいます。
+Core Web VitalsはGoogleのシステムが考慮するページエクスペリエンスのシグナルの一つですが、特定の検索順位を保証しません。現在の指標はLCP、INP、CLSです。
 
 静的サイトであるHugoはもともとTTFB (Time to First Byte) が優れていますが、画像を多用するブログでは画像の最適化が必須です。Hugoの強力な画像処理機能（Image Processing）をフロントマターと組み合わせて使用することで、Next-genフォーマット（WebPなど）への変換やリサイズをビルド時に自動化できます。
 
 例えば、フロントマターで指定した画像パスから、テンプレート側で自動的にWebP画像を生成するショートコードを作成することができます。これにより、SEOの評価を劇的に高めることが可能です。
 
 ---
+
+### 重要な注意点
+
+Googleはページ内容をもとにタイトルリンクやスニペットを生成し直すことがあり、メタディスクリプションをそのまま使うとは限りません。
+
+ページタイトル、メタディスクリプション、構造化データは検索エンジンの理解を助けることがありますが、検索順位の上昇、リッチリザルトの表示、クリック数の増加を保証しません。canonicalは類似URLを統合するためのシグナルであり、重複コンテンツは通常、ペナルティを受けるポリシー違反ではありません。Hugoのaliasesは標準ではmeta refreshを含むページを生成し、HTTP 301や308の応答を返しません。ステータスコードによる転送が必要な場合は、ホスティング側でリダイレクトを設定してください。expiryDateは標準で以後のHugoビルドからページを除外しますが、デプロイ処理が削除しなければ、公開済みファイルが残ることがあります。古い記事が自動的にサイト全体の評価を下げるわけではありません。現在のCore Web VitalsはLCP、INP、CLSです。良好な数値でも検索順位は保証されません。また、静的サイトだけで低いTTFBが保証されるわけではなく、ホスティング、経路、キャッシュが影響します。
 
 ## 8. まとめ
 

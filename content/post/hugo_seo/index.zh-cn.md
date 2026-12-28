@@ -26,6 +26,8 @@ Hugo是一个使用[Go](https://kenji.blog/zh-cn/p/programming-languages-history
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+这是一个简化估算模型：它假设已估算各排名对应的搜索量和点击率，并不能预测或保证实际流量。
+
 - $V_i$ : 关键词 $i$ 的月搜索量
 - $R_i$ : 关键词 $i$ 的搜索排名
 - $CTR(R_i)$ : 排名在 $R_i$ 时的点击率
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 其中，搜索排名 $R_i$ 依赖于内容质量和外部链接（PageRank）等诸多因素，而Google早期的PageRank算法模型如下：
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+这是早期 PageRank 模型的简化形式，并非 Google 当前排名系统的描述。
 
 - $PR(u)$ : 页面 $u$ 的PageRank值
 - $d$ : 阻尼系数（通常为0.85）
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. 基本元数据的设置：Title, Description, Canonical URL
 
-搜索引擎用来理解页面内容的最基本标签是 `<title>` 和 `<meta name="description">`。此外，为了避免重复内容的惩罚，`<link rel="canonical">` 也是必不可少的。
+使用 `<title>` 和 `<meta name="description">` 向搜索引擎描述页面。Google 可能会重写标题链接和摘要。`<link rel="canonical">` 可以提示相似或重复页面中的首选 URL；它并非避免重复内容处罚的必要条件。
 
 ### 3.1. 前置数据设置示例
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # 明确的�
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- 机器人控制（如禁止索引设置等） -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-在JSON-LD中展开字符串时，关键是要使用 `htmlEscape`（或 `jsonify`）以防止破坏双引号。这样一来，无论前置数据中使用了什么符号，都可以防止JSON的语法错误。
+每个动态 JSON 字符串都应使用 jsonify，且不要在其输出外再加引号。仅进行 HTML 转义不能保证 JSON 有效；请验证渲染后的 JSON。
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. 网站性能与核心网页指标 (Core [Web Vitals](https://kenji.blog/zh-cn/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/))
 
-在SEO中， **页面加载速度** 与标签优化同样重要。Google已将核心网页指标（[LCP](https://kenji.blog/zh-cn/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/), FID/INP, [CLS](https://kenji.blog/zh-cn/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)）作为排名因素纳入算法。
+Core Web Vitals 属于 Google 系统会考虑的网页体验信号，但不能保证特定排名。当前指标是 LCP、INP 和 CLS。
 
 作为一个静态网站生成器，Hugo在TTFB (Time to First Byte) 方面本就非常出色，但对于大量使用图片的博客来说，图片优化是必不可少的。通过将Hugo强大的图片处理功能（Image Processing）与前置数据结合使用，可以在构建时自动实现图片缩放或转换为下一代格式（如WebP等）。
 
 例如，可以编写一个短代码，从前置数据中指定的图片路径，在模板端自动生成WebP图片。这样可以极大地提升SEO的评价。
 
 ---
+
+### 重要限制
+
+Google 可能根据页面内容重新生成标题链接和摘要，也可能不按原样使用元描述。
+
+页面标题、元描述和结构化数据可以帮助搜索引擎理解页面，但不能保证排名提高、出现富媒体搜索结果或获得更多点击。canonical 标签是合并相似 URL 的信号；重复内容通常不是会受到处罚的违规行为。Hugo 的 aliases 默认生成带 meta-refresh 的页面，不会返回 HTTP 301 或 308；需要状态码重定向时，应在托管服务端配置。expiryDate 默认会让页面不参与之后的 Hugo 构建，但如果部署过程没有删除旧文件，已发布的文件仍可能存在。旧内容不会自动降低整个网站的评价。当前的 Core Web Vitals 是 LCP、INP 和 CLS；指标良好也不保证排名提高。静态网站也不保证 TTFB 较低，托管、路由和缓存都会产生影响。
 
 ## 8. 总结
 

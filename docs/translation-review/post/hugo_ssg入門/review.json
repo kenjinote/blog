@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "article": "post/hugo_ssg入門",
+  "reviews": {
+    "post/hugo_ssg入門/index.ar.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.ar.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "baebf1d0f43853bc31340408ffa5e645e3c2bb2d3dc36de026290203a1e9eca5",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.de.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.de.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "2c03a67a2771404adb2231004d3f57aea6b69c717b119b7ecf37c98b2472b669",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.en.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.en.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "dd75a459ce8c61fc80c367a0234828f6a896f6c6adf3db54a4282ea276e02fb4",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.es.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.es.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "5fc5535169b0eb3cc9f930ec3e6a10cd1114a26b9ad5ebc865b66ac2c84155c7",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.fr.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.fr.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "5e3361af22a5de9a79207f2772e68ca3b56a951d0fd0643183472ba91f17e84e",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.hi.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.hi.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "d5f9a9e053e76a6087ef95d28f195c3d37967215cf104ef8f8e135b917acc424",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.id.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.id.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "125a3e09250874620100fe2eed1bafd275be052d2bf64c6b8b70ecd7c6d6cd32",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.ko.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.ko.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "2dd4d2d6c4f62b0919c31a34636bc543a9d3ff9d89a95a836e5e2d323d6d1809",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.pt.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.pt.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "9c4bbc6e7c12f4b60a8ba7db8c852fff20a1c400d750646c81884c1264c9924b",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.ru.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.ru.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "83e28d9b48dbcd69d3c7fb842f7231f0ee1485a53632caaf3dcccbd3aef4fe6e",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.zh-cn.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.zh-cn.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "117f85ffe49aa0f1dfd9409de6221d512e24f72343bcd9516ff1fd6053f3561b",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    },
+    "post/hugo_ssg入門/index.zh-tw.md": {
+      "source": "post/hugo_ssg入門/index.md",
+      "translation": "post/hugo_ssg入門/index.zh-tw.md",
+      "sourceHash": "23aac151cf60cff8873817bd67e32bfa19c91c0dde6d01f15e800411a4bcd917",
+      "translationHash": "1fa556b16d73b773a65f2c319cd3d8e24e7f5b6fce5a2eebe999b9c139c394b3",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Targeted AI review across the Japanese source and all 12 translations. Replaced unsupported load-scaling and fixed-TTFB claims with a conceptual model, qualified the migration claims about speed, security, and maintenance, refreshed the GitHub Pages workflow example to current documented action lines, fixed the malformed REST API link, and verified local post-link targets. The article has not been compared sentence by sentence in full.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the revised performance model, security, speed, and maintenance sections in the Japanese source and all 12 translations. Other prose has not been reviewed sentence by sentence."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked TTFB, queueing, cache hit/miss, CDN edge, XSS, PHP, database, and current Core Web Vitals terminology in the revised blocks. Terms outside those blocks remain unverified."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Removed the unsupported O(N^k) and O(1) scaling claims and replaced the single-edge TTFB equation with an explicitly simplified model. The same equations and caveats are present across all editions; no performance measurements were made."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Updated the GitHub Pages workflow example to checkout@v6, configure-pages@v5, upload-pages-artifact@v4, deploy-pages@v4, and peaceiris/actions-hugo@v3.3.0 with a pinned Hugo version and scoped permissions. Workflow block is identical across all editions. It was not executed; other code blocks were not fully audited."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Verified that all local post links in all editions resolve to a known content bundle or frontmatter slug and repaired the malformed localized REST API link. Consulted the official GitHub, WordPress, Hugo, and Google references listed here. Other external links and link parity were not fully audited."
+        }
+      },
+      "limitations": [
+        "Partial review only; prose outside the revised performance, operations, workflow, and link blocks has not been compared sentence by sentence.",
+        "The GitHub Actions workflow and Hugo examples were not executed; no site build or visual rendering was performed.",
+        "External links beyond the cited documentation and link parity across all paragraphs remain unverified."
+      ],
+      "references": [
+        {
+          "title": "GitHub Docs: Using custom workflows with GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages"
+        },
+        {
+          "title": "GitHub Docs: Configuring a publishing source for GitHub Pages",
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+        },
+        {
+          "title": "peaceiris/actions-hugo releases",
+          "url": "https://github.com/peaceiris/actions-hugo/releases"
+        },
+        {
+          "title": "GitHub actions/configure-pages action metadata",
+          "url": "https://github.com/actions/configure-pages/blob/main/action.yml"
+        },
+        {
+          "title": "WordPress: Tools Export screen",
+          "url": "https://wordpress.org/documentation/article/tools-export-screen/"
+        },
+        {
+          "title": "Hugo: Security model",
+          "url": "https://gohugo.io/about/security/"
+        },
+        {
+          "title": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ]
+    }
+  }
+}

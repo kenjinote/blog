@@ -26,6 +26,8 @@ Hugo هو أحد أسرع مولدات المواقع الثابتة (SSG) في 
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+هذا نموذج مبسط للتقدير، يفترض معرفة حجم البحث ونسبة النقر لكل ترتيب ولا يتنبأ بحركة المرور الفعلية أو يضمنها.
+
 - $V_i$ : حجم البحث الشهري للكلمة الرئيسية $i$
 - $R_i$ : ترتيب البحث للكلمة الرئيسية $i$
 - $CTR(R_i)$ : معدل النقر (CTR) عند الترتيب $R_i$
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 من بين هذه العوامل، يعتمد ترتيب البحث $R_i$ على العديد من العوامل مثل جودة المحتوى والروابط الخلفية (PageRank)، ولكن تم تصميم خوارزمية PageRank الأولية لـ Google على النحو التالي:
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+هذه صيغة مبسطة لنموذج PageRank المبكر، وليست وصفاً لخوارزمية ترتيب Google الحالية.
 
 - $PR(u)$ : ترتيب الصفحة (PageRank) للصفحة $u$
 - $d$ : عامل التخميد (Damping factor) (عادةً 0.85)
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. إعداد البيانات الوصفية الأساسية: Title, Description, Canonical URL
 
-العلامات الأساسية لمحركات البحث لفهم محتوى الصفحة هي `<title>` و `<meta name="description">`. بالإضافة إلى ذلك، فإن `<link rel="canonical">` ضروري لتجنب عقوبة المحتوى المكرر.
+تساعد `<title>` و`<meta name="description">` في وصف الصفحة لمحركات البحث. قد يعيد Google صياغة رابط العنوان والمقتطف. ويمكن لـ`<link rel="canonical">` أن يشير إلى عنوان URL المفضل بين الصفحات المتشابهة أو المكررة، لكنه ليس شرطاً لتجنب عقوبة المحتوى المكرر.
 
 ### 3.1. مثال على إعداد Frontmatter
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # رابط �
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- التحكم في الروبوتات (مثل إعدادات منع الفهرسة) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "الرئيسية",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-عند إخراج نصوص داخل JSON-LD، من المهم استخدام `htmlEscape` (أو `jsonify`) لمنع كسر علامات الاقتباس المزدوجة. يضمن هذا منع أخطاء صيغة JSON، بغض النظر عن الرموز المستخدمة في Frontmatter.
+استخدم jsonify لكل قيمة نصية تُدرج في JSON، ولا تضف علامات اقتباس حول ناتجه. لا يكفي الهروب من HTML لضمان JSON صالح؛ افحص JSON الناتج بعد العرض.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. أداء الموقع ومؤشرات الويب الأساسية (Core [Web Vitals](https://kenji.blog/ar/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/))
 
-في تحسين محركات البحث، **سرعة تحميل الصفحة** لا تقل أهمية عن تحسين العلامات. تدمج Google مؤشرات الويب الأساسية ([LCP](https://kenji.blog/ar/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)، FID/INP، [CLS](https://kenji.blog/ar/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) كعوامل تصنيف.
+تُعد مؤشرات Core Web Vitals ضمن إشارات تجربة الصفحة التي تراعيها أنظمة Google، لكنها لا تضمن ترتيباً معيناً. المؤشرات الحالية هي LCP وINP وCLS.
 
 يتميز Hugo كموقع ثابت بـ TTFB (وقت الوصول لأول بايت) ممتاز، ولكن بالنسبة للمدونات التي تستخدم الكثير من الصور، فإن تحسين الصور أمر ضروري. من خلال دمج ميزة معالجة الصور القوية في Hugo مع Frontmatter، يمكنك أتمتة التحويل إلى تنسيقات الجيل التالي (مثل WebP) وتغيير الحجم أثناء البناء.
 
 على سبيل المثال، يمكنك إنشاء رمز قصير (Shortcode) يقوم تلقائيًا بإنشاء صور WebP في القالب من مسار الصورة المحدد في Frontmatter. سيعزز هذا بشكل كبير من تقييم SEO.
 
 ---
+
+### تنبيهات مهمة
+
+قد يعيد Google إنشاء رابط العنوان والمقتطف من محتوى الصفحة، وقد لا يستخدم الوصف الوصفي كما هو.
+
+عناوين الصفحات والأوصاف الوصفية وإشارات البيانات المنظمة قد تساعد محركات البحث، لكنها لا تضمن ترتيباً أعلى أو ظهور مقتطفات منسقة أو زيادة النقرات. الوسم canonical إشارة لتجميع عناوين URL المتشابهة، والمحتوى المكرر أمر طبيعي عادةً وليس مخالفة تستوجب عقوبة. ينشئ Hugo افتراضياً لصفحات aliases تحوي تحديثاً وصفياً، لا تحوي استجابة HTTP من نوع 301 أو 308؛ استخدم إعادة توجيه على مستوى المضيف عند الحاجة إلى رمز حالة. يستبعد expiryDate الصفحة من عمليات البناء اللاحقة افتراضياً، لكن الملفات المنشورة القديمة قد تبقى ما لم يحذفها النشر. لا يؤدي المحتوى القديم تلقائياً إلى خفض تقييم الموقع. مؤشرات Core Web Vitals الحالية هي LCP وINP وCLS، والنتائج الجيدة لا تضمن ترتيباً أعلى. كما أن الموقع الثابت لا يضمن وحده زمناً منخفضاً لأول بايت؛ فالاستضافة والتوجيه والتخزين المؤقت عوامل مؤثرة.
 
 ## 8. الخاتمة
 

@@ -26,6 +26,8 @@ Hugo 是一款以 [Go](https://kenji.blog/zh-tw/p/programming-languages-history-
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+這是簡化的估算模型：它假設已估算各排名對應的搜尋量與點擊率，並不能預測或保證實際流量。
+
 - $V_i$ : 關鍵字 $i$ 的每月搜尋量
 - $R_i$ : 關鍵字 $i$ 的搜尋排名
 - $CTR(R_i)$ : 排名 $R_i$ 的點擊率
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 其中，搜尋排名 $R_i$ 取決於內容品質與反向連結 (PageRank) 等許多因素，但 Google 早期的 PageRank 演算法被模型化如下：
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+這是早期 PageRank 模型的簡化形式，並非 Google 目前排名系統的描述。
 
 - $PR(u)$ : 頁面 $u$ 的 PageRank
 - $d$ : 阻尼係數 (通常為 0.85)
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. 基本中繼資料設定：Title, Description, Canonical URL
 
-為了讓搜尋引擎理解頁面內容，最基本的標籤就是 `<title>` 和 `<meta name="description">`。此外，為了避免重複內容的懲罰，`<link rel="canonical">` 也是必須的。
+使用 `<title>` 與 `<meta name="description">` 向搜尋引擎描述頁面。Google 可能會改寫標題連結與摘要。`<link rel="canonical">` 可以提示相似或重複頁面中的偏好 URL；它並非避免重複內容處罰的必要條件。
 
 ### 3.1. Frontmatter 的設定範例
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # 明確的�
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- 機器人控制 (例如拒絕索引設定) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-在 JSON-LD 內展開字串時，關鍵在於使用 `htmlEscape` (或 `jsonify`)，以防止雙引號遭到破壞。這麼一來，無論 Frontmatter 中使用了什麼符號，都能避免 JSON 的語法錯誤。
+每個動態 JSON 字串都應使用 jsonify，且不要在輸出外再加引號。僅做 HTML 跳脫無法保證 JSON 有效；請驗證轉譯後的 JSON。
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. 網站效能與 Core [Web Vitals](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-在 SEO 領域，與標籤最佳化同等重要的，就是 **頁面的載入速度** 。Google 已將 [Core Web Vitals](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/) (LCP, FID/INP, [CLS](https://kenji.blog/zh-tw/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) 納入排名因素之中。
+Core Web Vitals 是 Google 系統會考量的網頁體驗訊號之一，但不保證特定排名。目前的指標是 LCP、INP 與 CLS。
 
 作為靜態網站的 Hugo 本身在 TTFB (Time to First Byte) 上就表現優異，但在大量使用圖片的部落格中，圖片最佳化是不可或缺的。透過將 Hugo 強大的圖片處理功能 (Image Processing) 結合 Frontmatter 一同使用，可以在建置時自動進行調整大小或轉換為次世代格式 (如 WebP 等)。
 
 舉例來說，您可以建立一個 Shortcode，讓它根據 Frontmatter 中指定的圖片路徑，在模板端自動產生 WebP 圖片。如此一來，就有可能大幅提升 SEO 的評價。
 
 ---
+
+### 重要限制
+
+Google 可能根據頁面內容重新產生標題連結與摘要，也可能不照原樣使用描述中繼資料。
+
+頁面標題、描述中繼資料與結構化資料可以協助搜尋引擎理解頁面，但不保證排名提升、出現複合式搜尋結果或增加點擊。canonical 標籤是合併相似 URL 的訊號；重複內容通常不是會受到處罰的違規行為。Hugo 的 aliases 預設會產生含 meta-refresh 的頁面，不會回傳 HTTP 301 或 308；需要狀態碼重新導向時，請在主機端設定。expiryDate 預設會讓頁面不參與後續 Hugo 建置，但若部署流程沒有刪除舊檔，已發布的檔案仍可能存在。舊內容不會自動降低整個網站的評價。目前的 Core Web Vitals 是 LCP、INP 與 CLS；指標良好也不保證排名提升。靜態網站也不保證 TTFB 較低，主機、路由與快取都會影響。
 
 ## 8. 總結
 

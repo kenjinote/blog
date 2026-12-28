@@ -26,6 +26,8 @@ Hugo는 [Go](https://kenji.blog/ko/p/programming-languages-history-paradigm-evol
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+이 식은 단순한 추정 모델입니다. 순위별 검색량과 CTR 추정치를 전제로 하며 실제 트래픽을 예측하거나 보장하지 않습니다.
+
 - $V_i$ : 키워드 $i$ 의 월간 검색 볼륨
 - $R_i$ : 키워드 $i$ 의 검색 순위
 - $CTR(R_i)$ : 순위 $R_i$ 에서의 클릭률
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 이 중 검색 순위 $R_i$ 는 콘텐츠의 질이나 백링크(PageRank) 등 많은 요인에 의존하지만, Google의 초기 페이지랭크 알고리즘은 다음과 같이 모델화되어 있습니다.
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+이 식은 초기 PageRank 모델의 단순화된 형태이며 Google의 현재 순위 시스템을 설명하지 않습니다.
 
 - $PR(u)$ : 페이지 $u$ 의 페이지랭크
 - $d$ : 댐핑 팩터(보통 0.85)
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. 기본적인 메타데이터의 설정: Title, Description, Canonical URL
 
-검색 엔진이 페이지의 내용을 이해하기 위한 가장 기본적인 태그가 `<title>`과 `<meta name="description">`입니다. 또한, 중복 콘텐츠의 페널티를 피하기 위해 `<link rel="canonical">`도 필수입니다.
+`<title>`과 `<meta name="description">`은 검색 엔진에 페이지를 설명하는 데 사용합니다. Google은 제목 링크와 스니펫을 다시 작성할 수 있습니다. `<link rel="canonical">`은 유사하거나 중복된 페이지 중 선호 URL을 알리는 신호가 될 수 있지만, 중복 콘텐츠 페널티를 피하기 위한 필수 요소는 아닙니다.
 
 ### 3.1. 프론트매터의 설정 예시
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # 명시적�
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- 로봇 제어 (인덱스 거부 설정 등) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-JSON-LD 내에서 문자열을 전개할 때는 큰따옴표의 파손을 방지하기 위해 `htmlEscape`(또는 `jsonify`)를 사용하는 것이 포인트입니다. 이를 통해 프론트매터에서 어떤 기호가 사용되더라도 JSON의 구문 오류를 방지할 수 있습니다.
+동적 JSON 문자열마다 jsonify를 사용하고 반환값을 따옴표로 다시 감싸지 마세요. HTML 이스케이프만으로 유효한 JSON이 보장되지는 않으므로 렌더링된 JSON을 검증하세요.
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. 사이트 성능과 Core [Web Vitals](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)
 
-SEO에 있어 태그의 최적화만큼이나 중요한 것이 **페이지의 로딩 속도** 입니다. Google은 [Core Web Vitals](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)(LCP, FID/INP, [CLS](https://kenji.blog/ko/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/))를 랭킹 요인으로 포함시키고 있습니다.
+Core Web Vitals는 Google 시스템이 고려하는 페이지 경험 신호 중 하나지만 특정 순위를 보장하지 않습니다. 현재 지표는 LCP, INP, CLS입니다.
 
 정적 사이트인 Hugo는 원래 TTFB(Time to First Byte)가 뛰어나지만, 이미지를 많이 사용하는 블로그에서는 이미지의 최적화가 필수적입니다. Hugo의 강력한 이미지 처리 기능(Image Processing)을 프론트매터와 조합하여 사용함으로써, Next-gen 포맷(WebP 등)으로의 변환이나 리사이징을 빌드 시에 자동화할 수 있습니다.
 
 예를 들어, 프론트매터에서 지정한 이미지 경로로부터 템플릿 측에서 자동으로 WebP 이미지를 생성하는 쇼트코드를 작성할 수 있습니다. 이를 통해 SEO의 평가를 극적으로 높이는 것이 가능합니다.
 
 ---
+
+### 중요한 한계
+
+Google은 페이지 내용으로 제목 링크와 스니펫을 다시 만들 수 있으며 메타 설명을 그대로 사용하지 않을 수도 있습니다.
+
+페이지 제목, 메타 설명, 구조화 데이터는 검색 엔진에 도움이 될 수 있지만 더 높은 순위, 리치 결과, 클릭 증가를 보장하지 않습니다. canonical 태그는 비슷한 URL을 통합하기 위한 신호이며, 중복 콘텐츠는 일반적으로 페널티 대상 정책 위반이 아닙니다. Hugo의 aliases는 기본적으로 메타 새로고침 페이지를 생성하며 HTTP 301 또는 308 응답을 만들지는 않습니다. 상태 코드 리디렉션이 필요하면 호스팅 측 리디렉션을 사용하세요. expiryDate는 기본적으로 이후 Hugo 빌드에서 페이지를 제외하지만, 배포 과정에서 삭제하지 않으면 이미 배포된 파일이 남을 수 있습니다. 오래된 콘텐츠가 사이트 전체 평가를 자동으로 낮추지는 않습니다. 현재 Core Web Vitals는 LCP, INP, CLS이며 좋은 점수가 더 높은 순위를 보장하지 않습니다. 정적 사이트라고 해서 낮은 TTFB가 보장되는 것도 아닙니다. 호스팅, 라우팅, 캐싱이 영향을 줍니다.
 
 ## 8. 요약
 

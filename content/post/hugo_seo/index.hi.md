@@ -26,6 +26,8 @@ description: 'ह्यूगो के एसईओ में महारत �
 
 $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 
+यह एक सरल अनुमान मॉडल है: इसमें हर रैंक के लिए खोज मात्रा और CTR का अनुमान माना गया है; यह वास्तविक ट्रैफ़िक की भविष्यवाणी या गारंटी नहीं देता।
+
 - $V_i$ : कीवर्ड $i$ का मासिक सर्च वॉल्यूम
 - $R_i$ : कीवर्ड $i$ के लिए सर्च रैंकिंग
 - $CTR(R_i)$ : रैंकिंग $R_i$ पर क्लिक-थ्रू दर
@@ -33,6 +35,8 @@ $$ T = \sum_{i=1}^{n} V_i \times CTR(R_i) $$
 इनमें से, सर्च रैंकिंग $R_i$ सामग्री की गुणवत्ता और बैकलिंक्स (PageRank) जैसे कई कारकों पर निर्भर करती है, लेकिन Google के प्रारंभिक पेजरैंक एल्गोरिदम को निम्नानुसार मॉडल किया गया है।
 
 $$ PR(u) = \frac{1-d}{N} + d \sum_{v \in B(u)} \frac{PR(v)}{L(v)} $$
+
+यह शुरुआती PageRank मॉडल का सरल रूप है, Google की मौजूदा रैंकिंग प्रणालियों का विवरण नहीं।
 
 - $PR(u)$ : पेज $u$ का पेजरैंक
 - $d$ : डंपिंग फैक्टर (आमतौर पर 0.85)
@@ -66,7 +70,7 @@ flowchart TD
 
 ## 3. बुनियादी मेटाडेटा सेटिंग्स: Title, Description, Canonical URL
 
-सर्च इंजन के लिए पेज की सामग्री को समझने के लिए सबसे बुनियादी टैग `<title>` और `<meta name="description">` हैं। इसके अतिरिक्त, डुप्लिकेट सामग्री के जुर्माने से बचने के लिए `<link rel="canonical">` भी आवश्यक है।
+खोज इंजनों को पेज का वर्णन देने के लिए `<title>` और `<meta name="description">` का उपयोग करें। Google शीर्षक लिंक और स्निपेट को फिर से लिख सकता है। `<link rel="canonical">` मिलते-जुलते या डुप्लिकेट पेजों में पसंदीदा URL का संकेत दे सकता है; डुप्लिकेट सामग्री के दंड से बचने के लिए यह आवश्यक नहीं है।
 
 ### 3.1. फ्रंटमैटर सेटिंग का उदाहरण
 
@@ -109,10 +113,9 @@ canonicalUrl: "https://example.com/post/hugo-seo-frontmatter-tips/" # स्प�
 <link rel="canonical" href="{{ $canonical }}">
 
 <!-- रोबोट नियंत्रण (जैसे इंडेक्स अस्वीकार सेटिंग) -->
+<!-- noindex only works when the crawler can access this page; do not block it in robots.txt. -->
 {{ if .Params.noindex }}
-<meta name="robots" content="noindex, nofollow">
-{{ else }}
-<meta name="robots" content="index, follow">
+<meta name="robots" content="noindex">
 {{ end }}
 ```
 
@@ -213,35 +216,35 @@ flowchart TD
 
 ```html
 {{ if .IsPage }}
+{{ $author := .Params.author | default .Site.Params.author | default "Site Author" }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
+    "@id": {{ .Permalink | jsonify }}
   },
-  "headline": "{{ .Title | htmlEscape }}",
-  "description": "{{ $description | htmlEscape }}",
-  "image": "{{ $ogImage }}",
-  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05-07:00" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ $description | jsonify }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05-07:00" | jsonify }},
+  "dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | jsonify }},
   "author": {
     "@type": "Person",
-    "name": "{{ if .Params.author }}{{ .Params.author }}{{ else }}{{ .Site.Params.author }}{{ end }}"
+    "name": {{ $author | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ .Site.Title }}",
+    "name": {{ .Site.Title | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ .Site.Params.logo | absURL }}"
+      "url": {{ .Site.Params.logo | absURL | jsonify }}
     }
   }
 }
 </script>
 
-<!-- BreadcrumbList Schema -->
+<!-- BreadcrumbList: reflect the visible navigation path on the page. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,24 +253,14 @@ flowchart TD
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Home",
-      "item": "{{ .Site.BaseURL }}"
-    }
-    {{ $position := 2 }}
-    {{ range .Params.categories }}
-    ,{
+      "name": {{ "Home" | jsonify }},
+      "item": {{ .Site.BaseURL | jsonify }}
+    },
+    {
       "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ . }}",
-      "item": "{{ "categories/" | relLangURL }}{{ . | urlize | lower }}/"
-    }
-    {{ $position = add $position 1 }}
-    {{ end }}
-    ,{
-      "@type": "ListItem",
-      "position": {{ $position }},
-      "name": "{{ .Title | htmlEscape }}",
-      "item": "{{ .Permalink }}"
+      "position": 2,
+      "name": {{ .Title | jsonify }},
+      "item": {{ .Permalink | jsonify }}
     }
   ]
 }
@@ -275,7 +268,7 @@ flowchart TD
 {{ end }}
 ```
 
-JSON-LD के भीतर स्ट्रिंग्स का विस्तार करते समय, डबल कोट्स को टूटने से रोकने के लिए `htmlEscape` (या `jsonify`) का उपयोग करना महत्वपूर्ण है। यह JSON सिंटैक्स त्रुटियों को रोकता है, भले ही फ्रंटमैटर में किसी भी प्रतीक का उपयोग किया गया हो।
+हर डायनेमिक JSON स्ट्रिंग के लिए jsonify का उपयोग करें और उसके परिणाम के चारों ओर अतिरिक्त उद्धरण चिह्न न लगाएँ। केवल HTML escaping वैध JSON की गारंटी नहीं देता; रेंडर किए गए JSON को जाँचें।
 
 ---
 
@@ -313,13 +306,19 @@ expiryDate: "2026-12-31T23:59:59Z"
 
 ## 7. साइट प्रदर्शन और कोर वेब वाइटल्स (Core [Web Vitals](https://kenji.blog/hi/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/))
 
-एसईओ में, **पेज लोड गति (Page load speed)** टैग अनुकूलन जितनी ही महत्वपूर्ण है। Google ने कोर वेब वाइटल्स ([LCP](https://kenji.blog/hi/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/), FID/INP, [CLS](https://kenji.blog/hi/p/web-vitals-frontend-performance-optimization-lcp-fid-cls/)) को रैंकिंग कारक के रूप में शामिल किया है।
+Core Web Vitals, Google के सिस्टम द्वारा देखे जाने वाले पेज-अनुभव संकेतों में शामिल हैं, लेकिन वे किसी खास रैंकिंग की गारंटी नहीं देते। मौजूदा मेट्रिक्स LCP, INP और CLS हैं।
 
 एक स्थिर साइट होने के नाते, ह्यूगो में स्वाभाविक रूप से उत्कृष्ट TTFB (Time to First Byte) है, लेकिन छवियों का भारी उपयोग करने वाले ब्लॉग के लिए छवि अनुकूलन आवश्यक है। फ्रंटमैटर के साथ ह्यूगो के शक्तिशाली इमेज प्रोसेसिंग कार्यों (Image Processing) को मिलाकर, आप स्वचालित रूप से नेक्स्ट-जेन प्रारूपों (जैसे WebP) में परिवर्तित कर सकते हैं और बिल्ड समय पर आकार बदल सकते हैं।
 
 उदाहरण के लिए, आप एक शार्टकोड बना सकते हैं जो स्वचालित रूप से फ्रंटमैटर में निर्दिष्ट छवि पथ से टेम्प्लेट साइड पर WebP छवियां उत्पन्न करता है। इससे एसईओ मूल्यांकन में नाटकीय रूप से सुधार करना संभव है।
 
 ---
+
+### महत्वपूर्ण सीमाएँ
+
+Google पेज की सामग्री से शीर्षक लिंक और स्निपेट फिर से बना सकता है और मेटा विवरण को उसी रूप में इस्तेमाल न भी करे।
+
+पेज शीर्षक, मेटा विवरण और संरचित डेटा खोज इंजनों की मदद कर सकते हैं, लेकिन बेहतर रैंकिंग, रिच रिज़ल्ट या अधिक क्लिक की गारंटी नहीं देते। Canonical टैग मिलते-जुलते URL को एकत्र करने का संकेत है; डुप्लिकेट सामग्री आम तौर पर दंड योग्य नीति उल्लंघन नहीं होती। Hugo में aliases डिफ़ॉल्ट रूप से meta-refresh पेज बनाते हैं, HTTP 301 या 308 उत्तर नहीं; स्थिति-कोड वाला रीडायरेक्ट चाहिए तो होस्टिंग स्तर पर रीडायरेक्ट करें। expiryDate पेज को बाद के Hugo बिल्ड से डिफ़ॉल्ट रूप से हटाता है, लेकिन तैनात पुरानी फ़ाइल तब तक रह सकती है जब तक डिप्लॉय उसे हटाए नहीं। पुरानी सामग्री अपने-आप पूरी साइट का मूल्यांकन कम नहीं करती। मौजूदा Core Web Vitals LCP, INP और CLS हैं; अच्छे स्कोर बेहतर रैंकिंग की गारंटी नहीं देते। स्थिर साइट भी कम TTFB की गारंटी नहीं देती; होस्टिंग, रूटिंग और कैश मायने रखते हैं.
 
 ## 8. निष्कर्ष
 
