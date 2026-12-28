@@ -65,44 +65,13 @@ A partir de los descubrimientos más avanzados de la biología molecular, la neu
 
 ## 2. Neurociencia del cerebro y la consciencia: 86.000 millones de neuronas y la emergencia de la mente
 
-### 2.1 Señalización electroquímica neuronal y el mecanismo de Hodgkin-Huxley
+### 2.1 Señalización electroquímica neuronal y mecanismo de Hodgkin–Huxley
 
-El cerebro de un ser humano adulto alberga aproximadamente 86.000 millones de neuronas y una cifra casi equivalente de células gliales no neuronales (astrocitos, oligodendrocitos y microglía). Cada neurona entabla miles o decenas de miles de conexiones sinápticas, tejiendo un conectoma astronómico de entre 100 y 500 billones de sinapsis en toda la corteza cerebral. Esta densidad de integración eclipsa ampliamente el número de estrellas de la Vía Láctea (estimado entre 100.000 y 400.000 millones).
+Se cita con frecuencia una estimación de unos 86.000 millones de neuronas en el cerebro adulto, aunque las cifras dependen del método y del estudio. El número de células gliales también depende de definiciones y métodos, y no siempre equivale al de neuronas. La cantidad de sinapsis por neurona varía mucho, por lo que no se conoce un total único y preciso para todas las sinapsis cerebrales. Las neuronas se comunican mediante cambios eléctricos, como los potenciales de acción, y neurotransmisores en las sinapsis químicas.
 
-La transmisión de información a través de los circuitos neuronales se basa en la alternancia perpetua entre **«señales eléctricas (potenciales de acción)»** que viajan por la membrana celular y **«señales químicas (neurotransmisores)»** que cruzan el espacio sináptico.
+El potencial de membrana en reposo surge de gradientes iónicos y de la permeabilidad relativa de la membrana a iones como Na⁺ y K⁺. La bomba Na⁺/K⁺ consume ATP y transporta tres Na⁺ hacia fuera y dos K⁺ hacia dentro, manteniendo los gradientes; no genera por sí sola el potencial de reposo. La permeabilidad al K⁺ contribuye mucho. Unos −70 mV es un valor típico en muchas neuronas, pero varía según la célula. Nernst describe el equilibrio de un ion; Goldman–Hodgkin–Katz describe el potencial cuando participan varios iones.
 
-```
-[Dinámica iónica y evolución temporal de un potencial de acción]
-
-     Potencial de membrana (mV)
-      +40 |               /\ (Pico/Overshoot: apertura de canales de Na+ sensibles a voltaje)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Umbral de excitación (Threshold)
-          |          /          \ (Repolarización: apertura canales K+, inactivación Na+)
-      -70 |---------/            \            /------------------- Potencial de reposo (-70 mV)
-          |                        \________/ (Hiperpolarización: salida prolongada de K+)
-          +--------------------------------------------------------> Tiempo (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Génesis del potencial de reposo de la membrana (aprox. -70 mV)**:
-   - La bomba electrogénica `Na+/K+-ATPasa`, integrada en la doble capa lipídica, hidroliza ATP para expulsar activamente 3 iones Na+ hacia el espacio extracelular e ingresar 2 iones K+ al citosol.
-   - Se establecen así marcados gradientes electroquímicos: el interior celular es muy rico en K+ (~140 mM) y bajo en Na+ (~10 mM); el líquido extracelular es rico en Na+ (~145 mM) y bajo en K+ (~4 mM).
-   - En estado de reposo, los canales de fuga de potasio (canales K+ rectificadores entrantes) permanecen abiertos. Los iones K+ difunden a favor de su gradiente de concentración hacia el exterior. Este flujo neto de cargas positivas vuelve el interior celular electronegativo respecto al exterior (-70 mV), fenómeno gobernado por la ecuación de Nernst.
-
-2. **Desencadenamiento del potencial de acción (despolarización)**:
-   - Cuando la integración espacial y temporal de los potenciales postsinápticos excitadores despolariza el cono axónico más allá del umbral crítico (~ -55 mV), los **canales de Na+ dependientes de voltaje** se abren súbita y sincronizadamente.
-   - Empujados por el gradiente electroquímico, los iones Na+ irrumpen masivamente en el citoplasma, invirtiendo la polaridad de la membrana en menos de un milisegundo hasta alcanzar un valor positivo de +30 a +40 mV (overshoot).
-
-3. **Repolarización y períodos refractarios**:
-   - En el transcurso de 1 a 2 milisegundos, los canales de Na+ se cierran automáticamente merced a una compuerta de inactivación citoplasmática (mecanismo de «bola y cadena»). Simultáneamente se abren los **canales de K+ dependientes de voltaje** (rectificadores tardíos).
-   - La veloz salida de iones K+ devuelve el potencial a valores negativos (repolarización).
-   - Se produce una hiperpolarización transitoria antes de que la Na+/K+-ATPasa y las conductancias de fondo restablezcan el potencial basal.
-   - Durante el período refractario absoluto, ningún estímulo puede provocar un nuevo potencial, garantizando que el impulso nervioso se propague de manera estrictamente unidireccional desde el cono axónico hacia el botón presináptico.
-
-Este modelo físico-matemático fue deducido en 1952 por Alan Hodgkin y Andrew Huxley a partir del axón gigante del calamar (*Loligo*), hazaña galardonada con el Premio Nobel de Fisiología o Medicina en 1963.
+Se integran las entradas excitadoras e inhibidoras de dendritas y soma. Si la zona de disparo próxima al segmento inicial del axón alcanza el umbral, se abren canales de Na⁺ dependientes del voltaje y comienza un potencial de acción. La inactivación de esos canales y las corrientes de K⁺ contribuyen a la repolarización. Los periodos refractarios limitan la reactivación inmediata y favorecen la dirección habitual, pero un impulso iniciado experimentalmente también puede viajar hacia atrás por el axón. Hodgkin y Huxley formularon en 1952 un modelo de corrientes iónicas usando el axón gigante del calamar y recibieron el Nobel de 1963 por ese trabajo.
 
 ### 2.2 Biología molecular de la transmisión sináptica y plasticidad (LTP/LTD)
 

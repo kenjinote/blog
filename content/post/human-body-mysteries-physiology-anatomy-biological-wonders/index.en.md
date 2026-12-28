@@ -55,44 +55,13 @@ Drawing upon cutting-edge discoveries across modern molecular biology, neuroscie
 
 ## 2. Neuroscience of the Brain and Consciousness: 86 Billion Neurons and the Emergence of Mind and Consciousness
 
-### 2.1 Electrochemical Signaling of Neurons and the Hodgkin-Huxley Mechanism
+### 2.1 Electrochemical Signaling in Neurons and the Hodgkin–Huxley Mechanism
 
-The adult male brain harbors approximately 86 billion neurons alongside an approximately equal number of non-neuronal glial cells (astrocytes, oligodendrocytes, and microglia). Each neuron establishes thousands to tens of thousands of synaptic connections with neighboring cells, forming an astronomical connectome of 100 to 500 trillion synapses across the entire cerebrum. This synaptic density dwarfs the number of stars in the Milky Way galaxy (estimated at 100 to 400 billion).
+A widely cited estimate places the adult human brain at about 86 billion neurons, although values vary with counting methods and studies. Glial-cell counts also depend on definitions and methods and are not invariably equal to neuron counts. Synapse numbers per neuron vary greatly, so a single precise total for all brain synapses is not established. Neurons communicate through electrical changes such as action potentials and through neurotransmitters at chemical synapses.
 
-Information transmission across neural circuits relies on the alternating interconversion between **"electrical signals (action potentials)"** traversing the cell membrane and **"chemical signals (neurotransmitters)"** crossing the synaptic cleft.
+The resting membrane potential arises from ion concentration gradients and the membrane’s relative permeability to ions such as Na⁺ and K⁺. The Na⁺/K⁺ pump uses ATP to move three Na⁺ ions out and two K⁺ ions in, maintaining these gradients; it does not generate the resting potential by itself. K⁺ permeability is a major contributor. About −70 mV is typical for many neurons, but varies by cell. The Nernst equation gives the equilibrium potential for one ion; Goldman–Hodgkin–Katz describes voltage when multiple ions are permeant.
 
-```
-[Ion Dynamics and Time Course of an Action Potential]
-
-     Membrane Potential (mV)
-      +40 |               /\ (Overshoot: Voltage-gated Na+ channels open)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Threshold
-          |          /          \ (Repolarization: K+ channels open, Na+ inactivated)
-      -70 |---------/            \            /------------------- Resting Membrane Potential
-          |                        \________/ (Hyperpolarization: Sustained K+ efflux)
-          +--------------------------------------------------------> Time (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Establishment of the Resting Membrane Potential (~ -70 mV)**:
-   - The electrogenic `Na+/K+-ATPase` (sodium-potassium pump) embedded in the neuronal lipid bilayer hydrolyzes ATP to actively pump 3 Na+ ions out of the cell while importing 2 K+ ions inward.
-   - This creates steep transmembrane concentration gradients: intracellular high K+ (~140 mM) and low Na+ (~10 mM), alongside extracellular high Na+ (~145 mM) and low K+ (~4 mM).
-   - In the resting state, inwardly rectifying K+ leak channels remain constitutively open, permitting K+ to diffuse down its chemical concentration gradient out of the cell. The net efflux of positive charges leaves the interior of the cell negatively charged relative to the extracellular fluid at approximately -70 mV, as described by the Nernst equilibrium equation.
-
-2. **Action Potential Generation (Depolarization)**:
-   - When excitatory postsynaptic potentials summing across dendrites and the soma depolarize the axon initial segment past the critical threshold (~ -55 mV), **voltage-gated Na+ channels** undergo a rapid conformational change and open en masse.
-   - Driven by both electrical and chemical driving forces, Na+ ions flood explosively into the cytoplasm, reversing the membrane potential within sub-milliseconds to an overshoot of +30 to +40 mV.
-
-3. **Repolarization and Refractory Periods**:
-   - Within 1 to 2 milliseconds, voltage-gated Na+ channels automatically close via a tethered cytoplasmic inactivation gate ("ball-and-chain" mechanism), halting further inward current. Simultaneously, **delayed-rectifier voltage-gated K+ channels** open.
-   - The rapid efflux of K+ down its electrochemical gradient drives the membrane potential back toward negative values (repolarization).
-   - A transient period of after-hyperpolarization occurs where the potential dips more negative than the resting state before being restored by the Na+/K+ pump and background conductances.
-   - During the absolute refractory period immediately following an action potential, Na+ channels cannot be reopened regardless of stimulus intensity. This physical constraint enforces the strictly unidirectional propagation of nerve impulses down the axon from the axon hillock toward the terminal bouton.
-
-The biophysical and mathematical dynamics of the action potential were brilliantly formulated by Alan Hodgkin and Andrew Huxley using the giant axon of the Atlantic squid (*Loligo pealeii*) in 1952 (the Hodgkin-Huxley equations), earning them the 1963 Nobel Prize in Physiology or Medicine.
+Excitatory and inhibitory inputs are integrated across dendrites and the cell body. If the trigger region near the axon initial segment reaches threshold, voltage-gated Na⁺ channels open and an action potential begins. Na⁺-channel inactivation and K⁺ currents contribute to repolarization. Refractory periods limit immediate re-firing and help support the usual propagation direction, but an experimentally initiated impulse can also travel backward along an axon. Hodgkin and Huxley formulated an ionic-current model using the squid giant axon in 1952 and received the 1963 Nobel Prize in Physiology or Medicine for this work.
 
 ### 2.2 Molecular Biology of Synaptic Transmission and Plasticity (LTP/LTD)
 

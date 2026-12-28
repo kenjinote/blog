@@ -54,44 +54,13 @@ Artikel ini membedah secara menyeluruh dan sistematis mikrokosmos tubuh manusia 
 
 ## 2. Neurosains Otak dan Kesadaran: 86 Miliar Neuron dan Kemunculan Pikiran serta Kesadaran
 
-### 2.1 Sinyal Elektrokimia Neuron dan Mekanisme Hodgkin-Huxley
+### 2.1 Pensinyalan Elektrokimia pada Neuron dan Mekanisme Hodgkin–Huxley
 
-Otak pria dewasa memiliki sekitar 86 miliar sel saraf (neuron) dan jumlah sel non-saraf yang hampir setara (sel glia: astrosit, oligodendrosit, mikroglia). Satu neuron dapat membentuk ribuan hingga puluhan ribu koneksi sinaps, menghasilkan jaringan raksasa berkapasitas 100 triliun hingga 500 triliun sinaps di seluruh otak. Kerapatan interkoneksi ini jauh melampaui jumlah total bintang di galaksi Bima Sakti (sekitar 100 miliar hingga 400 miliar bintang), menjadikannya struktur terpadat secara astronomis.
+Perkiraan yang sering dikutip menyebut sekitar 86 miliar neuron dalam otak dewasa, tetapi nilainya berbeda menurut metode dan penelitian. Jumlah sel glia juga bergantung pada definisi serta metode dan tidak selalu sama dengan jumlah neuron. Jumlah sinaps per neuron sangat bervariasi, sehingga jumlah total sinaps otak yang presisi belum ditetapkan. Neuron berkomunikasi melalui perubahan listrik seperti potensial aksi dan neurotransmiter pada sinaps kimia.
 
-Pemrosesan dan transmisi informasi dalam neuron berlangsung melalui konversi timbal balik berkecepatan tinggi antara **"sinyal listrik (potensial aksi)"** yang melintasi membran sel dan **"sinyal kimiawi (neurotransmiter)"** di celah sinaps.
+Potensial membran istirahat berasal dari gradien ion dan permeabilitas relatif membran terhadap ion seperti Na⁺ dan K⁺. Pompa Na⁺/K⁺ memakai ATP untuk mengeluarkan tiga Na⁺ dan memasukkan dua K⁺ guna mempertahankan gradien; pompa ini bukan satu-satunya pembentuk potensial istirahat. Permeabilitas K⁺ berkontribusi besar. Sekitar −70 mV lazim pada banyak neuron, tetapi nilainya berbeda antar sel. Persamaan Nernst menjelaskan keseimbangan satu ion; Goldman–Hodgkin–Katz menjelaskan potensial saat beberapa ion berperan.
 
-```
-【Dinamika Ionik dan Kronologi Waktu Potensial Aksi (Action Potential)】
-
-     Potensial Membran (mV)
-      +40 |               /\ (Puncak Overshoot: Saluran Na+ berpintu voltase terbuka)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Ambang Batas Potensial Aksi (Threshold)
-          |          /          \ (Repolarisasi: Saluran K+ terbuka, inaktivasi Na+)
-      -70 |---------/            \            /------------------- Potensial Membran Istirahat
-          |                        \________/ (Hiperpolarisasi: Efluks K+ berlanjut)
-          +--------------------------------------------------------> Waktu (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Pembentukan Potensial Membran Istirahat (~ -70 mV)**:
-   - "Na+/K+-ATPase (pompa natrium-kalium)" yang tertanam di membran lipid menghidrolisis energi ATP untuk memompa 3 ion Na+ keluar sel dan memasukkan 2 ion K+ ke dalam sel secara aktif melawan gradien konsentrasi.
-   - Mekanisme ini membentuk gradien ionik: konsentrasi K+ tinggi di dalam sel (~140 mM) dan rendah di luar (~4 mM); konsentrasi Na+ tinggi di luar sel (~145 mM) dan rendah di dalam (~10 mM).
-   - Pada kondisi istirahat, saluran kebocoran kalium (inward-rectifying K+ leak channels) terbuka, memungkinkan K+ berdifusi keluar menuruni gradien konsentrasinya. Efluks kationik ini menyebabkan bagian dalam membran bermuatan negatif sebesar ~ -70 mV terhadap lingkungan luar, sesuai dengan prinsip potensial kesetimbangan Nernst.
-
-2. **Ledakan Potensial Aksi (Depolarisasi)**:
-   - Ketika stimulus eksitatori mencapai dendrit atau badan sel dan mendepolarisasi membran hingga melampaui ambang batas (~ -55 mV), **saluran Na+ berpintu voltase (voltage-gated Na+ channels)** terbuka serentak secara masif.
-   - Didorong oleh gradien listrik dan konsentrasi yang sangat curam, ion Na+ menyerbu masuk ke dalam sel bagai air bah, membalikkan polaritas membran dalam sekejap hingga mencapai +30 hingga +40 mV (overshoot).
-
-3. **Repolarisasi dan Periode Refrakter**:
-   - Dalam hitungan beberapa milidetik, gerbang inaktivasi saluran Na+ menutup secara otomatis, menghentikan influks Na+; secara bersamaan, **saluran K+ berpintu voltase** terbuka penuh.
-   - Efluks cepat ion K+ ke luar sel mengembalikan potensial membran kembali ke nilai negatif (repolarisasi).
-   - Keterlambatan penutupan saluran K+ menyebabkan potensial membran sempat turun lebih negatif daripada kondisi istirahat (hiperpolarisasi), sebelum distabilkan kembali ke -70 mV oleh pompa Na+/K+.
-   - Tepat setelah potensial aksi terjadi, terdapat "periode refrakter absolut" di mana stimulus sekuat apa pun tidak dapat memicu eksitasi baru. Sifat fisik ini menjamin bahwa impuls saraf hanya dapat merambat secara searah dari bukit akson (axon hillock) menuju ujung terminal.
-
-Alan Hodgkin dan Andrew Huxley memformulasikan dinamika biofisika ionik ini melalui seperangkat persamaan diferensial non-linear berdasarkan eksperimen akson raksasa cumi-cumi (Model Hodgkin-Huxley, 1952), yang dianugerahi Hadiah Nobel Fisiologi atau Kedokteran pada tahun 1963.
+Masukan eksitatorik dan inhibitorik dari dendrit dan badan sel diintegrasikan. Jika zona pemicu dekat segmen awal akson mencapai ambang, kanal Na⁺ berpintu tegangan terbuka dan potensial aksi dimulai. Inaktivasi kanal Na⁺ serta arus K⁺ berkontribusi pada repolarisasi. Periode refrakter membatasi pemicuan ulang segera dan mendukung arah rambat yang lazim, tetapi impuls yang dipicu secara eksperimen juga dapat merambat berlawanan arah. Hodgkin dan Huxley merumuskan model arus ionik pada 1952 menggunakan akson raksasa cumi-cumi dan menerima Nobel pada 1963.
 
 ### 2.2 Transmisi Sinaps dan Biologi Molekuler Plastisitas (LTP/LTD)
 

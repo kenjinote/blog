@@ -63,44 +63,13 @@ Auf der Grundlage modernster Erkenntnisse aus Molekularbiologie, Neurowissenscha
 
 ## 2. Neurowissenschaften von Gehirn und Bewusstsein: 86 Milliarden Neuronen und die Emergenz des Geistes
 
-### 2.1 Elektrochemische Signalübertragung von Neuronen und der Hodgkin-Huxley-Mechanismus
+### 2.1 Elektrochemische Signalübertragung in Neuronen und der Hodgkin-Huxley-Mechanismus
 
-Das Gehirn eines erwachsenen Menschen beherbergt rund 86 Milliarden Nervenzellen (Neuronen) und eine annähernd gleiche Anzahl an nicht-neuronalen Gliazellen (Astrozyten, Oligodendrozyten und Mikroglia). Jedes Neuron bildet Tausende bis Zehntausende synaptische Verbindungen aus, wodurch im gesamten Gehirn ein astronomisches Netzwerk von 100 bis 500 Billionen Synapsen entsteht. Diese synaptische Konnektivitätsdichte übertrifft die Zahl der Sterne in der Milchstraße (100 bis 400 Milliarden) um ein Vielfaches.
+Für das erwachsene menschliche Gehirn wird häufig eine Schätzung von etwa 86 Milliarden Neuronen genannt; die Werte hängen jedoch von Zählmethode und Studie ab. Auch die Zahl der Gliazellen hängt von Definition und Messmethode ab und entspricht nicht immer der Neuronenzahl. Die Synapsenzahl pro Neuron variiert stark, weshalb keine einzelne präzise Gesamtzahl aller Hirnsynapsen gesichert ist. Neuronen kommunizieren über elektrische Veränderungen wie Aktionspotenziale und über Neurotransmitter an chemischen Synapsen.
 
-Die Informationsübertragung in neuronalen Schaltkreisen basiert auf der kontinuierlichen Transformation zwischen **"elektrischen Signalen (Aktionspotenzialen)"** entlang der Zellmembran und **"chemischen Signalen (Neurotransmittern)"** im synaptischen Spalt.
+Das Ruhepotenzial entsteht aus Ionenkonzentrationsgradienten und der relativen Membranpermeabilität für Ionen wie Na⁺ und K⁺. Die Na⁺/K⁺-Pumpe verbraucht ATP, transportiert drei Na⁺ nach außen und zwei K⁺ nach innen und erhält so die Gradienten; sie erzeugt das Ruhepotenzial nicht allein. Die K⁺-Permeabilität trägt wesentlich dazu bei. Etwa −70 mV ist für viele Neuronen ein typischer Richtwert, variiert aber je nach Zelle. Die Nernst-Gleichung beschreibt das Gleichgewichtspotenzial eines Ions; Goldman-Hodgkin-Katz-Gleichungen beschreiben Membranpotenziale mit mehreren Ionen.
 
-```
-[Ionendynamik und zeitlicher Verlauf eines Aktionspotenzials]
-
-     Membranpotenzial (mV)
-      +40 |               /\ (Depolarisationsspitze: spannungsgesteuerte Na+-Kanäle öffnen)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Schwellenpotenzial (Threshold)
-          |          /          \ (Repolarisation: K+-Kanäle öffnen, Na+-Kanäle inaktiviert)
-      -70 |---------/            \            /------------------- Ruhemembranpotenzial
-          |                        \________/ (Hyperpolarisation: anhaltender K+-Ausstrom)
-          +--------------------------------------------------------> Zeit (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Aufbau des Ruhemembranpotenzials (ca. -70 mV)**:
-   - Die elektrogene `Na+/K+-ATPase` (Natrium-Kalium-Pumpe) in der neuronalen Plasmamembran spaltet unter ATP-Verbrauch ein Molekül ATP, um 3 Na+-Ionen aus der Zelle heraus- und 2 K+-Ionen in die Zelle hineinzupumpen.
-   - Dadurch entstehen steile transmembranäre Konzentrationsgradienten: intrazellulär hohe K+-Konzentration (ca. 140 mM) bei niedriger Na+-Konzentration (ca. 10 mM); extrazellulär hohe Na+-Konzentration (ca. 145 mM) bei niedriger K+-Konzentration (ca. 4 mM).
-   - Im Ruhezustand sind einwärtsgleichrichtende K+-Leckkanäle konstitutiv geöffnet. Kaliumionen diffundieren entlang ihres chemischen Gradienten nach außen. Durch diesen Kationen-Ausstrom wird das Zellinnere gegenüber dem Extrazellulärraum negativ geladen (ca. -70 mV), präzise quantifiziert durch die Nernst-Gleichung.
-
-2. **Entstehung des Aktionspotenzials (Depolarisation)**:
-   - Erreichen exzitatorische postsynaptische Potenziale am Axonhügel das kritische Schwellenpotenzial (ca. -55 mV), öffnen sich **spannungsgesteuerte Na+-Kanäle** schlagartig und synchron.
-   - Angetrieben vom elektrochemischen Gradienten strömen Na+-Ionen explosionsartig in das Zytosol ein, was das Membranpotenzial im Submillisekundenbereich auf +30 bis +40 mV invertiert (Overshoot).
-
-3. **Repolarisation und Refraktärphasen**:
-   - Binnen 1 bis 2 Millisekunden schließen sich die Na+-Kanäle über ein intrazelluläres Inaktivierungstor ("Ball-and-Chain"-Mechanismus) selbsttätig. Zeitgleich öffnen sich **spannungsgesteuerte K+-Kanäle** (verzögerte Gleichrichter).
-   - Der massive Ausstrom von K+-Ionen treibt das Potenzial rasch zurück in den negativen Bereich (Repolarisation).
-   - Es folgt eine vorübergehende Nach-Hyperpolarisation, bevor die Ionenverteilung durch die Na+/K+-Pumpe wieder stabilisiert wird.
-   - In der unmittelbaren absoluten Refraktärzeit können Na+-Kanäle unter keinen Umständen erneut geöffnet werden, was die strikt unidirektionale Erregungsleitung vom Axonhügel zur Synapse physikalisch garantiert.
-
-Die biophysikalische und mathematische Formulierung dieses Prozesses gelang Alan Hodgkin und Andrew Huxley 1952 am Riesenaxon des Tintenfischs (*Loligo*), wofür sie 1963 mit dem Nobelpreis für Physiologie oder Medizin ausgezeichnet wurden.
+Erregende und hemmende Eingänge aus Dendriten und Zellkörper werden integriert. Erreicht die Triggerzone nahe dem Axoninitialsegment die Schwelle, öffnen sich spannungsabhängige Na⁺-Kanäle und ein Aktionspotenzial entsteht. Die Inaktivierung der Na⁺-Kanäle und K⁺-Ströme tragen zur Repolarisation bei. Refraktärzeiten begrenzen die unmittelbare erneute Auslösung; experimentell ausgelöste Impulse können sich im Axon auch rückwärts ausbreiten. Hodgkin und Huxley formulierten 1952 anhand des Riesenaxons des Tintenfischs ein Ionenstrommodell und erhielten dafür 1963 den Nobelpreis.
 
 ### 2.2 Molekularbiologie der synaptischen Übertragung und Plastizität (LTP/LTD)
 

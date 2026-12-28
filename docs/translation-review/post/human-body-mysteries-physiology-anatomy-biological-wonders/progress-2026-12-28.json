@@ -5,11 +5,11 @@
   "reviewedAt": "2026-12-28",
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
-  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors.",
-  "sourceHash": "e2f125d0d224bed74038e2ac06a69ca55d455ff148a56efa3e3fd5f729affe32",
-  "englishTranslationHash": "08b19e1ccabeb9177d03e6dec7c3b712c176c02baae40ba08bcfd737e5cee371",
+  "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history.",
+  "sourceHash": "551f69584d47391f1bb9fbac5a5969cd1b1e2e53710d1f021e0c19aa3ed4b1c9",
+  "englishTranslationHash": "163826cd06bbf4d1281e83a15cd1c9079b558fa7867153e83de87358c5ac6542",
   "findings": [
-    "All 13 editions have 25 headings and 16 text-diagram blocks.",
+    "All 13 editions have 25 headings and 13 text-diagram blocks after schematic simplifications in sections 2.1, 5.2, and 5.3.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
     "The English opening claim said adult human brain; the Japanese source specifies adult male. Corrected the English wording to adult male brain.",
     "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases.",
@@ -40,7 +40,8 @@
     "Revised section 2.4 across all 13 editions: framed the hard problem as a contested philosophical question rather than a settled scientific limit; described IIT and GNWT as research theories rather than consensus explanations; and summarized a preregistered 2025 comparison as testing specific predictions without resolving the debate.",
     "Revised the conclusion across all 13 editions: removed unsupported per-second cell and immune decision counts, unsupported synapse and ATP-efficiency claims, and deterministic epigenetic framing; removed a duplicated microbiome sentence; and described evolution with adaptation, constraints, and trade-offs rather than perfect optimization.",
     "Revised section 5.2 across all 13 editions: qualified neural/hormonal timing and hypothalamic coordination; described CRH/AVP, ACTH, and cortisol feedback as reducing HPA-axis activity rather than instantly ending the response; retained qualified glucose regulation.",
-    "Revised section 5.3 across all 13 editions: qualified heartbeat and vessel-length estimates; identified adult HbA as the predominant form; described cooperative reversible oxygen binding; and separated the Bohr effect (CO2/pH) from temperature and 2,3-BPG effects."
+    "Revised section 5.3 across all 13 editions: qualified heartbeat and vessel-length estimates; identified adult HbA as the predominant form; described cooperative reversible oxygen binding; and separated the Bohr effect (CO2/pH) from temperature and 2,3-BPG effects.",
+    "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -102,7 +103,13 @@
     "https://academic.oup.com/book/24474/chapter-abstract/187560916",
     "https://www.ncbi.nlm.nih.gov/books/NBK499818/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666443/",
-    "https://www.ncbi.nlm.nih.gov/books/NBK54103/"
+    "https://www.ncbi.nlm.nih.gov/books/NBK54103/",
+    "https://www.ncbi.nlm.nih.gov/books/NBK538338/",
+    "https://journals.physiology.org/doi/full/10.1152/advan.00091.2007",
+    "https://doi.org/10.1113/jphysiol.1952.sp004764",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11423976/",
+    "https://www.nobelprize.org/prizes/medicine/1963/summary/",
+    "https://doi.org/10.1113/jphysiol.1952.sp004717"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -117,17 +124,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "en": "08b19e1ccabeb9177d03e6dec7c3b712c176c02baae40ba08bcfd737e5cee371",
-    "ar": "95d71f0b97622fedbe56a34ef28ab4d0abe8560d6d3733b6ae2b208c3e026c50",
-    "de": "f4d3bd0ce7868ec4cfb1ebe973aee71d8eea373e18cbded26b32168db7829692",
-    "es": "47bb3a64cd8122db9db632a8605a6a6810d8f939ab6c235fd6fced9465d3220b",
-    "fr": "29724e75b5d83cdc56f098ca34c388a0b7bb799b9dd58dcc813ed25627bf6cf2",
-    "hi": "0f06e8eaaf46af1b40fca688dd88c970427f4ae8fd7927f742e2fc863c872095",
-    "id": "996ffb2601ba3233646e3642b00c0734e0af8b0b2c200de1f3b71c7b86c8457a",
-    "ko": "6187b4ad292a87631c46a0567f535a77b216f1ee237365a98e40646eb1e4c80b",
-    "pt": "45732e7e2c3ae4d171479362cd0edd294cdd00d57dd7c0d824e6fd5a2a78274f",
-    "ru": "9c9342f3184b529068bc3c4dad70930d1e46f6d3ac0c44f936a147a4a00c8036",
-    "zh-cn": "f01004c8c40d8223dd5da9153bccb9ea92be77805d3a32535ba45b0cc716e384",
-    "zh-tw": "7df2a8ab58cfcbfe737255487e99fae693f812beaaee9b37efc5f7fe4010e627"
+    "ar": "b0bfb3719b00b709e0b210711f7bad333e59906b6f5170ff3d5e87f1b0d176b0",
+    "de": "201374f008c5ca20900835d5c0b8f9167ee2b676633931ca9e88ba7dc97f2891",
+    "en": "163826cd06bbf4d1281e83a15cd1c9079b558fa7867153e83de87358c5ac6542",
+    "es": "6dd5166d2dc714d4850042b0f6edec4ed8832dd7494bad3cee43da811107fbe9",
+    "fr": "c224efa4755795cbff46627e3e55c1ff521ed2e71464734a4277935adf1a58da",
+    "hi": "340b2d5a35f7f537675b58fdd129c4e2dd88da0c812abbf607a07d9f5ecb1ee6",
+    "id": "156d2a9b9af01c8eff902b264b7a875c5b7499c49f37cd253a1fcedc8e599358",
+    "ko": "9b6b7fdd42ae30ce44153802c6cfcc896d2bb69e120716e15ee2531fee15b1b8",
+    "pt": "183216426473772625e0600347b8a6dc5ef0008f11458d9a1afc27f0eba85a22",
+    "ru": "ea55fd35559ad18f0e1f59afbba1244d4a841971df38d21d2e6ff4bfd45c2a1c",
+    "zh-cn": "a10026bbd891617a5d19dc38575e9e9e9f8fab6db24880805433a5256921efa3",
+    "zh-tw": "054631a0013a7234fac18bc8dc73191c624d1855225c63e9e4fd5cfe76454f35"
   }
 }

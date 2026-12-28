@@ -65,44 +65,13 @@ Apoiando-se nas descobertas mais avançadas da biologia molecular, neurociência
 
 ## 2. Neurociência do cérebro e da consciência: 86 bilhões de neurônios e a emergência da mente
 
-### 2.1 Sinalização eletroquímica neuronal e o mecanismo de Hodgkin-Huxley
+### 2.1 Sinalização eletroquímica nos neurônios e mecanismo de Hodgkin–Huxley
 
-O encéfalo de um adulto humano abriga cerca de 86 bilhões de neurônios e uma quantidade aproximadamente equivalente de células gliais não neuronais (astrócitos, oligodendrócitos e micróglia). Cada neurônio estabelece milhares ou dezenas de milhares de sinapses com outras células, formando um conectoma cósmico de 100 a 500 trilhões de conexões sinápticas em todo o córtex. Essa densidade de fiação supera de longe o número de estrelas existentes na Via Láctea (estimado entre 100 e 400 bilhões).
+É comum citar cerca de 86 bilhões de neurônios no cérebro adulto, mas os valores variam conforme o método e o estudo. A quantidade de células gliais também depende das definições e dos métodos e nem sempre equivale à de neurônios. O número de sinapses por neurônio varia muito; não há um total único e preciso estabelecido para todas as sinapses cerebrais. Neurônios se comunicam por mudanças elétricas, como potenciais de ação, e neurotransmissores nas sinapses químicas.
 
-A condução de dados nos circuitos neurais depende da conversão mútua e ininterrupta entre **«sinais elétricos (potenciais de ação)»** que percorrem a membrana plasmática e **«sinais químicos (neurotransmissores)»** que cruzam a fenda sináptica.
+O potencial de membrana em repouso decorre de gradientes iônicos e da permeabilidade relativa da membrana a íons como Na⁺ e K⁺. A bomba Na⁺/K⁺ usa ATP para levar três Na⁺ para fora e dois K⁺ para dentro, mantendo os gradientes; ela não gera sozinha o potencial de repouso. A permeabilidade ao K⁺ contribui bastante. Cerca de −70 mV é típico em muitos neurônios, mas varia. Nernst descreve o equilíbrio de um íon; Goldman–Hodgkin–Katz descreve o potencial com vários íons permeáveis.
 
-```
-[Dinâmica iônica e curso temporal de um potencial de ação]
-
-     Potencial de membrana (mV)
-      +40 |               /\ (Pico/Overshoot: abertura de canais de Na+ sensíveis a voltagem)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Limiar de disparo (Threshold)
-          |          /          \ (Repolarização: abertura canais K+, inativação Na+)
-      -70 |---------/            \            /------------------- Potencial de repouso (-70 mV)
-          |                        \________/ (Hiperpolarização: efluxo prolongado de K+)
-          +--------------------------------------------------------> Tempo (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Gênese do potencial de repouso da membrana (~ -70 mV)**:
-   - A enzima eletrogênica `Na+/K+-ATPase` (bomba de sódio-potássio), incrustada na bicamada lipídica, consome ATP para bombear ativamente 3 íons Na+ para fora da célula, trazendo 2 íons K+ para o citosol.
-   - Isso estabelece acentuados gradientes de concentração: alta concentração intracelular de K+ (~140 mM) e baixa de Na+ (~10 mM); alta concentração extracelular de Na+ (~145 mM) e baixa de K+ (~4 mM).
-   - Em repouso, canais de vazamento de potássio (canais de K+ retificadores de entrada) permanecem abertos. Os íons K+ difundem para o meio extracelular impulsionados por seu gradiente de concentração. Esse efluxo de cargas positivas deixa o interior celular eletro-negativo em relação ao exterior (-70 mV), conforme formalizado pela equação de Nernst.
-
-2. **Deflagração do potencial de ação (despolarização)**:
-   - Quando potenciais excitatórios no cone de implantação axônica atingem o limiar crítico (~ -55 mV), os **canais de Na+ dependentes de voltagem** se abrem súbita e cooperativamente.
-   - Impulsionados pelo gradiente eletroquímico, íons Na+ penetram maciçamente no citoplasma, invertendo a polaridade transmembrana em menos de um milissegundo até alcançar entre +30 e +40 mV (overshoot).
-
-3. **Repolarização e períodos refratários**:
-   - No intervalo de 1 a 2 milissegundos, os canais de Na+ fecham-se espontaneamente por uma comporta de inativação citoplasmática (mecanismo de «bola e corrente»). Concomitantemente, abrem-se os **canais de K+ dependentes de voltagem** (retificadores tardios).
-   - O efluxo de K+ força o potencial de volta para valores negativos (repolarização).
-   - Ocorre uma breve pós-hiperpolarização antes que a Na+/K+-ATPase restaure o equilíbrio original.
-   - No período refratário absoluto, nenhum estímulo é capaz de reabrir os canais de Na+, o que impõe fisicamente a condução estritamente unidirecional do impulso, do corpo celular para as ramificações terminais.
-
-Esse comportamento biofísico e matemático foi formulado em 1952 por Alan Hodgkin e Andrew Huxley a partir de estudos no axônio gigante de lula (*Loligo*), conquista que lhes rendeu o Prêmio Nobel de Fisiologia ou Medicina de 1963.
+Entradas excitatórias e inibitórias de dendritos e corpo celular são integradas. Se a zona de disparo perto do segmento inicial do axônio atinge o limiar, canais de Na⁺ dependentes de voltagem se abrem e começa um potencial de ação. A inativação desses canais e correntes de K⁺ contribuem para a repolarização. O período refratário limita nova ativação imediata e ajuda na direção habitual, mas um impulso iniciado experimentalmente também pode seguir no sentido inverso. Hodgkin e Huxley formularam em 1952 um modelo de correntes iônicas usando o axônio gigante da lula e receberam o Nobel em 1963.
 
 ### 2.2 Biologia molecular da transmissão sináptica e plasticidade (LTP/LTD)
 

@@ -66,42 +66,11 @@ S'appuyant sur les découvertes les plus récentes de la biologie moléculaire, 
 
 ### 2.1 Signalisation électrochimique des neurones et mécanisme de Hodgkin-Huxley
 
-Le cerveau d'un être humain adulte abrite environ 86 milliards de neurones et une quantité comparable de cellules gliales non neuronales (astrocytes, oligodendrocytes et microglie). Chaque neurone établit des milliers, voire des dizaines de milliers de connexions synaptiques, constituant ainsi un connectome vertigineux de 100 à 500 billions de synapses à travers l'écorce cérébrale. Cette densité de câblage surpasse de loin le nombre d'étoiles de notre galaxie, la Voie lactée (estimé entre 100 et 400 milliards).
+Une estimation souvent citée situe le cerveau adulte autour de 86 milliards de neurones, mais les chiffres varient selon les méthodes et les études. Le nombre de cellules gliales dépend aussi des définitions et des méthodes, et n’est pas toujours égal à celui des neurones. Le nombre de synapses par neurone varie fortement ; aucun total unique et précis pour toutes les synapses cérébrales n’est établi. Les neurones communiquent par des changements électriques tels que les potentiels d’action et par des neurotransmetteurs aux synapses chimiques.
 
-Le transfert d'information au sein des réseaux neuronaux repose sur l'alternance perpétuelle entre **« signaux électriques (potentiels d'action) »** se propageant le long de la membrane plasmique et **« signaux chimiques (neurotransmetteurs) »** traversant la fente synaptique.
+Le potentiel de membrane au repos résulte des gradients ioniques et de la perméabilité relative de la membrane à des ions comme Na⁺ et K⁺. La pompe Na⁺/K⁺ consomme de l’ATP pour faire sortir trois Na⁺ et entrer deux K⁺, maintenant ces gradients ; elle ne produit pas seule le potentiel de repos. La perméabilité au K⁺ y contribue fortement. Environ −70 mV est une valeur typique pour de nombreux neurones, mais elle varie selon la cellule. Nernst décrit l’équilibre d’un ion ; Goldman-Hodgkin-Katz décrit le potentiel lorsque plusieurs ions interviennent.
 
-```
-[Dynamique ionique et cinétique temporelle d'un potentiel d'action]
-
-     Potentiel de membrane (mV)
-      +40 |               /\ (Dépassement/Overshoot : ouverture des canaux Na+ sensibles au voltage)
-          |              /  \
-        0 |-------------/----\-----------------------------------
-          |            /      \
-      -55 |--- - - - -/ - - - -\- - - - Seuil d'excitation (Threshold)
-          |          /          \ (Repolarisation : ouverture canaux K+, inactivation Na+)
-      -70 |---------/            \            /------------------- Potentiel de repos (-70 mV)
-          |                        \________/ (Hyperpolarisation : sortie prolongée de K+)
-          +--------------------------------------------------------> Temps (ms)
-                    1ms          2ms        3ms
-```
-
-1. **Genèse du potentiel de repos membranaire (environ -70 mV)** :
-   - La pompe électrogène `Na+/K+-ATPase`, enchâssée dans la double couche phospholipidique, hydrolyse l'ATP pour expulser activement 3 ions Na+ hors du neurone contre l'entrée de 2 ions K+.
-   - Cela engendre des gradients de concentration transmembranaires abrupts : milieu intracellulaire très riche en K+ (~140 mM) et pauvre en Na+ (~10 mM) ; milieu extracellulaire riche en Na+ (~145 mM) et pauvre en K+ (~4 mM).
-   - Au repos, des canaux de fuite au potassium (canaux K+ à rectification entrante) sont constamment ouverts. Les ions K+ diffusent librement vers l'extérieur selon leur gradient chimique. Cette fuite de charges positives charge l'intérieur cellulaire négativement par rapport à l'extérieur, établissant un potentiel de repos d'environ -70 mV, formalisé par l'équation de Nernst.
-
-2. **Déclenchement du potentiel d'action (dépolarisation)** :
-   - Lorsque la sommation spatio-temporelle des potentiels postsynaptiques excitateurs au niveau du cône axonale franchit le seuil critique (environ -55 mV), les **canaux Na+ dépendants du voltage** s'ouvrent brutalement et de façon synchronisée.
-   - Poussés par le gradient électrochimique, les ions Na+ s'engouffrent massivement dans la cellule. En moins d'une milliseconde, la polarité membranaire s'inverse pour atteindre un pic transitoire oscillant entre +30 et +40 mV (overshoot).
-
-3. **Repolarisation et périodes réfractaires** :
-   - En l'espace de 1 à 2 millisecondes, les canaux Na+ s'inactivent spontanément par l'intermédiaire d'une porte d'inactivation cytoplasmique (mécanisme de la « bille et de la chaîne »). Simultanément, des **canaux K+ dépendants du voltage** (à rectification retardée) s'ouvrent.
-   - L'efflux massif de K+ refoule le potentiel vers des valeurs négatives (repolarisation).
-   - Une brève hyperpolarisation consécutive se produit avant que la Na+/K+-ATPase ne rétablisse l'état de repos.
-   - La période réfractaire absolue, durant laquelle aucun potentiel d'action ne peut être généré quelle que soit l'intensité du stimulus, garantit la propagation strictement unidirectionnelle de l'influx nerveux, du corps cellulaire vers la terminaison présynaptique.
-
-Ce modèle électrophysiologique a été formulé mathématiquement par Alan Hodgkin et Andrew Huxley en 1952 à partir de l'axone géant de calmar (*Loligo*), travaux couronnés par le prix Nobel de physiologie ou médecine en 1963.
+Les entrées excitatrices et inhibitrices des dendrites et du corps cellulaire sont intégrées. Si la zone de déclenchement près du segment initial de l’axone atteint le seuil, les canaux Na⁺ voltage-dépendants s’ouvrent et un potentiel d’action commence. L’inactivation des canaux Na⁺ et les courants K⁺ contribuent à la repolarisation. Les périodes réfractaires limitent la réactivation immédiate et favorisent le sens habituel, mais une stimulation expérimentale peut aussi déclencher une propagation inverse. Hodgkin et Huxley ont formulé en 1952 un modèle des courants ioniques à partir de l’axone géant du calmar et reçu le Nobel en 1963.
 
 ### 2.2 Biologie moléculaire de la transmission synaptique et de la plasticité (LTP/LTD)
 
