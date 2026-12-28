@@ -6,8 +6,8 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review.",
-  "sourceHash": "96128cd54712a9f35d7319ec1a72ae9090f93376e36b40bfc75c6aafea9918b5",
-  "englishTranslationHash": "776c56d1eb08584eeca5274355442c44935af1b2bff7d4eb2152221784977fdf",
+  "sourceHash": "5d9b21d4c74c961ecc53dae6a1946413a686f31f835c53c18270ba5f7ebcdb08",
+  "englishTranslationHash": "841f9bbbf2a8bca4e09930594c9309180f6ccf476fb9f8e11c0f2d45daf7e525",
   "findings": [
     "All 13 editions have 25 headings and 16 text-diagram blocks.",
     "The English section heading said 860 billion neurons while its paragraph and Japanese source said about 86 billion. Corrected the heading to 86 billion.",
@@ -15,7 +15,8 @@
     "All editions had a diagram attributing 60–80% of the brain energy budget to the DMN. Removed that attribution across the Japanese source and 12 translations. The estimate in Raichle and Snyder concerns brain-wide energy used to support neuronal communication, while a PET-fMRI study cautions that task-negative DMN BOLD responses do not imply corresponding metabolic decreases.",
     "Removed the unsupported deterministic claim that a seconds-long immune-system shutdown would cause death within days from the Japanese source and all 12 translations. CDC describes primary immunodeficiencies as more than 400 conditions with widely varying severity and infection risk, supporting a qualified account rather than a universal timeline.",
     "Rewrote section 3.2 in the Japanese source and all 12 translations to distinguish receptor specificities from antigens, describe clone selection/expansion, and avoid implying that a mature antibody response is immediate. Removed the unsupported 10^11–10^14 count from the diagram. Rewrote the V(D)J mechanism as very large but finite, and clarified that random rearrangement can produce self-reactive lymphocytes. Reference: NCBI Bookshelf, The Generation of Diversity in Immunoglobulins.",
-    "Corrected a claim that a single lymphocyte clone is always selected. The source and translations now distinguish clonal selection from clonal response breadth: matching clones can expand, and responses to most antigens are polyclonal. Added the NCBI Bookshelf reference on lymphocyte clonal responses."
+    "Corrected a claim that a single lymphocyte clone is always selected. The source and translations now distinguish clonal selection from clonal response breadth: matching clones can expand, and responses to most antigens are polyclonal. Added the NCBI Bookshelf reference on lymphocyte clonal responses.",
+    "Reworked the genome-composition diagram across the source and 12 translations: kept the approximate 1.5% coding / 98.5% noncoding split, removed percentages for introns, repeats, and regulatory DNA as if they were additive bins, and clarified that these categories can overlap. The NHGRI glossary notes that introns can contain regulatory sequences."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -23,7 +24,10 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271663/",
     "https://www.cdc.gov/primary-immunodeficiency/about/",
     "https://www.ncbi.nlm.nih.gov/books/NBK27140/",
-    "https://www.ncbi.nlm.nih.gov/books/NBK26921/"
+    "https://www.ncbi.nlm.nih.gov/books/NBK26921/",
+    "https://www.genome.gov/genetics-glossary/Exome",
+    "https://www.genome.gov/genetics-glossary/Intron",
+    "https://www.genome.gov/genetics-glossary/Non-Coding-DNA"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -38,17 +42,17 @@
     "The latest full-site Hugo build failed after about 10 minutes on template timeouts in related-content and article-list rendering."
   ],
   "translationHashes": {
-    "ar": "998ad9bb5699c7e30e42540ecd968b2d2c843b57438414e7960c44442e20eb23",
-    "de": "902649492691f724a7250fcf157889ab9f2bcc2efb209b7e51453924527c0eba",
-    "en": "776c56d1eb08584eeca5274355442c44935af1b2bff7d4eb2152221784977fdf",
-    "es": "5b88b6d8a61cabaac7a2b7e949476fb37ab71f82b468a49ed49bb69c0cffba05",
-    "fr": "d9a2aae052a00365f5cda3588ac6b9d92b00e16f0b352860962f4ea1f96a9ed1",
-    "hi": "22d13dc6a1dc776c5017b58cf0bf600583d1209a5e75373e6a0e1cbc337fddd1",
-    "id": "3e96fdddf307cfde6e07d25be538c037aa7be90d4179b05b31fcf2f9920d59c7",
-    "ko": "cd7d783b8f50ab712f83f1e7ca9ca2993c0996861a40309102c9548c2b573fb0",
-    "pt": "464ec4323d75e5e5ec5142b4e33c34b2352b8e8cf93411b31f5e7071d642e32c",
-    "ru": "57e075f6a6d41bf5486f0bd68c7651a5dd8da368d5baea89720ea5466d343aaf",
-    "zh-cn": "8fa0ca957db60e87334ec7f19db5c4c04fb6763ad162c90754f592b4ebbe7570",
-    "zh-tw": "4e67c3028c206adb717db2236897f64b721040642e831eed18f1be0bdf717304"
+    "ar": "72cecc102b9d55eefe24d8f02378d5afaf887a811968683b6b0d72c021bd7693",
+    "de": "bf1a58525e824f9bd7208205326b91690ced946a88aced6bd7d5655adf0a12a1",
+    "en": "841f9bbbf2a8bca4e09930594c9309180f6ccf476fb9f8e11c0f2d45daf7e525",
+    "es": "303cc4d12b0d76797a9c7562970a348f4867c572265a082b5ee4d266e3d964c0",
+    "fr": "d84696f91430e5330da908b4774a2308cee9903958704aa838c0fab835545eb3",
+    "hi": "cf4dba2f24ab8964e9ab4fb785047abf565adcb922e491a32183e2a4664991d8",
+    "id": "da692df90b746c2d4f6436607600eb88cba06274420c55d7f9a09ac8ab9ea6a1",
+    "ko": "835d7125cf41811ef315a5f244d300d3b31137bad762e9173d5e8e73e74d5be4",
+    "pt": "464256dc14b559350e621a000eb82a4ef9f7fb15eb87132d0b40f0a27dd7c725",
+    "ru": "4aadbe170b22c00922e1bafbea5b7174f5a0c284e843d41e0052184a5b7c8051",
+    "zh-cn": "74e1c3e47b5a40c60a908be3598e5fc3d83040c37289f2c006809f1254ac5f73",
+    "zh-tw": "fb2bcbc87fbb3d87baee74788eb02e8ad40627f8a0966e289ba269532939d306"
   }
 }

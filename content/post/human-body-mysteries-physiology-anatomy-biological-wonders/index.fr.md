@@ -282,11 +282,14 @@ Chaque cellule somatique nucléée de notre corps renferme environ 3 milliards d
 Génome humain global (~3,0 x 10^9 paires de bases, 100 %)
   ├─ Exons codant pour des protéines : À peine ~1,5 % (~20 000 gènes)
   └─ ADN non codant (jadis qualifié à tort d'« ADN poubelle ») : ~98,5 %
-       ├─ Introns (séquences non traduites intercalées dans les gènes) : ~26 %
-       ├─ Éléments répétés (fossiles de transposons, LINE, SINE, rétrotransposons) : ~45 %
-       ├─ Régions régulatrices (promoteurs, enhancers, silencieux, isolateurs) : ~10-15 %
+       ├─ Introns (séquences non traduites intercalées dans les gènes)
+       ├─ Éléments répétés (fossiles de transposons, LINE, SINE, rétrotransposons)
+       ├─ Régions régulatrices (promoteurs, enhancers, silencieux, isolateurs)
        └─ ARN non codants (miARN, lncARN, snARN : régulateurs épigénétiques majeurs)
 ```
+
+Remarque : ces exemples peuvent se chevaucher (des séquences régulatrices peuvent notamment se trouver dans des introns) ; ils ne constituent donc pas des parts exclusives d’une répartition en pourcentages.
+
 
 L'achèvement du Projet Génome Humain en 2003 a révélé un résultat déconcertant : le génome humain ne comprend qu'environ 20 000 gènes codant pour des protéines — soit un nombre identique à celui du ver nématode microscopique (*Caenorhabditis elegans*, ~20 000 gènes) et à peine supérieur à celui de la mouche du vinaigre (*Drosophila*, ~14 000 gènes).
 

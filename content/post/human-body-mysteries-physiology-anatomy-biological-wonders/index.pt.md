@@ -283,11 +283,14 @@ Cada célula somática nucleada do organismo resguarda aproximadamente 3 bilhõe
 Genoma humano completo (~3,0 x 10^9 pares de bases, 100%)
   ├─ Éxons codificadores de proteínas: Apenas ~1,5% (~20.000 genes)
   └─ DNA não codificante (outrora apelidado erroneamente de «DNA lixo»): ~98,5%
-       ├─ Íntrons (sequências intercaladas não traduzidas nos genes): ~26%
-       ├─ Sequências repetitivas (fósseis de transposons, LINEs, SINEs): ~45%
-       ├─ Elementos reguladores (promotores, acentuadores, silenciadores): ~10-15%
+       ├─ Íntrons (sequências intercaladas não traduzidas nos genes)
+       ├─ Sequências repetitivas (fósseis de transposons, LINEs, SINEs)
+       ├─ Elementos reguladores (promotores, acentuadores, silenciadores)
        └─ RNAs não codificantes (miRNAs, lncRNAs: mestres da regulação epigenética)
 ```
+
+Nota: Estes exemplos podem se sobrepor (por exemplo, sequências reguladoras podem estar dentro de íntrons), portanto não são parcelas mutuamente exclusivas de uma divisão percentual.
+
 
 A conclusão do Projeto Genoma Humano em 2003 expôs um paradoxo: a contagem global de genes codificadores de proteínas em nossa espécie gira em torno de modestos 20.000 — valor praticamente igual ao do verme nematódeo microscópico (*Caenorhabditis elegans*, ~20.000 genes) e pouco superior ao da mosca-da-fruta (*Drosophila*, ~14.000 genes).
 

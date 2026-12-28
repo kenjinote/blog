@@ -269,11 +269,14 @@ Setiap sel bernukleus di dalam tubuh manusia memuat genom diploid yang diwarisi 
 Total Genom Manusia (~3 Miliar Pasangan Basa, 100%)
   ├─ Daerah Ekson Pengode Protein: Hanya "~1,5%" (~20.000 gen fungsional)
   └─ DNA Non-Pengode (Dahulu keliru disebut sebagai "Junk DNA"): ~98,5%
-       ├─ Intron (Sekuen non-translasi di dalam gen): ~26%
-       ├─ Sekuen Berulang (Transposon, LINE, SINE, Retrotransposon): ~45%
-       ├─ Elemen Regulator Cis (Promotor, Enhancer, Silencer, Insulator): ~10% hingga 15%
+       ├─ Intron (Sekuen non-translasi di dalam gen)
+       ├─ Sekuen Berulang (Transposon, LINE, SINE, Retrotransposon)
+       ├─ Elemen Regulator Cis (Promotor, Enhancer, Silencer, Insulator)
        └─ RNA Non-Pengode (Gen pengendali ekspresi: miRNA, lncRNA, circRNA)
 ```
+
+Catatan: Contoh-contoh ini dapat saling tumpang tindih (misalnya, sekuen regulator dapat berada di dalam intron), sehingga bukan bagian-bagian yang saling terpisah dalam suatu perincian persentase.
+
 
 Proyek Genom Manusia (Human Genome Project) yang rampung pada tahun 2003 menyingkapkan fakta mencengangkan: jumlah gen pengode protein manusia hanya sekitar 20.000, jumlah yang hampir sama dengan cacing gilig nematoda sederhana (*C. elegans*, ~20.000 gen) dan tidak jauh melampaui lalat buah (~14.000 gen).
 

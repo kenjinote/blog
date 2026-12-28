@@ -273,11 +273,14 @@ Every nucleated somatic cell in the human body houses approximately 3 billion ba
 Total Human Genome (~3.0 x 10^9 base pairs, 100%)
   ├─ Protein-coding exons: A mere ~1.5% (~20,000 distinct genes)
   └─ Non-coding DNA (historically mischaracterized as "junk DNA"): ~98.5%
-       ├─ Introns (non-coding intervening sequences within genes): ~26%
-       ├─ Repetitive sequences (transposon fossils, LINEs, SINEs, retrotransposons): ~45%
-       ├─ Regulatory elements (promoters, enhancers, silencers, insulators): ~10-15%
+       ├─ Introns (non-coding intervening sequences within genes)
+       ├─ Repetitive sequences (transposon fossils, LINEs, SINEs, retrotransposons)
+       ├─ Regulatory elements (promoters, enhancers, silencers, insulators)
        └─ Non-coding RNAs (miRNAs, lncRNAs, circRNAs, snRNAs: master epigenetic regulators)
 ```
+
+Note: These examples can overlap (for example, regulatory sequences can lie within introns), so they are not mutually exclusive parts of a percentage breakdown.
+
 
 The completion of the Human Genome Project in 2003 revealed an astonishing biological paradox: the total number of protein-coding genes in the human genome is only about 20,000—virtually identical to the microscopic nematode roundworm (*Caenorhabditis elegans*, ~20,000 genes) and only marginally greater than the common fruit fly (*Drosophila melanogaster*, ~14,000 genes).
 

@@ -281,11 +281,14 @@ Jede kernhaltige Zelle des menschlichen Körpers birgt etwa 3 Milliarden Basenpa
 Gesamtes Humangenom (ca. 3,0 x 10^9 Basenpaare, 100%)
   ├─ Proteincodierende Exons: Lediglich ca. 1,5% (ca. 20.000 Gene)
   └─ Nicht-codierende DNA (früher fälschlich als "Junk-DNA" bezeichnet): ca. 98,5%
-       ├─ Introns (nicht-codierende Sequenzen innerhalb von Genen): ca. 26%
-       ├─ Repetitive Sequenzen (Transposon-Fossilien, LINEs, SINEs): ca. 45%
-       ├─ Regulatorische Regionen (Promotoren, Enhancer, Silencer, Isolatoren): ca. 10-15%
+       ├─ Introns (nicht-codierende Sequenzen innerhalb von Genen)
+       ├─ Repetitive Sequenzen (Transposon-Fossilien, LINEs, SINEs)
+       ├─ Regulatorische Regionen (Promotoren, Enhancer, Silencer, Isolatoren)
        └─ Nicht-codierende RNAs (miRNAs, lncRNAs: epigenetische Schaltmoleküle)
 ```
+
+Hinweis: Diese Beispiele können sich überschneiden (regulatorische Sequenzen können etwa in Introns liegen) und bilden daher keine disjunkten Prozentanteile.
+
 
 Das 2003 vollendete Humangenomprojekt offenbarte ein frappierendes Ergebnis: Der Mensch besitzt lediglich rund 20.000 proteincodierende Gene – kaum mehr als der Fadenwurm (*Caenorhabditis elegans*, ca. 20.000 Gene) und nur unwesentlich mehr als die Fruchtfliege (*Drosophila*, ca. 14.000 Gene).
 

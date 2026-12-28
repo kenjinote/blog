@@ -283,11 +283,14 @@ Cada célula somática con núcleo de nuestro cuerpo custodia alrededor de 3.000
 Genoma humano global (~3,0 x 10^9 pares de bases, 100%)
   ├─ Exones codificantes de proteínas: Apenas ~1,5% (~20.000 genes)
   └─ ADN no codificante (antiguamente tildado de forma errónea de «ADN basura»): ~98,5%
-       ├─ Intrones (secuencias intermedias no traducidas de los genes): ~26%
-       ├─ Elementos repetitivos (fósiles de transposones, LINE, SINE): ~45%
-       ├─ Secuencias reguladoras (promotores, potenciadores, silenciadores): ~10-15%
+       ├─ Intrones (secuencias intermedias no traducidas de los genes)
+       ├─ Elementos repetitivos (fósiles de transposones, LINE, SINE)
+       ├─ Secuencias reguladoras (promotores, potenciadores, silenciadores)
        └─ ARN no codificantes (miARN, lncARN: moduladores epigenéticos maestros)
 ```
+
+Nota: Estos ejemplos pueden solaparse (por ejemplo, las secuencias reguladoras pueden encontrarse dentro de intrones), por lo que no son partes excluyentes de un desglose porcentual.
+
 
 La conclusión del Proyecto Genoma Humano en 2003 arrojó una paradoja desconcertante: el número total de genes humanos codificantes de proteínas ronda apenas los 20.000 —cifra casi idéntica a la del diminuto nematodo (*Caenorhabditis elegans*, ~20.000 genes) y apenas superior a la de la mosca de la fruta (*Drosophila*, ~14.000 genes).
 
