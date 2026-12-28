@@ -3008,123 +3008,135 @@
     },
     "post/2つの封筒のパラドックス/index.en.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "ddfa92c7410d730faf52017272f67828cc533640604bca83a19fb86b5573d870",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "ef790da7ebfa960ceaa2d8bf242b914715abdf308b68fbad47e4ea2c9f3e972a"
+      "evidenceHash": "109be17cc78c2869c8bda2100c30391c956ed2142a966b6fef77b02fbad9658c"
     },
     "post/2つの封筒のパラドックス/index.zh-cn.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "91423e62eb767c9a3140c041b7e004791bf8988c417855b61be3193743880ceb",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "5b0e9323e26cb237e73c48348501d36f3f33478efbc43a076630bf9f0f64d64d"
+      "evidenceHash": "5a630040d52001e4630915d3acef63f15781f14e84f4c8f09b6f61551b0e5605"
     },
     "post/2つの封筒のパラドックス/index.zh-tw.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "b8592684364f320823f7f2d1d9b1492437786067e89c147a0d1f607a4184a6c6",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "8a2085562cad0a5279d1f8de37ee9882bb672863a37496f34602f79677958a88"
+      "evidenceHash": "a329543802f8a8f51a270b4e3a9ccfafb5e5dffd2fa9bfaf67b5d60e4c991a17"
     },
     "post/2つの封筒のパラドックス/index.es.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "4b113e688b49d2f21fa5d9253ef01f22119b3f8540c43e77bd1b83ab02446a9f",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "b1903ad279f4b91d74ee8ff2b59af040facfd25644fd21ec6b4c486713fd0b46"
+      "evidenceHash": "1c9804809fce80cb04d29a519f00732c65a7c6a8c3e681703e2227c66d9adc3c"
     },
     "post/2つの封筒のパラドックス/index.ko.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "ba1726107e4f185cfd7938b4945b3b7383e875817d65cfcd99421afcda93d3ad",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "fc7db2f33f4b9e7ec374ae821dd92484c4d9090daa61d0b639e13c9329f4c27c"
+      "evidenceHash": "de3e119cec190c937eb8b9424276ea600121b4d253a1d95b2ca99aae67be96e5"
     },
     "post/2つの封筒のパラドックス/index.pt.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "0dab21bf3e06c3f56045d2aa331c0f5c15de61606ed14d29074a9ba1527d52b0",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "44fbe29c462218104bcb79790e144c60316d3198491c4810c1a652edac13d828"
+      "evidenceHash": "a725038c0700818e6e8316686395e0bcc397582c0216b884588c1d3cedd0b63b"
     },
     "post/2つの封筒のパラドックス/index.fr.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "5b647de1a4fa97eb51cc13dd6f5178f32f6ee4ad5b2b141d23f76b022d950b54",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "7ec4f47b47575a1ce58b967ccc639021bffd3b9fc88aae737eca99ed6e449b75"
+      "evidenceHash": "18b26a8a3251d2b3726e1e73c057867b9d43e015be35a04773605e9c64d6f512"
     },
     "post/2つの封筒のパラドックス/index.de.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "61694e2a7ec98a53e72fc6bb4df631c2ec004d7f6293b4a9695715182b5faf97",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "65c6a060da6e6e6b00ecb9bd96f2555c84cd2d6c0f75051bb443440f0f0c8c1d"
+      "evidenceHash": "4b8c2bd5e2324fd5a64c7884564d8a1a1206303cf65f199505bc146946ac711c"
     },
     "post/2つの封筒のパラドックス/index.id.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "922416e6e3dbe0e09670e192f539e41586f49a3991f9ad968cff7bbafbea35ef",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "3640493ed7907e4530ba08850c7dc82385f145a5633756b50f59669b535a40ab"
+      "evidenceHash": "967d0ef898bdf0359c86b9725cf55371eb572ae513d612508a35e198db47db08"
     },
     "post/2つの封筒のパラドックス/index.hi.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "c8d5a871a46b7c8096bed89cea2d7cd13af04af1a9f87abf226d45742e2ab0ab",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "d920e64f2e32e5fabeda1e4b6ca074c25b4da938b790156c8c82a71d2034e627"
+      "evidenceHash": "deaac4d64b78c5370b0f09049b94f0ae62da6217e8483984327c067c1be5e622"
     },
     "post/2つの封筒のパラドックス/index.ru.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "b67640ffe895321915ee7a50ac96b59eda6df23bf38613ca70f98e4666e5c973",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "d61fa3d86d2666e93cf0e7db17a0394a7fb0af8070775a204eec90cea5dd4f30"
+      "evidenceHash": "160ee716c466611c9518f191a4b634c5c9d7c16e771023fe72118683136b182e"
     },
     "post/2つの封筒のパラドックス/index.ar.md": {
       "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
       "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
       "translationHash": "5d84aeba571b1e874dff4784622f290aec078799fb4e1bf328ae8e5c1e7029f0",
-      "reviewedAt": "2026-12-19",
-      "reviewer": "Codex (AI)",
       "reviewKind": "ai",
+      "scopeIncomplete": true,
       "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
-      "evidenceHash": "c3bd44fc85488c2d0aaef415390820c2e4f970bc29941ff0f5464835aa80eb3a"
+      "evidenceHash": "75b6883f0305f542e4f54589ae759c7b57b2cbe59a36fe62fa999eca68bc8170"
     },
     "post/bayes-theorem/index.en.md": {
       "source": "post/bayes-theorem/index.md",
@@ -98171,6 +98183,17 @@
       "evidence": "docs/translation-review/post/human_engineer_skills/review.json",
       "evidenceHash": "3e5e5752e208e18f9182641a62e91610ecde6a63551f9d8a68887401d8f13251",
       "scopeIncomplete": true
+    },
+    "post/2つの封筒のパラドックス/index.th.md": {
+      "source": "post/2つの封筒のパラドックス/index.md",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "6fbb8397037b64b965eceac9fabe38880228b0a0311d6da2e5d4f33a7bd69ada",
+      "translationHash": "e003e123b0e94ed16f3e6a16c7cd927c03a95a643a256524f39a2567c2c85953",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "evidence": "docs/translation-review/post/2つの封筒のパラドックス/review.json",
+      "evidenceHash": "24639e00ae3dd8fbae1e1ab8158bba35eb17b06fe19401bdc44ebe87e2c6b594"
     }
   },
   "updatedAt": "2026-12-28"
