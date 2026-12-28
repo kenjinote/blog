@@ -1,6 +1,6 @@
 ---
-title: "Arquitetura Extremamente Paralela de GPU e a Física do CUDA: O Princípio de Cálculo de SIMT, Warp e Tensor Core"
-description: "Design interno de GPU que busca o máximo de throughput extremo. A essência do SM, agendamento de warp, Tensor Core e otimização de memória compartilhada."
+title: "Arquitetura Massivamente Paralela de GPUs e CUDA: SIMT, Warps e Tensor Cores"
+description: "Como SMs, escalonamento de warps, Tensor Cores e memória compartilhada apoiam a computação paralela em GPUs."
 slug: "gpu-architecture-cuda-parallel-computing"
 date: "2026-10-03T05:00:00+09:00"
 categories: ["architecture", "technology"]
@@ -8,7 +8,7 @@ tags: ["gpu", "cuda", "parallel-computing", "hardware"]
 image: "eyecatch.jpg"
 ---
 
-# Arquitetura Extremamente Paralela de GPU e a Física do CUDA: O Princípio de Cálculo de SIMT, Warp e Tensor Core
+# Arquitetura Massivamente Paralela de GPUs e CUDA: SIMT, Warps e Tensor Cores
 
 A tecnologia fundamental que sustenta a ciência computacional avançada, a inteligência artificial, o aprendizado profundo (deep learning) e os gráficos de computador de alta definição da atualidade é a GPU (Graphics Processing Unit). Neste artigo, vamos nos aprofundar na arquitetura da GPU e nos aspectos físicos e de hardware da CUDA (Compute Unified Device Architecture), que é a infraestrutura de computação paralela executada sobre ela. Mais do que a simples sintaxe de programação, faremos uma dissecação detalhada, do ponto de vista do multiprocessador de streaming (SM), modelo de execução SIMT, agendamento de warp, Tensor Core e hierarquia de memória, para entender o hardware sob a ótica de "por que foi projetado assim" e "como alcança um throughput computacional extremo".
 
@@ -37,7 +37,7 @@ Por outro lado, o modelo de execução do CUDA proposto pela NVIDIA é chamado d
 
 ### 2.2 O "Warp" em Unidades de 32 Threads
 A GPU organiza a execução em warps de 32 threads. O escalonador escolhe um warp apto e emite uma instrução comum para suas lanes ativas. Cada lane opera sobre seus próprios dados; a largura física da execução e o grau de simultaneidade dependem da arquitetura.
-
+**Reference:** [NVIDIA CUDA Programming Guide: SIMT execution model](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 ### 2.3 A Penalidade Física da Divergência de Warp (Warp Divergence)
 
 No modelo SIMT do CUDA, uma instrução comum é emitida para as lanes ativas de um warp. Quando as lanes de um warp seguem ramificações diferentes, as instruções de cada caminho necessário são executadas com ativas as lanes que o percorrem e inativas as demais. O compilador também pode transformar uma ramificação condicional em instruções predicadas; por isso, a sequência gerada depende do código e da arquitetura.
@@ -49,7 +49,9 @@ A divergência pode reduzir a utilização das lanes ou aumentar o número de in
 Uma GPU é composta por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação da GPU. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de GPU. O whitepaper de arquitetura H100 da NVIDIA informa 132 SMs para o H100 SXM5 e 114 SMs para o H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 A Estrutura do Pipeline Interno do SM
-O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
+O número e a organização das subpartições do SM variam conforme a arquitetura da GPU. Os escalonadores de warp e as unidades de despacho encaminham instruções de warp às unidades de execução.
+
+**Reference:** [NVIDIA Inside Pascal](https://developer.nvidia.com/blog/inside-pascal/).
 
 - **Agendador de warp (Warp Scheduler)**: Seleciona um warp cuja próxima instrução está pronta e a emite. O contexto de execução do warp permanece no SM durante toda a sua vida, portanto a troca de warp não exige salvar o contexto na memória. Escolher outro warp elegível pode ajudar a ocultar a espera, mas isso depende dos warps elegíveis e das dependências entre instruções e não é garantido ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unidade de Despacho (Dispatch Unit)**: Emite instruções para os warps agendados.
@@ -63,7 +65,7 @@ Os detalhes do pipeline e a latência das instruções variam conforme a arquite
 Cada SM possui um arquivo de registradores que armazena valores locais das threads. Sua capacidade varia conforme a arquitetura da GPU e é um recurso finito compartilhado pelas threads residentes no SM. O compilador determina o uso de registradores por thread, o que afeta quantos blocos e warps podem permanecer residentes ao mesmo tempo.
 
 O contexto de execução de um warp, incluindo contadores de programa e registradores, permanece no SM durante toda a vida do warp. Assim, alternar entre warps não exige salvar e restaurar esse estado na memória. Um uso maior de registradores por thread pode reduzir a quantidade de warps residentes ao mesmo tempo. Se a demanda exceder a alocação disponível, o compilador pode transferir valores para a memória local; esse tráfego adicional pode afetar o desempenho.
-
+Aqui, “local” descreve o escopo lógico por thread, não uma localização física dentro do SM: a memória local fica fisicamente na memória do dispositivo. O custo de acesso depende do padrão de acesso e do cache. Consulte o [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#local-memory).
 ### 3.3 Memória Compartilhada (Shared Memory) e Conflito de Bancos
 A memória compartilhada é um armazenamento on-chip gerenciado pelo programador para trocar e reutilizar dados dentro de um bloco de threads (e, nas configurações compatíveis, dentro de um cluster). Nas GPUs compatíveis, L1 e memória compartilhada usam um recurso unificado de cache de dados; a capacidade alocável e a divisão dependem da arquitetura e das configurações do kernel.
 
@@ -72,19 +74,18 @@ A estrutura física da memória compartilhada é dividida em múltiplos módulos
 Quando os acessos de um warp são mapeados para bancos diferentes, eles podem ser atendidos sem serialização por conflito de banco. Isso não significa que a instrução inteira termine em um ciclo; o comportamento depende da largura do acesso, do formato da solicitação e da geração da GPU.
 Quando várias threads acessam endereços diferentes do mesmo banco, os acessos são serializados e ocorre um conflito de banco. O efeito depende da solicitação e do padrão de acesso; o grau do conflito não deve ser interpretado como um multiplicador fixo do tempo total de acesso. O padding pode reduzir conflitos em alguns padrões, como a transposição de matrizes, mas sua utilidade deve ser verificada com o padrão real e por meio de perfilamento.
 
+[CUDA Programming Guide: Shared Memory Access Patterns](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#shared-memory-access-patterns)
 ## Capítulo 4: O Pipeline de Operação Multiplicar e Somar dos Tensor Cores
 
 A NVIDIA introduziu os Tensor Cores com a arquitetura Volta para acelerar operações de multiplicação de matrizes compatíveis. Gerações posteriores de GPUs ampliaram os tipos de dados e as operações suportados. Tensor Cores são usados em muitas cargas de trabalho de IA e deep learning, mas nem toda carga de trabalho os utiliza. Consulte o [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
-
+[NVIDIA Volta Architecture Whitepaper](https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf)
 ### 4.1 A Implementação em Hardware da Multiplicação e Soma de Matrizes (MMA)
 A multiplicação de matrizes (GEMM) é um componente comum em cargas de trabalho de redes neurais, incluindo operações sobre matrizes de pesos e ativações. Uma operação de multiplicação e acumulação de matrizes pode ser escrita como $D = A \times B + C$, em que A e B têm dimensões compatíveis, C é a matriz acumuladora e D é o resultado.
 
-Tensor Cores são hardware especializado para acelerar operações de multiplicação e acumulação de matrizes (MMA) com tipos de dados e fragmentos compatíveis. As formas e os tipos aceitos variam conforme a arquitetura e a API. As dimensões do tile não significam que uma operação 4×4 ou 16×16 termine em um ciclo. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
-
+Tensor Cores são hardware especializado para acelerar operações de multiplicação e acumulação de matrizes (MMA) com tipos de dados e fragmentos compatíveis. As formas e os tipos aceitos variam conforme a arquitetura e a API. As dimensões do tile não significam que uma operação 4×4 ou 16×16 termine em um ciclo. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 Tensor Cores executam operações MMA com hardware paralelo especializado, mas a quantidade de multiplicadores e a organização dos somadores variam por produto e geração. Os acumuladores MMA são representados como fragmentos em registradores; portanto, não é correto afirmar que resultados intermediários nunca são gravados em registradores. Consulte a [NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/).
 
 ### 4.2 O Segredo da Precisão Mista (Mixed-Precision)
-
 Os formatos de entrada, as operações MMA e as combinações de acumuladores do Tensor Core dependem da geração da GPU e da instrução/API; não são iguais em todas as GPUs.
 FP16 e BF16 são formatos comuns no treinamento. BF16 tem o mesmo expoente de 8 bits do FP32 e uma mantissa menor, oferecendo intervalo dinâmico mais amplo que FP16, mas não garante evitar o desaparecimento do gradiente.
 FP8, INT8 e INT4 estão disponíveis em certas gerações e instruções. Menor precisão pode reduzir o volume de dados e elevar o throughput teórico, mas a precisão e a velocidade real dependem da quantização/escala, do modelo e do kernel. Por exemplo, Tensor Cores Hopper aceitam entradas FP8 com acumulação FP16 ou FP32 ([NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
@@ -92,7 +93,9 @@ FP8, INT8 e INT4 estão disponíveis em certas gerações e instruções. Menor 
 ## Capítulo 5: A Hierarquia de Memória do CUDA e Técnicas de Otimização
 
 O alto throughput de cálculo também depende do fornecimento eficiente de dados. A largura de banda ou a latência da memória pode limitar algumas cargas, mas o alvo da otimização varia conforme o caso. Use profiling para identificar o gargalo ([NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#performance-metrics)).
-
+Os formatos de entrada, as operações MMA e as combinações de acumuladores do Tensor Core dependem da geração da GPU e da instrução/API; não são iguais em todas as GPUs.
+FP16 e BF16 são formatos comuns no treinamento. BF16 tem o mesmo expoente de 8 bits do FP32 e uma mantissa menor, oferecendo intervalo dinâmico mais amplo que FP16, mas não garante evitar o desaparecimento do gradiente.
+FP8, INT8 e INT4 estão disponíveis em certas gerações e instruções. Menor precisão pode reduzir o volume de dados e elevar o throughput teórico, mas a precisão e a velocidade real dependem da quantização/escala, do modelo e do kernel. Por exemplo, Tensor Cores Hopper aceitam entradas FP8 com acumulação FP16 ou FP32 ([NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
 ### 5.1 O Acesso Aglutinado (Coalescing) à Memória Global
 A memória global é a DRAM conectada à GPU, como HBM ou GDDR. Capacidade, largura de banda e latência variam conforme o produto e as condições de acesso; acessar essa memória pode custar mais do que acessar a memória on-chip.
 
@@ -111,7 +114,7 @@ Este é um exemplo de kernel de transposição com memória compartilhada. Ele p
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaração da memória compartilhada. A adição de '+ 1' é um padding inserido para evitar conflitos de banco
+    // Neste padrão de transposição de float de 32 bits, a linha ganha um elemento para evitar conflitos de banco durante leituras por coluna
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globais da matriz de entrada (para leitura)
@@ -138,7 +141,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lê da memória compartilhada já a partir de posições transpostas.
-            // O padding [TILE_DIM+1] impede a ocorrência de conflitos de banco, mesmo acessando no sentido das colunas
+            // Isso vale para esta forma de bloco e padrão de acesso; não garante ausência de conflitos em outros padrões.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -150,6 +153,7 @@ O código tem três pontos cruciais:
 **Gravações de saída**: A troca das coordenadas do bloco deixa posições de saída adjacentes ao longo de `threadIdx.x`. Nas bordas pode haver lanes inativas, e a quantidade real de transações depende, entre outros fatores, do alinhamento.
 **Padding na memória compartilhada**: O stride de linha `TILE_DIM+1` evita conflitos de banco neste padrão de transposição de float de 32 bits. Isso se aplica a essa forma de tile e ao mapeamento de bancos, sem garantir acesso livre de conflitos para qualquer padrão.
 
+[NVIDIA CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 ### 5.3 Hierarquia de Caches e Memórias Especiais
 - **Políticas de cache L1/L2**: Os operadores de cache do PTX são indicações cujo efeito depende da instrução. `.cg` ignora o L1 e armazena em cache no nível global (L2 e abaixo), enquanto `.cs` indica tratamento de streaming ou prioridade de expulsão. Eles não estabelecem uma regra geral de que dados usados uma única vez ignoram o L2. Consulte os [operadores de cache da PTX ISA da NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
 - **Memória de textura/superfície e memória constante**: Leituras de textura e superfície usam o cache de textura, otimizado para localidade espacial 2D. Um acerto no cache reduz a demanda de largura de banda da DRAM, mas não necessariamente a latência de leitura. A memória constante pode atender um warp com eficiência quando suas threads leem o mesmo endereço; solicitações a endereços diferentes são divididas e podem reduzir a vazão. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
@@ -160,17 +164,21 @@ Hoje a fronteira da ciência de computação não se trata apenas do desempenho 
 
 ### 6.1 Interconexões Ultra-rápidas por Meio de NVLink e NVSwitch
 Os pesos, as ativações e o cache KV de um LLM grande podem exceder a memória de uma única GPU, dependendo do modelo, da precisão, do tamanho do lote e do comprimento do contexto. O paralelismo de modelos, como o paralelismo tensorial ou de pipeline, é uma forma de distribuir o trabalho entre várias GPUs. O volume de comunicação e a largura de banda necessária variam conforme a estratégia e a carga de trabalho; nem toda configuração exige tráfego entre GPUs na ordem de terabytes por segundo.
-Os sistemas NVIDIA usam NVLink e NVSwitch para comunicação entre GPUs. Sistemas HGX com oito GPUs permitem comunicação não bloqueante; o NVLink Switch System da geração H100 foi descrito para clusters de até 256 GPUs H100. Trata-se de uma rede de interconexão, não de uma única GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
-
+Os sistemas NVIDIA usam NVLink e NVSwitch para comunicação entre GPUs. Sistemas HGX com oito GPUs permitem comunicação não bloqueante; o NVLink Switch System da geração H100 foi descrito para clusters de até 256 GPUs H100. Trata-se de uma rede de interconexão, não de uma única GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/?p=53977).
 ### 6.2 O Transformer Engine e o Ecossistema do FP8
 O Transformer Engine oferece receitas de escalonamento para quantização e cálculo em FP8 e dá suporte a cargas de trabalho FP8 que usam os Tensor Cores do Hopper. As receitas incluem métodos baseados nos valores atuais do tensor e escalonamento atrasado com base no histórico dos valores absolutos máximos (amax). Os formatos compatíveis e os efeitos sobre a precisão e a velocidade dependem da receita, do modelo e do hardware; portanto, a precisão não é garantida e os resultados devem ser avaliados na carga de trabalho real.
 
 ### 6.3 Leis de Dimensionamento e Visão do Futuro dos Clusters de GPU
-As leis de escalonamento propostas pela OpenAI descrevem relações empíricas entre a perda de modelos de linguagem, o tamanho do modelo, a quantidade de dados e o custo computacional do treinamento. Elas não garantem que aumentar apenas os parâmetros ou a computação melhore as capacidades sem limite. Clusters conectam muitas GPUs independentes e as coordenam por software distribuído; o cluster não se torna literalmente uma única GPU.
-Interconexões ópticas e óptica co-empacotada são áreas de pesquisa e desenvolvimento em andamento, não implantações futuras garantidas. HBM e SRAM no chip têm funções distintas na hierarquia de memória; HBM não é uma substituição da SRAM por uma única tecnologia de empilhamento 3D. O projeto real varia conforme a geração do produto e a carga de trabalho.
+As leis de escalonamento propostas pela OpenAI descrevem relações empíricas entre a perda de modelos de linguagem, o tamanho do modelo, a quantidade de dados e o custo computacional do treinamento. Elas não garantem que aumentar apenas os parâmetros ou a computação melhore as capacidades sem limite. Clusters conectam muitas GPUs independentes e as coordenam por software distribuído; o cluster não se torna literalmente uma única GPU. [OpenAI empirical scaling-law study](https://openai.com/index/scaling-laws-for-neural-language-models/).
+As interconexões ópticas e a óptica co-empacotada continuam em desenvolvimento; sua adoção e seu cronograma dependem do produto e do projeto do sistema. HBM é DRAM conectada à GPU, enquanto os caches on-chip ocupam outro nível da hierarquia de memória. O projeto varia conforme a geração do produto e a carga de trabalho. [NVIDIA GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf); [óptica co-empacotada da NVIDIA](https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/).
 ## Discussão adicional: análise matemática do agendamento e da ocupação em GPUs
 
 A tecnologia fundamental que sustenta a ciência computacional avançada, a inteligência artificial, o aprendizado profundo (deep learning) e os gráficos de computador de alta definição da atualidade é o processador de computação gráfica (Graphics Processing Unit). Neste artigo, vamos nos aprofundar na arquitetura do processador de computação gráfica e nos aspectos físicos e de hardware da CUDA (Compute Unified Device Architecture), que é a infraestrutura de computação paralela executada sobre ele. Mais do que a simples sintaxe de programação, faremos uma dissecação detalhada, do ponto de vista do multiprocessador de streaming (SM), modelo de execução SIMT, agendamento de warp, Tensor Core e hierarquia de memória, para entender o hardware sob a ótica de "por que foi projetado assim" e "como alcança um throughput computacional extremo".
+
+$$
+\mathrm{Occupancy} = \frac{\text{active warps per SM}}{\text{maximum supported active warps per SM}}
+$$
+A quantidade de warps residentes é limitada por recursos como registradores e memória compartilhada, além dos limites da arquitetura. Maior ocupação não garante melhor desempenho; o benefício para ocultar latência depende da carga de trabalho. Avalie com medições e o [NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#occupancy).
 
 ## Apêndice Complementar ao Capítulo 1: O Ponto de Bifurcação na Filosofia de Design de Processadores de Computação de Propósito Geral e Processadores de Computação Gráfica
 
@@ -191,13 +199,13 @@ GPUs não ocultam a latência da memória deixando de usar caches. Elas usam uma
 ## Apêndice Complementar ao Capítulo 2: A Essência do Modelo de Execução SIMT
 
 ### 2.1 A Diferença entre SIMD e SIMT
-Embora exista a taxonomia de Flynn para classificar o processamento paralelo, o modelo de execução do processador de computação gráfica costuma ser comparado ao SIMD (Single Instruction, Multiple Data). Instruções estendidas vetoriais dos processadores de computação de propósito geral (como AVX) são puramente SIMD, onde uma instrução processa simultaneamente múltiplos dados (por exemplo, oito números de ponto flutuante de 32 bits armazenados num registrador de 256 bits). No SIMD, é muito difícil ter desvios diferentes (if-else) para cada elemento de dado. [guia de vetorização da Intel](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
+Embora exista a taxonomia de Flynn para classificar o processamento paralelo, o modelo de execução da GPU costuma ser comparado ao SIMD (Single Instruction, Multiple Data). Instruções estendidas vetoriais das CPUs (como AVX) são puramente SIMD, onde uma instrução processa simultaneamente múltiplos dados (por exemplo, oito números de ponto flutuante de 32 bits armazenados num registrador de 256 bits). No SIMD, é muito difícil ter desvios diferentes (if-else) para cada elemento de dado. [guia de vetorização da Intel](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
 Por outro lado, o modelo de execução do CUDA proposto pela NVIDIA é chamado de **SIMT (Single Instruction, Multiple Threads)**. No SIMT, múltiplas "threads" independentes formam grupos (os chamados "warps", discutidos mais adiante) e compartilham a mesma instrução para executar. No entanto, diferente do SIMD, cada thread no SIMT tem o seu próprio **estado de registrador e contador de endereço de instrução independentes (no modelo de programação)**. Isso permite que os programadores escrevam código como se cada thread estivesse operando independentemente. Esta é uma descrição do modelo de programação; os detalhes da execução física podem variar conforme a arquitetura da GPU. [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 O "Warp" em Unidades de 32 Threads
 A GPU organiza a execução em warps de 32 threads. O escalonador escolhe um warp apto e emite uma instrução comum para suas lanes ativas. Cada lane opera sobre seus próprios dados; a largura física da execução e o grau de simultaneidade dependem da arquitetura.
-
+**Reference:** [NVIDIA CUDA Programming Guide: SIMT execution model](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 ### 2.3 A Penalidade Física da Divergência de Warp (Warp Divergence)
 
 No modelo SIMT do CUDA, uma instrução comum é emitida para as lanes ativas de um warp. Quando as lanes de um warp seguem ramificações diferentes, as instruções de cada caminho necessário são executadas com ativas as lanes que o percorrem e inativas as demais. O compilador também pode transformar uma ramificação condicional em instruções predicadas; por isso, a sequência gerada depende do código e da arquitetura.
@@ -209,7 +217,9 @@ A divergência pode reduzir a utilização das lanes ou aumentar o número de in
 Um processador de computação gráfica é composto por um vasto agrupamento de **multiprocessadores de streaming (SM: Streaming Multiprocessor)**. O SM é o verdadeiro motor de computação do processador de computação gráfica. Em arquiteturas mais recentes (ex: Hopper H100), mais de 100 SMs são instalados em um único die de processador de computação gráfica. O whitepaper de arquitetura H100 da NVIDIA informa 132 SMs para o H100 SXM5 e 114 SMs para o H100 PCIe. [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 A Estrutura do Pipeline Interno do SM
-O SM é ainda dividido em várias sub-partições internas (geralmente quatro), cada uma possuindo seu próprio agendador de warps e unidade de despacho.
+O número e a organização das subpartições do SM variam conforme a arquitetura da GPU. Os escalonadores de warp e as unidades de despacho encaminham instruções de warp às unidades de execução.
+
+**Reference:** [NVIDIA Inside Pascal](https://developer.nvidia.com/blog/inside-pascal/).
 
 - **Agendador de warp (Warp Scheduler)**: Seleciona um warp cuja próxima instrução está pronta e a emite. O contexto de execução do warp permanece no SM durante toda a sua vida, portanto a troca de warp não exige salvar o contexto na memória. Escolher outro warp elegível pode ajudar a ocultar a espera, mas isso depende dos warps elegíveis e das dependências entre instruções e não é garantido ([NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)).
 - **Unidade de Despacho (Dispatch Unit)**: Emite instruções para os warps agendados.
@@ -223,7 +233,7 @@ Os detalhes do pipeline e a latência das instruções variam conforme a arquite
 Cada SM possui um arquivo de registradores que armazena valores locais das threads. Sua capacidade varia conforme a arquitetura da GPU e é um recurso finito compartilhado pelas threads residentes no SM. O compilador determina o uso de registradores por thread, o que afeta quantos blocos e warps podem permanecer residentes ao mesmo tempo.
 
 O contexto de execução de um warp, incluindo contadores de programa e registradores, permanece no SM durante toda a vida do warp. Assim, alternar entre warps não exige salvar e restaurar esse estado na memória. Um uso maior de registradores por thread pode reduzir a quantidade de warps residentes ao mesmo tempo. Se a demanda exceder a alocação disponível, o compilador pode transferir valores para a memória local; esse tráfego adicional pode afetar o desempenho.
-
+Aqui, “local” descreve o escopo lógico por thread, não uma localização física dentro do SM: a memória local fica fisicamente na memória do dispositivo. O custo de acesso depende do padrão de acesso e do cache. Consulte o [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#local-memory).
 ### 3.3 Memória Compartilhada (Shared Memory) e Conflito de Bancos
 A memória compartilhada é um armazenamento on-chip gerenciado pelo programador para trocar e reutilizar dados dentro de um bloco de threads (e, nas configurações compatíveis, dentro de um cluster). Nas GPUs compatíveis, L1 e memória compartilhada usam um recurso unificado de cache de dados; a capacidade alocável e a divisão dependem da arquitetura e das configurações do kernel.
 
@@ -232,19 +242,20 @@ A estrutura física da memória compartilhada é dividida em múltiplos módulos
 Quando os acessos de um warp são mapeados para bancos diferentes, eles podem ser atendidos sem serialização por conflito de banco. Isso não significa que a instrução inteira termine em um ciclo; o comportamento depende da largura do acesso, do formato da solicitação e da geração da GPU.
 Quando várias threads acessam endereços diferentes do mesmo banco, os acessos são serializados e ocorre um conflito de banco. O efeito depende da solicitação e do padrão de acesso; o grau do conflito não deve ser interpretado como um multiplicador fixo do tempo total de acesso. O padding pode reduzir conflitos em alguns padrões, como a transposição de matrizes, mas sua utilidade deve ser verificada com o padrão real e por meio de perfilamento.
 
+[CUDA Programming Guide: Shared Memory Access Patterns](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#shared-memory-access-patterns)
 ## Apêndice Complementar ao Capítulo 4: O Pipeline de Operação Multiplicar e Somar dos Tensor Cores
 
 A NVIDIA introduziu os Tensor Cores com a arquitetura Volta para acelerar operações de multiplicação de matrizes compatíveis. Gerações posteriores de GPUs ampliaram os tipos de dados e as operações suportados. Tensor Cores são usados em muitas cargas de trabalho de IA e deep learning, mas nem toda carga de trabalho os utiliza. Consulte o [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
+[NVIDIA Volta Architecture Whitepaper](https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf)
 
+nem toda carga de trabalho os utiliza. Consulte o [NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/).
 ### 4.1 A Implementação em Hardware da Multiplicação e Soma de Matrizes (MMA)
 A multiplicação de matrizes (GEMM) é um componente comum em cargas de trabalho de redes neurais, incluindo operações sobre matrizes de pesos e ativações. Uma operação de multiplicação e acumulação de matrizes pode ser escrita como $D = A \times B + C$, em que A e B têm dimensões compatíveis, C é a matriz acumuladora e D é o resultado.
 
-Tensor Cores são hardware especializado para acelerar operações de multiplicação e acumulação de matrizes (MMA) com tipos de dados e fragmentos compatíveis. As formas e os tipos aceitos variam conforme a arquitetura e a API. As dimensões do tile não significam que uma operação 4×4 ou 16×16 termine em um ciclo. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/).
-
+Tensor Cores são hardware especializado para acelerar operações de multiplicação e acumulação de matrizes (MMA) com tipos de dados e fragmentos compatíveis. As formas e os tipos aceitos variam conforme a arquitetura e a API. As dimensões do tile não significam que uma operação 4×4 ou 16×16 termine em um ciclo. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
 Tensor Cores executam operações MMA com hardware paralelo especializado, mas a quantidade de multiplicadores e a organização dos somadores variam por produto e geração. Os acumuladores MMA são representados como fragmentos em registradores; portanto, não é correto afirmar que resultados intermediários nunca são gravados em registradores. Consulte a [NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/).
 
 ### 4.2 O Segredo da Precisão Mista (Mixed-Precision)
-
 Os formatos de entrada, as operações MMA e as combinações de acumuladores do Tensor Core dependem da geração da GPU e da instrução/API; não são iguais em todas as GPUs.
 FP16 e BF16 são formatos comuns no treinamento. BF16 tem o mesmo expoente de 8 bits do FP32 e uma mantissa menor, oferecendo intervalo dinâmico mais amplo que FP16, mas não garante evitar o desaparecimento do gradiente.
 FP8, INT8 e INT4 estão disponíveis em certas gerações e instruções. Menor precisão pode reduzir o volume de dados e elevar o throughput teórico, mas a precisão e a velocidade real dependem da quantização/escala, do modelo e do kernel. Por exemplo, Tensor Cores Hopper aceitam entradas FP8 com acumulação FP16 ou FP32 ([NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
@@ -271,7 +282,7 @@ Este é um exemplo de kernel de transposição com memória compartilhada. Ele p
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // Declaração da memória compartilhada. A adição de '+ 1' é um padding inserido para evitar conflitos de banco
+    // Neste padrão de transposição de float de 32 bits, a linha ganha um elemento para evitar conflitos de banco durante leituras por coluna
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // Índices globais da matriz de entrada (para leitura)
@@ -298,7 +309,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // Lê da memória compartilhada já a partir de posições transpostas.
-            // O padding [TILE_DIM+1] impede a ocorrência de conflitos de banco, mesmo acessando no sentido das colunas
+            // Isso vale para esta forma de bloco e padrão de acesso; não garante ausência de conflitos em outros padrões.
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -310,6 +321,7 @@ O código tem três pontos cruciais:
 **Gravações de saída**: A troca das coordenadas do bloco deixa posições de saída adjacentes ao longo de `threadIdx.x`. Nas bordas pode haver lanes inativas, e a quantidade real de transações depende, entre outros fatores, do alinhamento.
 **Padding na memória compartilhada**: O stride de linha `TILE_DIM+1` evita conflitos de banco neste padrão de transposição de float de 32 bits. Isso se aplica a essa forma de tile e ao mapeamento de bancos, sem garantir acesso livre de conflitos para qualquer padrão.
 
+[NVIDIA CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 ### 5.3 Hierarquia de Caches e Memórias Especiais
 - **Políticas de cache L1/L2**: Os operadores de cache do PTX são indicações cujo efeito depende da instrução. `.cg` ignora o L1 e armazena em cache no nível global (L2 e abaixo), enquanto `.cs` indica tratamento de streaming ou prioridade de expulsão. Eles não estabelecem uma regra geral de que dados usados uma única vez ignoram o L2. Consulte os [operadores de cache da PTX ISA da NVIDIA](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators).
 - **Memória de textura/superfície e memória constante**: Leituras de textura e superfície usam o cache de textura, otimizado para localidade espacial 2D. Um acerto no cache reduz a demanda de largura de banda da DRAM, mas não necessariamente a latência de leitura. A memória constante pode atender um warp com eficiência quando suas threads leem o mesmo endereço; solicitações a endereços diferentes são divididas e podem reduzir a vazão. Consulte o [NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/).
@@ -320,26 +332,13 @@ Hoje a fronteira da ciência de computação não se trata apenas do desempenho 
 
 ### 6.1 Interconexões Ultra-rápidas por Meio de NVLink e NVSwitch
 Os pesos, as ativações e o cache KV de um LLM grande podem exceder a memória de uma única GPU, dependendo do modelo, da precisão, do tamanho do lote e do comprimento do contexto. O paralelismo de modelos, como o paralelismo tensorial ou de pipeline, é uma forma de distribuir o trabalho entre várias GPUs. O volume de comunicação e a largura de banda necessária variam conforme a estratégia e a carga de trabalho; nem toda configuração exige tráfego entre GPUs na ordem de terabytes por segundo.
-Os sistemas NVIDIA usam NVLink e NVSwitch para comunicação entre GPUs. Sistemas HGX com oito GPUs permitem comunicação não bloqueante; o NVLink Switch System da geração H100 foi descrito para clusters de até 256 GPUs H100. Trata-se de uma rede de interconexão, não de uma única GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
-
+Os sistemas NVIDIA usam NVLink e NVSwitch para comunicação entre GPUs. Sistemas HGX com oito GPUs permitem comunicação não bloqueante; o NVLink Switch System da geração H100 foi descrito para clusters de até 256 GPUs H100. Trata-se de uma rede de interconexão, não de uma única GPU. [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/?p=53977).
 ### 6.2 O Transformer Engine e o Ecossistema do FP8
 O Transformer Engine oferece receitas de escalonamento para quantização e cálculo em FP8 e dá suporte a cargas de trabalho FP8 que usam os Tensor Cores do Hopper. As receitas incluem métodos baseados nos valores atuais do tensor e escalonamento atrasado com base no histórico dos valores absolutos máximos (amax). Os formatos compatíveis e os efeitos sobre a precisão e a velocidade dependem da receita, do modelo e do hardware; portanto, a precisão não é garantida e os resultados devem ser avaliados na carga de trabalho real.
 
 ### 6.3 Leis de Dimensionamento e Visão do Futuro dos Clusters de Processadores de Computação Gráfica
-As leis de escalonamento propostas pela OpenAI descrevem relações empíricas entre a perda de modelos de linguagem, o tamanho do modelo, a quantidade de dados e o custo computacional do treinamento. Elas não garantem que aumentar apenas os parâmetros ou a computação melhore as capacidades sem limite. Clusters conectam muitas GPUs independentes e as coordenam por software distribuído; o cluster não se torna literalmente uma única GPU.
-Interconexões ópticas e óptica co-empacotada são áreas de pesquisa e desenvolvimento em andamento, não implantações futuras garantidas. HBM e SRAM no chip têm funções distintas na hierarquia de memória; HBM não é uma substituição da SRAM por uma única tecnologia de empilhamento 3D. O projeto real varia conforme a geração do produto e a carga de trabalho.
-
-## Conclusão: Rumo ao Extremo da Ciência Computacional
-
-No SIMT, as instruções são emitidas para warps; emitir trabalho de outro warp pronto pode, às vezes, ocultar uma espera. O acesso coalescido à memória pode reduzir a quantidade de transações, conforme o padrão de acesso. Os Tensor Cores aceleram operações matriciais compatíveis, e os formatos e benefícios variam conforme a geração da GPU e o software. Esses projetos buscam aumentar o throughput dentro de limites de energia, memória e área do chip.
-
-O throughput da GPU pode se beneficiar do escalonamento de warps, do acesso coalescido em padrões adequados e dos Tensor Cores em operações matriciais compatíveis. Isso não significa alternância de milhares de threads em zero ciclos nem largura de banda sempre máxima. O desempenho efetivo depende do hardware e da carga de trabalho.
-
-Para os vindouros engenheiros no desenvolvimento dos softwares, pesquisadores atuantes nos ramos das IA, assim como aos peritos aplicados nas metodologias do HPC, o apoderamento intelectivo com respeito à arquitetura das GPUs deixa de consistir em mero ornamento acadêmico. Transfigura-se sim numa competência "imprescindível" orientada em visualizar mentalmente os mecanismos inerentes das potências abstratas encrustadas no núcleo dos frameworks computacionais (tais como no caso do PyTorch e TensorFlow), tirando disto os máximos triunfos práticos que o sistema pode auferir.
-A otimização deve começar pelo perfilamento da carga real para identificar o gargalo. Reduzir conflitos de banco ou divergência de warp e melhorar a reutilização de dados pode ajudar determinados kernels. O ganho depende da tarefa, do sistema de referência, do hardware e do software; não há uma comparação geral de meses em um supercomputador para horas em algumas GPUs de mesa.
-
-Nós habitamos nos limiares fascinantes desta, talvez a fase mais deslumbrante inerente nos compêndios narrativos dedicados às arquiteturas para modeladores mecânicos da computação através da história dos seres humanos. Apreender em plenas minúcias as realidades relativas à estrutura maciça embasada nas dimensões do CUDA em convergência às concepções da infraestrutura maciçamente e super paralela orquestrada pela GPU que desata amanhãs imensamente radiantes e povoados por profusas faculdades criativas inumeráveis, está literalmente aos cargos de suas incansáveis jornadas em transpor este mesmíssimo artigo literário.
-
+As leis de escalonamento propostas pela OpenAI descrevem relações empíricas entre a perda de modelos de linguagem, o tamanho do modelo, a quantidade de dados e o custo computacional do treinamento. Elas não garantem que aumentar apenas os parâmetros ou a computação melhore as capacidades sem limite. Clusters conectam muitas GPUs independentes e as coordenam por software distribuído; o cluster não se torna literalmente uma única GPU. [OpenAI empirical scaling-law study](https://openai.com/index/scaling-laws-for-neural-language-models/).
+As interconexões ópticas e a óptica co-empacotada continuam em desenvolvimento; sua adoção e seu cronograma dependem do produto e do projeto do sistema. HBM é DRAM conectada à GPU, enquanto os caches on-chip ocupam outro nível da hierarquia de memória. O projeto varia conforme a geração do produto e a carga de trabalho. [NVIDIA GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf); [óptica co-empacotada da NVIDIA](https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/).
 ## Glossário (Glossary)
 
 - **SM (Streaming Multiprocessor)**: Unidade principal de execução dentro da GPU. Ela escalona warps e contém pipelines de execução e recursos como registradores e memória compartilhada; não equivale individualmente a um núcleo de CPU.
@@ -349,14 +348,12 @@ Nós habitamos nos limiares fascinantes desta, talvez a fase mais deslumbrante i
 - **Tensor Core (Tensor Core)**: Unidade de execução que acelera operações compatíveis de multiplicação e acumulação de matrizes (MMA). Os formatos de dados, formatos de matriz e desempenho compatíveis variam conforme a geração da GPU e a API.
 - **Acesso coalescente (Coalesced Access)**: O hardware agrupa solicitações próximas de memória global feitas por threads de um warp para reduzir o número de transações. O tamanho e a quantidade dependem da geração da GPU, do padrão de acesso e do alinhamento; nem sempre há uma única transação ([NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#coalesced-access-to-global-memory)).
 - **Shared Memory (Memória Compartilhada)**: Memória on-chip gerenciada pelo programador para trocar e reutilizar dados dentro de um bloco de threads (ou cluster em configurações compatíveis). A divisão de recursos com L1 varia conforme a arquitetura.
-- **Bank Conflict (Conflito de Banco)**: Atrasos penais acarretados pelas interpolações nos cenários da memória compartilhada toda vez em quando de forma co-ocorrente surgem solicitações distintas oriundas desde plurais instâncias de threads miradas e convergidas diretamente sobre compartimentos e locações idênticos de forma transversal aos desiguais postos dos endereçamentos pertencentes a igual repartição do banco.
-- **Occupancy (Ocupação / Taxa de ocupação)**: Proporção entre os warps residentes em um SM durante um kernel e o máximo permitido pelo hardware. Uma occupancy maior pode ajudar a ocultar latência, mas não determina o desempenho por si só.
+- **Bank Conflict (Conflito de Banco)**: Atrasos penais acarretados pelas interpolações nos cenários da memória compartilhada toda vez em quando de forma co-ocorrente surgem solicitações distintas oriundas desde plurais instâncias de threads miradas e convergidas diretamente sobre compartimentos e locações idênticos de forma transversal aos desiguais postos dos endereçamentos pertencentes a igual repartição do banco.- **Occupancy (Ocupação / Taxa de ocupação)**: Proporção entre os warps residentes em um SM durante um kernel e o máximo permitido pelo hardware. Uma occupancy maior pode ajudar a ocultar latência, mas não determina o desempenho por si só.
 - **Register Spilling (Derramamento de Registradores)**: O compilador coloca valores locais das threads na memória local quando a demanda por registradores ou as restrições de recursos exigem isso. O tráfego adicional de memória pode afetar o desempenho.
 
 ## Lista de Leitura Recomendada e Referências Bibliográficas
 
-1. **NVIDIA CUDA C++ Programming Guide**: Referência oficial sobre execução, memória e recursos de programação CUDA ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)).
-2. **NVIDIA Hopper Architecture In-Depth**: Material oficial da NVIDIA sobre SMs Hopper, Tensor Cores, FP8 e Transformer Engine. Os detalhes são específicos da geração e do produto ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
+1. **NVIDIA CUDA C++ Programming Guide**: Referência oficial sobre execução, memória e recursos de programação CUDA ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)).2. **NVIDIA Hopper Architecture In-Depth**: Material oficial da NVIDIA sobre SMs Hopper, Tensor Cores, FP8 e Transformer Engine. Os detalhes são específicos da geração e do produto ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
 3. **Computer Architecture: A Quantitative Approach (John L. Hennessy, David A. Patterson)**.
 4. **Programming Massively Parallel Processors: A Hands-on Approach (David B. Kirk, Wen-mei W. Hwu)**.
 5. **Dissecting the NVIDIA Volta GPU Architecture via Microbenchmarking**: Relatório de pesquisa sobre a microarquitetura Volta por meio de microbenchmarks e análise de instruções. Os resultados dizem respeito à configuração testada e não devem ser generalizados para gerações posteriores ([arXiv:1804.06826](https://arxiv.org/abs/1804.06826)).

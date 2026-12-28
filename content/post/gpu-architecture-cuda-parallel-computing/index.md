@@ -1,6 +1,6 @@
 ---
-title: "GPUの超並列アーキテクチャとCUDAの物理：SIMT・ワープ・テンソルコアの計算原理"
-description: "高スループットを極限まで追求するGPUの内部設計。SM、ワープスケジューリング、テンソルコア、共有メモリ最適化の神髄。"
+title: "GPUの超並列アーキテクチャとCUDA：SIMT・ワープ・Tensor Coreのしくみ"
+description: "GPUのSM、ワープスケジューリング、Tensor Core、共有メモリが並列処理をどう支えるかを解説します。"
 slug: "gpu-architecture-cuda-parallel-computing"
 date: "2026-10-03T05:00:00+09:00"
 categories: ["architecture", "technology"]
@@ -8,7 +8,7 @@ tags: ["gpu", "cuda", "parallel-computing", "hardware"]
 image: "eyecatch.jpg"
 ---
 
-# GPUの超並列アーキテクチャとCUDAの物理：SIMT・ワープ・テンソルコアの計算原理
+# GPUの超並列アーキテクチャとCUDA：SIMT・ワープ・Tensor Coreのしくみ
 
 現代の高度な計算科学、人工知能、深層学習（ディープラーニング）、そして高精細なコンピュータグラフィックスを支える根幹の技術、それがGPU（Graphics Processing Unit）です。本稿では、GPUのアーキテクチャとその上で動作する並列計算基盤であるCUDA（Compute Unified Device Architecture）の物理的、ハードウェア的な側面に深くメスを入れます。単なるプログラミングの文法ではなく、ハードウェアが「なぜそのように設計されているのか」「どのようにして極限の計算スループットを叩き出しているのか」を、ストリーミング・マルチプロセッサ（SM）、SIMT実行モデル、ワープスケジューリング、テンソルコア、そしてメモリ階層の観点から徹底的に解剖します。
 
@@ -37,7 +37,7 @@ GPUはキャッシュを使わずに遅延を隠すわけではありません�
 
 ### 2.2 32スレッド単位の「ワープ（Warp）」
 GPUは32スレッドのワープを実行単位として扱います。ワープスケジューラは実行可能なワープを選び、共通の命令を有効なレーンに発行します。各レーンは異なるデータを処理しますが、物理的な実行幅や同時性はアーキテクチャに依存します。
-
+**Reference:** [NVIDIA CUDA Programming Guide: SIMT execution model](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 ### 2.3 ワープダイバージェンス（分岐不一致）の物理的ペナルティ
 
 CUDAのSIMTモデルでは、ワープのアクティブなレーンに共通の命令が発行されます。ワープ内で分岐先が異なる場合、必要なパスごとに該当レーンを有効にして命令を実行し、そのパスにいないレーンは無効になります。コンパイラが条件分岐を述語実行などに変換する場合もあり、実際の命令列はコードやアーキテクチャによって異なります。
@@ -49,7 +49,9 @@ CUDAのSIMTモデルでは、ワープのアクティブなレーンに共通の
 GPUは、多数の**ストリーミング・マルチプロセッサ（SM: Streaming Multiprocessor）**の集合体として構成されています。SMこそが、GPUの真の計算エンジンです。最新のアーキテクチャ（例：Hopper H100）では、1つのGPUダイに100個以上のSMが搭載されています。 NVIDIAのH100アーキテクチャ資料では、H100 SXM5は132 SM、H100 PCIeは114 SMとされています。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM内部のパイプライン構成
-SMは内部にさらに複数のサブパーティション（通常は4つ）に分割されており、それぞれが独立したワープスケジューラとディスパッチユニットを持っています。
+SMのサブパーティション数や構成はGPUアーキテクチャによって異なります。ワープスケジューラとディスパッチユニットが、ワープの命令を実行ユニットへ発行します。
+
+**Reference:** [NVIDIA Inside Pascal](https://developer.nvidia.com/blog/inside-pascal/).
 
 - **ワープスケジューラ（Warp Scheduler）**: 次の命令を実行できるワープを選んで命令を発行します。ワープの実行コンテキストは存続中SM上に保持されるため、ワープ切替で状態をメモリに退避・復元するコストはありません。別の実行可能なワープを選ぶことで待ち時間を隠せる場合がありますが、実行可能ワープ数や命令依存などに左右され、レイテンシを常に隠せるわけではありません（[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **ディスパッチユニット（Dispatch Unit）**: スケジュールされたワープに対して命令を発行します。
@@ -63,7 +65,7 @@ SMは内部にさらに複数のサブパーティション（通常は4つ）�
 SMにはスレッドごとの値を保持するレジスタファイルがあります。容量はGPUアーキテクチャごとに異なり、SM上のスレッド間で共有される有限の資源です。コンパイラが各スレッドのレジスタ使用量を決め、同時に常駐できるブロックやワープ数に影響します。
 
 ワープの実行コンテキスト（プログラムカウンタやレジスタなど）はワープの存続中SM上に保持されるため、ワープ切り替えのたびに状態をメモリへ退避・復元する必要はありません。スレッド当たりのレジスタ使用量が増えると、同時に常駐できるワープ数が減ることがあります。必要なレジスタが割り当て量を超えると、コンパイラが値をローカルメモリへスピルし、追加のメモリアクセスが性能に影響する場合があります。
-
+ここで「ローカル」とはスレッドごとの論理的なスコープを指し、SM内の物理的なオンチップ領域を意味しません。ローカルメモリは実際にはデバイスメモリ上にあり、アクセスコストはアクセスパターンやキャッシュ動作に左右されます。[CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#local-memory)を参照してください。
 ### 3.3 共有メモリ（Shared Memory）とバンク衝突
 共有メモリは、スレッドブロック内（対応する構成ではクラスター内）でデータを共有・再利用するためのプログラマ管理型オンチップメモリです。対応するGPUではL1と共有メモリが統合データキャッシュ資源を共有し、割り当て可能な容量はアーキテクチャやカーネル設定によって異なります。
 
@@ -72,19 +74,18 @@ SMにはスレッドごとの値を保持するレジスタファイルがあり
 ワープ内のアクセスが異なるバンクに分かれると、バンク衝突による直列化を避けて処理できます。ただし、衝突がないことは命令全体が1サイクルで完了することを意味しません。アクセス幅や要求形状、GPU世代によって挙動は異なります。
 同じバンク内の異なるアドレスへのアクセスは直列化され、バンク衝突となります。影響は要求の形やアクセス内容によって変わり、ウェイ数をそのままアクセス時間の倍率とみなすことはできません。行列転置など一部のパターンではパディングで競合を減らせますが、必要性は実際のアクセスパターンとプロファイルを見て判断します。
 
+[CUDA Programming Guide: Shared Memory Access Patterns](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#shared-memory-access-patterns)
 ## 第4章：テンソルコア（Tensor Core）の積和演算パイプライン
 
 Tensor CoreはVoltaアーキテクチャで導入され、対応する行列積演算を高速化します。その後の世代では対応するデータ形式や演算が拡張されました。多くのAI・深層学習ワークロードで使われますが、すべての処理がTensor Coreを利用するわけではありません。詳細は[NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/)を参照してください。
-
+[NVIDIA Volta Architecture Whitepaper](https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf)
 ### 4.1 行列積和演算（MMA）のハードウェア実装
 ニューラルネットワークのワークロードでは、重み行列や活性化行列を使う行列積（GEMM）がよく現れます。行列積和演算の例は $D = A \times B + C$ で、AとBは次元が適合する行列、Cは累積行列、Dは結果行列です。
 
-Tensor Coreは、対応するデータ形式と行列フラグメントを用いた積和演算（MMA）を高速化する専用ハードウェアです。対応する形状やデータ形式はアーキテクチャとAPIによって異なります。タイルの寸法から「4×4や16×16の演算が1サイクルで完了する」とは言えません。詳細は[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)を参照してください。
-
+Tensor Coreは、対応するデータ形式と行列フラグメントを用いた積和演算（MMA）を高速化する専用ハードウェアです。対応する形状やデータ形式はアーキテクチャとAPIによって異なります。タイルの寸法から「4×4や16×16の演算が1サイクルで完了する」とは言えません。詳細は[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)を参照してください。
 Tensor Coreは専用の演算器で積和を並列実行しますが、物理的な乗算器の個数や加算回路の構成は製品・世代で異なります。また、MMA命令のアキュムレータはレジスタ上のフラグメントとして扱われます。「中間結果をレジスタに書き戻さない」と一律には言えません。命令とフラグメントの仕様は[NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/)を参照してください。
 
 ### 4.2 Mixed-Precision（混合精度）の極意
-
 Tensor Coreで使える入力形式・積和演算・アキュムレータの組み合わせは、GPU世代や命令/APIによって異なります。すべてのGPUで同じ形式が使えるわけではありません。
 FP16とBF16は学習でよく使われる形式です。BF16はFP32と同じ8ビットの指数部を持ち、仮数部が短いため、FP16より広いダイナミックレンジを扱えますが、勾配消失を防ぐ保証にはなりません。
 FP8、INT8、INT4などは対応する世代・命令で利用できます。低精度化はデータ量を減らし理論スループットを高める場合がありますが、精度や実際の速度は量子化・スケーリング、モデル、カーネルに依存します。例としてHopperのFP8 Tensor CoreはFP8入力とFP16またはFP32の累積をサポートします（[NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)）。
@@ -92,7 +93,9 @@ FP8、INT8、INT4などは対応する世代・命令で利用できます。低
 ## 第5章：CUDAメモリ階層と最適化技法
 
 GPUの高い演算能力を生かすには、データ供給も重要です。メモリ帯域やレイテンシがボトルネックになる処理もありますが、最適化対象はワークロードによって異なります。まずプロファイリングで制約を特定します（[NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#performance-metrics)）。
-
+Tensor Coreで使える入力形式・積和演算・アキュムレータの組み合わせは、GPU世代や命令/APIによって異なります。すべてのGPUで同じ形式が使えるわけではありません。
+FP16とBF16は学習でよく使われる形式です。BF16はFP32と同じ8ビットの指数部を持ち、仮数部が短いため、FP16より広いダイナミックレンジを扱えますが、勾配消失を防ぐ保証にはなりません。
+FP8、INT8、INT4などは対応する世代・命令で利用できます。低精度化はデータ量を減らし理論スループットを高める場合がありますが、精度や実際の速度は量子化・スケーリング、モデル、カーネルに依存します。例としてHopperのFP8 Tensor CoreはFP8入力とFP16またはFP32の累積をサポートします（[NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)）。
 ### 5.1 グローバルメモリのコアレッシングアクセス
 グローバルメモリはGPUに接続されたDRAM（HBMやGDDRなど）です。容量、帯域幅、レイテンシは製品やアクセス条件により異なり、オンチップメモリよりアクセスコストが高くなる場合があります。
 
@@ -111,7 +114,7 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共有メモリの宣言。バンク衝突を回避するために '+ 1' のパディングを入れる
+    // この32-bit float転置パターンの列読み出しでバンク衝突を避けるため、行幅を1要素分増やす
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 入力行列上のグローバルインデックス（読み込み用）
@@ -138,7 +141,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 共有メモリからは転置された位置から読み出す。
-            // [TILE_DIM+1]のパディングにより、列方向のアクセスでもバンク衝突が発生しない
+            // このタイル形状とアクセスパターンに対する説明であり、他のアクセスでも衝突しない保証ではない
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -150,6 +153,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 **出力の書き込み**: ブロック座標を交換し、`threadIdx.x`に沿って出力先の隣接要素を書きます。端のタイルでは一部レーンが無効になり、実際の取引数はアラインメントなどに左右されます。
 **共有メモリのパディング**: `TILE_DIM+1`の行幅により、この32-bit float転置パターンでは列読み出しのバンク衝突を避けます。これはこのタイル形状とバンク配置に対する説明であり、任意のアクセスで衝突をなくす保証ではありません。
 
+[NVIDIA CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 ### 5.3 キャッシュ階層と特殊なメモリ
 - **L1/L2キャッシュポリシー**: PTXのキャッシュ演算子は、命令に応じたキャッシュ動作のヒントです。例えば、`.cg` はグローバルメモリへのアクセスでL1を迂回してL2側にキャッシュし、`.cs` はストリーミング向けの置換ヒントを示します。これらは「一度だけ使うデータならL2を迂回する」という一般則ではありません。詳細はNVIDIAの[PTX ISA キャッシュ演算子](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)を参照してください。
 - **テクスチャ／サーフェスメモリとコンスタントメモリ**: テクスチャ／サーフェスメモリの読み出しはテクスチャキャッシュを使い、2D空間局所性を活用できます。キャッシュヒットはDRAM帯域の需要を減らしますが、取得レイテンシを必ず短縮するとは限りません。コンスタントメモリでは、ワープ内の複数スレッドが同じアドレスを読む場合に効率よく処理できます。異なるアドレスへの要求は分割され、スループットが下がることがあります。[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
@@ -160,20 +164,22 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 6.1 NVLinkとNVSwitchによる超高速相互接続
 大規模LLMの重み、実行時のアクティベーションやKVキャッシュは、モデルや精度、バッチサイズ、コンテキスト長によっては単一GPUのメモリに収まらないことがあります。モデル並列化（テンソル並列・パイプライン並列など）は複数GPUへ処理を分ける方法の一つです。通信量と必要帯域は並列化方式やワークロードによって異なり、すべての構成で毎秒テラバイト級の通信が必要なわけではありません。
-GPU間通信には、NVIDIAのNVLinkとNVSwitchを使う構成があります。8基のGPUを搭載するHGXシステムでは、NVSwitchにより各GPU間のノンブロッキング通信が可能です。H100世代のNVLink Switch Systemでは最大256基のH100 GPUを接続する構成が示されています。これは相互接続ファブリックであり、GPU群が文字どおり1基のGPUになるわけではありません。 [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
-
+GPU間通信には、NVIDIAのNVLinkとNVSwitchを使う構成があります。8基のGPUを搭載するHGXシステムでは、NVSwitchにより各GPU間のノンブロッキング通信が可能です。H100世代のNVLink Switch Systemでは最大256基のH100 GPUを接続する構成が示されています。これは相互接続ファブリックであり、GPU群が文字どおり1基のGPUになるわけではありません。 [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/?p=53977).
 ### 6.2 Transformer EngineとFP8のエコシステム
 Transformer Engineは、FP8の量子化・計算に使うスケーリング方式を提供し、HopperのTensor Coreを使うFP8ワークロードを支援します。方式には現在のテンソル値を使うものや、過去の最大絶対値（amax）履歴からスケールを決める遅延方式があります。利用形式や精度・速度の影響はレシピ、モデル、ハードウェアに依存するため、精度を保証するものではなく、実際のワークロードで評価します。
 
 ### 6.3 GPUクラスタのスケーリング法則と将来展望
-OpenAIらが提案したスケーリング則は、言語モデルの損失とモデル規模・データ量・学習計算量の経験的な関係を記述したものです。パラメータ数や計算量を増やせばAIの能力が際限なく向上するという保証ではありません。GPUクラスタでは多数の独立したGPUを相互接続し、分散ソフトウェアで協調させます。クラスタ全体が文字どおり1基のGPUになるわけではありません。
-光インターコネクトやCPOは研究・開発が進む接続方式であり、将来の採用を断定できません。HBMとオンチップSRAMは役割の異なるメモリ階層で、SRAMからHBMへ置き換わる単一の3D積層技術ではありません。実際の構成は製品世代と用途により異なります。
-
-
+OpenAIらが提案したスケーリング則は、言語モデルの損失とモデル規模・データ量・学習計算量の経験的な関係を記述したものです。パラメータ数や計算量を増やせばAIの能力が際限なく向上するという保証ではありません。GPUクラスタでは多数の独立したGPUを相互接続し、分散ソフトウェアで協調させます。クラスタ全体が文字どおり1基のGPUになるわけではありません。 [OpenAI empirical scaling-law study](https://openai.com/index/scaling-laws-for-neural-language-models/).
+光インターコネクトやCPOは開発が続いており、導入時期や範囲は製品・システム設計によって異なります。HBMはGPUに接続されたDRAMで、オンチップキャッシュとはメモリ階層上の役割が異なります。実際の構成は製品世代や用途により異なります。[NVIDIA GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf); [NVIDIA co-packaged optics](https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/).
 ## 【追加論考】GPUにおけるスケジューリングとオキュパンシーの数理的分析
 
 現代の高度な計算科学、人工知能、深層学習（ディープラーニング）、そして高精細なコンピュータグラフィックスを支える根幹の技術、それがグラフィックス演算プロセッサ（Graphics Processing Unit）です。本稿では、グラフィックス演算プロセッサのアーキテクチャとその上で動作する並列計算基盤であるCUDA（Compute Unified Device Architecture）の物理的、ハードウェア的な側面に深くメスを入れます。単なるプログラミングの文法ではなく、ハードウェアが「なぜそのように設計されているのか」「どのようにして極限の計算スループットを叩き出しているのか」を、ストリーミング・マルチプロセッサ（SM）、SIMT実行モデル、ワープスケジューリング、テンソルコア、そしてメモリ階層の観点から徹底的に解剖します。
 
+$$
+\mathrm{Occupancy} = \frac{\text{active warps per SM}}{\text{maximum supported active warps per SM}}
+$$
+
+常駐数はレジスタや共有メモリなどの資源上限とアーキテクチャに制約されます。占有率の上昇が性能向上を保証するわけではなく、レイテンシを隠す助けになるかはワークロード次第です。実測と[NVIDIA CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#occupancy)を使って評価します。
 ## 追補第1章の補足：汎用演算プロセッサとグラフィックス演算プロセッサの設計思想の分岐点
 
 ### 1.1 低レイテンシ追求 vs 高スループット追求
@@ -193,13 +199,13 @@ GPUはキャッシュを使わずに遅延を隠すわけではありません�
 ## 追補第2章の補足：SIMT実行モデルの本質
 
 ### 2.1 SIMDとSIMTの違い
-並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、グラフィックス演算プロセッサの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。汎用演算プロセッサのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。 [Intelのベクトル化ガイド](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
+並列処理の分類としてFlynnのタクソノミー（Flynn's taxonomy）がありますが、GPUの実行モデルはしばしばSIMD（Single Instruction, Multiple Data）と比較されます。CPUのベクタ拡張命令（AVXなど）は純粋なSIMDであり、1つの命令で複数のデータ（例えば256ビット幅のレジスタに格納された8個の32ビット浮動小数点数）を同時に処理します。SIMDでは、データの要素ごとに異なる分岐（if-else）を行うことは非常に困難です。 [Intelのベクトル化ガイド](https://www.intel.com/content/www/us/en/docs/opencl-sdk/developer-guide-processor-graphics/2019-4/vectorization-basics-for-intel-architecture.html)
 
 一方、NVIDIAが提唱したCUDAの実行モデルは**SIMT（Single Instruction, Multiple Threads）**と呼ばれます。SIMTでは、複数の独立した「スレッド」がグループ（後述の「ワープ」）を形成し、同じ命令を共有して実行します。しかし、SIMDとは異なり、SIMTの各スレッドは**独立したレジスタ状態と命令アドレスカウンタ（プログラミングモデル上）**を持っています。これにより、プログラマはあたかも各スレッドが独立して動作しているかのようにコードを書くことができます。 これはプログラミングモデルの説明であり、物理的な命令実行の詳細はGPUアーキテクチャによって異なります。 [CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/programming-model.html)
 
 ### 2.2 32スレッド単位の「ワープ（Warp）」
 GPUは32スレッドのワープを実行単位として扱います。ワープスケジューラは実行可能なワープを選び、共通の命令を有効なレーンに発行します。各レーンは異なるデータを処理しますが、物理的な実行幅や同時性はアーキテクチャに依存します。
-
+**Reference:** [NVIDIA CUDA Programming Guide: SIMT execution model](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#simt-execution-model).
 ### 2.3 ワープダイバージェンス（分岐不一致）の物理的ペナルティ
 
 CUDAのSIMTモデルでは、ワープのアクティブなレーンに共通の命令が発行されます。ワープ内で分岐先が異なる場合、必要なパスごとに該当レーンを有効にして命令を実行し、そのパスにいないレーンは無効になります。コンパイラが条件分岐を述語実行などに変換する場合もあり、実際の命令列はコードやアーキテクチャによって異なります。
@@ -211,7 +217,9 @@ CUDAのSIMTモデルでは、ワープのアクティブなレーンに共通の
 グラフィックス演算プロセッサは、多数の**ストリーミング・マルチプロセッサ（SM: Streaming Multiprocessor）**の集合体として構成されています。SMこそが、グラフィックス演算プロセッサの真の計算エンジンです。最新のアーキテクチャ（例：Hopper H100）では、1つのグラフィックス演算プロセッサダイに100個以上のSMが搭載されています。 NVIDIAのH100アーキテクチャ資料では、H100 SXM5は132 SM、H100 PCIeは114 SMとされています。 [NVIDIA H100 GPU Architecture Whitepaper](https://resources.nvidia.com/en-us-hopper-architecture)
 
 ### 3.1 SM内部のパイプライン構成
-SMは内部にさらに複数のサブパーティション（通常は4つ）に分割されており、それぞれが独立したワープスケジューラとディスパッチユニットを持っています。
+SMのサブパーティション数や構成はGPUアーキテクチャによって異なります。ワープスケジューラとディスパッチユニットが、ワープの命令を実行ユニットへ発行します。
+
+**Reference:** [NVIDIA Inside Pascal](https://developer.nvidia.com/blog/inside-pascal/).
 
 - **ワープスケジューラ（Warp Scheduler）**: 次の命令を実行できるワープを選んで命令を発行します。ワープの実行コンテキストは存続中SM上に保持されるため、ワープ切替で状態をメモリに退避・復元するコストはありません。別の実行可能なワープを選ぶことで待ち時間を隠せる場合がありますが、実行可能ワープ数や命令依存などに左右され、レイテンシを常に隠せるわけではありません（[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/03-advanced/advanced-kernel-programming.html#hardware-multithreading)）。
 - **ディスパッチユニット（Dispatch Unit）**: スケジュールされたワープに対して命令を発行します。
@@ -225,7 +233,7 @@ SMは内部にさらに複数のサブパーティション（通常は4つ）�
 SMにはスレッドごとの値を保持するレジスタファイルがあります。容量はGPUアーキテクチャごとに異なり、SM上のスレッド間で共有される有限の資源です。コンパイラが各スレッドのレジスタ使用量を決め、同時に常駐できるブロックやワープ数に影響します。
 
 ワープの実行コンテキスト（プログラムカウンタやレジスタなど）はワープの存続中SM上に保持されるため、ワープ切り替えのたびに状態をメモリへ退避・復元する必要はありません。スレッド当たりのレジスタ使用量が増えると、同時に常駐できるワープ数が減ることがあります。必要なレジスタが割り当て量を超えると、コンパイラが値をローカルメモリへスピルし、追加のメモリアクセスが性能に影響する場合があります。
-
+ここで「ローカル」とはスレッドごとの論理的なスコープを指し、SM内の物理的なオンチップ領域を意味しません。ローカルメモリは実際にはデバイスメモリ上にあり、アクセスコストはアクセスパターンやキャッシュ動作に左右されます。[CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#local-memory)を参照してください。
 ### 3.3 共有メモリ（Shared Memory）とバンク衝突
 共有メモリは、スレッドブロック内（対応する構成ではクラスター内）でデータを共有・再利用するためのプログラマ管理型オンチップメモリです。対応するGPUではL1と共有メモリが統合データキャッシュ資源を共有し、割り当て可能な容量はアーキテクチャやカーネル設定によって異なります。
 
@@ -234,19 +242,20 @@ SMにはスレッドごとの値を保持するレジスタファイルがあり
 ワープ内のアクセスが異なるバンクに分かれると、バンク衝突による直列化を避けて処理できます。ただし、衝突がないことは命令全体が1サイクルで完了することを意味しません。アクセス幅や要求形状、GPU世代によって挙動は異なります。
 同じバンク内の異なるアドレスへのアクセスは直列化され、バンク衝突となります。影響は要求の形やアクセス内容によって変わり、ウェイ数をそのままアクセス時間の倍率とみなすことはできません。行列転置など一部のパターンではパディングで競合を減らせますが、必要性は実際のアクセスパターンとプロファイルを見て判断します。
 
+[CUDA Programming Guide: Shared Memory Access Patterns](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html#shared-memory-access-patterns)
 ## 追補第4章の補足：テンソルコア（Tensor Core）の積和演算パイプライン
 
 Tensor CoreはVoltaアーキテクチャで導入され、対応する行列積演算を高速化します。その後の世代では対応するデータ形式や演算が拡張されました。多くのAI・深層学習ワークロードで使われますが、すべての処理がTensor Coreを利用するわけではありません。詳細は[NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/)を参照してください。
+[NVIDIA Volta Architecture Whitepaper](https://images.nvidia.com/content/volta-architecture/pdf/volta-architecture-whitepaper.pdf)
 
+れますが、すべての処理がTensor Coreを利用するわけではありません。詳細は[NVIDIA Turing Tuning Guide](https://docs.nvidia.com/cuda/turing-tuning-guide/)を参照してください。
 ### 4.1 行列積和演算（MMA）のハードウェア実装
 ニューラルネットワークのワークロードでは、重み行列や活性化行列を使う行列積（GEMM）がよく現れます。行列積和演算の例は $D = A \times B + C$ で、AとBは次元が適合する行列、Cは累積行列、Dは結果行列です。
 
-Tensor Coreは、対応するデータ形式と行列フラグメントを用いた積和演算（MMA）を高速化する専用ハードウェアです。対応する形状やデータ形式はアーキテクチャとAPIによって異なります。タイルの寸法から「4×4や16×16の演算が1サイクルで完了する」とは言えません。詳細は[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)を参照してください。
-
+Tensor Coreは、対応するデータ形式と行列フラグメントを用いた積和演算（MMA）を高速化する専用ハードウェアです。対応する形状やデータ形式はアーキテクチャとAPIによって異なります。タイルの寸法から「4×4や16×16の演算が1サイクルで完了する」とは言えません。詳細は[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)を参照してください。
 Tensor Coreは専用の演算器で積和を並列実行しますが、物理的な乗算器の個数や加算回路の構成は製品・世代で異なります。また、MMA命令のアキュムレータはレジスタ上のフラグメントとして扱われます。「中間結果をレジスタに書き戻さない」と一律には言えません。命令とフラグメントの仕様は[NVIDIA PTX ISA](https://docs.nvidia.com/cuda/parallel-thread-execution/)を参照してください。
 
 ### 4.2 Mixed-Precision（混合精度）の極意
-
 Tensor Coreで使える入力形式・積和演算・アキュムレータの組み合わせは、GPU世代や命令/APIによって異なります。すべてのGPUで同じ形式が使えるわけではありません。
 FP16とBF16は学習でよく使われる形式です。BF16はFP32と同じ8ビットの指数部を持ち、仮数部が短いため、FP16より広いダイナミックレンジを扱えますが、勾配消失を防ぐ保証にはなりません。
 FP8、INT8、INT4などは対応する世代・命令で利用できます。低精度化はデータ量を減らし理論スループットを高める場合がありますが、精度や実際の速度は量子化・スケーリング、モデル、カーネルに依存します。例としてHopperのFP8 Tensor CoreはFP8入力とFP16またはFP32の累積をサポートします（[NVIDIA Hopper Architecture](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)）。
@@ -273,7 +282,7 @@ GPUの高い演算能力を生かすには、データ供給も重要です。�
 constexpr int TILE_DIM = 32;
 constexpr int BLOCK_ROWS = 8;
 __global__ void transposeSharedOptimized(float *odata, const float *idata, int width, int height) {
-    // 共有メモリの宣言。バンク衝突を回避するために '+ 1' のパディングを入れる
+    // この32-bit float転置パターンの列読み出しでバンク衝突を避けるため、行幅を1要素分増やす
     __shared__ float tile[TILE_DIM][TILE_DIM + 1];
 
     // 入力行列上のグローバルインデックス（読み込み用）
@@ -300,7 +309,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
     for (int j = 0; j < TILE_DIM; j += BLOCK_ROWS) {
         if (xIndex_out < height && (yIndex_out + j) < width) {
             // 共有メモリからは転置された位置から読み出す。
-            // [TILE_DIM+1]のパディングにより、列方向のアクセスでもバンク衝突が発生しない
+            // このタイル形状とアクセスパターンに対する説明であり、他のアクセスでも衝突しない保証ではない
             odata[(yIndex_out + j) * height + xIndex_out] = tile[threadIdx.x][threadIdx.y + j];
         }
     }
@@ -312,6 +321,7 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 **出力の書き込み**: ブロック座標を交換し、`threadIdx.x`に沿って出力先の隣接要素を書きます。端のタイルでは一部レーンが無効になり、実際の取引数はアラインメントなどに左右されます。
 **共有メモリのパディング**: `TILE_DIM+1`の行幅により、この32-bit float転置パターンでは列読み出しのバンク衝突を避けます。これはこのタイル形状とバンク配置に対する説明であり、任意のアクセスで衝突をなくす保証ではありません。
 
+[NVIDIA CUDA C++ Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/)
 ### 5.3 キャッシュ階層と特殊なメモリ
 - **L1/L2キャッシュポリシー**: PTXのキャッシュ演算子は、命令に応じたキャッシュ動作のヒントです。例えば、`.cg` はグローバルメモリへのアクセスでL1を迂回してL2側にキャッシュし、`.cs` はストリーミング向けの置換ヒントを示します。これらは「一度だけ使うデータならL2を迂回する」という一般則ではありません。詳細はNVIDIAの[PTX ISA キャッシュ演算子](https://docs.nvidia.com/cuda/parallel-thread-execution/#cache-operators)を参照してください。
 - **テクスチャ／サーフェスメモリとコンスタントメモリ**: テクスチャ／サーフェスメモリの読み出しはテクスチャキャッシュを使い、2D空間局所性を活用できます。キャッシュヒットはDRAM帯域の需要を減らしますが、取得レイテンシを必ず短縮するとは限りません。コンスタントメモリでは、ワープ内の複数スレッドが同じアドレスを読む場合に効率よく処理できます。異なるアドレスへの要求は分割され、スループットが下がることがあります。[NVIDIA CUDA Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)。
@@ -322,26 +332,13 @@ __global__ void transposeSharedOptimized(float *odata, const float *idata, int w
 
 ### 6.1 NVLinkとNVSwitchによる超高速相互接続
 大規模LLMの重み、実行時のアクティベーションやKVキャッシュは、モデルや精度、バッチサイズ、コンテキスト長によっては単一GPUのメモリに収まらないことがあります。モデル並列化（テンソル並列・パイプライン並列など）は複数GPUへ処理を分ける方法の一つです。通信量と必要帯域は並列化方式やワークロードによって異なり、すべての構成で毎秒テラバイト級の通信が必要なわけではありません。
-GPU間通信には、NVIDIAのNVLinkとNVSwitchを使う構成があります。8基のGPUを搭載するHGXシステムでは、NVSwitchにより各GPU間のノンブロッキング通信が可能です。H100世代のNVLink Switch Systemでは最大256基のH100 GPUを接続する構成が示されています。これは相互接続ファブリックであり、GPU群が文字どおり1基のGPUになるわけではありません。 [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/upgrading-multi-gpu-interconnectivity-with-the-third-generation-nvidia-nvswitch/).
-
+GPU間通信には、NVIDIAのNVLinkとNVSwitchを使う構成があります。8基のGPUを搭載するHGXシステムでは、NVSwitchにより各GPU間のノンブロッキング通信が可能です。H100世代のNVLink Switch Systemでは最大256基のH100 GPUを接続する構成が示されています。これは相互接続ファブリックであり、GPU群が文字どおり1基のGPUになるわけではありません。 [NVIDIA HGX NVLink/NVSwitch](https://developer.nvidia.com/blog/nvidia-nvlink-and-nvidia-nvswitch-supercharge-large-language-model-inference/); [H100-generation NVLink Switch System](https://developer.nvidia.com/blog/?p=53977).
 ### 6.2 Transformer EngineとFP8のエコシステム
 Transformer Engineは、FP8の量子化・計算に使うスケーリング方式を提供し、HopperのTensor Coreを使うFP8ワークロードを支援します。方式には現在のテンソル値を使うものや、過去の最大絶対値（amax）履歴からスケールを決める遅延方式があります。利用形式や精度・速度の影響はレシピ、モデル、ハードウェアに依存するため、精度を保証するものではなく、実際のワークロードで評価します。
 
 ### 6.3 グラフィックス演算プロセッサクラスタのスケーリング法則と将来展望
-OpenAIらが提案したスケーリング則は、言語モデルの損失とモデル規模・データ量・学習計算量の経験的な関係を記述したものです。パラメータ数や計算量を増やせばAIの能力が際限なく向上するという保証ではありません。GPUクラスタでは多数の独立したGPUを相互接続し、分散ソフトウェアで協調させます。クラスタ全体が文字どおり1基のGPUになるわけではありません。
-光インターコネクトやCPOは研究・開発が進む接続方式であり、将来の採用を断定できません。HBMとオンチップSRAMは役割の異なるメモリ階層で、SRAMからHBMへ置き換わる単一の3D積層技術ではありません。実際の構成は製品世代と用途により異なります。
-
-## 結語：計算科学の極北へ
-
-SIMTではワープを単位に命令を発行し、実行可能な別ワープの命令で待ち時間を隠せる場合があります。メモリのコアレッシングは取引数を減らすことがありますが、効果はアクセスパターンに依存します。Tensor Coreは特定の行列演算を加速し、対応形式や効果はGPU世代とソフトウェアに左右されます。これらの設計は、電力、メモリ、面積などの制約下で処理量を高めるためのものです。
-
-GPUの高い処理量は、ワープスケジューリング、アクセスパターンに応じたメモリコアレッシング、対応する行列演算でのTensor Core活用などによって支えられます。ただし、これらは数千スレッドのゼロサイクル切り替えや常に最大帯域を保証するものではありません。実効性能はハードウェアとワークロードに依存します。
-
-これからのソフトウェアエンジニア、AIリサーチャー、HPC研究者にとって、GPUのアーキテクチャを理解することは、単なる教養ではありません。フレームワーク（PyTorchやTensorFlow）の背後で何が起きているのかを直感的に把握し、ハードウェアの能力を極限まで引き出すための「必修科目」なのです。
-最適化では、まず実際のワークロードをプロファイルして制約を特定します。バンク衝突やワープ内の分岐不一致を減らすこと、データ再利用を高めることは、特定のカーネルで有効な場合があります。高速化の幅は処理内容、比較対象のシステム、ハードウェア、ソフトウェアに依存し、スーパーコンピュータと机上の数GPUを一般的に比較できるものではありません。
-
-我々は今、人類史上最もエキサイティングな計算機アーキテクチャの黄金時代を生きています。CUDAの物理とGPUの超並列アーキテクチャの真髄を理解し、次世代のイノベーションを生み出すのは、この記事を読んでいるあなた自身かもしれません。
-
+OpenAIらが提案したスケーリング則は、言語モデルの損失とモデル規模・データ量・学習計算量の経験的な関係を記述したものです。パラメータ数や計算量を増やせばAIの能力が際限なく向上するという保証ではありません。GPUクラスタでは多数の独立したGPUを相互接続し、分散ソフトウェアで協調させます。クラスタ全体が文字どおり1基のGPUになるわけではありません。 [OpenAI empirical scaling-law study](https://openai.com/index/scaling-laws-for-neural-language-models/).
+光インターコネクトやCPOは開発が続いており、導入時期や範囲は製品・システム設計によって異なります。HBMはGPUに接続されたDRAMで、オンチップキャッシュとはメモリ階層上の役割が異なります。実際の構成は製品世代や用途により異なります。[NVIDIA GPU Performance Background](https://docs.nvidia.com/deeplearning/performance/pdf/GPU-Performance-Background-User-Guide.pdf); [NVIDIA co-packaged optics](https://developer.nvidia.com/blog/how-industry-collaboration-fosters-nvidia-co-packaged-optics/).
 ## 専門用語解説（Glossary）
 
 - **SM (Streaming Multiprocessor)**: GPU内の主要な実行ユニット。ワープをスケジュールし、演算器やレジスタ、共有メモリなどの資源を持つ。CPUコアと一対一に対応するものではない。
@@ -357,8 +354,7 @@ GPUの高い処理量は、ワープスケジューリング、アクセスパ�
 
 ## 参考文献および推奨リーディングリスト
 
-1. **NVIDIA CUDA C++ Programming Guide**: CUDA実行モデル、メモリ階層、プログラミング機能を確認できる公式リファレンスです ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/)).
-2. **NVIDIA Hopper Architecture In-Depth**: Hopper世代のSM、Tensor Core、FP8とTransformer Engineを説明するNVIDIA公式資料です。内容は世代・製品に依存します ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
+1. **NVIDIA CUDA C++ Programming Guide**: CUDA実行モデル、メモリ階層、プログラミング機能を確認できる公式リファレンスです ([CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-programming-guide/)).2. **NVIDIA Hopper Architecture In-Depth**: Hopper世代のSM、Tensor Core、FP8とTransformer Engineを説明するNVIDIA公式資料です。内容は世代・製品に依存します ([NVIDIA Hopper Architecture In-Depth](https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/)).
 3. **Computer Architecture: A Quantitative Approach (John L. Hennessy, David A. Patterson)**.
 4. **Programming Massively Parallel Processors: A Hands-on Approach (David B. Kirk, Wen-mei W. Hwu)**.
 5. **Dissecting the NVIDIA Volta GPU Architecture via Microbenchmarking**: Volta GPUを対象に、マイクロベンチマークと命令解析でマイクロアーキテクチャを調べた研究報告です。結果は測定対象のVolta構成に関するもので、後続世代へそのまま一般化できません ([arXiv:1804.06826](https://arxiv.org/abs/1804.06826)).

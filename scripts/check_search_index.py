@@ -9,7 +9,22 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 
-LANGUAGES = {"ja", "en", "zh-cn", "es", "ko", "pt", "zh-tw", "hi", "fr", "de", "ar", "ru", "id"}
+LANGUAGES = {
+    "ja",
+    "en",
+    "zh-cn",
+    "es",
+    "ko",
+    "pt",
+    "zh-tw",
+    "hi",
+    "fr",
+    "de",
+    "ar",
+    "ru",
+    "id",
+    "th-th",
+}
 NAMESPACE = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 
@@ -27,7 +42,7 @@ def validate(root):
             html = (root / path.lstrip("/") / "index.html").read_text(encoding="utf-8")
             if "data-pagefind-body" not in html:
                 continue
-            language = re.search(r"<html\b[^>]*\blang=[\"']?([\w-]+)", html).group(1)
+            language = re.search(r"<html\b[^>]*\blang=[\"']?([\w-]+)", html).group(1).lower()
             expected[language] += 1
     for language in sorted(LANGUAGES):
         details = entry["languages"][language]
@@ -36,7 +51,8 @@ def validate(root):
             f"{language}: indexed {details['page_count']}, expected {expected[language]}"
         )
         assert (bundle / f"pagefind.{details['hash']}.pf_meta").is_file(), f"Missing {language} metadata"
-        search_dir = root / ("" if language == "ja" else language) / "search"
+        url_language = "th" if language == "th-th" else language
+        search_dir = root / ("" if url_language == "ja" else url_language) / "search"
         page = (search_dir / "index.html").read_text(encoding="utf-8")
         assert 'data-module="/pagefind/pagefind.js"' in page or 'data-module=/pagefind/pagefind.js' in page
         assert "data-json=" not in page, f"{language} still loads the old full-text JSON"

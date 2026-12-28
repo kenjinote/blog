@@ -141,3 +141,14 @@ id:
   showing: "Menampilkan #SHOWN dari #TOTAL artikel"
   more: Tampilkan lebih banyak
   noScript: Aktifkan JavaScript untuk mencari.
+th:
+  label: ค้นหา
+  placeholder: พิมพ์คำค้นหา
+  help: ค้นหาจากชื่อเรื่องและเนื้อหาบทความ แยกหลายคำด้วยช่องว่าง
+  loading: กำลังค้นหา…
+  error: โหลดการค้นหาไม่ได้ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง
+  noResults: ไม่พบบทความที่ตรงกัน ลองใช้คำค้นหาอื่น
+  summary: พบบทความ #TOTAL รายการ
+  showing: แสดง #SHOWN จาก #TOTAL รายการ
+  more: แสดงเพิ่มเติม
+  noScript: เปิดใช้ JavaScript เพื่อค้นหา

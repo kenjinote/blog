@@ -2,6 +2,7 @@ baseurl: https://kenji.blog/
 languageCode: ja-jp
 title: kenji's blog
 copyright: kenjinote
+timeout: 2m
 
 # Theme i18n support
 # Available values: ar, bn, ca, de, el, en, es, fr, hu, id, it, ja, ko, nl, pt-br, th, uk, zh-cn, zh-hk, zh-tw

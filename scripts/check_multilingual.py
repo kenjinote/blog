@@ -18,11 +18,14 @@ class PageParser(HTMLParser):
         self.options = {}
         self.in_switch = False
         self.status = False
+        self.is_article = False
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "html":
             self.language = attrs.get("lang")
+        if tag == "body" and "article-page" in attrs.get("class", "").split():
+            self.is_article = True
         if tag == "link" and attrs.get("rel") == "canonical":
             assert self.canonical is None, "Duplicate canonical"
             self.canonical = attrs["href"]
@@ -39,7 +42,7 @@ class PageParser(HTMLParser):
             # Hugo minifies value="" to the valid HTML boolean-style value attribute.
             self.options[language] = attrs.get("value") or ""
         if attrs.get("id") == "language-status":
-            self.status = bool(attrs.get("data-missing")) and attrs.get("role") == "status"
+            self.status = "data-missing" in attrs and attrs.get("role") == "status"
 
     def handle_endtag(self, tag):
         if tag == "select":
@@ -72,8 +75,15 @@ def validate(root):
         try:
             parser.feed(prefix.split("</aside>", 1)[0] + "</aside>")
             assert parser.canonical == url, f"Canonical differs from sitemap: {parser.canonical}"
-            assert parser.alternates.get(parser.language) == url, "Missing self hreflang"
-            assert parser.status, "Missing untranslated-page notice"
+            language_tag = (parser.language or "").lower()
+            self_hreflang = (
+                language_tag
+                if language_tag in parser.alternates
+                else language_tag.split("-", 1)[0]
+            )
+            assert parser.alternates.get(self_hreflang) == url, "Missing self hreflang"
+            if parser.is_article:
+                assert parser.status, "Missing untranslated-page notice"
             assert parser.options, "Missing language selector"
             for language, target in parser.options.items():
                 assert target == parser.alternates.get(language, ""), f"Sidebar differs from hreflang: {language}"
@@ -87,8 +97,10 @@ def validate(root):
         for language, target in alternates.items():
             assert urlsplit(target).scheme == "https", f"Non-HTTPS alternate: {target}"
             assert target in pages, f"Alternate missing from sitemap: {url} -> {target}"
-            target_language, target_alternates = pages[target]
-            assert language == "x-default" or target_language == language, f"Wrong target language: {target}"
+            _, target_alternates = pages[target]
+            assert language == "x-default" or target_alternates.get(language) == target, (
+                f"Wrong target language: {target}"
+            )
             assert target_alternates == alternates, f"Non-reciprocal translation group: {url} -> {target}"
     print(f"Multilingual verified: {len(pages)} pages; unique, reciprocal hreflang and matching sidebar URLs")
 

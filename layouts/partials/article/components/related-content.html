@@ -5,7 +5,8 @@
     <div class="related-content">
         <div class="flex article-list--tile">
             {{ range . }}
-                {{ partial "article-list/tile" (dict "context" . "size" "250x150" "Type" "articleList") }}
+                {{ $page := . }}
+                {{ partialCached "article-list/tile" (dict "context" $page "size" "250x150" "Type" "articleList") $page.RelPermalink $page.Site.Language.Lang "250x150" "articleList" }}
             {{ end }}
         </div>
     </div>
