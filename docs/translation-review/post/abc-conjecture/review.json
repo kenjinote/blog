@@ -1,467 +1,681 @@
 {
   "version": 1,
   "article": "post/abc-conjecture",
-  "reviewer": "Codex (AI)",
-  "reviewedAt": "2026-12-13",
-  "source": "post/abc-conjecture/index.md",
-  "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-  "translations": [
-    "en",
-    "ar",
-    "de",
-    "es",
-    "fr",
-    "hi",
-    "id",
-    "ko",
-    "pt",
-    "ru",
-    "zh-cn",
-    "zh-tw"
-  ],
   "reviews": {
     "post/abc-conjecture/index.en.md": {
       "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
+      "translation": "post/abc-conjecture/index.en.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "bf8cb86113f90d036cf4efa5292ac210b4a40fc64f540b2726cfce8ef5a7b758",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "549149ead27f3ec99df9ec9a3e33585375cef6320f2bbb8bccf4a205e61d80b1",
       "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
         },
         "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
         }
       },
       "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.ar.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "c04c044d9cd79788172620553b8e9fc521881079ad404e83cb1abf0f4c9d9cd9",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
         },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
         },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
         }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.de.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "bb7d71b07771aef6b17e46e46043038027bf6c366fae49298f5d933cf59123dd",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.es.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "885edc0339c2a01afb04f92cb73ef15116904227c1abe23d16709ede1463dddf",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.fr.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "18964f5f4bf8bbb35bd35a35a4907ac97971217792c2eec901f9c02813c4e9cb",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.hi.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "ea5d8e7f99c58b6800be120f016d88c09667a4ccccd0f4dc89756356c47962b4",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.id.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "aebc3854c3dfb2121fc85ae6b9ad2f9d103f826a4e7d7079da257390e9e5d90b",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.ko.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "e7974728a4b9f33ab7bb08ab536ba97fed1648aff4ad5df524a440433b47fe61",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.pt.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "e05bc48cff776b3872a7e5d22a9404c22dd6575118fa53d5c51e0e44720cb41b",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
-      ]
-    },
-    "post/abc-conjecture/index.ru.md": {
-      "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
-      "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "59c916e5afc583f1a0a119657778cf6d5cb252e4e65ed6e243600467f31b37c0",
-      "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
-      "checks": {
-        "meaning": {
-          "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
-        },
-        "terminology": {
-          "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
-        },
-        "mathematics": {
-          "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
-        },
-        "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
-        },
-        "links": {
-          "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
-        }
-      },
-      "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
       ]
     },
     "post/abc-conjecture/index.zh-cn.md": {
       "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
+      "translation": "post/abc-conjecture/index.zh-cn.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "c69c1e350ed41b6e96b393250ebf7b6b9cc11c87a97b89459f9deb54775236fe",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "880d8e62cbd0c3803a30e5401cf35810794a9c80af63269ffecd17b834b3db23",
       "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
         },
         "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
         }
       },
       "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.es.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.es.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "82cacb8826642f716875813a85fdae1acd883805eb98f76e26b2538b00dd10d5",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.ko.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.ko.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "eee54923eab74c4bc6ab993684d1afb94b9a03e87dd9faab46274501e2b4467d",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.pt.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.pt.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "c03c432bab77e22adf755b2de8815e950f2c7303221fb2258de32a309d8e19de",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.th.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.th.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "5140a898aac3f32b04920da5393b7db8e023674e4fafd18e4f62c8b93bc95965",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
       ]
     },
     "post/abc-conjecture/index.zh-tw.md": {
       "source": "post/abc-conjecture/index.md",
-      "reviewedAt": "2026-12-13",
+      "translation": "post/abc-conjecture/index.zh-tw.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "fb081b52f0d2d8af5d89f526929ad5d50a0ce15592cc368f3c55e94397e4a1fd",
+      "reviewedAt": "2026-12-28",
       "reviewer": "Codex (AI)",
-      "sourceHash": "d6d4f96368db3a429fdf7ce0d1b77f2891515e0343550837409217cf5b44833b",
-      "translationHash": "643fd879cdc842a1d3ecf7ff05d779c52869f1cc6d3eebb16d2ed587867d23bf",
       "reviewKind": "ai",
-      "summary": "Reviewed the full translation against the current Japanese source, including meaning, terminology, mathematical formulas, code-like notation and references. Added a dated account of the 2026-12-07 announcement, separating the announced claim from the statement-only archive and the unresolved IUT dispute.",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared each section with the Japanese source: ABC inequality, IUT publication and dispute, conditional implication to Fermat, and the December 2026 announcement. The new section distinguishes the claim from what the released archive establishes."
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked terminology for radical, pairwise coprimality, number fields, IUT/PRIMS, theorem statements and proof placeholders. Names and dates are retained."
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked formulas and surrounding claims. Each translation preserves the ABC inequality and Fermat implication; inline segmentation varies by language."
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
         },
         "code": {
-          "status": "checked",
-          "note": "No code blocks are present. The inline Lean sorry placeholder is correctly described as standing in place of a proof."
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
         },
         "links": {
           "status": "checked",
-          "note": "Compared seven external destinations across all locales, including the two December 2026 sources and five existing references. The Waterloo analysis was opened. The archive URL itself was not retrievable through the browser; archive claims are attributed to the independent analysis."
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
         }
       },
       "limitations": [
-        "AI review; no native-speaker human review is recorded.",
-        "No independent mathematical proof-check was performed.",
-        "The linked Lean archive could not be opened directly in the browser; its statement-only contents are described using Michael Rubinstein’s independent University of Waterloo account.",
-        "Site build, publication and post-publication checks remain pending."
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.hi.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.hi.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "d4799b763b87e4fc6164cb6f874946b5be70b82edf75b48fb4080079f0e31353",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.fr.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.fr.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "0a0c67f2ebddf0eec234680f86d5be5452e3bae363e8a221564cdffcf697ea97",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.de.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.de.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "7157f54c90ef8f72367bb02d2e13033b16b62ac7475da8d14047e6a1f1b13d87",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.ar.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.ar.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "9a385df921ce15634d37aa2f8b40d4f9b9e718412d54b2b81a6c4882cb420131",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.ru.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.ru.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "4c178e17b78cc8acd93c4960ac36991fbe38ad09975468ccb758e97a15215512",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
+      ]
+    },
+    "post/abc-conjecture/index.id.md": {
+      "source": "post/abc-conjecture/index.md",
+      "translation": "post/abc-conjecture/index.id.md",
+      "sourceHash": "fbf53a2516526baf58a25d7c4c2978a3912247f30dd3c5f957bd56d608e85e8c",
+      "translationHash": "571b2887d65a94b2932533ba90a3684ea89c56595969fc1d42fb56b1832ed39c",
+      "reviewedAt": "2026-12-28",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": true,
+      "summary": "Partial AI review across the Japanese source and 13 translations: updated the December 2026 ABC formalization status using Sernau’s Lean edition, Rubinstein’s reported checks, and the current Lean build matrix; separated this development from the IUT dispute; and checked the ABC equations and Fermat implication. Full article review remains outstanding.",
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the December 2026 formalization account across all editions. Added version-specific build status (Lean 4.36.0 succeeds; 4.37.1 and 4.38.0-rc2 fail in the listed matrix) and clarified that compiler compatibility is distinct from mathematical validity. Earlier checks covered the ABC definition and Fermat implication; other prose still needs review."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked ABC, radical, pairwise coprime triples, IUT proof claim, Lean theorem statements, formal verification, and compiler/toolchain wording in the updated passage. Full terminology review across the article remains outstanding."
+        },
+        "mathematics": {
+          "status": "checked",
+          "note": "Checked the radical definition, the stated ABC inequality, and the conditional Fermat implication; both displayed equations match across all 13 translations (allowing sentence punctuation after display math)."
+        },
+        "code": {
+          "status": "not_applicable",
+          "note": "No executable code sample is embedded in the article. Lean files are linked as external research artifacts and were not compiled locally."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked the Sernau repository, Rubinstein’s Waterloo account, and added the Reservoir build-status page. Other references and internal links need a full audit."
+        }
+      },
+      "limitations": [
+        "Partial AI review only; full line-by-line translation, language-specific terminology, and all narrative claims remain unchecked.",
+        "Mermaid labels and deployed rendering have not been reviewed.",
+        "No human native-language confirmation is recorded."
+      ],
+      "references": [
+        {
+          "title": "Luke Sernau, Arithmetic Lean repository",
+          "url": "https://github.com/lsernau/abc-lean"
+        },
+        {
+          "title": "Michael Rubinstein, Alpöge–Anonymous–Claude Lean files (Sernau’s version) described",
+          "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/"
+        },
+        {
+          "title": "Reservoir Lean build status for Arithmetic",
+          "url": "https://reservoir.lean-lang.org/@lsernau/Arithmetic"
+        }
       ]
     }
   }

@@ -1,7 +1,7 @@
 ---
 title: "Konjektur ABC dan IUT: Klaim Pembuktian dan Perdebatan yang Berlanjut"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ Mochizuki mengklaim bahwa konjektur ABC mengikuti dari IUT. Keempat makalahnya m
 
 Dalam laporan tahun 2018, Peter Scholze dan Jakob Stix berpendapat bahwa ada celah pada satu langkah kunci, yaitu peralihan dari Teorema 3.11 ke Korolari 3.12 dalam IUT III yang digunakan menuju pertidaksamaan ABC. Mochizuki menolak kritik itu karena menurutnya didasarkan pada kesalahpahaman terhadap teori, dan menguraikan kembali posisinya dalam laporan Oktober 2025. Bagian ini merangkum posisi yang dinyatakan para penulis; ini bukan verifikasi independen atas bukti IUT.
 
-Karena itu, penjelasan yang cermat membedakan tiga hal: makalah IUT terbit di PRIMS; Mochizuki mengklaim makalah tersebut membuktikan ABC; dan perbedaan pendapat matematikawan mengenai argumen intinya belum terselesaikan. Tidak tepat menyebut konjektur ABC sebagai teorema yang telah diterima luas.
+Perdebatan IUT menyangkut klaim pembuktian Mochizuki dan keberatan Scholze serta Stix. Formalisasi ABC yang diterbitkan pada Desember 2026 merupakan perkembangan terpisah; bagian berikut menjelaskan cakupan pemeriksaannya dan hubungannya dengan berkas awal.
 
 ## Pengumuman baru pada Desember 2026
 
-Pada 7 Desember 2026, matematikawan Levent Alpöge mengumumkan hasil teori bilangan bersama seorang rekan anonim, termasuk suatu bentuk konjektur abc atas medan bilangan, dengan penggunaan Claude secara intensif. Bukti dijanjikan akan dirilis kemudian. Namun, 41 berkas Lean yang menyertai pengumuman hanya memuat pernyataan teorema; buktinya diganti `sorry`. Ulasan independen Michael Rubinstein dari University of Waterloo menjelaskan bahwa arsip itu tidak berisi bukti dan tidak membuktikan klaim tersebut. Materi hingga tanggal peninjauan ini tidak mendukung klaim bahwa abc telah terpecahkan; pengumuman ini terpisah dari kontroversi IUT.
+Arsip Lean yang dirilis pada 7 Desember hanya berisi pernyataan teorema; buktinya diganti dengan `sorry`. Luke Sernau kemudian menerbitkan edisi Lean yang lebih mudah dibaca dan menyertakan bukti. Michael Rubinstein dari University of Waterloo melaporkan bahwa ia secara independen mengompilasi dan memeriksa bukti pernyataan 1–6, termasuk ABC atas bilangan rasional dan medan bilangan, dengan Lean dan enam kernel. Pernyataan dalam edisi Sernau mirip, tetapi tidak selalu identik, dengan berkas 7 Desember; tidak ada teorema Lean yang menghubungkan keduanya. Verifikasi formal memeriksa bukti terhadap pernyataan dan definisi yang dikodekan; definisi yang ditulis manual masih perlu dibandingkan dengan konjektur klasik yang dimaksud. Ini kemajuan formalisasi yang penting, tetapi cakupan dan kaitannya dengan formulasi baku perlu dijelaskan. [Edisi Sernau](https://github.com/lsernau/abc-lean) · [Uraian Rubinstein](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+Repositori publik menetapkan Lean 4.36.0. Commit terbaru yang tercantum berhasil dibangun pada 4.36.0, tetapi dilaporkan gagal pada 4.37.1 dan 4.38.0-rc2. Ini adalah status kompatibilitas toolchain, bukan bukti bahwa pembuktiannya salah secara matematis ([status build](https://reservoir.lean-lang.org/@lsernau/Arithmetic)).
 
 ## Hubungan dengan Teorema Terakhir Fermat
 

@@ -1,7 +1,7 @@
 ---
 title: "ABC猜想与IUT：一项证明主张及其持续的争论"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ $$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
 
 彼得·肖尔策和雅各布·斯蒂克斯在2018年的报告中指出，从IUT III的定理3.11到推论3.12这一关键步骤存在论证缺口，而该步骤用于导出ABC不等式。望月认为这项批评源自对理论的误解，并在2025年10月的报告中再次阐述了自己的立场。这里仅概述作者公开表达的观点，并非对IUT证明的独立核验。
 
-严谨的介绍应区分三件事：IUT论文已在PRIMS发表；望月声称这些论文证明了ABC猜想；数学家对核心论证的分歧尚未解决。将ABC猜想说成已被普遍确立的定理并不准确。
+IUT争议涉及望月的证明主张以及Scholze和Stix的异议。2026年12月发布的ABC形式化是另一项进展；下一节说明其检查范围及其与原始文件的关系。
 
 ## 2026年12月的新声明
 
-2026年12月7日，数学家Levent Alpöge宣布，他与一位未具名合作者取得了数论成果，包括数域上的一种ABC猜想形式，并大量使用Claude；证明将于日后公布。但随附的41个Lean文件只有定理陈述，证明均由`sorry`代替。滑铁卢大学Michael Rubinstein的独立解读指出，档案没有证明，不能证实这些主张。截至本次审阅日期，公开材料不足以说明ABC猜想已经解决；该声明与上文的IUT争议不同。
+12月7日发布的41个Lean文件只有定理陈述，证明以`sorry`代替。此后，Luke Sernau发布了包含证明、较易阅读的Lean版本。滑铁卢大学的Michael Rubinstein报告称，他独立编译并检查了第1至第6项的证明，其中包括有理数和数域上的ABC，并使用Lean及六个内核进行验证。Sernau版本的定理陈述与12月7日文件相近，但并非完全相同，也没有Lean定理将两者连接起来。形式验证检查的是针对编码后的命题和定义的证明；手工定义是否对应预期的经典猜想仍需另行核对。这是重要的形式化进展，但应说明其验证范围及其与标准表述的关系。[Sernau版本](https://github.com/lsernau/abc-lean) · [Rubinstein的说明](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+公开仓库固定使用 Lean 4.36.0。最新列出的提交在 4.36.0 上可以构建，但在 4.37.1 和 4.38.0-rc2 上报告构建失败。这反映的是工具链兼容状态，并不证明该证明在数学上错误（[构建状态](https://reservoir.lean-lang.org/@lsernau/Arithmetic)）。
 
 ## 与费马大定理的关系
 

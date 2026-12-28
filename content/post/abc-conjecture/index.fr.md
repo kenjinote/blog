@@ -1,7 +1,7 @@
 ---
 title: "La conjecture abc et IUT : une preuve revendiquée et un débat toujours ouvert"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ Mochizuki affirme que la conjecture abc découle d’IUT. Les quatre articles on
 
 Dans un rapport de 2018, Peter Scholze et Jakob Stix ont soutenu qu’une étape essentielle — le passage du théorème 3.11 au corollaire 3.12 d’IUT III, utilisé pour parvenir à l’inégalité abc — comportait une lacune. Mochizuki rejette cette critique, qu’il attribue à une mauvaise compréhension de la théorie, et a exposé à nouveau sa position dans un rapport d’octobre 2025. Ce paragraphe résume les positions déclarées des auteurs ; il ne vérifie pas indépendamment la preuve d’IUT.
 
-Une présentation prudente distingue donc trois points : les articles d’IUT ont été publiés dans PRIMS ; Mochizuki affirme qu’ils démontrent abc ; le désaccord des mathématiciens sur l’argument central n’est pas résolu. Il serait trompeur de présenter la conjecture abc comme un théorème largement établi.
+Le débat sur l’IUT porte sur la preuve revendiquée par Mochizuki et les objections de Scholze et Stix. La formalisation d’abc publiée en décembre 2026 est une avancée distincte ; la section suivante précise l’étendue de ses vérifications et son rapport avec les fichiers d’origine.
 
 ## Une nouvelle annonce en décembre 2026
 
-Le 7 décembre 2026, le mathématicien Levent Alpöge a annoncé avec un collègue anonyme des résultats en théorie des nombres, dont une forme de la conjecture abc sur les corps de nombres, en utilisant largement Claude. Les preuves seraient publiées ultérieurement. L’archive jointe contient toutefois 41 fichiers Lean avec de simples énoncés, les preuves étant remplacées par `sorry`. L’analyse indépendante des fichiers par Michael Rubinstein, de l’Université de Waterloo, précise que l’archive ne contient aucune preuve et n’établit pas les affirmations. Les documents publiés à la date de cette vérification ne permettent donc pas de présenter abc comme résolue; cette annonce est distincte de la controverse sur IUT.
+Les 41 fichiers Lean publiés le 7 décembre ne contenaient que des énoncés de théorèmes ; les preuves étaient remplacées par `sorry`. Luke Sernau a ensuite publié une version Lean lisible avec les preuves. Michael Rubinstein, de l’Université de Waterloo, indique avoir compilé et vérifié indépendamment les preuves des énoncés 1 à 6, dont abc sur les rationnels et les corps de nombres, avec Lean et six noyaux. Les énoncés de la version de Sernau sont proches de ceux du 7 décembre, sans leur être toujours identiques, et aucun théorème Lean ne relie les deux versions. La vérification formelle contrôle une preuve par rapport à l’énoncé et aux définitions codés ; les définitions écrites à la main doivent encore être rapprochées des conjectures classiques visées. C’est un progrès formel important, dont la portée et le lien avec les formulations usuelles doivent être précisés. [Version de Sernau](https://github.com/lsernau/abc-lean) · [Analyse de Rubinstein](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+Le dépôt public fixe Lean 4.36.0. Le dernier commit répertorié se compile avec 4.36.0, mais son statut indique un échec avec 4.37.1 et 4.38.0-rc2. Il s’agit d’un état de compatibilité avec la chaîne d’outils, pas d’une preuve que la démonstration est mathématiquement fausse ([état de compilation](https://reservoir.lean-lang.org/@lsernau/Arithmetic)).
 
 ## Lien avec le dernier théorème de Fermat
 

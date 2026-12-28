@@ -1,7 +1,7 @@
 ---
 title: "Die abc-Vermutung und IUT: ein beanspruchter Beweis und eine offene Debatte"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ Mochizuki behauptet, dass die abc-Vermutung aus IUT folgt. Die vier Arbeiten dur
 
 Peter Scholze und Jakob Stix argumentierten 2018 in einem Bericht, dass ein entscheidender Schritt – der Übergang von Satz 3.11 zu Korollar 3.12 in IUT III, der auf dem Weg zur abc-Ungleichung verwendet wird – eine Lücke enthalte. Mochizuki weist die Kritik als Missverständnis der Theorie zurück und erläuterte seine Position erneut in einem Bericht vom Oktober 2025. Dieser Abschnitt fasst die erklärten Positionen der Autoren zusammen; er ist keine unabhängige Prüfung des IUT-Beweises.
 
-Eine sorgfältige Darstellung unterscheidet daher drei Punkte: Die IUT-Arbeiten erschienen in PRIMS; Mochizuki beansprucht, damit abc zu beweisen; und die Meinungsverschiedenheit über das zentrale Argument ist unter Mathematikern nicht beigelegt. Es wäre irreführend, die abc-Vermutung als allgemein anerkannten Satz darzustellen.
+Der IUT-Streit betrifft Mochizukis Beweisbehauptung und die Einwände von Scholze und Stix. Die im Dezember 2026 veröffentlichte Formalisierung von abc ist eine separate Entwicklung; der nächste Abschnitt erläutert den Umfang ihrer Prüfung und ihr Verhältnis zu den ursprünglichen Dateien.
 
 ## Eine neue Ankündigung im Dezember 2026
 
-Am 7. Dezember 2026 kündigte der Mathematiker Levent Alpöge mit einem nicht namentlich genannten Kollegen erzielte zahlentheoretische Ergebnisse an, darunter eine Form der abc-Vermutung über Zahlkörper; Claude sei intensiv eingesetzt worden. Die Beweise sollten später folgen. Das begleitende Archiv mit 41 Lean-Dateien enthält jedoch nur Theoremaussagen, deren Beweise durch `sorry` ersetzt sind. Eine unabhängige Durchsicht von Michael Rubinstein an der University of Waterloo erklärt, dass das Archiv keine Beweise enthält und die Behauptungen nicht belegt. Die bis zum Datum dieser Prüfung veröffentlichten Materialien erlauben daher nicht, abc als gelöst zu bezeichnen; diese Ankündigung ist von der IUT-Kontroverse oben zu unterscheiden.
+Die am 7. Dezember veröffentlichten 41 Lean-Dateien enthielten nur Theoremaussagen; die Beweise waren durch `sorry` ersetzt. Luke Sernau veröffentlichte später eine lesbare Lean-Fassung mit Beweisen. Michael Rubinstein von der University of Waterloo berichtet, die Beweise der Aussagen 1–6 – darunter abc über den rationalen Zahlen und Zahlkörpern – unabhängig kompiliert und mit Lean sowie sechs Kernels geprüft zu haben. Die Aussagen in Sernaus Fassung sind den Dateien vom 7. Dezember ähnlich, aber nicht immer identisch; ein Lean-Satz verbindet beide Fassungen nicht. Formale Verifikation prüft einen Beweis gegen die kodierte Aussage und ihre Definitionen; handgeschriebene Definitionen müssen weiterhin mit den gemeinten klassischen Aussagen verglichen werden. Dies ist eine bedeutende Formalisierung, deren Umfang und Verhältnis zu den Standardformulierungen klar benannt werden sollten. [Sernaus Fassung](https://github.com/lsernau/abc-lean) · [Rubinsteins Darstellung](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+Das öffentliche Repository legt Lean 4.36.0 fest. Der neueste aufgeführte Commit baut mit 4.36.0, schlägt laut Status aber mit 4.37.1 und 4.38.0-rc2 fehl. Das ist ein Status zur Toolchain-Kompatibilität und kein Beleg dafür, dass der Beweis mathematisch falsch ist ([Build-Status](https://reservoir.lean-lang.org/@lsernau/Arithmetic)).
 
 ## Zusammenhang mit Fermats letztem Satz
 

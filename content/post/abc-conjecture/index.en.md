@@ -1,7 +1,7 @@
 ---
 title: "The ABC Conjecture and IUT: A Claimed Proof and an Ongoing Debate"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ Mochizuki claims that the ABC conjecture follows from IUT. The four papers under
 
 In a 2018 report, Peter Scholze and Jakob Stix argued that a key step—moving from Theorem 3.11 to Corollary 3.12 of IUT III, which is used in the route to the ABC inequality—has a gap. Mochizuki rejects their criticism as based on a misunderstanding of the theory and restated his position in an October 2025 report. This paragraph summarizes the authors’ stated positions; it is not an independent verification of the IUT proof.
 
-A careful account therefore distinguishes three points: the IUT papers were published in PRIMS; Mochizuki claims they prove ABC; and mathematicians have not resolved their disagreement about the central argument. It is misleading to present the ABC conjecture as a broadly established theorem.
+The IUT dispute concerns Mochizuki’s proof claim and the objections by Scholze and Stix. The ABC formalization released in December 2026 is a separate development; the next section describes the scope of its checks and how its statements relate to the original files.
 
 ## A new announcement in December 2026
 
-On 7 December 2026, mathematician Levent Alpöge announced that he and an unnamed colleague had obtained number-theory results, including a form of the ABC conjecture over number fields, with extensive use of Claude. The announcement said proofs would follow later. The accompanying archive of 41 Lean files, however, contains theorem statements only, with proofs replaced by `sorry`. An independent file-by-file account by Michael Rubinstein at the University of Waterloo explains that the archive contains no proofs and does not establish the claims. The materials released by the date of this review therefore do not support describing ABC as solved; this announcement is separate from the IUT dispute above.
+The 41 Lean files released on 7 December contained theorem statements only, with proofs replaced by `sorry`. Luke Sernau later published a readable Lean edition that includes proofs. Michael Rubinstein at the University of Waterloo reports independently compiling and checking proofs of statements 1–6, including ABC over the rationals and number fields, with Lean and six kernels. The edition’s statements are close to, but not always identical with, the 7 December files, and no Lean theorem connects the two. Formal verification checks a proof against its encoded statement and definitions; hand-written definitions still need comparison with the intended classical conjectures. This is a substantial formal development, whose scope and relation to the standard statements should be made clear. [Sernau’s edition](https://github.com/lsernau/abc-lean) · [Rubinstein’s account](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+The public repository pins Lean 4.36.0. Its latest listed commit builds on 4.36.0 but is reported to fail on 4.37.1 and 4.38.0-rc2. This is a toolchain compatibility status, not evidence that the proof is mathematically false ([build status](https://reservoir.lean-lang.org/@lsernau/Arithmetic)).
 
 ## Connection to Fermat’s Last Theorem
 

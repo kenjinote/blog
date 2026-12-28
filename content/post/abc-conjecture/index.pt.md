@@ -1,7 +1,7 @@
 ---
 title: "A Conjectura ABC e a IUT: uma prova reivindicada e um debate em aberto"
 date: "2026-09-14T13:00:00+09:00"
-lastmod: 2026-12-13
+lastmod: 2026-12-28
 slug: "abc-conjecture"
 image: "eyecatch.jpg"
 categories: ["mathematics", "science"]
@@ -34,11 +34,13 @@ Mochizuki afirma que a conjectura ABC decorre da IUT. Os quatro artigos passaram
 
 Em um relatório de 2018, Peter Scholze e Jakob Stix argumentaram que existe uma lacuna em uma etapa central — a passagem do Teorema 3.11 ao Corolário 3.12 de IUT III, usada no caminho até a desigualdade ABC. Mochizuki rejeita a crítica por considerá-la baseada em uma interpretação equivocada da teoria e voltou a expor sua posição em um relatório de outubro de 2025. Este trecho resume as posições declaradas pelos autores; não verifica de forma independente a prova da IUT.
 
-Uma explicação cuidadosa distingue, portanto, três pontos: os artigos da IUT foram publicados na PRIMS; Mochizuki afirma que eles provam ABC; e a divergência dos matemáticos sobre o argumento central não foi resolvida. Não é adequado apresentar a conjectura ABC como um teorema amplamente estabelecido.
+A controvérsia sobre IUT diz respeito à alegação de prova de Mochizuki e às objeções de Scholze e Stix. A formalização de ABC publicada em dezembro de 2026 é um desenvolvimento separado; a seção seguinte esclarece o alcance das verificações e sua relação com os arquivos originais.
 
 ## Um novo anúncio em dezembro de 2026
 
-Em 7 de dezembro de 2026, o matemático Levent Alpöge anunciou resultados em teoria dos números com um colaborador não identificado, incluindo uma forma da conjectura abc sobre corpos numéricos, com uso intenso do Claude. As provas seriam divulgadas depois. O arquivo anexo contém, porém, 41 arquivos Lean apenas com enunciados; as provas foram substituídas por `sorry`. A análise independente de Michael Rubinstein, da Universidade de Waterloo, explica que o arquivo não contém provas nem demonstra as alegações. O material disponível até esta revisão não permite afirmar que abc foi resolvida; o anúncio é separado da controvérsia sobre IUT.
+Os 41 arquivos Lean publicados em 7 de dezembro continham apenas enunciados de teoremas; as provas foram substituídas por `sorry`. Mais tarde, Luke Sernau publicou uma versão legível em Lean que inclui provas. Michael Rubinstein, da University of Waterloo, relata ter compilado e verificado independentemente as provas dos enunciados 1–6, incluindo abc sobre os racionais e corpos numéricos, com Lean e seis kernels. Os enunciados da versão de Sernau são semelhantes, mas nem sempre idênticos aos arquivos de 7 de dezembro, e nenhum teorema Lean conecta as duas versões. A verificação formal confere a prova em relação ao enunciado e às definições codificadas; definições escritas manualmente ainda precisam ser comparadas com as conjecturas clássicas pretendidas. É um avanço formal importante, cujo escopo e relação com as formulações padrão devem ser explicitados. [Versão de Sernau](https://github.com/lsernau/abc-lean) · [Relato de Rubinstein](https://math.uwaterloo.ca/~mrubinst/alpoge_41_statements/)
+
+O repositório público fixa o Lean 4.36.0. O commit mais recente listado compila nessa versão, mas consta como falha no Lean 4.37.1 e no 4.38.0-rc2. Esse é um estado de compatibilidade da ferramenta, não uma evidência de que a prova seja matematicamente falsa ([estado do build](https://reservoir.lean-lang.org/@lsernau/Arithmetic)).
 
 ## Relação com o Último Teorema de Fermat
 
