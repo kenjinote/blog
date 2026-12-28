@@ -234,7 +234,7 @@ Umgelagerte funktionelle B-Zell-DNA:
 
 Variable Antikörperregionen entstehen, wenn sich V-, D- und J-Gensegmente in sich entwickelnden B-Zellen neu anordnen. Das Hinzufügen und Entfernen von Nukleotiden an den Verbindungsstellen erzeugt zusätzliche junctionale Diversität. So entsteht ein sehr großes, aber endliches Repertoire. Nach der Aktivierung von B-Zellen schafft die somatische Hypermutation weitere Varianten; einige werden wegen ihrer stärkeren Antigenbindung ausgewählt.
 
-Entsprechend der von Frank Macfarlane Burnet postulierten **Klonselektionstheorie** bildet der Körper Antikörper nicht nach dem Bauplan des Antigens, sondern wählt aus einem riesigen Repertoire vorgefertigter Lymphozytenklone exakt jenen aus, dessen Rezeptor zufällig zum Antigen passt, und stimuliert diesen zu massiver klonaler Vermehrung.
+Nach Burnets Klonselektionstheorie aktiviert ein Antigen Lymphozyten, deren Rezeptoren daran binden; ein oder mehrere passende Klone können sich vermehren und differenzieren. Die Antikörperantwort auf die meisten Antigene ist polyklonal: Mehrere B-Zell-Klone erkennen unterschiedliche Epitope und tragen zur Antwort bei.
 
 ### 3.3 Etablierung der Selbsttoleranz: Thymus-Ausbildung und regulatorische T-Zellen (Treg)
 

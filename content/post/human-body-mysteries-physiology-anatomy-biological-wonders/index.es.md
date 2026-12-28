@@ -236,7 +236,7 @@ ADN recombinado del linfocito B funcional:
 
 Las regiones variables de los anticuerpos se ensamblan cuando los segmentos génicos V, D y J se recombinan en los linfocitos B en desarrollo. La adición y eliminación de nucleótidos en las uniones genera diversidad adicional. Estos mecanismos producen un repertorio enorme, pero finito. Tras activarse los linfocitos B, la hipermutación somática añade nuevas variantes, algunas de las cuales se seleccionan por unirse mejor al antígeno.
 
-De acuerdo con la **Teoría de la Selección Clonal** de Frank Macfarlane Burnet, el cuerpo no fabrica un anticuerpo copiando la silueta del patógeno. Dispone, en cambio, de un inmenso muestrario preexistente de clones linfocitarios; cuando un antígeno irrumpe, selecciona al clon específico cuyo receptor encaja con él, desencadenando su proliferación masiva y la síntesis torrencial de anticuerpos.
+Según la teoría de selección clonal de Burnet, un antígeno activa los linfocitos cuyos receptores se unen a él, y uno o varios clones compatibles pueden proliferar y diferenciarse. La respuesta de anticuerpos frente a la mayoría de los antígenos es policlonal: participan varios clones de células B que reconocen epítopos distintos.
 
 ### 3.3 Establecimiento de la autotolerancia: Educación tímica y células T reguladoras (Treg)
 

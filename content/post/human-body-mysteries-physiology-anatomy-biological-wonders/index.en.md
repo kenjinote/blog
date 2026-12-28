@@ -226,7 +226,7 @@ Recombined Functional B-cell DNA:
 
 Antibody variable regions are assembled when V, D, and J gene segments rearrange in developing B cells. Nucleotide additions and deletions at the joins add junctional diversity. These mechanisms create a very large, but finite, repertoire. After B-cell activation, somatic hypermutation adds further variants, some of which are selected for stronger antigen binding.
 
-As articulated by Australian immunologist Frank Macfarlane Burnet in his **Clonal Selection Theory**, the body does not synthesize antibodies using the foreign antigen as a blueprint. Rather, an enormous pre-existing pool of diverse lymphocyte clones awaits in the periphery; when an antigen enters, it selectively binds to the pre-existing clone possessing a matching receptor, triggering its explosive clonal proliferation and high-titer antibody secretion.
+In Burnet’s clonal selection theory, an antigen activates lymphocytes whose receptors bind it, and one or more matching clones can expand and differentiate. Responses to most antigens are polyclonal: multiple B-cell clones recognize different epitopes and contribute antibodies.
 
 ### 3.3 Establishment of Self-Tolerance: Thymic Education and Regulatory T Cells (Tregs)
 

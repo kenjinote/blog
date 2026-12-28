@@ -235,7 +235,7 @@ ADN réarrangé du lymphocyte B fonctionnel :
 
 Les régions variables des anticorps sont assemblées lorsque les segments géniques V, D et J se réarrangent dans les lymphocytes B en développement. Des ajouts et des pertes de nucléotides aux jonctions créent une diversité jonctionnelle supplémentaire. Ces mécanismes produisent un répertoire immense, mais fini. Après l’activation des lymphocytes B, l’hypermutation somatique ajoute d’autres variantes, dont certaines sont sélectionnées pour leur meilleure liaison à l’antigène.
 
-Conformément à la **théorie de la sélection clonale** formulée par Frank Macfarlane Burnet, l'organisme ne fabrique pas un anticorps « sur mesure » d'après le modèle de l'antigène. Il dispose d'un catalogue préexistant gigantesque de clones lymphocytaires ; lorsqu'un antigène pénètre, il sélectionne le clone exprimant le récepteur complémentaire, stimulant son expansion clonale massive et la sécrétion torrentielle d'anticorps.
+Selon la théorie de la sélection clonale de Burnet, un antigène active les lymphocytes dont les récepteurs s’y lient, et un ou plusieurs clones correspondants peuvent proliférer et se différencier. La réponse anticorps à la plupart des antigènes est polyclonale : plusieurs clones de lymphocytes B reconnaissent des épitopes différents et y contribuent.
 
 ### 3.3 Établissement de la tolérance au soi : Éducation thymique et lymphocytes T régulateurs (Treg)
 

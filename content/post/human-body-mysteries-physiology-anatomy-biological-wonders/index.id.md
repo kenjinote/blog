@@ -223,7 +223,7 @@ DNA Sel B Matang Terekombinasi:
 
 Bagian variabel antibodi tersusun ketika segmen gen V, D, dan J mengalami penataan ulang pada sel B yang berkembang. Penambahan dan penghapusan nukleotida di titik sambungan menambah keragaman sambungan. Mekanisme ini menghasilkan repertoar yang sangat besar, tetapi terbatas. Setelah sel B diaktifkan, hipermutasi somatik menambah varian; sebagian dipilih karena berikatan lebih kuat dengan antigen.
 
-Sesuai dengan **"Teori Seleksi Klonal (Clonal Selection Theory)"** yang dirumuskan oleh ahli imunologi Australia Frank Macfarlane Burnet: dari kumpulan limfosit berkeragaman masif yang telah disiapkan sebelumnya dalam tubuh, hanya satu klon spesifik yang reseptornya secara kebetulan cocok dengan antigen penyerbu yang akan terpilih, dipicu untuk berproliferasi secara eksplosif (ekspansi klonal), dan memproduksi antibodi spesifik secara masif ke peredaran darah.
+Menurut teori seleksi klonal Burnet, antigen mengaktifkan limfosit yang reseptornya mengikat antigen tersebut; satu atau beberapa klon yang sesuai dapat berkembang biak dan berdiferensiasi. Respons antibodi terhadap sebagian besar antigen bersifat poliklonal: beberapa klon sel B yang mengenali epitop berbeda ikut berperan.
 
 ### 3.3 Pembentukan Toleransi Diri: Edukasi Timus dan Sel T Regulator (Treg)
 

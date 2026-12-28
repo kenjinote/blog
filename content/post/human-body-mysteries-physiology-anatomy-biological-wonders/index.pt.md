@@ -236,7 +236,7 @@ DNA recombinado do linfócito B maduro:
 
 As regiões variáveis dos anticorpos são montadas quando segmentos gênicos V, D e J se reorganizam em células B em desenvolvimento. A adição e a remoção de nucleotídeos nas junções criam diversidade juncional adicional. Esses mecanismos geram um repertório muito amplo, porém finito. Após a ativação das células B, a hipermutação somática acrescenta novas variantes, algumas selecionadas por se ligarem melhor ao antígeno.
 
-Conforme estabelecido pela **Teoria da Seleção Clonal** de Frank Macfarlane Burnet, nosso corpo não desenha um anticorpo adotando o antígeno invasor como molde. Em vez disso, ele dispõe previamente de uma vasta coleção de clones linfocitários; ao adentrar, o antígeno liga-se ao clone preexistente cujo receptor é complementar, deflagrando sua proliferação clonal explosiva e a secreção massiva de anticorpos.
+Segundo a teoria da seleção clonal de Burnet, um antígeno ativa os linfócitos cujos receptores se ligam a ele, e um ou mais clones compatíveis podem proliferar e se diferenciar. A resposta de anticorpos à maioria dos antígenos é policlonal: vários clones de células B reconhecem epítopos distintos e contribuem para a resposta.
 
 ### 3.3 Estabelecimento da autotolerância: Educação tímica e células T reguladoras (Treg)
 
