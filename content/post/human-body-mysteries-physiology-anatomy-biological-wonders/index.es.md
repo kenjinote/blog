@@ -1,5 +1,5 @@
 ---
-title: "Los misterios del cuerpo humano y los sistemas biológicos de ultraprecisión: El milagro de 37 billones de células forjado por el cerebro, la inmunidad, el genoma y la homeostasis"
+title: "El cuerpo humano: células, sistemas orgánicos y homeostasis"
 description: "Una revisión del cuerpo humano desde la neurociencia, la inmunidad, la genética, el metabolismo, la microbiota intestinal y el desarrollo."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -17,7 +17,7 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introducción: El cuerpo humano como microcosmos — Un orden emergente tejido por 37 billones de células
+## 1. Introducción: El cuerpo humano como microcosmos — un sistema integrado de células y tejidos
 
 Las estimaciones del número de células del cuerpo humano varían según el tamaño corporal y el método de recuento. Un modelo de referencia muy citado para un adulto de 70 kg calcula unos 30 billones de células; otros modelos dan cifras mayores. El cuerpo es un sistema biológico integrado, formado por las interacciones entre numerosas células y tejidos.
 
@@ -57,9 +57,11 @@ A partir de un óvulo fecundado, la división y la diferenciación generan diver
    - Consciencia, cognición, emoción, conducta y adaptación al entorno
 ```
 
-Este prodigioso organismo preserva su medio fisiológico interno (pH de los fluidos, osmolaridad, temperatura corporal central, glucemia y presión arterial) dentro de márgenes vitales sumamente estrechos, a pesar de estar expuesto sin tregua a severas fluctuaciones físicas y químicas del entorno: cambios térmicos, embates de patógenos, carestía nutricional y estrés psicológico. El principio de la «firmeza del medio interno» (*Milieu Intérieur*) acuñado por el fisiólogo francés Claude Bernard, junto al concepto de **«Homeostasis»** formalizado por el estadounidense Walter Cannon, ponen de relieve que la esencia de la vida humana estriba en un equilibrio dinámico (*Dynamic Equilibrium*) suspendido en la delgada frontera que separa la existencia de la muerte.
+Este sistema vivo regula condiciones internas como el pH de los líquidos corporales, la osmolaridad, la temperatura corporal, la glucemia y la presión arterial mientras afronta cambios de temperatura ambiental, patógenos, falta de alimento y estrés psicológico. Cada variable tiene un intervalo fisiológico, cuyo rango y regulación dependen de la variable y del contexto. La idea del medio interno (*milieu intérieur*) de Claude Bernard y la formulación de la homeostasis de Walter Cannon describen una regulación que responde a los cambios, no un entorno perfectamente constante. La homeostasis no es un único equilibrio estático, sino un proceso dinámico en el que interactúan varios mecanismos.
 
 A partir de los descubrimientos más avanzados de la biología molecular, la neurociencia, la inmunología, la epigenética, la fisiología y la bioquímica, este tratado examina de manera exhaustiva y sistemática el microcosmos del cuerpo humano, desde la escala nanométrica hasta el organismo macroscópico.
+
+Referencia: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: "Misteri Tubuh Manusia dan Sistem Kehidupan Presisi Super: Keajaiban 37 Triliun Sel yang Ditenun oleh Otak, Imunitas, Genom, dan Homeostasis"
+title: "Tubuh Manusia: Sel, Sistem Organ, dan Homeostasis"
 description: "Ulasan tubuh manusia melalui neurosains, imunitas, genetika, metabolisme, mikrobiota usus, dan perkembangan."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -16,7 +16,7 @@ tags:
 image: "eyecatch.jpg"
 ---
 
-## 1. Pendahuluan: Tubuh Manusia sebagai Mikrokosmos——Tatanan Emergen yang Ditenun oleh 37 Triliun Sel
+## 1. Pendahuluan: Tubuh Manusia sebagai Mikrokosmos — Sistem Terpadu dari Sel dan Jaringan
 
 Perkiraan jumlah sel dalam tubuh manusia berbeda menurut ukuran tubuh dan metode penghitungan. Model rujukan yang sering digunakan untuk orang dewasa berbobot 70 kg memperkirakan sekitar 30 triliun sel; model lain memberikan jumlah yang lebih tinggi. Tubuh adalah sistem biologis terpadu yang terbentuk melalui interaksi banyak sel dan jaringan.
 
@@ -46,9 +46,11 @@ Dari satu sel telur yang dibuahi, pembelahan dan diferensiasi menghasilkan berag
    · Kesadaran, penalaran logis, emosi, perilaku adaptif, dan respons terhadap lingkungan
 ```
 
-Sistem organisme yang mengagumkan ini terus-menerus terpapar fluktuasi fisik dan kimia lingkungan eksternal yang ekstrem (perubahan suhu drastis, invasi patogen mikroba, ancaman kelaparan, stres psikologis berat). Meskipun demikian, tubuh secara konstan mempertahankan parameter lingkungan internalnya (pH cairan tubuh, tekanan osmotik, suhu inti, konsentrasi glukosa darah, tekanan darah arteri) dalam batas toleransi fisiologis yang sangat sempit. Fisiolog Prancis Claude Bernard mengemukakan prinsip "Ketetapan Lingkungan Internal (Milieu Intérieur)", yang kemudian diformulasikan oleh fisiolog Amerika Walter Cannon sebagai konsep **"Homeostasis"**. Hal ini menegaskan bahwa esensi kehidupan sejati berada dalam "Keseimbangan Dinamis (Dynamic Equilibrium)" tepat di perbatasan antara hidup dan mati.
+Sistem hidup ini mengatur kondisi internal seperti pH cairan tubuh, osmolaritas, suhu tubuh, glukosa darah, dan tekanan darah saat menghadapi perubahan suhu lingkungan, patogen, kekurangan makanan, dan stres psikologis. Setiap variabel memiliki rentang fisiologis; lebar rentang dan cara pengaturannya berbeda menurut variabel dan konteks. Gagasan lingkungan internal (*milieu intérieur*) dari Claude Bernard dan perumusan homeostasis oleh Walter Cannon menggambarkan pengaturan sebagai respons terhadap perubahan, bukan lingkungan yang selalu konstan. Homeostasis bukan satu keseimbangan statis, melainkan proses dinamis yang melibatkan banyak mekanisme yang saling berinteraksi.
 
 Artikel ini membedah secara menyeluruh dan sistematis mikrokosmos tubuh manusia dari skala nanometer hingga organisme makro, berpijak pada batas terdepan biologi molekuler modern, neurosains, imunologi, epigenetika, fisiologi, dan biokimia.
+
+Rujukan: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 

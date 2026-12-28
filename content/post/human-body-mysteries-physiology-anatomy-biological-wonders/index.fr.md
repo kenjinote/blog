@@ -1,5 +1,5 @@
 ---
-title: "Mystères du corps humain et systèmes biologiques d'ultra-haute précision : Le miracle des 37 billions de cellules tissé par le cerveau, l'immunité, le génome et l'homéostasie"
+title: "Le corps humain : cellules, systèmes d’organes et homéostasie"
 description: "Une vue d’ensemble du corps humain à travers les neurosciences, l’immunité, la génétique, le métabolisme, le microbiote intestinal et le développement."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -17,7 +17,7 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introduction : Le corps humain en tant que microcosme — Un ordre émergent tissé par 37 billions de cellules
+## 1. Introduction : Le corps humain en tant que microcosme — un système intégré de cellules et de tissus
 
 Les estimations du nombre de cellules du corps humain varient selon la corpulence et la méthode de comptage. Un modèle de référence souvent cité pour un adulte de 70 kg en estime le nombre à environ 30 000 milliards ; d’autres modèles donnent des valeurs plus élevées. Le corps est un système biologique intégré, formé par les interactions de nombreuses cellules et de nombreux tissus.
 
@@ -56,9 +56,11 @@ Les estimations du nombre de cellules du corps humain varient selon la corpulenc
    - Conscience, cognition, émotions, comportements et adaptation environnementale
 ```
 
-Cet organisme prodigieux maintient son milieu physiologique interne (pH des fluides, osmolarité, température corporelle centrale, glycémie et pression artérielle) dans des limites extraordinairement étroites et vitales, en dépit d'agressions physiques et chimiques extérieures perpétuelles : écarts thermiques, assauts d'agents pathogènes, privations nutritives et stress psychologiques. Le concept de « fixité du milieu intérieur » posé par le physiologiste français Claude Bernard, complété par le principe d'**« Homéostasie »** formulé par l'Américain Walter Cannon, démontre que l'essence de la vie humaine réside dans un équilibre dynamique (*Dynamic Equilibrium*) oscillant sur la ligne de crête séparant la survie de la mort.
+Ce système vivant régule des paramètres internes comme le pH des liquides corporels, l’osmolarité, la température corporelle, la glycémie et la pression artérielle, tout en faisant face aux variations de température ambiante, aux agents pathogènes, au manque de nourriture et au stress psychologique. Chaque variable possède une plage physiologique, dont l’amplitude et la régulation varient selon la variable et le contexte. Le concept de milieu intérieur de Claude Bernard et la formulation de l’homéostasie par Walter Cannon décrivent une régulation en réponse aux changements, et non un environnement parfaitement constant. L’homéostasie n’est pas un équilibre statique unique, mais un processus dynamique mobilisant plusieurs mécanismes en interaction.
 
 S'appuyant sur les découvertes les plus récentes de la biologie moléculaire, des neurosciences, de l'immunologie, de l'épigénétique, de la physiologie et de la biochimie, ce traité dissèque méthodiquement l'extraordinaire microcosme du corps humain, de l'infiniment petit à l'organisme macroscopique.
+
+Référence : Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 

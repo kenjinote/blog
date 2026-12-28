@@ -1,5 +1,5 @@
 ---
-title: "Mistérios do Corpo Humano e Sistemas Biológicos de Ultraprecisão: O Milagre de 37 Trilhões de Células Tecido pelo Cérebro, Imunidade, Genoma e Homeostase"
+title: "O Corpo Humano: Células, Sistemas de Órgãos e Homeostase"
 description: "Uma visão geral do corpo humano pela neurociência, imunidade, genética, metabolismo, microbiota intestinal e desenvolvimento."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -17,7 +17,7 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introdução: O corpo humano como microcosmo — Uma ordem emergente tecida por 37 trilhões de células
+## 1. Introdução: O corpo humano como microcosmo — um sistema integrado de células e tecidos
 
 As estimativas do número de células no corpo humano variam conforme o tamanho corporal e o método de contagem. Um modelo de referência bastante citado, para um adulto de 70 kg, estima cerca de 30 trilhões de células; outros modelos apresentam totais maiores. O corpo é um sistema biológico integrado, formado pelas interações entre muitas células e tecidos.
 
@@ -57,9 +57,11 @@ A partir de um óvulo fertilizado, divisões e diferenciação produzem diversos
    - Consciência, cognição, emoção, volição, comportamento e adaptação ambiental
 ```
 
-Esse organismo assombroso preserva seu meio fisiológico interno (pH dos fluidos, osmolaridade, temperatura corporal central, glicemia e pressão arterial) dentro de limites vitais extraordinariamente estreitos, mesmo sofrendo constantes e brutais flutuações físicas e químicas do ambiente: variações térmicas, invasões de patógenos, privação de nutrientes e estressores psicológicos. O princípio da «fixidez do meio interno» (*Milieu Intérieur*) estabelecido pelo fisiologista francês Claude Bernard e o conceito de **«Homeostase»** sistematizado pelo norte-americano Walter Cannon ressaltam que a essência da vida humana reside em um equilíbrio dinâmico (*Dynamic Equilibrium*) sustentado na tênue fronteira que separa a existência da morte.
+Este sistema vivo regula condições internas como o pH dos líquidos corporais, a osmolaridade, a temperatura do corpo, a glicose no sangue e a pressão arterial enquanto enfrenta variações da temperatura ambiente, patógenos, falta de alimento e estresse psicológico. Cada variável tem uma faixa fisiológica, cuja amplitude e regulação dependem da variável e do contexto. A ideia de meio interno (*milieu intérieur*) de Claude Bernard e a formulação da homeostase por Walter Cannon descrevem a regulação em resposta a mudanças, e não um ambiente perfeitamente constante. A homeostase não é um único equilíbrio estático, mas um processo dinâmico que envolve vários mecanismos em interação.
 
 Apoiando-se nas descobertas mais avançadas da biologia molecular, neurociência, imunologia, epigenética, fisiologia e bioquímica, este tratado disseca metodicamente o extraordinário microcosmo do corpo humano, desde a escala nanométrica até o organismo macroscópico.
+
+Referência: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 

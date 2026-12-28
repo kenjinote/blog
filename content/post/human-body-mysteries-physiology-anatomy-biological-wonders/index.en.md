@@ -1,5 +1,5 @@
 ---
-title: "Mysteries of the Human Body and Ultra-Precise Biological Systems: The Miracle of 37 Trillion Cells Woven by Brain, Immunity, Genome, and Homeostasis"
+title: "The Human Body: Cells, Organ Systems, and Homeostasis"
 description: "An overview of the human body through neuroscience, immunity, genetics, metabolism, gut microbiota, and development."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -17,7 +17,7 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Introduction: The Human Body as a Microcosm — Emergent Order Woven by 37 Trillion Cells
+## 1. Introduction: The Human Body as a Microcosm — An Integrated System of Cells and Tissues
 
 Estimates of the number of cells in the human body vary with body size and counting methods. One widely cited 70 kg reference-adult model estimates about 30 trillion cells; other models give higher totals. The body is an integrated biological system formed by interactions among many cells and tissues.
 
@@ -47,9 +47,11 @@ Development from a fertilized egg produces diverse cell types through division a
    - Consciousness, cognition, emotion, volition, behavior, and environmental adaptation
 ```
 
-This astonishing living system maintains its internal physiological milieu (fluid pH, osmolarity, core body temperature, blood glucose concentration, and arterial blood pressure) within exceptionally narrow, life-sustaining boundaries despite continuous exposure to harsh external physical and chemical fluctuations—ambient temperature shifts, pathogen invasions, starvation, and psychological stressors. The concept of the "constancy of the internal environment" (*Milieu Intérieur*) formulated by French physiologist Claude Bernard, and the principle of **"Homeostasis"** codified by American physiologist Walter Cannon, underscore that the fundamental essence of human life resides in a perpetual dynamic equilibrium maintained at the razor's edge between life and death.
+This living system regulates internal conditions such as fluid pH, osmolarity, body temperature, blood glucose, and blood pressure while facing changes in ambient temperature, pathogens, food availability, and psychological stress. Each variable has a physiological range, and its range and regulation vary with the variable and context. Claude Bernard’s idea of the internal environment (*milieu intérieur*) and Walter Cannon’s formulation of homeostasis describe regulation in response to change, not a perfectly constant environment. Homeostasis is not one static equilibrium but a dynamic process involving multiple interacting mechanisms.
 
 Drawing upon cutting-edge discoveries across modern molecular biology, neuroscience, immunology, epigenetics, physiology, and biochemistry, this treatise systematically dissects the astonishing microcosm of the human body from the nanoscale to the macroscopic organism.
+
+Reference: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 

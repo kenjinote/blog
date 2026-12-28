@@ -1,5 +1,5 @@
 ---
-title: "Die Geheimnisse des menschlichen Körpers und ultrapräzise Lebenssysteme: Das Wunder von 37 Billionen Zellen aus Gehirn, Immunität, Genom und Homöostase"
+title: "Der menschliche Körper: Zellen, Organsysteme und Homöostase"
 description: "Ein Überblick über den menschlichen Körper aus Sicht von Neurowissenschaft, Immunität, Genetik, Stoffwechsel, Darmmikrobiota und Entwicklung."
 date: "2026-10-03T21:10:00+09:00"
 slug: "human-body-mysteries-physiology-anatomy-biological-wonders"
@@ -17,7 +17,7 @@ image: "eyecatch.jpg"
 ---
 
 
-## 1. Einleitung: Der menschliche Körper als Mikrokosmos — Emergente Ordnung aus 37 Billionen Zellen
+## 1. Einleitung: Der menschliche Körper als Mikrokosmos — ein integriertes System aus Zellen und Geweben
 
 Schätzungen zur Zahl der Zellen im menschlichen Körper hängen von Körpergröße und Zählmethode ab. Ein häufig verwendetes Referenzmodell für einen 70-kg-Erwachsenen kommt auf etwa 30 Billionen Zellen; andere Modelle ergeben höhere Werte. Der Körper ist ein integriertes biologisches System, das durch Wechselwirkungen vieler Zellen und Gewebe entsteht.
 
@@ -55,9 +55,11 @@ Aus einer befruchteten Eizelle entstehen durch Teilung und Differenzierung versc
    - Bewusstsein, Kognition, Emotion, Verhalten und Umweltanpassung
 ```
 
-Dieses erstaunliche System hält sein inneres physiologisches Milieu (Flüssigkeits-pH, Osmolarität, Kerntemperatur, Glukosekonzentration und arteriellen Blutdruck) innerhalb extrem enger, lebensnotwendiger Grenzen stabil – ungeachtet permanenter und oft drastischer externer physikalischer und chemischer Schwankungen wie Temperatursprüngen, Pathogeninvasionen, Nahrungsmangel oder psychischem Stress. Das vom französischen Physiologen Claude Bernard formulierte Konzept der "Konstanz des inneren Milieus" (*Milieu Intérieur*) und das vom US-Physiologen Walter Cannon geprägte Prinzip der **"Homöostase"** verdeutlichen, dass das Wesen des menschlichen Lebens in einem dynamischen Gleichgewicht (*Dynamic Equilibrium*) auf dem schmalen Grat zwischen Leben und Tod gründet.
+Dieses lebende System reguliert innere Bedingungen wie den pH-Wert der Körperflüssigkeiten, die Osmolarität, die Körpertemperatur, den Blutzucker und den Blutdruck, während es Veränderungen der Umgebungstemperatur, Krankheitserregern, Nahrungsmangel und psychischem Stress ausgesetzt ist. Für jede Größe gibt es einen physiologischen Bereich; dessen Breite und Regulation hängen von der jeweiligen Größe und Situation ab. Claude Bernards Konzept des inneren Milieus (*milieu intérieur*) und Walter Cannons Formulierung der Homöostase beschreiben eine Regulation als Reaktion auf Veränderungen, nicht eine vollkommen konstante Umgebung. Homöostase ist kein einzelnes statisches Gleichgewicht, sondern ein dynamischer Prozess aus mehreren zusammenwirkenden Mechanismen.
 
 Auf der Grundlage modernster Erkenntnisse aus Molekularbiologie, Neurowissenschaften, Immunologie, Epigenetik, Physiologie und Biochemie seziert diese Abhandlung systematisch den Mikrokosmos des menschlichen Körpers von der Nanoskala bis zum makroskopischen Organismus.
+
+Quelle: Sender et al. (2016), <https://doi.org/10.1371/journal.pbio.1002533>.
 
 ---
 
