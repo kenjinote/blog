@@ -6,7 +6,7 @@
   "reviewer": "Codex (AI)",
   "sourceLocale": "ja",
   "scope": "Structural inventory of the Japanese source and 12 translations; made targeted cross-locale corrections to neuron count, DMN energy attribution, immune shutdown timeline, V(D)J receptor diversity, and self-reactivity. Full article meaning, terminology, scientific claims, diagrams, and links remain under review. Added a targeted cross-locale review of section 7.2 (iPS cells): potency terminology, the 2006 candidate-factor screen, reprogramming/epigenetic-memory claims, and clinical-use caveats. Added a targeted cross-locale review of section 7.1 (morphogen signaling and Hox genes), including limits of the Turing model, concentration-response simplifications, and lineage variation in Hox spatial colinearity. Also rechecked the opening framing of section 7.1 to avoid implying that the fertilized egg itself reads positional coordinates. Reviewed sections 3.1 and 3.3 across the Japanese source and all 12 translations, including neutrophil extracellular traps, antigen presentation, thymic selection, and peripheral tolerance. Rechecked the introduction across the Japanese source and all 12 translations, including reference-model cell counts, red-cell proportions, water fraction, and classification-dependent cell-type counts. Also reviewed section 2.2 across all 13 editions, covering activity-dependent LTP/LTD families and one NMDA-dependent LTP pathway, with limits on its relation to memory. Also reviewed section 2.3 across all 13 editions, qualifying the DMN’s associated cognitive processes, its relationship to task-related networks, and whole-brain energy use. Also reviewed section 2.4 across all 13 editions, distinguishing the philosophical hard-problem question from empirical theories and current comparative evidence. Also reviewed the conclusion across all 13 editions for unsupported quantitative claims, overstatement of biological mechanisms, duplicated text, and evolutionary framing. Also rechecked section 5.2 across all 13 editions, including timing claims, hypothalamic regulatory role, and HPA-axis feedback. Also reviewed section 5.3 across all 13 editions, including hemoglobin form and cooperativity, oxygen partial-pressure variability, and distinction between Bohr and other curve-shifting factors. Also reviewed section 2.1 across all 13 editions, including neuron/glia and synapse-count uncertainty, resting-potential mechanisms, action-potential initiation and refractory-period directionality, and Hodgkin-Huxley history.",
-  "sourceHash": "89973c2fd66f1c57cf953307b8153abd8c8fccff1f03d6c62ebf8f6977549979",
+  "sourceHash": "3243f8a6641d47cb9eda132b1f28df6eefb569c68914ee6a05d656feb92ad4b2",
   "englishTranslationHash": "3883c81af8e9555a731d06a96b8ef84e6d4d9086f9fb2545051a6cb73910b609",
   "findings": [
     "All 13 editions have 25 headings and 13 text-diagram blocks after schematic simplifications in sections 2.1, 5.2, and 5.3.",
@@ -42,7 +42,8 @@
     "Revised section 5.2 across all 13 editions: qualified neural/hormonal timing and hypothalamic coordination; described CRH/AVP, ACTH, and cortisol feedback as reducing HPA-axis activity rather than instantly ending the response; retained qualified glucose regulation.",
     "Revised section 5.3 across all 13 editions: qualified heartbeat and vessel-length estimates; identified adult HbA as the predominant form; described cooperative reversible oxygen binding; and separated the Bohr effect (CO2/pH) from temperature and 2,3-BPG effects.",
     "Revised section 2.1 across all 13 editions: qualified neuron/glia estimates and total synapse counts; distinguished the Nernst equilibrium potential for one ion from multi-ion resting membrane voltage; described the Na+/K+ pump as maintaining gradients; located spike initiation near the axon initial segment; and qualified refractory-period directionality.",
-    "Corrected the ATP-synthase binding-change state order in English (L binds substrates, T forms ATP, O releases product) and added Ryohei Yasuda to the 1997 F1 rotation-observation author list in all 13 editions."
+    "Corrected the ATP-synthase binding-change state order in English (L binds substrates, T forms ATP, O releases product) and added Ryohei Yasuda to the 1997 F1 rotation-observation author list in all 13 editions.",
+    "Corrected the kanji for single-molecule rotation coauthor Hiroyuki Noji in the Japanese and Chinese editions; the full 1997 author list is retained across all editions."
   ],
   "sources": [
     "https://doi.org/10.1002/cne.21974",
@@ -110,7 +111,8 @@
     "https://doi.org/10.1113/jphysiol.1952.sp004764",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11423976/",
     "https://www.nobelprize.org/prizes/medicine/1963/summary/",
-    "https://doi.org/10.1113/jphysiol.1952.sp004717"
+    "https://doi.org/10.1113/jphysiol.1952.sp004717",
+    "https://bioeng.t.u-tokyo.ac.jp/2026/03/05/野地-博行/"
   ],
   "remaining": [
     "Read and compare the complete source and all 12 translations for meaning and omissions.",
@@ -135,7 +137,7 @@
     "ko": "39bba6df6ba4accdeb5990b7debe846ef5b0f865fc223fd9c3e833eec01c38cc",
     "pt": "f061e181f148b9253d3edea9fc04caa357075a3dad9d4b37e4142ba337d613b6",
     "ru": "b68bf5fe83193f2d86f90bd14af38fa86e76016972a3122e69cd53ef9db55263",
-    "zh-cn": "3a5fc4ac4766b41a56b33012dad33f32d0b5b14e21f91ba6cbb6ca44852c66e4",
-    "zh-tw": "d1ba64e669bc6e349b5518c9c55dab29e45f11658b7d7e6a6610ec7cdd59f56e"
+    "zh-cn": "f5eb7f00f4c42fb13ac7070266446f35259ae277836a5fde30ececab04115452",
+    "zh-tw": "d74fe5964aa4c03a1765e563df93710d2e145042c2ecafe6ae5179db9aa37639"
   }
 }
