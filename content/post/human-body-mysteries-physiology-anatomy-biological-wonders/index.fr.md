@@ -243,7 +243,7 @@ L’exome correspond à l’ensemble des exons et représente environ 1,5 % du g
 
 Références : <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet> ; <https://www.genome.gov/genetics-glossary/Exome> ; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
-### 4.2 L'épigénétique : Comment le destin cellulaire se décide sans altérer la séquence d'ADN
+### 4.2 Épigénétique : régulation de l’expression des gènes sans modifier la séquence de l’ADN
 
 La séquence du génome est globalement similaire dans la plupart des cellules somatiques, mais il existe des exceptions, notamment les mutations somatiques et le réarrangement de gènes dans certaines cellules immunitaires. Les différences de forme et de fonction cellulaires dépendent surtout des gènes actifs et de l’état de chaque cellule.
 
@@ -258,17 +258,15 @@ La définition de l’épigénétique varie selon les disciplines. Ici, elle dé
 
 L’alimentation, le tabac, l’activité physique, le stress et le sommeil peuvent être associés à des changements de certaines marques épigénétiques. Toutefois, les différences de santé ou de traits entre jumeaux ne s’expliquent pas uniquement par des différences épigénétiques. Une dérive épigénétique est observée avec l’âge; des facteurs environnementaux, aléatoires et génétiques peuvent y contribuer, et son lien avec les maladies varie selon le caractère.
 
-### 4.3 Télomères et longévité cellulaire : La limite de Hayflick
+### 4.3 Télomères et sénescence réplicative : la limite de Hayflick
 
-Les cellules somatiques humaines ne peuvent se diviser indéfiniment. En 1961, Leonard Hayflick constata que des fibroblastes fœtaux humains normaux en culture cessaient définitivement de se multiplier après une cinquantaine de doublements, entrant en arrêt mitotique irréversible : la **Limite de Hayflick**.
+Même les cellules normales peuvent avoir une capacité de prolifération limitée en culture. En 1961, Leonard Hayflick et Paul Moorhead ont rapporté que des souches diploïdes normales de fibroblastes fœtaux humains cessaient de proliférer après environ 50 passages. Cette observation est appelée limite de Hayflick ; elle ne signifie pas que toutes les cellules cessent de se diviser après le même nombre de divisions.
 
-Ce compte-tours cellulaire est matérialisé par les **Télomères**, situés aux extrémités des chromosomes linéaires. Ils consistent en de courtes répétitions hexanucléotidiques `5'-TTAGGG-3'` coiffées par le complexe protéique shelterin, qui protège les terminaisons chromosomiques pour éviter qu'elles ne soient assimilées à des cassures double-brin accidentelles.
+Les télomères sont des structures situées aux extrémités des chromosomes, constituées d’ADN répétitif et de protéines associées. Elles contribuent à protéger les extrémités contre les dommages et les jonctions anormales. Les télomères humains contiennent des répétitions TTAGGG. Comme la réplication de l’ADN ne peut pas copier entièrement les extrémités chromosomiques, les télomères tendent à raccourcir dans les cellules qui se divisent à répétition. La quantité perdue varie selon le type et l’état cellulaire et les conditions de mesure ; elle n’est ni fixe à chaque division ni une horloge universelle de la cellule.
 
-En raison de l'impossibilité pour l'ADN polymérase de dupliquer l'extrémité 5' du brin retardé après élimination de l'amorce d'ARN (**problème de la réplication terminale**), chaque division cellulaire ampute le télomère de 50 à 100 paires de bases. À un stade critique d'érosion, la voie de réponse aux dommages de l'ADN (p53-p21) s'enclenche, basculant la cellule dans la **sénescence cellulaire** ou l'apoptose.
+Des télomères fortement raccourcis ou dysfonctionnels peuvent activer une réponse aux dommages de l’ADN et conduire à la sénescence cellulaire ou, dans certains contextes, à l’apoptose. Des voies telles que p53-p21 peuvent intervenir, mais les réponses cellulaires ne sont pas uniformes. La télomérase ajoute des répétitions télomériques ; elle est active dans les cellules germinales et certaines cellules souches ou progénitrices, tandis que son activité est faible dans de nombreuses cellules somatiques. Sa réactivation a été rapportée dans plus de 90 % des tumeurs humaines, même si certaines utilisent l’allongement alternatif des télomères (ALT). La dynamique des télomères intervient dans la réplication cellulaire, le cancer et le vieillissement, mais ne constitue pas une horloge moléculaire simple déterminant la durée de vie d’une personne.
 
-La télomérase ajoute des répétitions télomériques. Elle est active dans les cellules germinales et certaines cellules souches ou progénitrices, mais son activité est faible dans la plupart des cellules somatiques. Sa réactivation a été observée dans plus de 90 % des tumeurs humaines, tandis que certaines utilisent un mécanisme alternatif d’allongement des télomères (ALT). La dynamique des télomères contribue au vieillissement et au cancer, sans déterminer à elle seule la durée de vie individuelle.
-
----
+Références : Hayflick et Moorhead (1961), <https://doi.org/10.1016/0014-4827(61)90192-6> ; <https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/> ; <https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/>.
 
 ## 5. Homéostasie et bioénergétique : Mitochondries et réseaux endocriniens
 

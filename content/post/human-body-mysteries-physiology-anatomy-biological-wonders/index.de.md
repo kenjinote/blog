@@ -241,7 +241,7 @@ Das Exom umfasst alle Exons und macht etwa 1,5 % des Genoms aus. Für das mensch
 
 Quellen: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
-### 4.2 Epigenetik: Wie Zellschicksale ohne Veränderung der DNA-Sequenz besiegelt werden
+### 4.2 Epigenetik: Genexpression ohne Änderung der DNA-Sequenz regulieren
 
 In den meisten Körperzellen ist die Genomsequenz weitgehend gleich. Es gibt jedoch Ausnahmen, etwa somatische Mutationen und die Genumlagerung in bestimmten Immunzellen. Unterschiede in Gestalt und Funktion der Zellen beruhen vor allem auf unterschiedlichen aktiven Genen und Zellzuständen.
 
@@ -256,17 +256,15 @@ Der Begriff Epigenetik wird je nach Fachgebiet unterschiedlich definiert. Hier b
 
 Ernährung, Rauchen, Bewegung, Stress und Schlaf können mit Veränderungen bestimmter epigenetischer Markierungen zusammenhängen. Unterschiede in Gesundheit oder Merkmalen eineiiger Zwillinge lassen sich jedoch nicht allein dadurch erklären. Epigenetischer Drift wird mit dem Alter beobachtet; Umwelt, Zufall und genetische Faktoren können dazu beitragen, und der Zusammenhang mit Krankheiten unterscheidet sich je nach Merkmal.
 
-### 4.3 Telomere und die zelluläre Lebensspanne: Die Hayflick-Grenze
+### 4.3 Telomere und replikative Seneszenz: Die Hayflick-Grenze
 
-Menschliche Körperzellen können sich nicht unbegrenzt oft teilen. 1961 entdeckte Leonard Hayflick, dass normale fetale Fibroblasten in Zellkultur nach etwa 50 Verdopplungen die Teilung dauerhaft einstellen – ein Phänomen, das als **Hayflick-Grenze** bekannt ist.
+Auch normale Zellen können in Kultur nur begrenzt proliferieren. Leonard Hayflick und Paul Moorhead berichteten 1961, dass normale diploide Fibroblastenstämme aus menschlichen Feten nach ungefähr 50 Passagen nicht weiter proliferierten. Diese Beobachtung wird als Hayflick-Grenze bezeichnet; sie bedeutet nicht, dass jede Zelle nach derselben Zahl von Teilungen aufhört.
 
-Als zelluläre "Zähluhr" fungieren die **Telomere** an den Enden der linearen Chromosomen. Sie bestehen aus Tausenden Wiederholungen der Sequenz `5'-TTAGGG-3'` und werden durch den Shelterin-Proteinkomplex geschützt, um zu verhindern, dass Chromosomenenden fälschlicherweise als DNA-Doppelstrangbrüche erkannt werden.
+Telomere sind Strukturen an den Chromosomenenden aus wiederholter DNA und gebundenen Proteinen. Sie schützen die Enden vor Schäden und fehlerhaften Verknüpfungen. Menschliche Telomere enthalten wiederholte TTAGGG-Sequenzen. Da DNA-Polymerasen Chromosomenenden nicht vollständig kopieren können, neigen Telomere in häufig teilenden Zellen zur Verkürzung. Das Ausmaß hängt unter anderem von Zelltyp, Zustand und Messbedingungen ab; es gibt keinen festen Verlust pro Teilung und keine universelle Zell-Uhr.
 
-Da die DNA-Polymerase bei der Replikation des Folgestrangs das äußerste 5'-Ende nach Entfernung des RNA-Primers nicht vervollständigen kann (**Endreplikationsproblem**), verkürzen sich die Telomere bei jeder Zellteilung um 50 bis 100 Basenpaare. Unterschreiten die Telomere eine kritische Länge, wird über die p53-p21-Signalkaskade ein DNA-Schadenssignal ausgelöst, das die Zelle in den dauerhaften Wachstumsstillstand (**Zellseneszenz**) oder in die Apoptose treibt.
+Stark verkürzte oder funktionsgestörte Telomere können eine DNA-Schadensantwort auslösen und zu zellulärer Seneszenz oder in manchen Situationen zur Apoptose führen. Daran können Wege wie p53-p21 beteiligt sein; die Reaktionen sind jedoch nicht einheitlich. Telomerase fügt Telomerwiederholungen an. Sie ist in Keimzellen und einigen Stamm- oder Vorläuferzellen aktiv, in vielen somatischen Zellen dagegen nur schwach. Eine Reaktivierung wurde bei mehr als 90 % menschlicher Tumoren berichtet; manche Tumoren nutzen jedoch die alternative Telomerverlängerung (ALT). Telomerdynamik spielt bei Zellteilung, Krebs und Alterungsprozessen eine Rolle, ist aber keine einfache molekulare Uhr für die individuelle Lebensdauer.
 
-Telomerase fügt Telomerwiederholungen an. Sie ist in Keimzellen und einigen Stamm- und Vorläuferzellen aktiv, in den meisten somatischen Zellen jedoch nur gering. Bei mehr als 90 % menschlicher Tumoren wurde eine Reaktivierung beschrieben; manche Tumoren nutzen stattdessen einen alternativen Telomerverlängerungsmechanismus (ALT). Telomerdynamik beeinflusst Alterungs- und Krebsprozesse, ist aber keine einfache molekulare Uhr für die individuelle Lebensdauer.
-
----
+Quellen: Hayflick & Moorhead (1961), <https://doi.org/10.1016/0014-4827(61)90192-6>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/>.
 
 ## 5. Homöostase und Bioenergetik: Mitochondrien und endokrine Netzwerke
 

@@ -234,7 +234,7 @@ The exome is the set of all exons and accounts for about 1.5% of the genome. The
 
 References: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
-### 4.2 Epigenetics: Mechanisms Deciding Cellular Fate Without Altering DNA Sequence
+### 4.2 Epigenetics: Regulating Gene Expression Without Changing DNA Sequence
 
 Most somatic cells have broadly similar genome sequences, but exceptions include somatic mutations and gene rearrangements in some immune cells. Differences in cell form and function are supported mainly by differences in which genes are active and in cellular state.
 
@@ -249,17 +249,15 @@ The definition of epigenetics varies across fields. Here, it refers to regulatio
 
 Diet, tobacco exposure, physical activity, stress, and sleep can be associated with changes in some epigenetic marks. However, differences in the health or traits of twins cannot be explained by epigenetic differences alone. Epigenetic drift is observed with age, with environmental, stochastic, and genetic factors potentially contributing; its relationship to disease varies by trait.
 
-### 4.3 Telomeres and Cellular Lifespan: The Hayflick Limit
+### 4.3 Telomeres and Replicative Senescence: The Hayflick Limit
 
-Human somatic cells do not possess the capacity for infinite division. In 1961, Leonard Hayflick discovered that normal human fetal fibroblasts grown in culture cease replication permanently after approximately 50 population doublings, entering a permanent state of proliferative arrest known as the **Hayflick Limit**.
+Even normal cells can have a finite proliferative capacity in culture. In 1961, Leonard Hayflick and Paul Moorhead reported that normal diploid fibroblast strains derived from human fetuses stopped proliferating after roughly 50 subcultivations. This observation is known as the Hayflick limit; it does not mean that every cell stops dividing after the same number of divisions.
 
-The molecular counting mechanism that dictates the Hayflick limit is the **Telomere**, located at the terminal ends of linear eukaryotic chromosomes. Telomeres consist of tandem hexanucleotide repeats—`5'-TTAGGG-3'`—spanning several kilobases, bound by a protective six-protein complex termed shelterin. Telomeres prevent chromosome ends from being recognized as double-stranded DNA breaks by cellular repair machinery.
+Telomeres are structures at chromosome ends made of repetitive DNA and associated proteins that help protect the ends from damage and abnormal joining. Human telomeres contain repeated TTAGGG sequences. Because DNA replication cannot fully copy chromosome ends, telomeres tend to shorten in cells that divide repeatedly. The amount of loss varies with cell type, state, and measurement conditions; it is not a fixed amount per division or a universal cellular clock.
 
-Due to the biophysical limitations of semi-conservative DNA replication—specifically the inability of DNA polymerase to synthesize the terminal 5' end of the lagging strand following RNA primer excision (the **end-replication problem**)—somatic cells lose approximately 50 to 100 base pairs of telomeric DNA with each round of division. When telomeres shorten to a critically uncapped threshold, a sustained DNA damage response triggers the p53-p21 pathway, thrusting the cell into permanent **cellular senescence** or apoptotic cell death.
+Severely shortened or dysfunctional telomeres can activate a DNA-damage response and lead to cellular senescence or, in some contexts, apoptosis. Pathways including p53-p21 can participate, but cellular responses are not uniform. Telomerase adds telomere repeats and is active in germ cells and some stem or progenitor cells, while activity is low in many somatic cells. Reactivation has been reported in more than 90% of human tumors, although some use alternative lengthening of telomeres (ALT). Telomere dynamics matter to cell replication, cancer, and aging, but they are not a simple molecular timer that determines an individual’s lifespan.
 
-Telomerase adds telomere repeats. It is active in germ cells and some stem and progenitor cells, but has low activity in most somatic cells. Reactivation has been reported in more than 90% of human tumors, while some tumors use an alternative lengthening of telomeres mechanism (ALT). Telomere dynamics contribute to aging and cancer biology, but they are not a simple molecular timer that determines an individual’s lifespan.
-
----
+References: Hayflick & Moorhead (1961), <https://doi.org/10.1016/0014-4827(61)90192-6>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/>.
 
 ## 5. Homeostasis and Bioenergetics: Mitochondria and Endocrine Networks
 

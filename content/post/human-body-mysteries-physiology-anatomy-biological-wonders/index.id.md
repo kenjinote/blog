@@ -231,7 +231,7 @@ Eksom adalah kumpulan semua ekson dan mencakup sekitar 1,5% genom. Genom manusia
 
 Referensi: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
-### 4.2 Epigenetika: Mekanisme Penentu Nasib Tanpa Mengubah Urutan DNA
+### 4.2 Epigenetika: Pengaturan Ekspresi Gen Tanpa Mengubah Urutan DNA
 
 Pada sebagian besar sel somatik, urutan genom relatif serupa, tetapi ada pengecualian seperti mutasi somatik dan penataan ulang gen pada sebagian sel imun. Perbedaan bentuk dan fungsi sel terutama berkaitan dengan gen yang aktif dan keadaan masing-masing sel.
 
@@ -246,17 +246,15 @@ Definisi epigenetika dapat berbeda antarbidang. Di sini, istilah ini merujuk pad
 
 Pola makan, paparan tembakau, aktivitas fisik, stres, dan tidur dapat berkaitan dengan perubahan pada sebagian penanda epigenetik. Namun, perbedaan kesehatan atau sifat pada kembar tidak dapat dijelaskan oleh perbedaan epigenetik saja. Pergeseran epigenetik teramati seiring usia; faktor lingkungan, acak, dan genetik dapat berkontribusi, sementara kaitannya dengan penyakit berbeda menurut sifat yang diteliti.
 
-### 4.3 Telomer dan Rentang Hidup Sel: Batas Hayflick
+### 4.3 Telomer dan Senesens Replikatif: Batas Hayflick
 
-Terdapat batasan fisik mutlak mengenai berapa kali sel somatik normal dapat membelah. Pada tahun 1961, Leonard Hayflick menemukan bahwa fibroblas janin manusia dalam biakan laboratorium berhenti membelah secara permanen setelah mengalami sekitar 50 kali siklus pembelahan (**Batas Hayflick / Hayflick Limit**).
+Sel normal pun dapat memiliki kapasitas proliferasi yang terbatas dalam kultur. Pada 1961, Leonard Hayflick dan Paul Moorhead melaporkan bahwa galur fibroblas diploid normal yang berasal dari janin manusia berhenti berproliferasi setelah sekitar 50 kali subkultur. Pengamatan ini dikenal sebagai batas Hayflick; bukan berarti semua sel berhenti membelah setelah jumlah pembelahan yang sama.
 
-Penghitung mundur jatah pembelahan sel ini terletak di ujung kromosom dalam wujud **"Telomer (Telomere)"**. Telomer adalah struktur tutup pelindung berulang dari sekuen sederhana "TTAGGG" sepanjang ribuan pasang basa yang mencegah ujung kromosom dikenali sebagai patahan untai ganda DNA yang salah diperbaiki atau digabungkan secara abnormal.
+Telomer adalah struktur pada ujung kromosom yang terdiri atas DNA berulang dan protein terkait, yang membantu melindungi ujung kromosom dari kerusakan dan penyambungan yang tidak semestinya. Telomer manusia mengandung pengulangan sekuens TTAGGG. Karena replikasi DNA tidak dapat menyalin ujung kromosom sepenuhnya, telomer cenderung memendek pada sel yang berulang kali membelah. Besarnya pemendekan berbeda menurut jenis dan keadaan sel serta kondisi pengukuran; tidak ada pengurangan tetap pada setiap pembelahan atau jam seluler yang berlaku universal.
 
-Akibat ketidakmampuan DNA polimerase mereplikasi ujung untai tertinggal (lagging strand) secara tuntas setelah pelepasan primer RNA (Masalah Replikasi Ujung / End-Replication Problem), telomer memendek secara ireversibel sebanyak 50 hingga 100 pasang basa pada setiap siklus pembelahan sel. Ketika telomer terkikis hingga mencapai ambang batas kritis, respons kerusakan DNA (jalur p53-p21) terpicu, memaksa sel memasuki masa pensiun permanen yang disebut "Senesens Seluler (Cellular Senescence)" atau memicu apoptosis.
+Telomer yang sangat pendek atau tidak berfungsi dapat mengaktifkan respons kerusakan DNA dan memicu senesens seluler atau, dalam konteks tertentu, apoptosis. Jalur seperti p53-p21 dapat terlibat, tetapi respons sel tidak seragam. Telomerase menambahkan pengulangan telomer dan aktif pada sel germinal serta sebagian sel punca atau progenitor, sedangkan aktivitasnya rendah pada banyak sel somatik. Reaktivasi telomerase dilaporkan pada lebih dari 90% tumor manusia, sementara sebagian tumor menggunakan pemanjangan telomer alternatif (ALT). Dinamika telomer berperan dalam replikasi sel, kanker, dan penuaan, tetapi bukan jam molekuler sederhana yang menentukan umur seseorang.
 
-Telomerase menambahkan pengulangan telomer. Enzim ini aktif pada sel germinal serta sebagian sel punca dan progenitor, tetapi aktivitasnya rendah pada sebagian besar sel somatik. Aktivasi kembali dilaporkan pada lebih dari 90% tumor manusia, sementara sebagian tumor menggunakan mekanisme pemanjangan telomer alternatif (ALT). Dinamika telomer berperan dalam penuaan dan biologi kanker, tetapi tidak menentukan umur seseorang secara sederhana.
-
----
+Referensi: Hayflick & Moorhead (1961), <https://doi.org/10.1016/0014-4827(61)90192-6>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/>.
 
 ## 5. Homeostasis dan Dinamika Bioenergetika: Mitokondria dan Jaringan Endokrin
 

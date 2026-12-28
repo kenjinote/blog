@@ -244,7 +244,7 @@ O exoma é o conjunto de todos os éxons e corresponde a cerca de 1,5% do genoma
 
 Referências: <https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet>; <https://www.genome.gov/genetics-glossary/Exome>; <https://www.genome.gov/genetics-glossary/Non-Coding-DNA>.
 
-### 4.2 Epigenética: Como o destino celular se define sem alterar a sequência de DNA
+### 4.2 Epigenética: Regulação da expressão gênica sem alterar a sequência de DNA
 
 Na maioria das células somáticas, as sequências do genoma são bastante semelhantes, mas há exceções, como mutações somáticas e rearranjos gênicos em algumas células imunes. As diferenças de forma e função celular relacionam-se sobretudo aos genes ativos e ao estado de cada célula.
 
@@ -259,17 +259,15 @@ A definição de epigenética varia entre áreas. Aqui, ela se refere à regula�
 
 Alimentação, tabagismo, atividade física, estresse e sono podem estar associados a mudanças em algumas marcas epigenéticas. No entanto, diferenças de saúde ou de características entre gêmeos não podem ser explicadas apenas por diferenças epigenéticas. Observa-se deriva epigenética com a idade, à qual fatores ambientais, aleatórios e genéticos podem contribuir; sua relação com doenças varia conforme a característica.
 
-### 4.3 Telômeros e longevidade celular: O limite de Hayflick
+### 4.3 Telômeros e Senescência Replicativa: o Limite de Hayflick
 
-As células somáticas humanas não têm a capacidade de proliferar indefinidamente. Em 1961, Leonard Hayflick observou que fibroblastos fetais humanos cultivados em laboratório cessam irreversivelmente suas divisões após cerca de 50 duplicações: o **Limite de Hayflick**.
+Mesmo células normais podem ter capacidade proliferativa limitada em cultura. Em 1961, Leonard Hayflick e Paul Moorhead relataram que linhagens diploides normais de fibroblastos fetais humanos paravam de proliferar após cerca de 50 subcultivos. Essa observação é conhecida como limite de Hayflick; ela não significa que todas as células parem de se dividir após o mesmo número de divisões.
 
-O relógio biológico que determina esse teto são os **Telômeros**, localizados nos ápices dos cromossomos lineares. Consistem em milhares de repetições hexanucleotídicas `5'-TTAGGG-3'` recobertas pelo complexo proteico shelterina, que impede que as extremidades cromossômicas sejam confundidas com quebras acidentais de fita dupla de DNA.
+Telômeros são estruturas nas extremidades dos cromossomos compostas por DNA repetitivo e proteínas associadas, que ajudam a proteger essas extremidades contra danos e junções anormais. Os telômeros humanos contêm repetições da sequência TTAGGG. Como a replicação do DNA não consegue copiar completamente as extremidades cromossômicas, os telômeros tendem a encurtar em células que se dividem repetidamente. A quantidade perdida varia conforme o tipo e o estado celular e as condições de medição; não há uma perda fixa por divisão nem um relógio celular universal.
 
-Devido à incapacidade intrínseca da DNA polimerase de replicar a porção terminal da fita descontínua após o descarte do primer de RNA (**problema da replicação terminal**), cada divisão celular corrói de 50 a 100 pares de bases do telômero. Ao atingirem um patamar crítico de encurtamento, a via de dano ao DNA p53-p21 é disparada, conduzindo a célula à **senescência celular** definitiva ou à apoptose.
+Telômeros muito curtos ou disfuncionais podem ativar uma resposta a danos no DNA e levar à senescência celular ou, em certos contextos, à apoptose. Vias como p53-p21 podem participar, mas as respostas celulares não são uniformes. A telomerase acrescenta repetições teloméricas; ela é ativa em células germinativas e em algumas células-tronco ou progenitoras, mas tem baixa atividade em muitas células somáticas. Sua reativação foi relatada em mais de 90% dos tumores humanos, embora alguns usem o alongamento alternativo dos telômeros (ALT). A dinâmica telomérica participa da replicação celular, do câncer e do envelhecimento, mas não é um relógio molecular simples que determina a longevidade individual.
 
-A telomerase acrescenta repetições teloméricas. Ela é ativa em células germinativas e em algumas células-tronco e progenitoras, mas tem baixa atividade na maioria das células somáticas. Sua reativação foi relatada em mais de 90% dos tumores humanos, enquanto alguns usam um mecanismo alternativo de alongamento dos telômeros (ALT). A dinâmica dos telômeros participa do envelhecimento e do câncer, mas não determina por si só a longevidade individual.
-
----
+Referências: Hayflick & Moorhead (1961), <https://doi.org/10.1016/0014-4827(61)90192-6>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC7377944/>; <https://pmc.ncbi.nlm.nih.gov/articles/PMC6451386/>.
 
 ## 5. Homeostase e bioenergética: Mitocôndrias e redes endócrinas
 
