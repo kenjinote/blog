@@ -20,7 +20,7 @@ For example, $\operatorname{rad}(2^3\cdot3^2)=6$. The radical ignores prime expo
 
 The ABC conjecture says that for every $\varepsilon>0$ there is a constant $K_\varepsilon$ such that every such triple satisfies
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 The constant may depend on $\varepsilon$. Joseph Oesterlé and David Masser formulated the conjecture in 1985. It expresses a strong constraint linking addition to prime factorization; it is not the simple rule that small prime factors of $a$ and $b$ force $c$ to have a large prime factor.
 

@@ -20,7 +20,7 @@ $$\operatorname{rad}(n)=\prod_{p\mid n}p$$
 
 ABC猜想称：对任意 $\varepsilon>0$，存在常数 $K_\varepsilon$，使每个这样的三元组都满足
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 常数可以依赖于 $\varepsilon$。约瑟夫·奥斯特莱和戴维·马瑟于1985年提出这一猜想。它表达了加法与素因数分解之间的强约束，并不是“$a$、$b$ 含有小素因子就一定会迫使 $c$ 含有大素因子”这样简单的规则。
 

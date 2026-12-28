@@ -20,7 +20,7 @@ $$\operatorname{rad}(n)=\prod_{p\mid n}p$$
 
 ABC 猜想指出：對任意 $\varepsilon>0$，存在常數 $K_\varepsilon$，使每個這樣的三元組都滿足
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 常數可以依賴 $\varepsilon$。約瑟夫·奧斯特萊和大衛·馬瑟於 1985 年提出這項猜想。它表達加法與質因數分解之間的強烈限制，並非「$a$、$b$ 含有小質因數就一定迫使 $c$ 含有大質因數」這種簡單規則。
 

@@ -20,7 +20,7 @@ Por ejemplo, $\operatorname{rad}(2^3\cdot3^2)=6$. El radical no tiene en cuenta 
 
 La conjetura abc afirma que, para todo $\varepsilon>0$, existe una constante $K_\varepsilon$ tal que todo triple de este tipo satisface
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 La constante puede depender de $\varepsilon$. Joseph Oesterlé y David Masser formularon la conjetura en 1985. Expresa una fuerte restricción entre la suma y la factorización en primos; no es la regla simple de que los factores primos pequeños de $a$ y $b$ obliguen a que $c$ tenga un factor primo grande.
 

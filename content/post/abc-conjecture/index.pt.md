@@ -20,7 +20,7 @@ Por exemplo, $\operatorname{rad}(2^3\cdot3^2)=6$. O radical ignora os expoentes 
 
 A conjectura ABC afirma que, para todo $\varepsilon>0$, existe uma constante $K_\varepsilon$ tal que todo triplo desse tipo satisfaz
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 A constante pode depender de $\varepsilon$. Joseph Oesterlé e David Masser formularam a conjectura em 1985. Ela expressa uma forte restrição entre a adição e a fatoração em primos; não é a regra simples de que fatores primos pequenos de $a$ e $b$ necessariamente forcem um fator primo grande em $c$.
 

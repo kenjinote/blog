@@ -20,7 +20,7 @@ $$\operatorname{rad}(n)=\prod_{p\mid n}p$$
 
 تنص حدسية ABC على أنه لكل $\varepsilon>0$ يوجد ثابت $K_\varepsilon$ بحيث تحقق كل ثلاثية من هذا النوع
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 يجوز أن يعتمد الثابت على $\varepsilon$. صاغ جوزيف أوستيرليه وديفيد ماسر هذه الحدسية عام 1985. وهي تعبّر عن قيد قوي يربط الجمع بالتحليل إلى عوامل أولية؛ ولا تعني القاعدة المبسطة أن العوامل الأولية الصغيرة لـ$a$ و$b$ تُلزم $c$ باحتواء عامل أولي كبير.
 

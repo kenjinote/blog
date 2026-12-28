@@ -20,7 +20,7 @@ Sebagai contoh, $\operatorname{rad}(2^3\cdot3^2)=6$. Radikal mengabaikan pangkat
 
 Konjektur ABC menyatakan bahwa untuk setiap $\varepsilon>0$ ada konstanta $K_\varepsilon$ sehingga setiap tripel seperti itu memenuhi
 
-$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}.$$
+$$c\le K_\varepsilon\operatorname{rad}(abc)^{1+\varepsilon}$$
 
 Konstanta tersebut boleh bergantung pada $\varepsilon$. Joseph Oesterlé dan David Masser merumuskan konjektur ini pada 1985. Konjektur ini menyatakan adanya batasan kuat antara penjumlahan dan faktorisasi prima; ini bukan aturan sederhana bahwa faktor prima kecil pada $a$ dan $b$ pasti memaksa $c$ memiliki faktor prima besar.
 
