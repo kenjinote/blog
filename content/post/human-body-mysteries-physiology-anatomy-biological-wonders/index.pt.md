@@ -106,70 +106,52 @@ Esse comportamento biofísico e matemático foi formulado em 1952 por Alan Hodgk
 
 ### 2.2 Biologia molecular da transmissão sináptica e plasticidade (LTP/LTD)
 
-Ao atingir a terminação axônica pré-sináptica, o potencial de ação despolariza a membrana terminal, abrindo canais de Ca2+ dependentes de voltagem. A torrente de Ca2+ eleva a concentração citoplasmática local a níveis micromolares. Esse aumento estimula a sinaptotagmina, que comanda o zíper molecular do complexo SNARE (sintaxina-1, SNAP-25, sinaptobrevina/VAMP2). As vesículas sinápticas fundem-se com a zona ativa pré-sináptica, liberando seus neurotransmissores (como glutamato, GABA, acetilcolina ou dopamina) na fenda sináptica de 20 nanômetros via exocitose.
+Em muitas sinapses químicas, um potencial de ação despolariza o terminal pré-sináptico e abre canais de Ca2+ dependentes de voltagem. A entrada de Ca2+ favorece a fusão das vesículas sinápticas e a liberação de neurotransmissores. Os mecanismos de liberação e os transmissores variam conforme o tipo de sinapse.
 
 ```
-[Mecanismo molecular da transmissão química e plasticidade sináptica (LTP)]
+[Transmissão e um exemplo de LTP em uma sinapse excitatória]
 
 [Terminal pré-sináptico]
-   Chegada do potencial de ação ──> Abertura de canais de Ca2+ ──> Afluxo de Ca2+
-                                                                     │
-                                                                     ▼
-                                                         Fusão vesicular via SNARE
-                                                                     │
-                                                                     ▼
-                                                  Liberação de glutamato (fenda 20 nm)
----------------------------------------------------------------------------------------
-[Membrana pós-sináptica (Espinha dendrítica)]
-   Estado basal:
-     - Glutamato liga-se a receptores AMPA ──> Entrada de Na+ ──> Despolarização branda (EPSP)
-     - O poro do receptor NMDA está fisicamente bloqueado por um íon Mg2+ extracelular
-   Estimulação tetânica em alta frequência:
-     - Forte despolarização sustentada ejeta o Mg2+ por repulsão eletrostática (desbloqueio)
-     - Afluxo copioso de Ca2+ através do canal aberto do receptor NMDA!
-     - Ativação da proteína quinase II dependente de Ca2+/calmodulina (CaMKII)
-     - Exocitose e inserção lateral maciça de novos receptores AMPA na densidade pós-sináptica
-     ──> Reforço persistente da força de transmissão sináptica (LTP: Potenciação de longa duração)
-         = O traço físico e estrutural da memória (o engrama)
+  Potencial de ação ──> despolarização ──> abertura dos canais de Ca2+
+                                            │
+                                            ▼
+                                 Entrada de Ca2+ e liberação de vesículas
+                                            │
+                                            ▼
+                                      Liberação de glutamato
+---------------------------------------------------------------------
+[Membrana pós-sináptica: uma via de LTP bem estudada]
+  Estado basal: ativação de AMPA ──> despolarização
+                canais NMDA são bloqueados por Mg2+ de modo dependente da voltagem
+  Quando ligação do glutamato e despolarização suficiente coincidem:
+                o bloqueio por Mg2+ é aliviado; Ca2+ entra pelos receptores NMDA
+                ──> sinais intracelulares são ativados
+                ──> a função ou o número de receptores AMPA pode mudar e fortalecer a transmissão
+  (Este é um modelo de LTP, não uma explicação universal para todas as sinapses)
 ```
 
-O fortalecimento duradouro da transmissão sináptica decorrente da estimulação repetitiva em alta frequência chama-se **«Potenciação de Longa Duração (LTP: Long-Term Potentiation)»**, ao passo que o enfraquecimento contínuo é denominado **«Depressão de Longa Duração (LTD)»**. O postulado formulado em 1949 pelo psicólogo canadense Donald Hebb — «neurônios que disparam juntos, conectam-se juntos» — comprovou-se em nível biofísico através da mecânica dos receptores NMDA e AMPA. O armazenamento de memórias, a aprendizagem conceitual e as destrezas motoras decorrem do remodelamento físico e da reponderação dos pesos das conexões sinápticas preexistentes.
+A potenciação de longa duração (LTP) é um aumento duradouro da força sináptica após certos padrões de atividade; a depressão de longa duração (LTD) é uma diminuição duradoura. Ambas pertencem a famílias de plasticidade sináptica dependente da atividade, com regras e mecanismos que variam conforme a sinapse e a região cerebral. A LTP é um modelo celular relacionado à aprendizagem e à memória, mas não explica sozinha toda a memória nem é idêntica a um traço de memória.
 
-### 2.3 A Rede de Modo Padrão (DMN) e as bases neurais da autoconsciência
+### 2.3 A rede de modo padrão (DMN) e o pensamento voltado para dentro
 
-Um dos maiores marcos da neurociência cognitiva do século XXI foi a descoberta da **«Rede de Modo Padrão (DMN: Default Mode Network)»**, liderada por Marcus Raichle.
+As pesquisas de Marcus Raichle e colaboradores chamaram a atenção para a rede de modo padrão (DMN), um conjunto distribuído de regiões cerebrais cuja atividade é correlacionada durante o repouso e em outras condições. Quando a atenção se volta para uma tarefa externa, a atividade de algumas dessas regiões pode diminuir em relação ao repouso. Essa descoberta corrigiu a ideia simplista de que o cérebro fica inativo quando a pessoa não está executando uma tarefa; ela não significa que o cérebro inteiro alterna entre um estado “desligado” e um estado de tarefa.
 
-Durante décadas, as neuroimagens presumiam que o cérebro operava apenas quando engajado em tarefas cognitivas focadas (cálculo aritmético, busca visual, emissão de linguagem) e permanecia dormente no repouso. Investigações por Ressonância Magnética Funcional (fMRI) desmontaram totalmente essa suposição.
+As regiões associadas à DMN costumam participar do pensamento sobre si, da memória autobiográfica, da imaginação de acontecimentos futuros, da inferência social e do devaneio. A DMN não é um módulo de função única: sua organização e suas contribuições variam conforme a tarefa, a pessoa e o método de análise. Em algumas situações, sua atividade pode se correlacionar negativamente com a de redes de atenção ou controle executivo, mas isso não demonstra uma inibição mútua direta e universal.
 
 ```
-[Antagonismo funcional entre a Rede de Modo Padrão (DMN) e a Rede de Tarefas (TPN)]
+[DMN e redes voltadas para o exterior: a relação de atividade depende do contexto]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Rede de Modo Padrão (DMN)                                  │
-  │  - Córtex pré-frontal medial (mPFC), córtex cingulado       │
-  │    posterior (PCC) / Precúneo, hipocampo                    │
-  │  - Funções: Cognição no estado de repouso, reflexão         │
-  │    autorreferencial, devaneio mental, memória               │
-  │    autobiográfica, projeção e simulação de cenários futuros │
-  │    metabólico do encéfalo mesmo no repouso passivo          │
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Anticorrelação (Inibição recíproca)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Rede Positiva para Tarefas (TPN / Controle Executivo)      │
-  │  - Córtex pré-frontal dorsolateral (dlPFC), sulco           │
-  │    intraparietal, campos oculares frontais, ínsula          │
-  │  - Funções: Atenção externa focada, raciocínio lógico,      │
-  │    resolução de problemas objetivos, execução motora ativa  │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (inclui regiões pré-frontais mediais e cinguladas posteriores/precúneo)
+  - Frequentemente associada ao pensamento sobre si, à memória autobiográfica
+    e à imaginação do futuro
+                 ↕ varia conforme tarefa, estado e análise
+  Redes de atenção e controle executivo
+  - Frequentemente associadas à atenção externa e ao processamento orientado a metas
+
+  O diagrama não representa uma divisão fixa nem inibição mútua universal.
 ```
 
-Quando uma pessoa fecha os olhos e repousa sem executar nenhuma tarefa externa, seu cérebro não se desliga. Pelo contrário, uma rede anatômica extensa nucleada no córtex pré-frontal medial e no córtex cingulado posterior exibe atividade rítmica síncrona com intenso gasto metabólico. A DMN administra funções cognitivas de alta hierarquia:
-1. **Processamento autorreferencial**: A contínua sustentação da identidade do «Eu» — «Quem sou?», «O que fiz no passado?», «Quem pretendo ser amanhã?»
-2. **Teoria da Mente (Theory of Mind)**: A capacidade de cognição social necessária para intuir sentimentos, crenças e intenções de terceiros.
-3. **Síntese subconsciente e criatividade**: Sem o bombardeio de dados externos, a DMN recombina memórias e conceitos armazenados em segundo plano, tecendo a incubadora fértil de onde brotam ideias e intuições repentinas.
-
-Apesar de responder por apenas 2% da massa de um corpo adulto (cerca de 1,3 a 1,4 kg), o cérebro absorve cerca de 20% da energia do metabolismo basal (glicose e oxigênio). A fatia dominante desse imenso suprimento energético não subsidia tarefas imediatas, mas alimenta a manutenção dos potenciais sinápticos e as computações intrínsecas da DMN.
+O cérebro adulto corresponde a cerca de 2% da massa corporal, mas estima-se que, em repouso, use aproximadamente 20% da energia e do oxigênio do organismo. Essa grande demanda não pode ser atribuída somente à DMN: a sinalização e a manutenção celular em todo o cérebro também consomem energia.
 
 ### 2.4 Os qualia e o problema difícil da consciência
 

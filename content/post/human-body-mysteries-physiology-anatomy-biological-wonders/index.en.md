@@ -96,70 +96,52 @@ The biophysical and mathematical dynamics of the action potential were brilliant
 
 ### 2.2 Molecular Biology of Synaptic Transmission and Plasticity (LTP/LTD)
 
-When an action potential arrives at the presynaptic terminal, it depolarizes the presynaptic membrane, triggering the opening of voltage-gated Ca2+ channels. The localized influx of Ca2+ elevates cytosolic calcium concentrations to micromolar levels. This calcium surge triggers the activation of synaptotagmin, which catalyzes the rapid zippering of the SNARE complex (syntaxin-1, SNAP-25, and synaptobrevin/VAMP2). Synaptic vesicles dock, fuse with the presynaptic active zone, and release their concentrated neurotransmitters (such as glutamate, GABA, acetylcholine, or dopamine) into the 20-nanometer synaptic cleft via exocytosis.
+At many chemical synapses, an action potential depolarizes the presynaptic terminal and opens voltage-gated Ca2+ channels. Ca2+ entry promotes synaptic-vesicle fusion and neurotransmitter release. The release machinery and transmitters involved vary across synapse types.
 
 ```
-[Molecular Mechanism of Synaptic Chemical Transmission and Plasticity (LTP)]
+[Transmission and one example of LTP at an excitatory synapse]
 
-[Presynaptic Terminal]
-   Action potential arrives ──> Voltage-gated Ca2+ channels open ──> Local Ca2+ influx
-                                                                       │
-                                                                       ▼
-                                                       SNARE complex vesicle fusion
-                                                                       │
-                                                                       ▼
-                                                    Glutamate release (20 nm cleft)
--------------------------------------------------------------------------------------
-[Postsynaptic Membrane (Dendritic Spine)]
-   Basal State:
-     - Glutamate binds to AMPA receptors ──> Na+ influx ──> Mild depolarization (EPSP)
-     - NMDA receptor pore is physically blocked by an extracellular Mg2+ ion
-   High-Frequency Tetanic Stimulation:
-     - Prolonged strong depolarization electrostatically repels and expels Mg2+ (unblock)
-     - Massive Ca2+ influx floods through the open NMDA receptor channel!
-     - Activation of Ca2+/calmodulin-dependent protein kinase II (CaMKII)
-     - Rapid exocytosis and lateral insertion of reserve AMPA receptors into the postsynaptic density
-     ──> Persistent enhancement of synaptic transmission efficiency (LTP: Long-Term Potentiation)
-         = The physical, structural trace of memory (the engram)
+[Presynaptic terminal]
+  Action potential ──> depolarization ──> voltage-gated Ca2+ channels open
+                                         │
+                                         ▼
+                              Ca2+ entry and vesicle release
+                                         │
+                                         ▼
+                                   Glutamate release
+---------------------------------------------------------------
+[Postsynaptic membrane: one well-studied LTP pathway]
+  Baseline: AMPA receptor activation ──> depolarization
+            NMDA receptor channels are voltage-dependently blocked by Mg2+
+  With glutamate binding and sufficient depolarization together:
+            the Mg2+ block is relieved; Ca2+ enters through NMDA receptors
+            ──> intracellular signaling is activated
+            ──> AMPA receptor function or number can change, strengthening transmission
+  (This is one model of LTP, not a universal account of all synapses)
 ```
 
-The persistent, activity-dependent enhancement of synaptic transmission efficiency following high-frequency stimulation is designated **"Long-Term Potentiation (LTP)"**, whereas the activity-dependent reduction in synaptic strength is termed **"Long-Term Depression (LTD)"**. The visionary neurobiological postulate advanced by Canadian psychologist Donald Hebb in 1949—"cells that fire together, wire together" (Hebbian theory)—has been substantiated at the biophysical level through the molecular dynamics of NMDA and AMPA glutamate receptors. Human memory acquisition, conceptual learning, and procedural motor skills are not stored through the proliferation of new neurons, but rather encoded via the structural, physical remodeling and synaptic weight reassignment across pre-existing neuronal networks.
+Long-term potentiation (LTP) is a lasting increase in synaptic strength after certain activity patterns; long-term depression (LTD) is a lasting decrease. They are families of activity-dependent synaptic plasticity, with induction rules and molecular mechanisms that vary by synapse and brain region. LTP is one cellular model relevant to learning and memory, but it is neither a complete account of memory nor identical to a memory trace itself.
 
-### 2.3 Default Mode Network (DMN) and the Neural Architecture of Self-Consciousness
+### 2.3 The Default Mode Network (DMN) and Internally Oriented Thought
 
-One of the most transformative breakthroughs in 21st-century cognitive neuroscience was the discovery and characterization of the **"Default Mode Network (DMN)"** by Marcus Raichle and colleagues.
+Research by Marcus Raichle and colleagues drew attention to the default mode network (DMN), a set of distributed brain regions whose activity is correlated during rest and other conditions. When attention is directed to an external task, activity in some of these regions can decrease relative to rest. This finding revised the simple idea that the brain is idle when a person is not doing a task; it does not mean that the whole brain switches between an “off” state and a task state.
 
-For decades, classical neuroimaging assumed that the brain was active only when engaged in goal-directed cognitive tasks (arithmetic, visual search, verbal response) and essentially quiescent during unfocused rest. Functional Magnetic Resonance Imaging (fMRI) studies dismantled this dogma, revealing a highly organized, metabolically demanding intrinsic functional architecture.
+Regions associated with the DMN are often involved in self-related thought, autobiographical memory, imagining future events, social inference, and mind-wandering. The DMN is not a single-purpose module, and its organization and contributions vary with the task, person, and analysis. Activity in the DMN and networks involved in attention or executive control can be negatively correlated in some settings, but that does not establish universal, direct mutual inhibition.
 
 ```
-[Antagonistic Relationship Between Default Mode Network (DMN) and Task-Positive Network (TPN)]
+[DMN and externally oriented networks: their activity relationship depends on context]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Default Mode Network (DMN)                                 │
-  │  - Medial Prefrontal Cortex (mPFC), Posterior Cingulate     │
-  │    Cortex (PCC) / Precuneus, Hippocampus, Inferior Parietal │
-  │  - Functional Roles: Resting-state cognition, self-         │
-  │    referential thought, mind-wandering, autobiographical    │
-  │    memory retrieval, prospection and future simulation      │
-  │    energy expenditure even in the absence of external tasks │
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Anti-correlated (Mutual Inhibition)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Task-Positive Network (TPN / Executive Control & Attention)│
-  │  - Dorsolateral Prefrontal Cortex (dlPFC), Intraparietal    │
-  │    Sulcus, Frontal Eye Fields, Anterior Insula              │
-  │  - Functional Roles: Focused attention on external stimuli, │
-  │    logical reasoning, mathematical deduction, motor actions │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (including medial prefrontal and posterior cingulate/precuneus regions)
+  - Often associated with self-related thought, autobiographical memory,
+    and imagining the future
+                 ↕ varies with task, state, and analysis
+  Networks involved in attention and executive control
+  - Often associated with external attention and goal-directed processing
+
+  This is not a fixed two-system split or a claim of universal mutual inhibition.
 ```
 
-When an individual closes their eyes and rests quietly without focusing on an external task, the brain does not shut down. On the contrary, an expansive anatomical network centered on the medial prefrontal cortex and posterior cingulate cortex displays robust, low-frequency spontaneous metabolic fluctuations that are highly coherent and synchronized. The DMN governs several crucial higher-order cognitive operations:
-1. **Self-Referential Processing**: Constructing and stabilizing the narrative self—"Who am I?", "How did I act in the past?", and "What should my future choices be?"
-2. **Theory of Mind**: Social cognition, inferring the internal emotional states, beliefs, and intentions of other individuals.
-3. **Subconscious Information Integration and Creativity**: Operating beneath conscious awareness, the DMN cross-references, consolidates, and recombines disparate autobiographical memories and semantic knowledge stores, providing the fertile neurobiological incubator for sudden creative flashes and intuitive insights.
-
-While the brain represents only about 2% of total adult body mass (~1.3 to 1.4 kg), it voraciously consumes approximately 20% of the body's total basal metabolic energy (in the forms of glucose and dissolved molecular oxygen). The lion's share of this vast energy expenditure is dedicated not to transient task-evoked processing, but to the baseline maintenance of synaptic membrane potentials and spontaneous intrinsic network computations governed by the DMN.
+The adult brain accounts for roughly 2% of body mass, yet estimates put its energy use and oxygen consumption at about 20% of the body’s total at rest. This large demand cannot be assigned to the DMN alone: signaling and cell-maintenance processes across the brain also use energy.
 
 ### 2.4 Qualia and the Hard Problem of Consciousness
 

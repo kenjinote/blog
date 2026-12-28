@@ -105,70 +105,52 @@ Ce modèle électrophysiologique a été formulé mathématiquement par Alan Hod
 
 ### 2.2 Biologie moléculaire de la transmission synaptique et de la plasticité (LTP/LTD)
 
-Lorsque le potentiel d'action atteint la terminaison axonale présynaptique, la dépolarisation provoque l'ouverture de canaux Ca2+ sensibles au voltage. L'afflux rapide d'ions Ca2+ fait bondir la concentration calcique intracellulaire. Cette vague calcique active la synaptotagmine, qui orchestre l'assemblage et la torsion en glissière du complexe SNARE (syntaxine-1, SNAP-25, synaptobrévine/VAMP2). Les vésicules synaptiques fusionnent alors avec la membrane active présynaptique, libérant leurs neurotransmetteurs (glutamate, GABA, acétylcholine ou dopamine) dans la fente synaptique large de 20 nanomètres par exocytose.
+Dans de nombreuses synapses chimiques, un potentiel d’action dépolarise la terminaison présynaptique et ouvre des canaux Ca2+ voltage-dépendants. L’entrée de Ca2+ favorise la fusion des vésicules synaptiques et la libération de neurotransmetteurs. Les mécanismes de libération et les transmetteurs varient selon le type de synapse.
 
 ```
-[Mécanisme moléculaire de la transmission synaptique et de la plasticité (LTP)]
+[Transmission et exemple de LTP dans une synapse excitatrice]
 
 [Terminaison présynaptique]
-   Arrivée du potentiel d'action ──> Ouverture canaux Ca2+ ──> Afflux massif de Ca2+
-                                                                  │
-                                                                  ▼
-                                                      Fusion vésiculaire via SNARE
-                                                                  │
-                                                                  ▼
-                                                    Libération glutamate (fente 20 nm)
----------------------------------------------------------------------------------------
-[Membrane postsynaptique (Épine dendritique)]
-   État basal :
-     - Le glutamate se lie aux récepteurs AMPA ──> Entrée de Na+ ──> Dépolarisation modérée (PPSE)
-     - Le pore du récepteur NMDA est physiquement obstrué par un ion Mg2+ extracellulaire
-   Stimulation tétanique à haute fréquence :
-     - Forte dépolarisation soutenue expulsant le Mg2+ par répulsion électrostatique (déblocage)
-     - Afflux torrentiel de Ca2+ à travers le récepteur NMDA désormais ouvert !
-     - Activation de la protéine kinase II dépendante du Ca2+/calmoduline (CaMKII)
-     - Insertion membranaire et exocytose massive de nouveaux récepteurs AMPA
-     ──> Augmentation durable de l'efficacité de transmission synaptique (LTP : Potentialisation à long terme)
-         = La trace mnésique physique et structurelle de la mémoire (l'engramme)
+  Potentiel d’action ──> dépolarisation ──> ouverture des canaux Ca2+ voltage-dépendants
+                                              │
+                                              ▼
+                                  Entrée de Ca2+ et libération vésiculaire
+                                              │
+                                              ▼
+                                      Libération de glutamate
+---------------------------------------------------------------------
+[Membrane postsynaptique : une voie de LTP bien étudiée]
+  État basal : activation des récepteurs AMPA ──> dépolarisation
+              les canaux NMDA sont bloqués par Mg2+ de façon voltage-dépendante
+  Si liaison du glutamate et dépolarisation suffisante coïncident :
+              le blocage par Mg2+ est levé ; du Ca2+ entre par les récepteurs NMDA
+              ──> activation de signaux intracellulaires
+              ──> la fonction ou le nombre de récepteurs AMPA peut changer et renforcer la transmission
+  (Il s’agit d’un modèle de LTP, non d’une explication universelle de toutes les synapses)
 ```
 
-L'accroissement durable de l'efficacité synaptique consécutif à une stimulation prolongée à haute fréquence est nommé **« Potentialisation à long terme (LTP : Long-Term Potentiation) »**, tandis que son affaiblissement progressif est désigné sous le terme de **« Dépression à long terme (LTD) »**. Le célèbre postulat énoncé en 1949 par le psychologue canadien Donald Hebb — « des neurones qui s'activent ensemble se connectent ensemble » — trouve ainsi sa confirmation biophysique directe dans le couplage des récepteurs NMDA et AMPA. Les souvenirs, la mémoire procédurale et l'apprentissage ne résultent pas de la prolifération de neurones, mais du remodelage physique et structurel permanent des poids de connectivité synaptique.
+La potentialisation à long terme (LTP) est une augmentation durable de la force synaptique après certains profils d’activité ; la dépression à long terme (LTD) est une diminution durable. Elles appartiennent à des familles de plasticité synaptique dépendante de l’activité, dont les règles et mécanismes varient selon les synapses et les régions cérébrales. La LTP est un modèle cellulaire lié à l’apprentissage et à la mémoire, mais elle n’explique pas à elle seule toute la mémoire et ne se confond pas avec une trace mnésique.
 
-### 2.3 Le réseau du mode par défaut (DMN) et les bases neurales du soi
+### 2.3 Le réseau du mode par défaut (DMN) et la pensée tournée vers l’intérieur
 
-L'une des découvertes les plus révolutionnaires des neurosciences cognitives contemporaines est l'identification du **« Réseau du mode par défaut (DMN : Default Mode Network) »**, mis en lumière par Marcus Raichle et son équipe.
+Les travaux de Marcus Raichle et de ses collègues ont attiré l’attention sur le réseau du mode par défaut (DMN), un ensemble distribué de régions cérébrales dont l’activité est corrélée au repos et dans d’autres conditions. Lorsque l’attention se porte sur une tâche externe, l’activité de certaines de ces régions peut diminuer par rapport au repos. Cette observation a corrigé l’idée simpliste selon laquelle le cerveau serait inactif lorsqu’une personne n’effectue aucune tâche ; elle ne signifie pas que tout le cerveau bascule entre un état « éteint » et un état de tâche.
 
-Pendant des décennies, l'imagerie cérébrale considérait que le cerveau n'était actif que lorsqu'il exécutait une tâche orientée vers un but (calcul mathématique, recherche visuelle, production du langage) et qu'il sombrait dans l'inertie lors du repos. Les recherches en IRM fonctionnelle (IRMf) ont pulvérisé cette vision réductrice.
+Les régions associées au DMN participent souvent à la pensée sur soi, aux souvenirs autobiographiques, à l’imagination d’événements futurs, au raisonnement social et à la rêverie. Le DMN n’est pas un module à fonction unique : son organisation et ses contributions varient selon la tâche, la personne et la méthode d’analyse. Dans certains contextes, son activité peut être négativement corrélée à celle de réseaux d’attention ou de contrôle exécutif, sans que cela démontre une inhibition mutuelle directe et universelle.
 
 ```
-[Antagonisme fonctionnel entre le réseau du mode par défaut (DMN) et le réseau actif (TPN)]
+[DMN et réseaux tournés vers l’extérieur : leur relation d’activité dépend du contexte]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Réseau du mode par défaut (DMN)                            │
-  │  - Cortex préfrontal médial (mPFC), cortex cingulaire        │
-  │    postérieur (PCC) / Précunéus, hippocampe                 │
-  │  - Fonctions : Activité cognitive au repos, pensée centrée  │
-  │    sur le soi, vagabondage mental, mémoire autobiographique,│
-  │    projection prospective dans l'avenir                     │
-  │    métabolique cérébrale consommée en état de veille passive│
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Anti-corrélation (Inhibition réciproque)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Réseau actif orienté vers la tâche (TPN / Contrôle & Attention)
-  │  - Cortex préfrontal dorsolatéral (dlPFC), sillon           │
-  │    intrapariétal, champs oculaires frontaux, insula         │
-  │  - Fonctions : Concentration sur stimuli externes, analyse  │
-  │    logique, résolution de problèmes, motricité active       │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (notamment régions préfrontales médiales et cingulaires postérieures/précunéus)
+  - Souvent associé à la pensée sur soi, à la mémoire autobiographique
+    et à l’imagination du futur
+                 ↕ varie selon la tâche, l’état et l’analyse
+  Réseaux d’attention et de contrôle exécutif
+  - Souvent associés à l’attention externe et aux traitements orientés vers un but
+
+  Le schéma ne montre ni séparation fixe ni inhibition mutuelle universelle.
 ```
 
-Lorsqu'un individu ferme les yeux et se laisse aller à la rêverie sans tâche imposée, son cerveau ne s'éteint absolument pas. Au contraire, un réseau anatomique étendu centré sur le cortex préfrontal médial et le cortex cingulaire postérieur s'embrase de façon hautement synchronisée. Le DMN gouverne trois dimensions cognitives capitales :
-1. **Traitement auto-référentiel** : La préservation continue de l'identité narrative — « Qui suis-je ? », « Quels actes ai-je posés hier ? », « Que serai-je demain ? »
-2. **Théorie de l'esprit (Theory of Mind)** : La cognition sociale, permettant de déduire les intentions, les émotions et les croyances d'autrui.
-3. **Synthèse inconsciente et créativité** : En l'absence de stimuli extérieurs, le DMN réorganise, compare et consolide en tâche de fond les fragments de souvenirs et de savoirs stockés, constituant la matrice des éclairs d'inspiration soudaine et des découvertes intuitives.
-
-Bien que le cerveau ne représente que 2 % de la masse corporelle d'un adulte (environ 1,3 à 1,4 kg), il engloutit près de 20 % du métabolisme de base (glucose et oxygène). La grande majorité de cette énergie colossale n'est pas dédiée aux tâches cognitives ponctuelles, mais à la préservation des potentiels synaptiques et à la communication dynamique permanente du DMN.
+Le cerveau adulte représente environ 2 % de la masse corporelle, mais les estimations lui attribuent près de 20 % de l’énergie et de l’oxygène consommés par l’organisme au repos. Cette demande importante ne peut pas être imputée au seul DMN : la signalisation et l’entretien cellulaire dans l’ensemble du cerveau consomment aussi de l’énergie.
 
 ### 2.4 Les qualia et le problème difficile de la conscience
 

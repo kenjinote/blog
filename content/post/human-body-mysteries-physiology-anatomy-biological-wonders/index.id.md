@@ -95,70 +95,52 @@ Alan Hodgkin dan Andrew Huxley memformulasikan dinamika biofisika ionik ini mela
 
 ### 2.2 Transmisi Sinaps dan Biologi Molekuler Plastisitas (LTP/LTD)
 
-Ketika potensial aksi mencapai ujung terminal akson, saluran Ca2+ berpintu voltase terbuka dan memicu masuknya ion kalsium ekstraseluler ke dalam sitoplasma. Lonjakan Ca2+ intraseluler bertindak sebagai sakelar pemicu utama yang mendorong vesikel sinaps berisi neurotransmiter (seperti glutamat, GABA, asetilkolin, dopamin) menyatu dengan membran prasinaps melalui mediasi presisi kompleks protein SNARE. Neurotransmiter kemudian dilepaskan melalui eksositosis ke dalam celah sinaps selebar 20 nanometer.
+Pada banyak sinaps kimia, potensial aksi mendepolarisasi terminal prasinaptik dan membuka kanal Ca2+ berpagar tegangan. Masuknya Ca2+ membantu peleburan vesikel sinaptik dan pelepasan neurotransmiter. Mekanisme pelepasan dan jenis neurotransmiter berbeda menurut jenis sinaps.
 
 ```
-【Mekanisme Molekuler Transmisi Kimiawi Sinaps dan Plastisitas (LTP)】
+[Transmisi dan satu contoh LTP pada sinaps eksitatorik]
 
-[Ujung Terminal Prasinaps]
-   Potensial aksi tiba ──> Saluran Ca2+ berpintu voltase terbuka ──> Influks masif Ca2+
-                                                                     │
-                                                                     ▼
-                                                  Fusi vesikel melalui kompleks SNARE
-                                                                     │
-                                                                     ▼
-                                                  Pelepasan glutamat ke celah sinaps (20nm)
--------------------------------------------------------------------------
-[Membran Pascasinaps (Dendritic Spine)]
-   Kondisi Basal:
-     · Glutamat mengikat reseptor AMPA ──> Influks Na+ ──> Depolarisasi kecil (EPSP)
-     · Pori tengah reseptor NMDA tersumbat secara fisik oleh ion Mg2+ bermuatan positif
-   Stimulasi Frekuensi Tinggi (Stimulasi Tetanus):
-     · Depolarisasi kuat yang persisten menolak ion Mg2+ keluar dari pori reseptor NMDA
-     · Blokade NMDA terlepas, ion Ca2+ dalam jumlah masif membanjiri pascasinaps!
-     · Aktivasi kaskade pensinyalan: CaMKII (calcium/calmodulin-dependent protein kinase II)
-     · Reseptor AMPA cadangan intraseluler difosforilasi dan disisipkan ke membran pascasinaps
-     ──> Peningkatan transmisi sinaps jangka panjang (LTP: Long-Term Potentiation) ＝ Jejak fisik "Memori"
+[Terminal prasinaptik]
+  Potensial aksi ──> depolarisasi ──> kanal Ca2+ berpagar tegangan terbuka
+                                         │
+                                         ▼
+                              Masuknya Ca2+ dan pelepasan vesikel
+                                         │
+                                         ▼
+                                    Pelepasan glutamat
+---------------------------------------------------------------------
+[Membran pascasinaptik: salah satu jalur LTP yang banyak dipelajari]
+  Keadaan dasar: aktivasi AMPA ──> depolarisasi
+                 kanal NMDA diblokir Mg2+ secara bergantung tegangan
+  Saat ikatan glutamat dan depolarisasi yang cukup terjadi bersamaan:
+                 blok Mg2+ berkurang; Ca2+ masuk melalui reseptor NMDA
+                 ──> sinyal intraseluler aktif
+                 ──> fungsi atau jumlah reseptor AMPA dapat berubah dan memperkuat transmisi
+  (Ini salah satu model LTP, bukan penjelasan universal untuk semua sinaps)
 ```
 
-Fenomena di mana efisiensi transmisi sinaps diperkuat secara persisten oleh frekuensi dan waktu stimulasi tertentu disebut **"Potensiasi Jangka Panjang (LTP: Long-Term Potentiation)"**; sebaliknya, pelemahan persisten transmisi disebut **"Depresi Jangka Panjang (LTD: Long-Term Depression)"**. Dalil yang diprediksi oleh psikolog Kanada Donald Hebb pada tahun 1949, "Neuron yang menyala bersama akan terhubung bersama (Hebbian Theory)", telah terbukti secara molekuler melalui dinamika reseptor NMDA dan AMPA. Pembelajaran, pembentukan memori, dan kemahiran motorik manusia bukanlah hasil penambahan sel otak baru, melainkan reorganisasi struktural fisik dan modifikasi bobot kekuatan ratusan triliun koneksi sinaps.
+Potensiasi jangka panjang (LTP) adalah peningkatan kekuatan sinaptik yang bertahan setelah pola aktivitas tertentu; depresi jangka panjang (LTD) adalah penurunan yang bertahan. Keduanya merupakan bentuk plastisitas sinaptik yang bergantung pada aktivitas, dengan aturan dan mekanisme molekuler yang berbeda menurut sinaps dan wilayah otak. LTP adalah model seluler yang terkait dengan belajar dan memori, tetapi bukan penjelasan lengkap atas seluruh memori dan tidak sama dengan jejak memori itu sendiri.
 
-### 2.3 Default Mode Network (DMN) dan Struktur Otak Kesadaran Diri
+### 2.3 Jaringan Mode Default (DMN) dan Pikiran yang Berorientasi ke Dalam
 
-Salah satu penemuan paling transformatif dalam neurosains kognitif abad ke-21 adalah identifikasi **"Default Mode Network (DMN)"** oleh Marcus Raichle dan rekan-rekannya.
+Penelitian Marcus Raichle dan rekan-rekannya menarik perhatian pada jaringan mode default (DMN), yaitu kumpulan wilayah otak yang tersebar dan aktivitasnya berkorelasi saat istirahat maupun dalam kondisi lain. Ketika perhatian diarahkan ke tugas eksternal, aktivitas beberapa wilayah ini dapat menurun dibandingkan saat istirahat. Temuan ini memperbaiki anggapan sederhana bahwa otak tidak aktif ketika seseorang tidak mengerjakan tugas; temuan tersebut tidak berarti seluruh otak berganti antara keadaan “mati” dan keadaan bekerja.
 
-Neurosains konvensional sebelumnya berasumsi bahwa otak hanya aktif saat manusia berkonsentrasi pada tugas-tugas terarah eksternal (seperti berhitung, observasi visual, berbicara), dan bahwa otak beristirahat pasif saat tidak melakukan apa-apa. Namun, penelitian Functional Magnetic Resonance Imaging (fMRI) mengungkap kenyataan yang bertolak belakang.
+Wilayah yang terkait dengan DMN sering terlibat dalam pikiran tentang diri, ingatan autobiografis, membayangkan peristiwa mendatang, penalaran sosial, dan pikiran yang mengembara. DMN bukan modul dengan satu fungsi saja; susunan dan kontribusinya berbeda menurut tugas, orang, dan metode analisis. Dalam kondisi tertentu, aktivitasnya dapat berkorelasi negatif dengan jaringan perhatian atau kendali eksekutif, tetapi hal itu tidak membuktikan adanya inhibisi timbal balik langsung yang selalu terjadi.
 
 ```
-【Hubungan Antagonistik antara Default Mode Network (DMN) dan Task-Positive Network (TPN)】
+[DMN dan jaringan yang berorientasi ke luar: hubungan aktivitas bergantung pada konteks]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Default Mode Network (DMN)                                 │
-  │  · Hub Inti: Korteks Prefrontal Medial (mPFC),             │
-  │              Korteks Singulat Posterior (PCC) / Prekuneus,   │
-  │              Hipokampus                                     │
-  │  · Fungsi: Aktivitas saraf spontan istirahat, pemikiran      │
-  │            referensi diri, mind-wandering (melamun),        │
-  │            mengingat memori autobiografi, simulasi masa depan│
-  │                     total otak bahkan saat istirahat hening │
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Korelasi Negatif (Saling Menginhibisi)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Task-Positive Network (TPN / Jaringan Kontrol Eksekutif)    │
-  │  · Hub Inti: Korteks Prefrontal Dorsolateral (dlPFC),       │
-  │              Sulkus Intraparietal, Korteks Insula Anterior  │
-  │  · Fungsi: Perhatian terfokus ke luar, pemecahan masalah,    │
-  │            penalaran logis, eksekusi motorik aktif           │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (termasuk wilayah prefrontal medial dan cingulate posterior/precuneus)
+  - Sering terkait dengan pikiran tentang diri, ingatan autobiografis,
+    dan membayangkan masa depan
+                 ↕ berubah menurut tugas, keadaan, dan analisis
+  Jaringan perhatian dan kendali eksekutif
+  - Sering terkait dengan perhatian eksternal dan pemrosesan berorientasi tujuan
+
+  Diagram ini tidak menunjukkan pembagian tetap atau inhibisi timbal balik universal.
 ```
 
-Saat seseorang menutup mata dan tampak "melamun" diam, otak sama sekali tidak tertidur. Sebaliknya, jaringan saraf raksasa yang berpusat pada mPFC, PCC, dan hipokampus menyala secara tersinkronisasi kuat. DMN menjalankan fungsi kognitif tingkat tinggi yang krusial:
-1. **Pemrosesan Referensi Diri (Self-referential processing)**: Merenungkan "Siapakah saya", "Apa yang telah saya lakukan", "Bagaimana saya harus bertindak esok hari", yang memelihara kesinambungan narasi identitas ego.
-2. **Theory of Mind**: Memproyeksikan dan memahami kondisi mental, emosi, dan niat orang lain, yang menjadi fondasi interaksi sosial.
-3. **Integrasi Informasi Bawah Sadar dan Wawasan Kreatif**: Saat terbebas dari input sensorik eksternal yang bising, otak di latar belakang menata ulang fragmen memori dan pengetahuan terpendam, melahirkan momen "Eureka (Insight)".
-
-Meskipun otak hanya berbobot sekitar 2% dari total berat badan (~1,3 hingga 1,4 kg), ia dengan rakus melahap lebih dari 20% total energi metabolisme basal tubuh (glukosa dan oksigen). Mayoritas anggaran energi raksasa ini dihabiskan untuk menjaga homeostasis sinaps dan osilasi potensial membran spontan termasuk jaringan DMN, bukan sekadar untuk komputasi sesaat.
+Otak orang dewasa mencakup sekitar 2% massa tubuh, tetapi perkiraan menunjukkan bahwa saat istirahat otak menggunakan sekitar 20% energi dan oksigen tubuh. Kebutuhan besar ini tidak dapat dikaitkan hanya dengan DMN: pensinyalan dan pemeliharaan sel di seluruh otak juga memakai energi.
 
 ### 2.4 Qualia dan "Hard Problem" Kesadaran
 

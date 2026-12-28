@@ -104,70 +104,51 @@ Die biophysikalische und mathematische Formulierung dieses Prozesses gelang Alan
 
 ### 2.2 Molekularbiologie der synaptischen Übertragung und Plastizität (LTP/LTD)
 
-Erreicht das Aktionspotenzial die präsynaptische Endigung, depolarisiert die Membran, woraufhin sich spannungsabhängige Ca2+-Kanäle öffnen. Der resultierende lokale Calciumeinstrom erhöht die mikromolare Ca2+-Konzentration schlagartig. Dies aktiviert Synaptotagmin, welches das schlagartige Zirkulieren des SNARE-Komplexes (Syntaxin-1, SNAP-25, Synaptobrevin/VAMP2) katalysiert. Synaptische Vesikel verschmelzen daraufhin per Exozytose mit der aktiven Zone und entleeren ihre Neurotransmitter (z. B. Glutamat, GABA, Acetylcholin oder Dopamin) in den 20 Nanometer breiten synaptischen Spalt.
+An vielen chemischen Synapsen depolarisiert ein Aktionspotenzial die präsynaptische Endigung und öffnet spannungsabhängige Ca2+-Kanäle. Der Ca2+-Einstrom fördert die Fusion synaptischer Vesikel und die Freisetzung von Neurotransmittern. Freisetzungsmechanismen und Transmitter unterscheiden sich je nach Synapsentyp.
 
 ```
-[Molekularer Mechanismus der synaptischen Übertragung und Plastizität (LTP)]
+[Übertragung und ein Beispiel für LTP an einer erregenden Synapse]
 
-[Präsynaptisches Terminal]
-   Aktionspotenzial trifft ein ──> Spannungsabhängige Ca2+-Kanäle öffnen ──> Ca2+-Einstrom
-                                                                              │
-                                                                              ▼
-                                                                  SNARE-Vesikelfusion
-                                                                              │
-                                                                              ▼
-                                                            Glutamat-Freisetzung (20 nm Spalt)
----------------------------------------------------------------------------------------------
-[Postsynaptische Membran (Dendritischer Dorn/Spine)]
-   Basaler Zustand:
-     - Glutamat bindet an AMPA-Rezeptoren ──> Na+-Einstrom ──> mildes EPSP
-     - NMDA-Rezeptorkanal ist durch extrazelluläres Mg2+-Ion physikalisch blockiert
-   Hochfrequente Tetanus-Stimulation:
-     - Starke anhaltende Depolarisation stößt Mg2+ elektrostatisch aus der Pore (Unblock)
-     - Massiver Ca2+-Einstrom durch den geöffneten NMDA-Rezeptor!
-     - Aktivierung der Ca2+/Calmodulin-abhängigen Proteinkinase II (CaMKII)
-     - Laterale Insertion und Exozytose zusätzlicher AMPA-Rezeptoren in die postsynaptische Dichte
-     ──> Dauerhafte Verstärkung der synaptischen Übertragungsstärke (LTP: Langzeitpotenzierung)
-         = Die physikalische, strukturelle Spur des Gedächtnisses (Engramm)
+[Präsynaptische Endigung]
+  Aktionspotenzial ──> Depolarisation ──> spannungsabhängige Ca2+-Kanäle öffnen
+                                            │
+                                            ▼
+                                 Ca2+-Einstrom und Vesikelfreisetzung
+                                            │
+                                            ▼
+                                      Glutamatfreisetzung
+---------------------------------------------------------------------
+[Postsynaptische Membran: ein gut untersuchter LTP-Weg]
+  Ausgangszustand: AMPA-Rezeptoraktivierung ──> Depolarisation
+                    NMDA-Kanäle sind spannungsabhängig durch Mg2+ blockiert
+  Bei gleichzeitiger Glutamatbindung und ausreichender Depolarisation:
+                    Mg2+-Block wird gelöst; Ca2+ strömt durch NMDA-Rezeptoren ein
+                    ──> intrazelluläre Signalwege werden aktiviert
+                    ──> Funktion oder Zahl der AMPA-Rezeptoren kann sich ändern und die Übertragung verstärken
+  (Dies ist ein LTP-Modell und keine allgemeingültige Erklärung für alle Synapsen)
 ```
 
-Die dauerhafte Verstärkung der Übertragungseffizienz einer Synapse infolge hochfrequenter Aktivität bezeichnet man als **"Langzeitpotenzierung (LTP: Long-Term Potentiation)"**, die langanhaltende Abschwächung als **"Langzeitdepression (LTD: Long-Term Depression)"**. Das 1949 vom kanadischen Psychologen Donald Hebb formulierte Postulat – "Neuronen, die gemeinsam feuern, vernetzen sich" (Hebbsche Lernregel) – fand in den molekularen Mechanismen von NMDA- und AMPA-Rezeptoren seine exakte biophysikalische Bestätigung. Menschliches Lernen, Gedächtnisbildung und motorische Fertigkeiten entstehen nicht durch die Vermehrung von Nervenzellen, sondern durch den physikalischen Umbau und die dynamische Neugewichtung synaptischer Verbindungsstärken.
+Langzeitpotenzierung (LTP) bezeichnet eine anhaltende Zunahme der synaptischen Stärke nach bestimmten Aktivitätsmustern; Langzeitdepression (LTD) eine anhaltende Abnahme. Beide gehören zu Familien aktivitätsabhängiger synaptischer Plastizität. Auslösungsregeln und molekulare Mechanismen unterscheiden sich je nach Synapse und Hirnregion. LTP ist ein zelluläres Modell mit Bezug zu Lernen und Gedächtnis, erklärt das Gedächtnis aber nicht vollständig und ist nicht mit einer Gedächtnisspur gleichzusetzen.
 
-### 2.3 Das Default Mode Network (DMN) und die neuronale Architektur des Selbstbewusstseins
+### 2.3 Das Default-Mode-Netzwerk (DMN) und nach innen gerichtetes Denken
 
-Eine der bahnbrechendsten Entdeckungen der kognitiven Neurowissenschaften des 21. Jahrhunderts war die Identifizierung des **"Default Mode Network (DMN / Ruhezustandsnetzwerk)"** durch Marcus Raichle und sein Team.
+Die Arbeiten von Marcus Raichle und Kollegen lenkten die Aufmerksamkeit auf das Default-Mode-Netzwerk (DMN), eine Gruppe verteilter Hirnregionen, deren Aktivität in Ruhe und unter anderen Bedingungen korreliert ist. Wenn die Aufmerksamkeit auf eine äußere Aufgabe gerichtet wird, kann die Aktivität einiger dieser Regionen gegenüber der Ruhe abnehmen. Der Befund korrigierte die vereinfachte Vorstellung, das Gehirn sei untätig, wenn jemand keine Aufgabe ausführt. Er bedeutet nicht, dass das gesamte Gehirn zwischen einem „Aus“- und einem Aufgabenzustand wechselt.
 
-Lange Zeit ging man in der Hirnforschung davon aus, dass das Gehirn nur dann intensiv arbeitet, wenn eine Person eine konkrete kognitive Aufgabe (Rechnen, visuelle Suche, Sprechen) ausführt, und im Ruhezustand inaktiv sei. Funktionelle Magnetresonanztomographie-Studien (fMRT) widerlegten dieses Paradigma grundlegend.
+DMN-Regionen stehen häufig mit selbstbezogenem Denken, autobiografischen Erinnerungen, Zukunftsvorstellungen, sozialem Schlussfolgern und Tagträumen in Verbindung. Das DMN ist kein Modul mit nur einer Funktion; Aufbau und Beiträge hängen von Aufgabe, Person und Auswertungsmethode ab. In manchen Situationen ist seine Aktivität negativ mit der von Aufmerksamkeits- oder Kontrollnetzwerken korreliert. Das belegt jedoch keine allgemeine, direkte gegenseitige Hemmung.
 
 ```
-[Antagonismus zwischen Default Mode Network (DMN) und Task-Positive Network (TPN)]
+[DMN und nach außen gerichtete Netzwerke: ihr Aktivitätsverhältnis hängt vom Kontext ab]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Default Mode Network (DMN / Ruhezustandsnetzwerk)          │
-  │  - Medialer präfrontaler Kortex (mPFC), posteriorer         │
-  │    cingulärer Kortex (PCC) / Praecuneus, Hippocampus        │
-  │  - Funktionen: Kognition im Ruhezustand, selbstbezogene     │
-  │    Gedanken, Mind-Wandering, autobiografisches Gedächtnis,  │
-  │    Zukunftssimulation und Planung                           │
-  │    Energiebedarfs des Gehirns entfallen auf den Ruhezustand │
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Antikorrelation (reziproke Hemmung)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Task-Positive Network (TPN / Exekutiv- und Aufmerksamkeitsnetz)
-  │  - Dorsolateraler präfrontaler Kortex (dlPFC), Sulcus       │
-  │    intraparietalis, frontale Augenfelder, anteriore Insula  │
-  │  - Funktionen: Zielgerichtete Aufmerksamkeit auf äußere Reize,│
-  │    logisches Denken, Problemlösung, motorische Ausführung   │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (u. a. medialer präfrontaler und posterior-cingulärer/Precuneus-Bereich)
+  - Häufig mit Selbstbezug, autobiografischem Gedächtnis und Zukunftsvorstellungen verbunden
+                 ↕ variiert je nach Aufgabe, Zustand und Analyse
+  Netzwerke für Aufmerksamkeit und exekutive Kontrolle
+  - Häufig mit äußerer Aufmerksamkeit und zielgerichteter Verarbeitung verbunden
+
+  Keine feste Zweiteilung und keine Behauptung allgemeiner gegenseitiger Hemmung.
 ```
 
-Schließt ein Mensch die Augen und ruht ohne äußere Aufgabenstellung, schaltet das Gehirn keineswegs ab. Im Gegenteil: Ein weit verzweigtes anatomisches Netzwerk um den medialen präfrontalen Kortex und den posterioren cingulären Kortex zeigt hochgradig synchrone, niederfrequente Stoffwechselaktivität. Dieses DMN steuert essenzielle höhere Hirnfunktionen:
-1. **Selbstbezogene Verarbeitung**: Die Aufrechterhaltung des narrativen Ichs – "Wer bin ich?", "Wie habe ich früher gehandelt?", "Wie soll meine Zukunft aussehen?"
-2. **Theory of Mind**: Die Fähigkeit zur sozialen Kognition, also das Nachvollziehen von Absichten, Gefühlen und Gedanken anderer Menschen.
-3. **Unterbewusste Informationssynthese und Kreativität**: Das DMN verknüpft und konsolidiert im Hintergrund gespeicherte Erinnerungen und Wissensbestände ohne störende äußere Reize, was den Nährboden für plötzliche Geistesblitze und kreative Intuition bildet.
-
-Obwohl das Gehirn lediglich etwa 2% der Körpermasse eines Erwachsenen ausmacht (ca. 1,3 bis 1,4 kg), verbraucht es rund 20% des gesamten Grundumsatzes an Energie (Glukose und Sauerstoff). Der überwiegende Teil dieser immensen Stoffwechselenergie fließt nicht in akute Aufgaben, sondern in die Aufrechterhaltung der basalen synaptischen Potenziale und die intrinsische Netzwerkdynamik des DMN.
+Das Gehirn eines Erwachsenen macht ungefähr 2 % der Körpermasse aus; Schätzungen zufolge entfallen in Ruhe dennoch etwa 20 % des Energie- und Sauerstoffverbrauchs des Körpers auf das Gehirn. Dieser Bedarf lässt sich nicht allein dem DMN zuschreiben: Auch Signalübertragung und Zellaufrechterhaltung im gesamten Gehirn verbrauchen Energie.
 
 ### 2.4 Qualia und das "harte Problem des Bewusstseins"
 

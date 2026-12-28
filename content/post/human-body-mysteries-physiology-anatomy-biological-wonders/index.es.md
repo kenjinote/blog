@@ -106,70 +106,52 @@ Este modelo físico-matemático fue deducido en 1952 por Alan Hodgkin y Andrew H
 
 ### 2.2 Biología molecular de la transmisión sináptica y plasticidad (LTP/LTD)
 
-Cuando el potencial de acción alcanza el terminal presináptico, la despolarización induce la apertura de canales de Ca2+ dependientes de voltaje. La súbita entrada de Ca2+ eleva la concentración intracelular a niveles micromolares. Este incremento activa la sinaptotagmina, que cataliza el enrollamiento y cierre del complejo SNARE (sintaxina-1, SNAP-25, sinaptobrevina/VAMP2). Las vesículas sinápticas se fusionan con la membrana activa presináptica y liberan sus neurotransmisores (glutamato, GABA, acetilcolina o dopamina) a la hendidura sináptica de 20 nanómetros mediante exocitosis.
+En muchas sinapsis químicas, un potencial de acción despolariza la terminal presináptica y abre canales de Ca2+ dependientes de voltaje. La entrada de Ca2+ favorece la fusión de vesículas sinápticas y la liberación de neurotransmisores. El mecanismo y los transmisores varían según el tipo de sinapsis.
 
 ```
-[Mecanismo molecular de la transmisión química y plasticidad sináptica (LTP)]
+[Transmisión y un ejemplo de LTP en una sinapsis excitadora]
 
-[Terminal presináptico]
-   Llegada del potencial de acción ──> Apertura canales de Ca2+ ──> Entrada local de Ca2+
-                                                                     │
-                                                                     ▼
-                                                         Fusión vesicular vía SNARE
-                                                                     │
-                                                                     ▼
-                                                  Liberación de glutamato (espacio 20 nm)
------------------------------------------------------------------------------------------
-[Membrana postsináptica (Espina dendrítica)]
-   Estado basal:
-     - El glutamato se une a receptores AMPA ──> Entrada de Na+ ──> Despolarización leve (PEPS)
-     - El poro del receptor NMDA está físicamente bloqueado por un ion extracelular de Mg2+
-   Estimulación tetánica de alta frecuencia:
-     - Fuerte despolarización sostenida que desaloja electrostáticamente el Mg2+ (desbloqueo)
-     - ¡Entrada masiva de Ca2+ a través del canal del receptor NMDA abierto!
-     - Activación de la proteína quinasa II dependiente de Ca2+/calmodulina (CaMKII)
-     - Exocitosis e inserción lateral masiva de nuevos receptores AMPA en la densidad postsináptica
-     ──> Incremento persistente de la fuerza de transmisión sináptica (LTP: Potenciación a largo plazo)
-         = La huella física y estructural de la memoria (el engrama)
+[Terminal presináptica]
+  Potencial de acción ──> despolarización ──> apertura de canales de Ca2+
+                                            │
+                                            ▼
+                                 Entrada de Ca2+ y liberación vesicular
+                                            │
+                                            ▼
+                                      Liberación de glutamato
+---------------------------------------------------------------------
+[Membrana postsináptica: una vía de LTP bien estudiada]
+  Reposo: activación de AMPA ──> despolarización
+          los canales NMDA están bloqueados por Mg2+ de forma dependiente del voltaje
+  Con unión de glutamato y despolarización suficiente a la vez:
+          se alivia el bloqueo por Mg2+; entra Ca2+ por los receptores NMDA
+          ──> se activan señales intracelulares
+          ──> puede cambiar la función o el número de receptores AMPA y aumentar la transmisión
+  (Es un modelo de LTP, no una explicación universal para todas las sinapsis)
 ```
 
-El fortalecimiento prolongado de la eficacia sináptica tras una estimulación de alta frecuencia se denomina **«Potenciación a largo plazo (LTP: Long-Term Potentiation)»**, mientras que su debilitamiento recibe el nombre de **«Depresión a largo plazo (LTD)»**. El principio formulado en 1949 por el psicólogo Donald Hebb —«las neuronas que disparan juntas, se conectan juntas»— encontró su confirmación biofísica en la dinámica molecular de los receptores NMDA y AMPA. Los recuerdos, el aprendizaje y las habilidades motoras no se graban mediante la formación de nuevas neuronas, sino a través del remodelado estructural y la reasignación de los pesos de conexión sináptica preexistentes.
+La potenciación a largo plazo (LTP) es un aumento duradero de la fuerza sináptica tras ciertos patrones de actividad; la depresión a largo plazo (LTD) es una disminución duradera. Ambas son formas de plasticidad sináptica dependiente de la actividad, con reglas y mecanismos que varían según la sinapsis y la región cerebral. La LTP es un modelo celular relacionado con el aprendizaje y la memoria, pero no explica por sí sola toda la memoria ni equivale a una huella de memoria.
 
-### 2.3 La Red Neuronal por Defecto (RND/DMN) y las bases neurales de la autoconsciencia
+### 2.3 La red neuronal por defecto (DMN) y el pensamiento interno
 
-Uno de los hallazgos más revolucionarios de la neurociencia cognitiva del siglo XXI ha sido la identificación de la **«Red Neuronal por Defecto (RND o DMN: Default Mode Network)»**, descubierta por Marcus Raichle y su equipo.
+Los trabajos de Marcus Raichle y sus colegas llamaron la atención sobre la red neuronal por defecto (DMN), un conjunto distribuido de regiones cerebrales cuya actividad está correlacionada durante el reposo y en otras condiciones. Al dirigir la atención a una tarea externa, la actividad de algunas de estas regiones puede disminuir respecto al reposo. Este hallazgo corrigió la idea simplista de que el cerebro está inactivo cuando una persona no realiza una tarea; no significa que todo el cerebro alterne entre un estado «apagado» y otro de tarea.
 
-Durante largo tiempo se asumió que el cerebro solo se activaba al resolver tareas específicas y dirigidas (cálculo matemático, búsqueda visual, habla), y que reposaba inactivo cuando la mente descansaba. Los estudios de Resonancia Magnética Funcional (fMRI) desmontaron por completo este dogma.
+Las regiones asociadas con la DMN suelen participar en el pensamiento sobre uno mismo, la memoria autobiográfica, la imaginación de acontecimientos futuros, la inferencia social y la divagación mental. La DMN no es un módulo con una sola función: su organización y sus contribuciones varían según la tarea, la persona y el método de análisis. En algunas circunstancias, su actividad puede correlacionarse negativamente con la de redes de atención o control ejecutivo, pero eso no demuestra una inhibición mutua, directa y universal.
 
 ```
-[Antagonismo entre la Red por Defecto (DMN) y la Red Positiva para la Tarea (TPN)]
+[DMN y redes orientadas al exterior: la relación de actividad depende del contexto]
 
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Red Neuronal por Defecto (RND / DMN)                       │
-  │  - Corteza prefrontal medial (mPFC), corteza cingulada      │
-  │    posterior (PCC) / Precúneo, hipocampo                    │
-  │  - Funciones: Cognición en estado de reposo, pensamiento    │
-  │    autorreferencial, divagación mental, memoria             │
-  │    autobiográfica, simulación de escenarios futuros         │
-  │    energía metabólica cerebral incluso en reposo pasivo     │
-  └───────────────────────────────┬─────────────────────────────┘
-                                  │ Anticorrelación (Inhibición recíproca)
-                                  ▼
-  ┌─────────────────────────────────────────────────────────────┐
-  │  Red Positiva para la Tarea (TPN / Control Ejecutivo)       │
-  │  - Corteza prefrontal dorsolateral (dlPFC), surco           │
-  │    intraparietal, campos oculares frontales, ínsula         │
-  │  - Funciones: Atención centrada en el mundo exterior,       │
-  │    razonamiento lógico, resolución de problemas, acción     │
-  └─────────────────────────────────────────────────────────────┘
+  DMN (incluye regiones prefrontales mediales y cinguladas posteriores/precúneo)
+  - Suele asociarse con el pensamiento sobre uno mismo, la memoria autobiográfica
+    y la imaginación del futuro
+                 ↕ varía según la tarea, el estado y el análisis
+  Redes de atención y control ejecutivo
+  - Suelen asociarse con la atención externa y el procesamiento dirigido a objetivos
+
+  El diagrama no representa una división fija ni una inhibición mutua universal.
 ```
 
-Cuando una persona cierra los ojos y reposa sin enfocar la mente en una tarea concreta, el cerebro no se apaga. Muy al contrario, una vasta red centrada en la corteza prefrontal medial y la corteza cingulada posterior exhibe una actividad oscilatoria sincronizada y de gran consumo metabólico. La RND sostiene funciones cognitivas de orden superior decisivas:
-1. **Procesamiento autorreferencial**: El mantenimiento de la identidad narrativa del yo —«¿Quién soy?», «¿Qué hice en el pasado?», «¿Quién deseo ser mañana?»
-2. **Teoría de la Mente (Theory of Mind)**: La empatía cognitiva, que nos permite deducir las intenciones, emociones y creencias de nuestros semejantes.
-3. **Integración subconsciente y creatividad**: La RND compara, asocia y reestructura en segundo plano memorias y saberes archivados, cimentando el terreno fértil de los chispazos de genialidad y las intuiciones creativas.
-
-Pese a representar apenas el 2% del peso corporal adulto (unos 1,3 a 1,4 kg), el cerebro consume vorazmente alrededor del 20% del gasto energético basal del organismo (glucosa y oxígeno). La mayor parte de este descomunal caudal energético no se destina a responder a tareas inmediatas, sino al mantenimiento basal de los gradientes iónicos y a la orquestación continua de la RND.
+El cerebro adulto representa aproximadamente el 2 % de la masa corporal, pero se estima que en reposo utiliza cerca del 20 % de la energía y el oxígeno del organismo. Este consumo elevado no puede atribuirse solo a la DMN: la señalización y el mantenimiento celular en todo el cerebro también consumen energía.
 
 ### 2.4 Los qualia y el problema difícil de la consciencia
 
