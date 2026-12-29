@@ -2,7 +2,6 @@
 title: "Arrow's Impossibility Theorem: A Perfect 'Democracy (Election)' Does Not Mathematically Exist"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
-date: 2026-09-14T00:00:51+09:00
 description: "Can we create an 'election system that is fair to everyone'? Through 'Arrow's Impossibility Theorem' proven by economist Kenneth Arrow, we explain the mathematical limits of democracy and how we should face elections and decision-making."
 categories: ["mathematics", "economics"]
 tags:
@@ -25,7 +24,7 @@ In this article, we will explain in detail what this theorem means, incorporatin
 
 ## 1. What is [Arrow's Impossibility Theorem](https://kenji.blog/en/p/arrows-impossibility-theorem/)?
 
-To put [Arrow's Impossibility Theorem](https://kenji.blog/en/p/arrows-impossibility-theorem/) simply, it states that **"When 3 or more voters are choosing from 3 or more options, it is impossible for a 'fair election (decision-making rule)' to simultaneously satisfy multiple conditions that it should meet."**
+Put simply, Arrow's Impossibility Theorem says that with at least three alternatives, any social welfare function that aggregates everyone's rankings and satisfies unrestricted domain, Pareto unanimity, and independence of irrelevant alternatives must be dictatorial.
 
 Here, a "fair election" refers to several conditions that we intuitively feel "would make it fair." Arrow defined the minimum reasonable conditions that a society should meet and showed that they are logically incompatible.
 
@@ -34,7 +33,7 @@ Here, a "fair election" refers to several conditions that we intuitively feel "w
 To consider the theorem, we set up the following situation:
 
 - A set of options $X = \{A, B, C, \dots\}$ (*3 or more options)
-- A set of voters $V = \{1, 2, \dots, n\}$ (*3 or more voters)
+- A set of voters $V = \{1, 2, \dots, n\}$ (*2 or more voters)
 - Each voter has their own "preference order (ranking)" for the options.
 - **Social Welfare Function** $F$: A function that takes everyone's preference order as input and outputs the preference order of society as a whole (i.e., the aggregation rule for the election).
 

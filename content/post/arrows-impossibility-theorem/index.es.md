@@ -2,7 +2,6 @@
 title: "Teorema de la imposibilidad de Arrow: La \"democracia (elecciones)\" perfecta no existe matemáticamente"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
-date: 2026-09-14T00:00:51+09:00
 description: "¿Es posible crear un 'sistema electoral justo para todos'? A través del 'Teorema de la imposibilidad de Arrow', demostrado por el economista Kenneth Arrow, explicamos los límites matemáticos de la democracia y cómo debemos abordar las elecciones y la toma de decisiones."
 categories: ["mathematics", "economics"]
 tags:
@@ -25,7 +24,7 @@ En este artículo, explicaremos en detalle qué significa este teorema, utilizan
 
 ## 1. ¿Qué es el [Teorema de la imposibilidad de Arrow](https://kenji.blog/es/p/arrows-impossibility-theorem/)?
 
-En pocas palabras, el [Teorema de la imposibilidad de Arrow](https://kenji.blog/es/p/arrows-impossibility-theorem/) establece que: **"Cuando 3 o más votantes deben elegir entre 3 o más alternativas, es imposible satisfacer simultáneamente todas las condiciones que debería cumplir una 'elección justa (regla de toma de decisiones)'"**.
+En pocas palabras, el teorema de Arrow establece que, con al menos tres alternativas, toda función de bienestar social que agregue las preferencias de todos y cumpla el dominio irrestricto, el principio de Pareto y la independencia de alternativas irrelevantes tiene que ser dictatorial.
 
 Las "elecciones justas" aquí se refieren a varias condiciones que intuitivamente sentimos que son "justas". Arrow definió las condiciones racionales mínimas que la sociedad debería cumplir, y demostró que son lógicamente incompatibles.
 
@@ -34,7 +33,7 @@ Las "elecciones justas" aquí se refieren a varias condiciones que intuitivament
 Para considerar el teorema, establecemos la siguiente situación:
 
 - Conjunto de alternativas $X = \{A, B, C, \dots\}$ (*3 o más alternativas)
-- Conjunto de votantes $V = \{1, 2, \dots, n\}$ (*3 o más votantes)
+- Conjunto de votantes $V = \{1, 2, \dots, n\}$ (*2 o más votantes)
 - Cada votante tiene su propio "orden de preferencia (ranking)" de las alternativas.
 - **Función de bienestar social (Social Welfare Function)** $F$: Una función que recibe el orden de preferencia de todos como entrada y emite el orden de preferencia de la sociedad en su conjunto (es decir, la regla de escrutinio de las elecciones).
 

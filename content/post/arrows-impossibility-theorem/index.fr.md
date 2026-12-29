@@ -2,7 +2,6 @@
 title: "Le théorème d'impossibilité d'Arrow : une « démocratie (élections) » parfaite n'existe pas mathématiquement"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
-date: 2026-09-14T00:00:51+09:00
 description: "Est-il possible de créer un « système électoral équitable pour tous » ? À travers le « théorème d'impossibilité d'Arrow » prouvé par l'économiste Kenneth Arrow, nous expliquons les limites mathématiques de la démocratie et la manière dont nous devons appréhender les élections et la prise de décision."
 categories: ["mathematics", "economics"]
 tags:
@@ -25,7 +24,7 @@ Dans cet article, nous allons expliquer en détail ce que signifie ce théorème
 
 ## 1. Qu'est-ce que le théorème d'impossibilité d'Arrow ?
 
-En une phrase, le théorème d'impossibilité d'Arrow stipule que : **« Il est impossible qu'un système électoral (règle de décision) équitable satisfasse simultanément plusieurs critères logiques lorsque trois électeurs ou plus doivent choisir parmi trois options ou plus. »**
+En bref, le théorème d'Arrow affirme qu'avec au moins trois options, toute fonction de bien-être social qui agrège les classements de chacun et respecte le domaine universel, le principe de Pareto et l'indépendance des alternatives non pertinentes doit être dictatoriale.
 
 L'expression « élections équitables » désigne ici quelques critères intuitifs pour lesquels on pourrait se dire « cela semble juste ». Arrow a défini les conditions minimales rationnelles qu'une société devrait remplir, et a démontré qu'elles étaient logiquement incompatibles entre elles.
 

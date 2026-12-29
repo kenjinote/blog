@@ -2,7 +2,6 @@
 title: "O Teorema da Impossibilidade de Arrow: A \"Democracia (Eleição)\" perfeita não existe matematicamente"
 date: "2026-09-24T19:44:38+09:00"
 image: "eyecatch.jpg"
-date: 2026-09-14T00:00:51+09:00
 description: "Será possível criar um \"sistema eleitoral justo para todos\"? Através do \"Teorema da Impossibilidade de Arrow\", provado pelo economista Kenneth Arrow, explicaremos os limites matemáticos da democracia e como devemos encarar as eleições e a tomada de decisões."
 categories: ["mathematics", "economics"]
 tags:
@@ -25,7 +24,7 @@ Neste artigo, explicaremos em detalhe o que significa este teorema, com exemplos
 
 ## 1. O que é o Teorema da Impossibilidade de Arrow?
 
-Em suma, o Teorema da Impossibilidade de Arrow afirma que: **"Quando três ou mais eleitores escolhem a partir de três ou mais opções, é impossível satisfazer simultaneamente todas as condições que uma 'eleição justa (regra de decisão)' deveria cumprir."**
+Em suma, o teorema de Arrow afirma que, com pelo menos três alternativas, toda função de bem-estar social que agregue as preferências de todos e satisfaça o domínio irrestrito, o princípio de Pareto e a independência de alternativas irrelevantes tem de ser ditatorial.
 
 A "eleição justa" refere-se aqui a várias condições que intuitivamente consideramos como "isto é justo". Arrow definiu as condições lógicas mínimas que uma sociedade deve satisfazer e mostrou que elas são logicamente incompatíveis entre si.
 
@@ -34,7 +33,7 @@ A "eleição justa" refere-se aqui a várias condições que intuitivamente cons
 Para analisar o teorema, estabelecemos a seguinte situação:
 
 - Conjunto de alternativas $X = \{A, B, C, \dots\}$ (*três ou mais alternativas*)
-- Conjunto de eleitores $V = \{1, 2, \dots, n\}$ (*três ou mais eleitores*)
+- Conjunto de eleitores $V = \{1, 2, \dots, n\}$ (*dois ou mais eleitores*)
 - Cada eleitor possui a sua própria "ordem de preferência (ranking)" em relação às alternativas.
 - **Função de Bem-Estar Social (Social Welfare Function)** $F$: Uma função que recebe a ordem de preferência de todos e devolve a ordem de preferência de toda a sociedade (ou seja, a regra de agregação da eleição).
 
