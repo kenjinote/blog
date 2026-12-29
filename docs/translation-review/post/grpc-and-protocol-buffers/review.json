@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "article": "post/grpc-and-protocol-buffers",
+  "reviewedAt": "2026-12-29",
+  "reviewer": "Codex (AI)",
+  "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+  "scope": "Full AI review of the Japanese source and all 12 existing translations in this worktree. Compared meaning, technical terminology, formulas, code and links; corrected unsupported performance, HTTP/1.1, compatibility, browser-support and adoption claims, and added primary references to every language edition.",
+  "translations": [
+    "post/grpc-and-protocol-buffers/index.ar.md",
+    "post/grpc-and-protocol-buffers/index.de.md",
+    "post/grpc-and-protocol-buffers/index.en.md",
+    "post/grpc-and-protocol-buffers/index.es.md",
+    "post/grpc-and-protocol-buffers/index.fr.md",
+    "post/grpc-and-protocol-buffers/index.hi.md",
+    "post/grpc-and-protocol-buffers/index.id.md",
+    "post/grpc-and-protocol-buffers/index.ko.md",
+    "post/grpc-and-protocol-buffers/index.pt.md",
+    "post/grpc-and-protocol-buffers/index.ru.md",
+    "post/grpc-and-protocol-buffers/index.zh-cn.md",
+    "post/grpc-and-protocol-buffers/index.zh-tw.md"
+  ],
+  "sources": [
+    {
+      "title": "gRPC: Core concepts, architecture and lifecycle",
+      "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+      "note": "Documents the four RPC shapes, stream behavior, and message ordering."
+    },
+    {
+      "title": "Protocol Buffers: Proto Best Practices",
+      "url": "https://protobuf.dev/best-practices/dos-donts/",
+      "note": "Recommends reserving deleted field numbers and names and avoiding tag reuse; compatibility depends on the actual schema changes."
+    },
+    {
+      "title": "gRPC-Web README",
+      "url": "https://github.com/grpc/grpc-web",
+      "note": "The official implementation supports unary and server-streaming RPCs; server streaming requires grpcwebtext mode; client and bidirectional streaming are not supported."
+    },
+    {
+      "title": "gRPC-Gateway: Introduction",
+      "url": "https://grpc-ecosystem.github.io/grpc-gateway/docs/tutorials/introduction/",
+      "note": "Explains HTTP annotation based generation of a reverse proxy that translates HTTP/JSON requests to gRPC."
+    },
+    {
+      "title": "RFC 9113: HTTP/2",
+      "url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+      "note": "HTTP/2 multiplexes streams and compresses fields; TCP-level head-of-line blocking is not addressed."
+    }
+  ],
+  "reviews": {
+    "post/grpc-and-protocol-buffers/index.ar.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "ea47cc480a48bb985a42c0f27ed667bf2ea84617b09f63e51366a61d4e003da9",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the ar gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.de.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "f4eaa239f4595a68053d9f98561a23abd0f3db033248ddbe6f62814fe5644ca8",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the de gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.en.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "2ce480b60ceca3c8357fac784dfe89f1269d33214bcf33a318bbae0f8a5ac783",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the en gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.es.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "059a8c4e83c4e22e92b6cec62e6a7dd7fd7a975cdf634b1eb744f7b3bf807a77",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the es gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.fr.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "613267dd59b6d3422f32b9d180a923afb783bead9fe64bc0b09fdd5a20b2a386",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the fr gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.hi.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "c7f281c07e573f611c52dbb0473bdd450541fcb94d77b69c7b89a6b51e96cd68",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the hi gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.id.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "0cf96718113984d0d83fa5c5963382e0d653721a18fbcd6acedcebdeb0350f60",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the id gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.ko.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "a34647d4d195673f89d3fdba340d85a075ed2305006776b74536f1ed2c02aa1f",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the ko gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.pt.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "26e0458c7c88b22587cb40d10720c97b02e5d437c7b0280bbfbea80cd9984a3f",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the pt gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.ru.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "bb3262a7163e8e912090b63f2d2f60ee0caa0145eb631674f1d219df7ce7e1a5",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the ru gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.zh-cn.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "3129dbd0ef5c13c7c61bfd8bb6d5403232b7588b76df0f4ca6e6fafc4c22a477",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the zh-cn gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    },
+    "post/grpc-and-protocol-buffers/index.zh-tw.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "9c6ae9a9e55bd0e24b0beb7544677fdd0747822500be02603bb3ba798f533c4d",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "reviewKind": "ai",
+      "scopeIncomplete": false,
+      "checks": {
+        "meaning": {
+          "status": "checked",
+          "note": "Compared the full edition with the Japanese source, including qualified size and latency claims, HTTP/1.1 behavior, compatibility cautions, browser streaming limits, and the summary."
+        },
+        "terminology": {
+          "status": "checked",
+          "note": "Checked REST/JSON, Protocol Buffers tags and reserved names, encoding/decoding, HTTP/2 multiplexing and HPACK, four RPC models, gRPC-Web, and gRPC-Gateway."
+        },
+        "mathematics": {
+          "status": "not_applicable",
+          "note": "No equations or numerical derivations; example field numbers, protocol version, and four RPC models were checked."
+        },
+        "code": {
+          "status": "checked",
+          "note": "Verified the protobuf example is identical to the Japanese source and the localized Mermaid diagram preserves client, gRPC stub, HTTP/2 transport, server, and application flow."
+        },
+        "links": {
+          "status": "checked",
+          "note": "Checked all five linked references against the claims: official gRPC concepts, Protobuf best practices, gRPC-Web README, gRPC-Gateway introduction, and HTTP/2 RFC."
+        }
+      },
+      "summary": "Full AI translation review of the zh-tw gRPC and Protocol Buffers edition against the exact Japanese source revision. Corrected broad claims and checked the added references.",
+      "limitations": [
+        "Reviewer was Codex (AI); no native-language editor has signed off.",
+        "No deployed-page, accessibility, or compiler/runtime example verification was performed."
+      ]
+    }
+  }
+}

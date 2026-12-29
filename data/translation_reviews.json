@@ -97631,6 +97631,126 @@
       "reviewKind": "ai",
       "evidence": "docs/translation-review/post/history-apollo-11-margaret-hamilton/review.json",
       "evidenceHash": "933daaedba88044b73084d38618a17c1823896f20a1be1c1327537ab5a8c9edd"
+    },
+    "post/grpc-and-protocol-buffers/index.ar.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "ea47cc480a48bb985a42c0f27ed667bf2ea84617b09f63e51366a61d4e003da9",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "566267d1e8769bfc6b8aabc3f6d624fc9e2a143c06927f0541b53d4a94ca0634"
+    },
+    "post/grpc-and-protocol-buffers/index.de.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "f4eaa239f4595a68053d9f98561a23abd0f3db033248ddbe6f62814fe5644ca8",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "11399ac60ceb77dec14ff98d3ca46977039c162f5659225e21f09e40f0536796"
+    },
+    "post/grpc-and-protocol-buffers/index.en.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "2ce480b60ceca3c8357fac784dfe89f1269d33214bcf33a318bbae0f8a5ac783",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "c8348e79fadc4e8ddfb1973f68ce60a660c3738afbd9e66c88e5241d5064f5fd"
+    },
+    "post/grpc-and-protocol-buffers/index.es.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "059a8c4e83c4e22e92b6cec62e6a7dd7fd7a975cdf634b1eb744f7b3bf807a77",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "694e665b2bf39b2803ec15269ca211684e62f2e16bbc84748d1ff9983c767096"
+    },
+    "post/grpc-and-protocol-buffers/index.fr.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "613267dd59b6d3422f32b9d180a923afb783bead9fe64bc0b09fdd5a20b2a386",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "7187ddd802e2b4395ba1dd57eab3955aebfd4cf1688111a8706a1fad308b8e21"
+    },
+    "post/grpc-and-protocol-buffers/index.hi.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "c7f281c07e573f611c52dbb0473bdd450541fcb94d77b69c7b89a6b51e96cd68",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "1f337d44d07cc05a9d91a753566e164d128c5507ece99113fbadfd1c6a0df828"
+    },
+    "post/grpc-and-protocol-buffers/index.id.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "0cf96718113984d0d83fa5c5963382e0d653721a18fbcd6acedcebdeb0350f60",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "3ab877ccd1dbda50c8840c97f73524875b5ca714ec9634192f4ca97f6cc17933"
+    },
+    "post/grpc-and-protocol-buffers/index.ko.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "a34647d4d195673f89d3fdba340d85a075ed2305006776b74536f1ed2c02aa1f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "53d98ea4bee5584b3b06d393d1f2a5c201592a55d493ec557821242949a1d5ab"
+    },
+    "post/grpc-and-protocol-buffers/index.pt.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "26e0458c7c88b22587cb40d10720c97b02e5d437c7b0280bbfbea80cd9984a3f",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "a58604a77d969290df7398c96e5e3aea42ad7e7b19c6558571360863ba102ef3"
+    },
+    "post/grpc-and-protocol-buffers/index.ru.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "bb3262a7163e8e912090b63f2d2f60ee0caa0145eb631674f1d219df7ce7e1a5",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "99ff42742054f92fb946966cb24237e3e361bc44593cddb61f6987771c7ecaa8"
+    },
+    "post/grpc-and-protocol-buffers/index.zh-cn.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "3129dbd0ef5c13c7c61bfd8bb6d5403232b7588b76df0f4ca6e6fafc4c22a477",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "f9c63be90d9994dc687fd8570888ce5b46454b3e47fab1599c4822effbe15662"
+    },
+    "post/grpc-and-protocol-buffers/index.zh-tw.md": {
+      "source": "post/grpc-and-protocol-buffers/index.md",
+      "reviewedAt": "2026-12-29",
+      "reviewer": "Codex (AI)",
+      "sourceHash": "0b76e7f12507a16f221bccdf1a863ee6297be1666419a6bed46b51501a98674f",
+      "translationHash": "9c6ae9a9e55bd0e24b0beb7544677fdd0747822500be02603bb3ba798f533c4d",
+      "reviewKind": "ai",
+      "evidence": "docs/translation-review/post/grpc-and-protocol-buffers/review.json",
+      "evidenceHash": "c0b19e0713602b047f8ae733fd11612dfd3e4b223b0978133718b565399e76e6"
     }
   },
   "updatedAt": "2026-12-22"

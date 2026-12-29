@@ -1,6 +1,6 @@
 ---
-title: "gRPC et Protocol Buffers : Accélérez considérablement la communication entre microservices"
-description: "La révolution de la communication avec la sérialisation binaire et HTTP/2."
+title: "gRPC et Protocol Buffers : communiquer efficacement entre microservices"
+description: "Le fonctionnement de gRPC avec Protocol Buffers et HTTP/2, ses avantages pratiques et ses limites."
 slug: "grpc-and-protocol-buffers"
 categories: ["technology", "software-development"]
 tags: ["tech", "grpc", "protocol-buffers", "microservices", "network"]
@@ -10,7 +10,7 @@ image: "eyecatch.jpg"
 
 Dans le développement de systèmes modernes, l'adoption de l'architecture des microservices est devenue un choix standard. Bien qu'il y ait de grands avantages à ce que chaque service puisse évoluer indépendamment et être développé avec différents langages ou piles technologiques, l'impact de la communication entre les services (communication inter-processus) sur les performances et la fiabilité du système n'a jamais été aussi important.
 
-Dans la communication traditionnelle des microservices, la combinaison des API REST sur HTTP/1.1 et des données JSON a été largement utilisée. Cependant, à mesure que le trafic augmente et que les exigences en temps réel s'intensifient, les limites de cette approche deviennent évidentes. C'est pourquoi la combinaison de **gRPC** et des **Protocol Buffers (Protobuf)** attire l'attention et est désormais devenue la norme de facto dans de nombreux systèmes à grande échelle.
+Les API REST sur HTTP/1.1 avec JSON restent courantes dans la communication entre microservices. **gRPC** avec **Protocol Buffers (Protobuf)** est une option pour les API entre services qui bénéficient de contrats définis par schéma et du streaming. Les performances et l'adéquation opérationnelle dépendent des données, de l'implémentation et de l'environnement.
 
 Dans cet article, nous expliquerons en détail pourquoi gRPC et Protocol Buffers sont si puissants, leurs mécanismes et avantages, une comparaison avec JSON/REST, et les défis de leur adoption réelle.
 
@@ -21,19 +21,19 @@ Pour comprendre la supériorité de gRPC, il est d'abord nécessaire d'identifie
 ### Coût d'analyse et taille des données de JSON
 JSON (JavaScript Object Notation) est un format textuel qui présente le grand avantage d'être lisible par les humains. Cependant, il n'est pas nécessairement efficace pour les ordinateurs.
 
-1. **Taille des données sujette à gonfler** : JSON envoie les noms de champs sous forme de chaînes de caractères à chaque fois. Par exemple, dans des données comme `{"user_id": 12345, "status": "active"}`, il arrive fréquemment que les métadonnées telles que les noms de clés et les accolades occupent plus d'octets que la charge utile réelle (12345, active).
-2. **Surcharge de sérialisation et de désérialisation** : Le processus de conversion de chaînes en nombres ou en objets (processus d'analyse) consomme des ressources CPU de manière significative. Surtout dans un environnement où un grand nombre de messages s'échangent entre les microservices, ces coûts d'analyse s'accumulent pour entraîner une latence énorme et une augmentation de l'utilisation du CPU.
+1. **Taille des données** : Comme JSON inclut les noms de champs sous forme de texte, il peut être plus volumineux que Protobuf pour de nombreux petits messages de même structure. La taille réelle dépend des données et de l'utilisation éventuelle d'une compression.
+2. **Travail de sérialisation et de désérialisation** : Analyser JSON pour le convertir en valeurs applicatives utilise du temps CPU. Le coût et son effet sur la latence dépendent de la taille des messages, des bibliothèques, de la compression et du reste de l'application.
 
 ### Les goulots d'étranglement de HTTP/1.1
 Les API REST traditionnelles fonctionnent principalement sur HTTP/1.1. HTTP/1.1 présente les limites structurelles suivantes :
 
-- **Blocage en tête de ligne (Head-of-Line / HoL)** : Il est difficile de traiter plusieurs requêtes en parallèle sur une seule connexion TCP, et si le traitement d'une requête précédente est retardé, les requêtes suivantes sont également bloquées.
-- **En-têtes textuels** : Les informations d'en-tête sont envoyées en texte brut à chaque fois sans être compressées, ce qui consomme inutilement de la bande passante.
-- **Communication unidirectionnelle** : Fondamentalement, il s'agit d'un modèle où le serveur renvoie une réponse à une requête du client. Pour réaliser un push du serveur ou un streaming bidirectionnel, il fallait combiner d'autres technologies comme WebSockets.
+- **Ordre des réponses sur une connexion** : Le pipelining HTTP/1.1 permet d'envoyer plusieurs requêtes, mais les réponses sur une même connexion doivent revenir dans l'ordre des requêtes. Une réponse antérieure lente peut donc retarder les suivantes sur cette connexion. Les clients peuvent ouvrir plusieurs connexions pour atténuer cet effet.
+- **Compression des en-têtes** : La spécification de base HTTP/1.1 ne définit pas de compression des en-têtes comparable à HPACK dans HTTP/2. Les en-têtes répétés peuvent consommer de la bande passante, même si d'autres mécanismes de compression peuvent être utilisés dans un déploiement.
+- **Streaming** : Les échanges HTTP ordinaires de requête et de réponse sont initiés par le client. La diffusion continue par le serveur ou le streaming bidirectionnel utilisent souvent d'autres mécanismes, tels que Server-Sent Events ou WebSocket.
 
 ## 2. Que sont les Protocol Buffers (Protobuf) ?
 
-Développés par Google, les **Protocol Buffers** (abrégés en Protobuf) sont un mécanisme extensible, indépendant du langage et de la plateforme, pour sérialiser des données structurées. Semblable à XML ou JSON, mais plus petit, plus rapide et plus simple.
+Développés par Google, les **Protocol Buffers** (abrégés en Protobuf) sont un mécanisme extensible et indépendant du langage et de la plateforme pour sérialiser des données structurées. Leur format binaire peut être plus compact que des formats textuels comme JSON, mais les écarts de taille et de vitesse dépendent des données, de l'implémentation, de la compression et de la charge.
 
 ### La puissance de la sérialisation binaire
 Protobuf encode les données au format binaire. Au lieu d'envoyer les noms de champs sous forme de chaînes de caractères comme dans JSON, il utilise des entiers prédéfinis appelés « balises (numéros de champ) » pour identifier les données.
@@ -56,15 +56,15 @@ message UserResponse {
 }
 ```
 
-Sur la base du schéma défini dans le fichier `.proto` ci-dessus, les données sont converties en une séquence binaire très compacte. Le CPU n'a pas besoin d'analyser des chaînes et peut mapper directement les données binaires sur des structures en mémoire, ce qui rend la vitesse de sérialisation et de désérialisation de quelques fois à plusieurs dizaines de fois plus rapide par rapport à JSON.
+Avec le schéma défini dans le fichier `.proto`, les données sont encodées dans un format binaire qui inclut les numéros de champ. Le runtime Protobuf récepteur analyse toujours ces données pour reconstruire les valeurs. Protobuf peut occuper moins d'espace et se sérialiser plus vite que JSON dans certains cas, mais l'écart dépend des données, du runtime, de la compression et de l'implémentation. Mesurez le workload réel au lieu de supposer un multiplicateur fixe.
 
 ### Développement piloté par les schémas
-En utilisant Protobuf, les spécifications de l'API (schémas) sont clairement définies sous la forme de fichiers `.proto`. Cela sert non seulement de documentation, mais aussi de contrat exécutable.
+Avec Protobuf, les spécifications d'API sont définies dans des fichiers `.proto`, qui fournissent une description exploitable par les outils sans garantir à eux seuls l'accord entre documentation et implémentation.
 À partir de ce fichier `.proto`, à l'aide du compilateur `protoc`, vous pouvez générer automatiquement des classes d'accès aux données pour différents langages tels que C++, Java, Python, Go, Ruby, C#, etc. Cela résout le problème éternel du développement d'API, à savoir la « divergence entre la documentation et l'implémentation ».
 
 ## 3. L'architecture de gRPC et HTTP/2
 
-**gRPC** est un framework RPC (Remote Procedure Call) open source haute performance qui utilise Protocol Buffers comme langage de définition d'interface (IDL) et format d'échange de messages sous-jacent.
+**gRPC** est un framework RPC (Remote Procedure Call) open source qui utilise Protocol Buffers par défaut comme langage de définition d'interface (IDL) et format de message. Les implémentations peuvent utiliser d'autres IDL ou formats de sérialisation si nécessaire.
 
 ```mermaid
 graph TD
@@ -78,7 +78,7 @@ La plus grande caractéristique de gRPC est son adoption complète de **HTTP/2**
 ### La révolution de la communication grâce à HTTP/2
 HTTP/2 a été conçu pour résoudre bon nombre des problèmes rencontrés avec HTTP/1.1.
 
-1. **Multiplexage** : Sur une seule connexion TCP, plusieurs flux de requêtes et de réponses peuvent être envoyés et reçus simultanément et dans n'importe quel ordre. Cela élimine le blocage en tête de ligne (HoL) et réduit considérablement la surcharge liée à l'établissement de la connexion.
+1. **Multiplexage** : Plusieurs flux HTTP/2 partagent une connexion TCP ; les trames de différents flux peuvent être entrelacées, tout en conservant l'ordre au sein de chaque flux. Cela réduit l'attente due à l'ordre des réponses en HTTP/1.1, mais ne supprime pas complètement le blocage en tête de ligne : la perte de paquets TCP peut retarder les flux de la même connexion.
 2. **Cadrage binaire (Binary Framing)** : Contrairement au protocole textuel de HTTP/1.1, HTTP/2 divise et envoie toutes les données sous forme de trames binaires. Cela se marie très bien avec les données binaires de Protobuf.
 3. **Compression des en-têtes (HPACK)** : Compresse efficacement les en-têtes HTTP redondants et économise la bande passante du réseau.
 
@@ -88,32 +88,32 @@ En tirant parti des capacités de streaming de HTTP/2, gRPC fournit quatre modè
 1. **RPC Unaire** : Le client envoie une seule requête et le serveur renvoie une seule réponse. C'est la forme la plus proche de l'API REST courante.
 2. **RPC de Streaming Serveur** : Le client envoie une seule requête et le serveur renvoie un flux de données (plusieurs réponses). Utile pour renvoyer progressivement de grandes quantités de données.
 3. **RPC de Streaming Client** : Le client envoie un flux de données et le serveur renvoie une seule réponse. Idéal pour les téléchargements de fichiers volumineux.
-4. **RPC de Streaming Bidirectionnel** : Le client et le serveur utilisent tous deux des flux indépendants pour envoyer et recevoir des données. Idéal pour les communications en temps réel complexes et bidirectionnelles, comme les applications de chat ou les jeux en ligne en temps réel.
+4. **RPC de streaming bidirectionnel** : Le client et le serveur utilisent chacun un flux indépendant pour envoyer et recevoir des données. Ce modèle peut convenir aux usages où les deux côtés envoient des données en continu, comme le chat. Tenez compte de la latence, de l'équilibrage de charge et de la complexité opérationnelle avant de le choisir.
 
 ## 4. Les avantages de gRPC dans un environnement de microservices
 
 Les avantages spécifiques obtenus en adoptant gRPC dans une architecture de microservices sont les suivants :
 
 ### Des performances exceptionnelles
-Grâce à la sérialisation binaire et au multiplexage HTTP/2, la latence de communication est considérablement réduite. En particulier, dans un environnement où des dizaines de microservices communiquent en chaîne en interne pour traiter une seule requête utilisateur (graphe d'appel profond), cet effet de réduction de latence contribue directement à l'amélioration du temps de réponse de l'ensemble du système.
+L'encodage binaire et le multiplexage HTTP/2 peuvent améliorer l'efficacité des données utiles et des connexions dans certaines conditions, mais gRPC n'offre pas toujours une latence plus faible. Comparez le workload réel, notamment la taille des messages, le traitement, la réutilisation des connexions, le nombre de flux simultanés et les appels entre services.
 
 ### Collaboration au-delà des barrières linguistiques
 Dans les systèmes modernes, il n'est pas rare de trouver un environnement « polyglotte » (multilingue) où les composants de machine learning sont écrits en Python, la passerelle d'API à fort trafic en Go, et le backend existant en Java.
 En utilisant gRPC et Protobuf, en partageant simplement les fichiers `.proto`, le code de communication optimisé pour chaque langage peut être généré automatiquement. Les développeurs n'ont plus besoin d'écrire des traitements réseau de bas niveau ou des traitements d'analyse JSON, et peuvent se concentrer sur l'implémentation de la logique métier.
 
 ### Sécurité de typage robuste et compatibilité ascendante
-Dans les API JSON, les erreurs d'exécution dues à des fautes de frappe dans les noms de champs ou à des incohérences de types de données (comme la réception d'une chaîne lorsqu'un nombre est attendu) se produisent souvent. Protobuf offre un typage statique fort, permettant de détecter ces erreurs au moment de la compilation.
-De plus, comme Protobuf utilise des numéros de champ, il est facile de maintenir une compatibilité ascendante et descendante dans la communication entre d'anciens clients et de nouveaux serveurs. Même si des champs devenus inutiles sont supprimés (plus précisément obsolètes avec leur numéro réservé) ou que de nouveaux champs sont ajoutés, la communication ne sera pas interrompue.
+Les schémas Protobuf et le code généré peuvent détecter à la compilation certaines erreurs de type ou de nom de champ dans les langages à typage statique. Les API JSON peuvent aussi appliquer une validation de schéma, et les données reçues sont généralement validées à l'exécution.
+Le format filaire Protobuf facilite certains changements compatibles, comme l'ajout de champs selon les règles documentées, mais tous les changements ne sont pas sûrs. Modifier les numéros ou les types de champs peut casser la compatibilité. Lorsqu'un champ inutilisé est supprimé, réservez son numéro et son nom et ne les réutilisez pas ; suivez les règles de compatibilité.
 
 ## 5. Défis et contre-mesures lors de l'adoption de gRPC
 
 Bien que gRPC soit puissant, il existe certains obstacles à son adoption.
 
 ### Compatibilité avec les navigateurs
-Parce que gRPC s'appuie sur des fonctionnalités avancées de HTTP/2 (en particulier les en-têtes Trailer), il est actuellement difficile d'appeler directement des API gRPC depuis les navigateurs Web.
-Les deux solutions générales à ce problème sont :
-- **gRPC-Web** : Une technologie qui transforme légèrement le protocole afin qu'il puisse être utilisé à partir du navigateur. Il communique avec le serveur gRPC via un proxy comme Envoy.
-- **Passerelle gRPC (gRPC Gateway)** : En ajoutant des annotations au fichier `.proto`, un proxy inverse est automatiquement généré en même temps que le serveur gRPC, permettant également d'y accéder en tant qu'API RESTful JSON.
+Les API des navigateurs n'exposent pas le comportement HTTP/2 et la gestion des trailers requis par gRPC standard de la même manière que les clients natifs. L'appel direct de gRPC standard depuis un navigateur est donc limité.
+Les options courantes comprennent :
+- **gRPC-Web** : Les clients de navigateur se connectent à un service gRPC via un proxy. L'implémentation officielle prend en charge les RPC unary et le streaming serveur, mais pas le streaming client ni bidirectionnel ; le streaming serveur nécessite le mode texte.
+- **gRPC-Gateway** : Du code généré à partir des annotations HTTP dans les définitions `.proto` fournit un proxy inverse qui traduit les requêtes HTTP/JSON en gRPC et expose un accès de style REST à côté du service gRPC.
 
 ### Lisibilité pour les humains
 Alors que le contenu JSON peut être facilement examiné avec une simple commande `curl`, Protobuf, étant binaire, ne peut pas être lu tel quel.
@@ -121,7 +121,13 @@ Pour le débogage pendant le développement, il est nécessaire d'utiliser des o
 
 ## Conclusion
 
-La combinaison de gRPC et des Protocol Buffers améliore considérablement les performances, la sécurité du typage et la productivité du développement dans la communication entre microservices.
-Cela ne signifie pas que JSON et REST deviennent obsolètes. Dans de nombreux cas, REST/JSON reste adapté aux API publiques orientées vers l'extérieur et à la communication avec les front-ends. Cependant, pour la communication inter-services au sein du backend, gRPC est déjà en train de passer d'une « option à considérer » à une « option par défaut ».
+gRPC et Protocol Buffers sont des options utiles pour la communication entre services lorsque les contrats définis par schéma, le code généré ou le streaming répondent aux besoins. Les avantages en performances et en exploitation dépendent du workload et de l'implémentation.
+JSON et REST restent utiles, notamment pour les API publiques et les clients de navigateur. Comparez les besoins, les clients pris en charge, l'observabilité, le débogage et les pratiques de compatibilité, puis mesurez les performances avant de choisir une architecture.
 
-Si vous souffrez d'une surcharge de communication ou si vous êtes sur le point de créer un microservice à grande échelle, l'adoption de gRPC apportera une évolution spectaculaire à votre système.
+## Références
+
+- [gRPC Core concepts](https://grpc.io/docs/what-is-grpc/core-concepts/)
+- [Protocol Buffers: Proto Best Practices](https://protobuf.dev/best-practices/dos-donts/)
+- [gRPC-Web README](https://github.com/grpc/grpc-web)
+- [gRPC-Gateway: Introduction](https://grpc-ecosystem.github.io/grpc-gateway/docs/tutorials/introduction/)
+- [RFC 9113: HTTP/2](https://www.rfc-editor.org/rfc/rfc9113.html)
