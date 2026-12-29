@@ -132,7 +132,7 @@ Namun, dari sudut pandang kosmologis, ada masalah definitif. Parameter asimetri 
 Penelitian antimateri terus berada di garis depan hingga hari ini. Antiproton Decelerator (AD) di CERN bertugas untuk "memperlambat" antiproton berenergi tinggi dan mencampurnya dengan positron kriogenik untuk mensintesis atom antihidrogen. Kelompok penelitian kolaboratif internasional seperti eksperimen ALPHA menggunakan botol magnetik (jebakan Penning dan jebakan Ioffe-Pritchard) untuk menjebak atom antihidrogen netral dan mempelajari sifat spektroskopiknya.
 Sejak tahun 2018, telah dikonfirmasi dengan tingkat akurasi satu per triliun bahwa frekuensi transisi 1S-2S pada atom antihidrogen sangat cocok dengan transisi atom hidrogen, sehingga menjadikan teorema CPT menjalani pengujian yang ketat.
 
-### Pengukuran Langsung Penurunan Gravitasi Bumi pada Antimateri
+### Pengukuran Langsung Jatuh Bebas Antimateri dalam Medan Gravitasi Bumi
 Pertanyaan besar lain dalam fisika adalah: "Bagaimana perilaku antimateri sebagai respons terhadap gravitasi?" Dulu ada hipotesis mirip fiksi ilmiah bahwa antimateri mungkin mengalami antigravitasi dan jatuh ke atas. Pada tahun 2023, kelompok eksperimen ALPHA-g menjebak atom-atom antihidrogen ke dalam jebakan vertikal dan perlahan melepaskan medan magnetnya untuk mengamati ke arah mana mereka akan jatuh. Hasil penelitian memberikan bukti langsung bahwa antimateri, sama seperti materi normal, ditarik ke bawah oleh gravitasi Bumi. Ini sangat menunjukkan bahwa teori relativitas umum Einstein (prinsip kesetaraan) juga berlaku untuk antimateri.
 
 ### Eksplorasi Antimateri di Luar Angkasa (AMS-02) dan Eksplorasi Luar Angkasa Masa Depan

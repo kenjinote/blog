@@ -45,7 +45,7 @@ First, let's look at the strict definitions of these three properties in the con
 
 In distributed systems, data is replicated across multiple nodes to improve availability and performance. In a system where consistency is guaranteed, immediately after an update write to data on a certain node is completed, if any other client tries to read data from any node, it must either return the most recent update result or an error (if it cannot return the latest data due to reasons such as synchronization not being complete).
 
-In other words, the entire system is required to behave as if it is a "single node holding only the single latest data." It is completely unacceptable for a client to read **stale data**.
+In other words, the entire system is required to behave as if it were "a single node that stores only the latest data." It is completely unacceptable for a client to read **stale data**.
 
 ### 2.2. A: Availability
 
@@ -221,7 +221,7 @@ When identical keys are updated simultaneously on different nodes during a netwo
     *Cons*: There is a risk of unintended data overwrites due to Clock Skew between clients, and you must accept that one of the updates will be completely lost.
 
 2.  **Vector Clocks:**
-    It maintains the update history (version information) at each node in a list format, strictly tracking the causal relationship (Causality) of updates. When it detects a conflict that the system cannot automatically resolve (updates made completely simultaneously in a state without a causal relationship), the system does not arbitrarily overwrite the data, but **saves multiple conflicting versions (Siblings) as they are**. Then, the next time the client reads the data, it returns all those multiple versions, and **leaves the conflict resolution (merging) to the application logic (or a human user)**. This is a powerful technique adopted by Amazon Dynamo and others.
+    Each node keeps its update history (version information) in a list and strictly tracks the causal relationships among updates. When it detects a conflict that the system cannot automatically resolve (updates made completely simultaneously in a state without a causal relationship), the system does not arbitrarily overwrite the data, but **saves multiple conflicting versions (Siblings) as they are**. Then, the next time the client reads the data, it returns all those multiple versions, and **leaves the conflict resolution (merging) to the application logic (or a human user)**. This is a powerful technique adopted by Amazon Dynamo and others.
     *Pros*: Can prevent data loss.
     *Cons*: The implementation on the application side becomes complex.
 

@@ -44,7 +44,7 @@ O back-end recebe o IR otimizado e gera código de máquina para a arquitetura d
 
 ## A Importância da Representação Intermediária (IR)
 
-Por que o compilador não gera código de máquina diretamente, mas passa pelo trabalho de usar uma Representação Intermediária (IR)? As maiores razões para isso são a "padronização" e a "facilidade de otimização".
+Por que o compilador usa uma Representação Intermediária (IR) em vez de gerar código de máquina diretamente? A IR permite reutilizar componentes entre linguagens e arquiteturas e facilita as otimizações.
 
 Se o IR não existisse, para suportar M linguagens e N arquiteturas, seria necessário escrever $M \times N$ compiladores. No entanto, por meio do IR, você só precisa escrever M front-ends e N back-ends ($M + N$), o que torna dramaticamente mais fácil suportar novas linguagens ou novas CPUs. A principal razão pela qual o LLVM se tornou tão difundido é a existência dessa representação intermediária poderosa e versátil, o LLVM IR.
 

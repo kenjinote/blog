@@ -1,6 +1,6 @@
 ---
 title: "ARM e RISC-V: A nova concorrência da indústria de semicondutores em torno dos conjuntos de instruções"
-description: "Uma travessia pela história corporativa da Intel, AMD, Apple e NVIDIA. Uma análise profunda das históricas batalhas de arquitetura entre x86, ARM e RISC-V, a hegemonia no mercado móvel, o impacto do Apple Silicon, a emergência da ISA de código aberto RISC-V e o seu significado geopolítico e tecnológico."
+description: "Uma análise das trajetórias da Intel, AMD, Apple e NVIDIA e da disputa histórica entre x86, ARM e RISC-V: o domínio da ARM no mercado móvel, o impacto do Apple Silicon e a importância geopolítica e tecnológica do RISC-V como ISA de código aberto."
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -154,7 +154,7 @@ Além disso, startups especializadas em RISC-V, como a SiFive, Andes Technology 
 
 ## Capítulo 6: Riscos geopolíticos e a importância estratégica do RISC-V
 
-### 6.1 Fricções entre EUA e China e a divisão tecnológica de semicondutores
+### 6.1 Tensões entre os EUA e a China e fragmentação das cadeias de abastecimento de semicondutores
 
 Além das vantagens tecnológicas, a rápida expansão do RISC-V foi muito impulsionada pelas dinâmicas da política internacional. Especificamente, o intensificado confronto entre os Estados Unidos e a China provocou um rompimento nas cadeias de suprimento de semicondutores (desacoplamento).
 
@@ -166,18 +166,18 @@ Em meio a essa crise, a tecnologia de código aberto "RISC-V", que não é influ
 
 A T-Head (PingTouGe), divisão de semicondutores do Alibaba Group, desenvolveu a série de processadores RISC-V de alto desempenho "Xuantie" e tornou o design em código aberto (open-source). Dentro da China, o desenvolvimento em semicondutores baseados no RISC-V explodiu, indo desde dispositivos IoT e servidores em data centers até mesmo aos chips de IA.
 
-### 6.3 O dilema no ocidente e discussões de regulação
+### 6.3 O dilema ocidental e o debate regulatório
 
-Os países ocidentais, entretanto, enfrentam um dilema. Enquanto há quem saúda o desenvolvimento de tecnologia de código aberto como um forte catalisador de inovação, também têm crescido as preocupações que a capacidade chinesa em semicondutores está a se elevar por meio da RISC-V, levando a uma modernização de sua tecnologia militar.
+Os países ocidentais enfrentam, porém, um dilema. Há quem acolha o desenvolvimento da tecnologia de código aberto por considerá-lo um motor de inovação, mas também cresce o receio de que o RISC-V fortaleça a capacidade chinesa de fabricar semicondutores e, por consequência, contribua para modernizar a tecnologia militar da China.
 
-Começaram a surgir argumentos de certos políticos americanos para ampliar os limites dos controlos de exportação a tecnologias open-source como a do RISC-V. No entanto, tentar limitar ou proibir uma "especificação (texto)" que é open-source pode destroçar as fundações das cooperações de pesquisas internacionais, assim como a liberdade de expressão, e encontrar uma medida real para regulamentá-la será extremamente difícil. Como forma de evitar os riscos políticos ao longo do tempo, a RISC-V International (órgão de padronização da tecnologia) transferiu a sua sede dos EUA à neutra nação da Suíça.
+Alguns políticos dos EUA começaram a defender a ampliação dos controlos de exportação para abranger também tecnologias de código aberto, como o RISC-V. No entanto, restringir a publicação de especificações abertas poderia comprometer a liberdade de expressão e as bases da investigação internacional colaborativa. Por isso, é muito difícil encontrar medidas regulatórias eficazes. Para reduzir os riscos geopolíticos, a RISC-V International, organização de normalização, já transferiu a sua sede dos EUA para a Suíça, país permanentemente neutro.
 
-## Conclusão: O futuro da próxima geração da computação
+## Conclusão: O futuro da computação de próxima geração
 
-A batalha na esfera dos conjuntos de instruções para semicondutores superou o mero discurso técnico, convertendo-se num grande espetáculo de estratégia corporativa e até segurança nacional.
+A disputa em torno dos conjuntos de instruções dos semicondutores deixou de ser apenas uma discussão tecnológica e tornou-se um grande drama que envolve estratégias empresariais e até a segurança nacional.
 
-A hegemonia da arquitetura CISC x86 forjada pela Intel e a AMD tem ainda uma forte influência nos servidores de armazenamento em nuvem e mercado de PCs. Porém, como indicado pelo sucesso do Apple Silicon, a grande ameaça da ARM mesmo num espaço de grande rendimento de performance torna-se cada vez mais nítida a cada dia. Além disso, seguindo na esteira da ascensão de IAs, o que presenciamos é a formação dum inteiramente novo paradigma sob as asas de GPUs focadas de forma semelhante por parte da NVIDIA.
+O império CISC do x86, construído pela Intel e pela AMD, continua sólido nos mercados de servidores em nuvem e PCs. Mas, como demonstra o sucesso do Apple Silicon, a ameaça da ARM cresce também no segmento de alto desempenho. Além disso, impulsionado pelo boom da IA, começa a surgir um novo paradigma de computação centrado nas GPUs da NVIDIA.
 
-E debaixo destas grandes camadas de corporativismos está o aberto RISC-V que erodiu silente porém decisivamente aos poucos os alicerces em cada tipo de dispositivo. Outrora vimos como o sistema operacional Linux consolidou a si a posição que se tornou a fundação central para a ascensão desta rede de internet. Hoje vemos que o RISC-V tem consigo o claro potencial como o "Linux do Hardware" se estipulará a língua franca da nova geração nos ecossistemas de semicondutores.
+Nas camadas mais baixas, o RISC-V de código aberto começa a conquistar, de forma silenciosa mas constante, os alicerces de todos os dispositivos. Assim como o Linux conquistou uma posição própria no mercado de sistemas operativos para servidores e se tornou uma tecnologia fundamental da Internet, o RISC-V pode vir a ser a linguagem comum do ecossistema de semicondutores da próxima geração, como o «Linux do hardware».
 
-O x86, ARM e a RISC-V; as evoluções nos ecossistemas que continuarão influenciando os trâmites do dia a dia enquanto puxa as rédeas no crescimento do amparo destas infraestruturas ao redor. A batalha contínua que trava pelo governo supremo sobre o domínio no silício nunca terá o seu fim estipulado.
+x86, ARM e RISC-V. Estas três arquiteturas continuarão a influenciar-se mutuamente e a impulsionar a evolução da infraestrutura digital que sustenta a nossa sociedade. A disputa pela hegemonia do silício não tem fim.

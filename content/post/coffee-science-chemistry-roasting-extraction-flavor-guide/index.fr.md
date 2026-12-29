@@ -18,130 +18,342 @@ categories:
 description: "Un traité scientifique complet : morphologie de la cerise, fermentation anaérobie, cinétique de Maillard, écoulement en milieu poreux (Darcy), TDS et chimie de l'eau SCA."
 ---
 
-La tasse de café quotidienne représente l'un des systèmes multidisciplinaires les plus complexes des sciences appliquées, associant botanique agronomique, biotechnologie microbienne, thermodynamique hors-équilibre, cinétique chimique, physique des milieux poreux et neurobiologie sensorielle.
-
-Dans le grain de café vert, plus d'un millier de précurseurs biochimiques sont piégés au sein d'une matrice cellulaire rigide de cellulose. Lors de la torréfaction à plus de 200°C, la réaction de Maillard, la dégradation de Strecker, la caramélisation et le clivage des acides chlorogéniques engendrent des centaines de molécules aromatiques volatiles. Lors de l'extraction, la percolation obéit à la loi de Darcy et à la diffusion de Fick.
+---
+Une tasse de café résulte de changements biologiques, post-récolte, thermiques, chimiques et sensoriels. Les modèles de transfert thermique, d’écoulement et de diffusion décrivent certaines étapes, mais simplifient un système qui dépend aussi du café, de la torréfaction, de l’eau, du matériel et de la méthode d’infusion.
 
 ```mermaid
 flowchart TD
-    subgraph CoffeeSystemFR ["Chaîne de transformation scientifique du café"]
-        A["Précurseurs biochimiques<br/>(Saccharose 6-9%, Acides chlorogéniques 6-8%, Lipides 15-18%)"] --> B["Fermentation et voie de traitement<br/>(Lavé/Naturel/Anaérobie : Pectinolyse & Synthèse d'esters)"]
-        B --> C["Thermodynamique de torréfaction<br/>(Convection forcée, Premier crack, Maillard & Lactonisation)"]
-        C --> D["Broyage & Hydrodynamique des milieux poreux<br/>(Distribution bimodale, Loi de Darcy, Équation de Kozeny-Carman)"]
-        D --> E["Cinétique d'extraction & Chimie de l'eau<br/>(Diffusion de Fick, TDS, Rendement EY, Chélation Mg²⁺/Ca²⁺)"]
-        E --> F["Perception sensorielle<br/>(Voie rétronasale, Intégration dans le cortex orbitofrontal)"]
-    end
+ A[Café vert et précurseurs] --> B[Transformation et fermentation]
+ B --> C[Torréfaction et réactions chimiques]
+ C --> D[Mouture et écoulement poreux]
+ D --> E[Extraction et composition de l’eau]
+ E --> F[Olfaction, goût et sensations en bouche]
 ```
 
 ---
 
-### 1. Morphologie de la Cerise et Biochimie du Grain Vert
+### 1. Structure de la cerise et composition du grain
 
-1. <strong>Exocarpe (Peau)</strong> : Épiderme cutinisé protégeant le fruit. Les anthocyanes lui confèrent sa teinte rouge ou jaune à maturité.
-2. <strong>Mésocarpe (Pulpe)</strong> : Parenchyme riche en eau (~80%), en sucres simples (fructose, glucose, saccharose, 18-24° Brix) et en acide malique.
-3. <strong>Mucilage</strong> : Hydrogel visqueux de 0,5 à 2 mm d'épaisseur composé d'acides pectiques et d'arabinogalactanes insolubles.
-4. <strong>Endocarpe (Parchemin)</strong> : Enveloppe sclérifiée rigide (cellulose 40-45%, hémicellulose et lignine).
-5. <strong>Pellicule argentée (Spermoderme)</strong> : Tégument entourant l'albumen, riche en composés phénoliques, détaché à la torréfaction sous forme de pellicules (chaff).
-6. <strong>Endosperme (Grain de café vert)</strong> : Tissu de réserve aux parois cellulaires épaisses ($5\sim10\,\mu\text{m}$), abritant lipides, protéines, saccharose et acides chlorogéniques.
+#### 1.1 Couches de la cerise de café
 
-| Composant (% Matière Sèche) | Arabica (*C. arabica*) | Robusta (*C. canephora*) | Rôle sensoriel et comportement à la torréfaction |
-| :--- | :--- | :--- | :--- |
-| <strong>Ploïdie</strong> | $2n = 4x = 44$ (Allotétraploïde) | $2n = 2x = 22$ (Diploïde) | Autogame, profil aromatique complexe et équilibré |
-| <strong>Saccharose</strong> | <strong>6,0 – 9,0 %</strong> | 3,0 – 5,0 % | Précurseur majeur des acides aliphatiques et des furanes |
-| <strong>Lipides totaux</strong> | <strong>15,0 – 18,0 %</strong> | 8,0 – 12,0 % | Stabilité de la crema et solvant des arômes hydrophobes |
-| <strong>Caféine</strong> | 0,9 – 1,5 % | <strong>1,8 – 3,2 %</strong> | Alcaloïde thermostable ; ~10-15% de l'amertume perçue |
-| <strong>Trigonelline</strong> | <strong>0,8 – 1,2 %</strong> | 0,4 – 0,7 % | Pyrolyse en niacine (vitamine B3) et alkylpyridines |
-| <strong>Acides chlorogéniques (CGA)</strong>| 5,5 – 8,0 % | <strong>7,0 – 11,0 %</strong> | Dégradation en lactones (amertume fine) et phénylindanes (amertume râpeuse) |
+La cerise de café comprend plusieurs tissus qui évoluent au cours de la maturation et de la transformation :
 
----
-
-### 2. Procédés de Traitement et Biotechnologie Fermentaire
-
-1. <strong>Procédé Lavé (Washed)</strong> : Dépulpage mécanique et immersion en cuves d'eau pendant 12 à 36 heures. Des pectinases bactériennes (*Pectobacterium*, *Bacillus*) catalysent l'hydrolyse du mucilage :
-   $$\text{Pectine} + n\text{H}_2\text{O} \xrightarrow{\text{Pectinase}} \text{Acide D-galacturonique} + \text{Méthanol}$$
-   Révèle une tasse brillante, limpide, à l'acidité citrique vive.
-2. <strong>Procédé Naturel (Dry)</strong> : Séchage des cerises entières sur lits africains pendant 2 à 4 semaines. La migration osmotique des sucres et des esters de levures confère une rondeur sirupeuse et des notes de fruits rouges.
-3. <strong>Fermentation Anaérobie</strong> : En cuves hermétiques saturées en $\text{CO}_2$. Les bactéries lactiques (*Leuconostoc*, *Lactobacillus*) abaissent le pH à 3,8–4,2 et synthétisent des esters complexes (cannelle, fruits tropicaux).
-
----
-
-### 3. Thermodynamique et Cinétique de Torréfaction
-
-Le transfert thermique total $\dot{Q}_{\text{total}}$ vers les grains s'exprime comme :
-
-$$\dot{Q}_{\text{total}} = \dot{Q}_{\text{cond}} + \dot{Q}_{\text{conv}} + \dot{Q}_{\text{rad}}$$
-
-Dans les torréfacteurs modernes, la convection forcée assure 70 à 85% du flux ($\dot{Q}_{\text{conv}} = h_{\text{conv}} A_{\text{bean}} (T_{\text{air}} - T_{\text{bean}})$).
+1. **Exocarpe :** peau extérieure du fruit.
+2. **Mésocarpe :** pulpe contenant de l’eau, des sucres et des acides organiques.
+3. **Mucilage :** couche riche en pectines qui entoure les graines.
+4. **Endocarpe (parche) :** enveloppe protectrice de la graine.
+5. **Pellicule argentée :** fine enveloppe qui peut se détacher en partie pendant la torréfaction.
+6. **Endosperme :** graine qui, après transformation et séchage, est commercialisée comme café vert.
 
 ```mermaid
 flowchart TD
-    subgraph RoastingStagesFR ["Phases thermiques de la torréfaction"]
-        F1["Phase de séchage (Ambiant à 160°C)<br/>Évaporation de l'eau, régime endothermique"] --> F2["Phase Maillard (160 à 200°C)<br/>Broyage chimique sucre-amine, transition vitreuse de la cellulose"]
-        F2 --> F3["Premier crack (200 à 205°C)<br/>Pression de vapeur et de CO2 atteignant 15–25 atm, onde acoustique de rupture<br/>Structure micro-poreuse permanente en nid d'abeille (pores 20-40 μm)"]
-        F3 --> F4["Phase de développement (205 à 225°C)<br/>Lactonisation des CGA, pyrazines, synthèse des mélanoïdines"]
-        F4 --> F5["Second crack (225°C+)<br/>Craquage de la lignine, migration d'huiles, astringence sévère"]
-    end
+ A[Exocarpe] --> B[Mésocarpe]
+ B --> C[Mucilage]
+ C --> D[Endocarpe : parche]
+ D --> E[Pellicule argentée]
+ E --> F[Endosperme : grain de café]
 ```
 
-- <strong>Taux de montée en température (Rate of Rise - RoR)</strong> : Dérivée temporelle $\text{RoR}(t) = \frac{\mathrm{d}(BT)}{\mathrm{d}t}$ en $[^\circ\mathrm{C/min}]$. Une décroissance monotone et continue garantit une structure homogène.
-- <strong>Ratio de développement (DTR)</strong> :
-  $$\text{DTR} = \frac{t_{\text{total}} - t_{\text{FC}}}{t_{\text{total}}} \times 100 \quad [\%]$$
-  10–14% pour les torréfactions claires, 15–19% pour les torréfactions moyennes.
+#### 1.2 Arabica et canephora (robusta) : comparaison générale
+
+*Coffea arabica* et *Coffea canephora* (généralement appelée robusta dans le commerce) présentent en moyenne des différences génétiques et chimiques. Les ordres de grandeur ci-dessous sont tirés de publications sur le café vert ; ils varient selon la variété, l’origine, la récolte et la méthode d’analyse, et ne suffisent pas à prédire le goût d’une tasse.
+
+| Composant (env. % de matière sèche) | Arabica | Canephora/robusta |
+| :--- | :---: | :---: |
+| Nombre de chromosomes | 2n = 4x = 44 | 2n = 2x = 22 |
+| Saccharose | env. 6–9 | env. 3–7 |
+| Caféine | env. 0,8–1,4 | env. 1,7–4,0 |
+| Acides chlorogéniques | env. 6,7–9,2 | env. 7,1–12,1 |
+| Trigonelline | env. 0,6–1,2 | env. 0,3–0,9 |
+
+En moyenne, le canephora contient davantage de caféine et d’acides chlorogéniques, tandis que l’arabica contient souvent davantage de saccharose et de trigonelline. Ce sont des tendances, pas des règles applicables à chaque lot. [Revue sur la composition du café vert](https://www.mdpi.com/2078-1547/7/2/19).
 
 ---
 
-### 4. Réseau Réactionnel Organique
+### 2. Traitement post-récolte et fermentation microbienne
 
-1. <strong>Réaction de Maillard & Dégradation de Strecker</strong> : Condensation des sucres réducteurs avec les acides aminés, réarrangement d'Amadori, puis décarboxylation générant des aldéhydes (3-méthylbutanal pour les notes de malt) et des alkylpyrazines (noisette grillée). Polymérisation en <strong>mélanoïdines</strong>, garantes du corps et de la persistance de la crema.
-2. <strong>Caramélisation</strong> : Dégradation du saccharose au-dessus de 160°C en furanes (furaneol, maltol), apportant des arômes de caramel et de pain grillé.
-3. <strong>Dégradation des acides chlorogéniques</strong> :
-   - 180–215°C : Formation de 3-CQL et 4-CQL <strong>lactones</strong>, apportant une <strong>amertume noble et rafraîchissante</strong>.
-   - >220°C : Décomposition thermique en <strong>phénylindanes</strong>, produisant une <strong>amertume râpeuse, âcre et astringente</strong>.
+#### 2.1 Procédé lavé : dégradation des pectines
 
----
+Le procédé lavé retire la pulpe et une partie du mucilage. Des enzymes telles que la pectine méthylestérase (PME) et la polygalacturonase (PG) participent à la dégradation des structures pectiques. Les réactions sont schématisées ainsi :
 
-### 5. Hydrodynamique en Milieu Poreux et Loi de Darcy
+$$\text{Pectine méthylée}\xrightarrow{\text{PME}}\text{acide pectique}+\text{méthanol}$$
 
-La mouture présente une <strong>distribution granulométrique bimodale</strong> :
-- <strong>Boulders ($300\sim1200\,\mu\text{m}$)</strong> : Particules volumineuses à cellules intactes, gouvernées par la diffusion interne.
-- <strong>Fines ($< 100\,\mu\text{m}$)</strong> : Débris de parois cellulaires sans résistance interne, immédiatement solubilisés.
+$$\text{Acide pectique}\xrightarrow{\text{PG}}\text{chaînes de galacturonane plus courtes (plus solubles)}$$
 
-Le flux d'eau chaude à travers la galette est décrit par la <strong>loi de Darcy</strong> :
+Les micro-organismes, les durées et le profil en tasse varient selon les producteurs et les lots ; les espèces et arômes cités sont des exemples, non des caractéristiques garanties de tout café lavé.
 
-$$Q = \frac{-k_p A}{\mu} \frac{\Delta P}{L}$$
+#### 2.2 Procédé naturel : séchage et transferts de matière
 
-La perméabilité $k_p$ est reliée à la porosité par l'<strong>équation de Kozeny-Carman</strong> :
+Dans le procédé naturel, les cerises sèchent avec leur pulpe avant le retrait des graines. La vitesse de séchage dépend du climat, de l’épaisseur des couches, de la ventilation et du brassage. De l’eau et des substances solubles peuvent migrer dans le fruit, tandis que des micro-organismes transforment certains substrats. L’ampleur de ces phénomènes varie ; le procédé ne garantit pas à lui seul un goût fruité ni un corps particulier.
 
-$$k_p = \frac{\epsilon^3}{K_{\text{CK}} S_v^2 (1 - \epsilon)^2}$$
+#### 2.3 Fermentation anaérobie contrôlée
 
-En extraction espresso sous 9 bars, des hétérogénéités de tassement créent un <strong>phénomène de cheminement préférentiel (Channeling)</strong>, provoquant simultanément une sur-extraction locale amère et une sous-extraction globale acide et aqueuse.
+Dans une cuve fermée, les échanges d’oxygène sont limités. Levures et bactéries peuvent transformer les sucres en acides et en composés volatils. La formation de lactate à partir du glucose peut être représentée de façon simplifiée :
 
----
+$$\text{C}_6\text{H}_{12}\text{O}_6\xrightarrow{\text{glycolyse}}2\,\text{CH}_3\text{COCOO}^-+2\,\text{H}^+\xrightarrow{\text{LDH}}2\,\text{CH}_3\text{CH(OH)COO}^-\quad(\text{lactate})$$
 
-### 6. Cinétique d'Extraction, TDS et Gold Cup SCA
+Cette équation illustre une voie et ne décrit pas toutes les fermentations. La température, la durée, le pH, l’hygiène, la gestion de l’oxygène et la matière première influencent le résultat ; une fermentation anaérobie ne garantit pas des arômes précis.
 
-La diffusion du soluté obéit à la <strong>seconde loi de Fick</strong> :
-
-$$\frac{\partial C}{\partial t} = D_{\text{eff}} \left( \frac{\partial^2 C}{\partial r^2} + \frac{2}{r} \frac{\partial C}{\partial r} \right)$$
-
-Selon la relation de Stokes-Einstein, les molécules de faible rayon hydrodynamique s'éluent en premier :
-1. <strong>0–30 s</strong> : Acides organiques (malique, citrique), sucres simples, caféine.
-2. <strong>30–90 s</strong> : Pyrazines, furanes, lactones de CGA (équilibre aromatique idéal).
-3. <strong>>90 s</strong> : Phénylindanes, macromolécules phénoliques (sécheresse et amertume).
-
-- <strong>TDS (Total Dissolved Solids)</strong> : Concentration massique des solides dissous (1,15–1,45% en filtration douce, 8,0–12,0% en espresso).
-- <strong>Rendement d'extraction (Extraction Yield - EY)</strong> :
-  $$\text{EY} = \frac{M_{\text{beverage}} \times \text{TDS}}{M_{\text{dose}}} \times 100 \quad [\%]$$
-  Norme SCA Gold Cup : <strong>18,0% à 22,0%</strong>.
+```mermaid
+flowchart LR
+ A[Sucres et autres substrats] --> B[Activité microbienne]
+ B --> C[Acides et composés volatils]
+ B --> D[Variations de chaleur, de pH et de gaz]
+ C --> E[Séchage et évolution du grain]
+ D --> E
+```
 
 ---
 
-### 7. Chimie de l'Eau et Neurophysiologie Sensorielle
+### 3. Ingénierie de la torréfaction et transfert thermique
 
-1. <strong>Cations Minéraux</strong> :
-   - $\text{Mg}^{2+}$ : Rayon compact (72 pm), forte densité de charge ; chélate puissamment les molécules aromatiques oxygénées et les acides de fruits.
-   - $\text{Ca}^{2+}$ : Coordination équilibrée, favorise la texture crémeuse mais précipite en tartre.
-2. <strong>Tampon Bicarbonate</strong> :
-   $$\text{HCO}_3^- + \text{H}_3\text{O}^+ \rightleftharpoons \text{H}_2\text{CO}_3 + \text{H}_2\text{O} \rightleftharpoons 2\,\text{H}_2\text{O} + \text{CO}_2 \uparrow$$
-   Une alcalinité $>80\text{ mg/L}$ étouffe l'acidité (tasse terne) ; une alcalinité $<20\text{ mg/L}$ produit une acidité vinaigrée agressive.
-3. <strong>Voie Rétronasale</strong> : Le 2-furfurylthiol confère l'arôme caractéristique du café fraîchement infusé. Lors de la déglutition, le liquide réchauffé à 37°C libère ses composés volatils vers l'épithélium olfactif, où le cortex orbitofrontal intègre goût et odorat pour forger la perception globale de la flaveur.
+#### 3.1 Modes de transfert de chaleur
+
+Pendant la torréfaction, la chaleur atteint le grain par contact, convection et rayonnement. Un bilan simplifié s’écrit :
+
+$$\dot{Q}_{\text{total}}=\dot{Q}_{\text{conduction}}+\dot{Q}_{\text{convection}}+\dot{Q}_{\text{rayonnement}}$$
+
+$$\dot{Q}_{\text{conduction}}=h_{\text{contact}}A_{\text{contact}}(T_{\text{tambour}}-T_{\text{grain}})$$
+
+$$\dot{Q}_{\text{convection}}=h_{\text{convection}}A_{\text{grain}}(T_{\text{air}}-T_{\text{grain}})$$
+
+$$\dot{Q}_{\text{rayonnement}}=\sigma\epsilon_{\text{grain}}A_{\text{grain}}(T_{\text{paroi}}^4-T_{\text{grain}}^4)$$
+
+La part relative de chaque mode dépend du torréfacteur, de la circulation d’air, de la taille du lot et de la méthode de mesure.
+
+#### 3.2 Conduction interne et premier crack
+
+Une approximation sphérique simplifiée du transfert radial de chaleur dans le grain est :
+
+$$\rho(t)c_p(T)\frac{\partial T}{\partial t}=\frac{1}{r^2}\frac{\partial}{\partial r}\left(k(T)r^2\frac{\partial T}{\partial r}\right)+\dot{q}_{\text{réaction}}(T)$$
+
+Pendant la torréfaction, le grain perd de l’eau, produit des gaz et voit sa structure poreuse évoluer. L’assouplissement de la paroi cellulaire est parfois décrit par une transition vitreuse ; sa température dépend toutefois de l’humidité, de la composition et de la méthode de mesure. Le premier crack désigne des événements sonores associés à des changements structurels ; leur température et leur moment varient selon les grains et les torréfacteurs. [Étude de la porosité et des propriétés thermophysiques du café pendant la torréfaction](https://doi.org/10.1016/j.jfoodeng.2024.112096).
+
+#### 3.3 RoR et DTR
+
+Le **Rate of Rise (RoR)** décrit la dérivée temporelle d’une température mesurée :
+
+$$\text{RoR}=\frac{\mathrm{d}T_b}{\mathrm{d}t}\quad[ ^\circ\mathrm{C/min}]$$
+
+Le **Development Time Ratio (DTR)** est la part du temps total de torréfaction qui suit le premier crack :
+
+$$\text{DTR}=\frac{t_{\text{total}}-t_{\text{premier crack}}}{t_{\text{total}}}\times100\quad[\%]$$
+
+Ces indicateurs servent à décrire et comparer des profils ; aucun ne prédit à lui seul la qualité sensorielle.
+
+```mermaid
+flowchart LR
+ A[Perte d’humidité] --> B[Réactions et changements structurels]
+ B --> C[Premier crack : événements sonores]
+ C --> D[Développement jusqu’à la sortie]
+ D --> E[Résultat lié aussi au grain et au profil]
+```
+
+---
+
+### 4. Réactions chimiques pendant la torréfaction
+
+#### 4.1 Réaction de Maillard et dégradation de Strecker
+
+La réaction de Maillard implique des sucres réducteurs et des composés aminés. La dégradation de Strecker peut former des aldéhydes à partir d’acides aminés. L’équation suivante est schématique et ne constitue pas un bilan complet :
+
+$$\text{R-CH(NH}_2\text{)COOH}+\text{R'-CO-CO-R''}\longrightarrow\text{R-CHO}+\text{CO}_2+\text{R-CH(NH}_2\text{)-CO-R''}$$
+
+Les produits dépendent des précurseurs, du temps, de la température et de l’activité de l’eau.
+
+#### 4.2 Caramélisation et transformations des sucres
+
+À température élevée, les sucres subissent diverses transformations thermiques. Les produits dépendent du temps, de la température, de l’eau disponible et de la matrice du grain. Les arômes de caramel ne s’expliquent pas par une seule molécule ni par une température fixe.
+
+#### 4.3 Acides chlorogéniques et amertume
+
+Les acides chlorogéniques se transforment pendant la torréfaction et peuvent former des lactones et d’autres produits de dégradation. Ils contribuent à l’amertume, mais celle-ci et l’astringence ont plusieurs origines. Les plages de température parfois associées à ces transformations sont approximatives et varient selon le café et le profil ; ce ne sont pas des seuils universels.
+
+```mermaid
+flowchart TD
+ A[Sucres et composés aminés] --> B[Réactions de Maillard et de Strecker]
+ C[Sucres] --> D[Caramélisation et dégradation]
+ E[Acides chlorogéniques] --> F[Lactones et autres produits]
+ B --> G[Profil complexe d’arômes et de saveurs]
+ D --> G
+ F --> G
+```
+
+---
+
+### 5. Mouture et écoulement en milieu poreux
+
+#### 5.1 Distribution granulométrique
+
+La mouture produit des particules de tailles variées. Les particules fines ont une surface spécifique plus grande ; les particules grossières présentent d’autres distances de transport. La distribution dépend du moulin, de son réglage, du grain et de la mesure : elle n’est pas toujours bimodale.
+
+```mermaid
+flowchart LR
+ A[Grain de café] --> B[Mouture]
+ B --> C[Grosses particules : trajets plus longs]
+ B --> D[Particules fines : surface spécifique accrue]
+ C --> E[Extraction dans le même lit]
+ D --> E
+```
+
+#### 5.2 Loi de Darcy et relation de Kozeny-Carman
+
+Dans des conditions simplifiées, la loi de Darcy décrit l’écoulement à travers un lit poreux :
+
+$$Q=\frac{-k_pA}{\mu}\frac{\Delta P}{L}$$
+
+Une relation idéalisée pour la perméabilité est :
+
+$$k_p=\frac{\epsilon^3}{K_{\text{CK}}S_v^2(1-\epsilon)^2}$$
+
+Un lit de café réel est hétérogène : ces équations sont des modèles et ne prédisent pas exactement chaque infusion.
+
+#### 5.3 Canaux d’écoulement et extraction inégale
+
+Des fissures, une répartition irrégulière du café ou des différences locales de densité peuvent créer des trajets de résistance hydraulique différente. Ces effets peuvent réduire l’uniformité de l’extraction ; leur ampleur dépend de la mouture, de la dose et de l’écoulement.
+
+```mermaid
+flowchart LR
+ A[Répartition irrégulière ou fissure] --> B[Résistances locales différentes]
+ B --> C[Trajets d’écoulement distincts]
+ C --> D[Contact inégal avec l’eau]
+```
+
+---
+
+### 6. Extraction et transfert de matière
+
+#### 6.1 Diffusion interne selon la deuxième loi de Fick
+
+Un modèle simplifié de diffusion radiale dans une particule sphérique est :
+
+$$\frac{\partial C}{\partial t}=D_{\text{eff}}\left(\frac{\partial^2C}{\partial r^2}+\frac{2}{r}\frac{\partial C}{\partial r}\right)$$
+
+La diffusivité effective peut regrouper porosité, constrictivité et tortuosité du trajet :
+
+$$D_{\text{eff}}=D_0\frac{\epsilon_pK_c}{\tau}$$
+
+Pour les solutions diluées, la relation de Stokes-Einstein décrit la dépendance de la diffusion à la température, à la viscosité et à la taille hydrodynamique :
+
+$$D_0=\frac{k_BT}{6\pi\mu r_H}$$
+
+Ces modèles simplifient la structure du grain et la composition évolutive de la boisson.
+
+#### 6.2 Cinétique des composés extraits
+
+La solubilité, la taille moléculaire, la température, l’écoulement et la structure des particules influencent le passage des composés dans la boisson. Il n’existe pas de séquence temporelle stricte qui prédise le résultat sensoriel de chaque infusion.
+
+```mermaid
+flowchart LR
+ A[L’eau mouille les particules] --> B[Les substances accessibles se dissolvent]
+ B --> C[Diffusion depuis l’intérieur]
+ C --> D[Temps, température et débit modifient le profil]
+```
+
+---
+
+### 7. Mesure : TDS et rendement d’extraction
+
+#### 7.1 Solides dissous et réfractométrie
+
+Le TDS estime la proportion de matières dissoutes dans la boisson. En fraction massique, on peut l’écrire de façon simplifiée :
+
+$$\text{TDS}=\frac{M_{\text{solutés}}}{M_{\text{boisson}}}\times100\quad[\%]$$
+
+Un réfractomètre estime la concentration à partir du comportement de la lumière ; le résultat dépend de l’étalonnage et de la température de l’échantillon :
+
+$$n_{\text{liquide}}=n_{\text{prisme}}\sin\theta_c$$
+
+#### 7.2 Définition mathématique du rendement d’extraction (EY)
+
+Le rendement estime la part de la dose de café sec transférée dans la boisson sous forme de matière dissoute :
+
+$$\text{EY}=\frac{M_{\text{boisson}}\times\text{TDS}}{M_{\text{dose}}}\quad[\%]$$
+
+Les plages de référence peuvent aider à comparer des recettes, mais ne constituent ni un optimum universel ni une garantie de préférence sensorielle.
+
+```mermaid
+flowchart TD
+ A[Dose et eau] --> B[Préparer et homogénéiser l’échantillon]
+ B --> C[Mesurer le TDS avec un appareil étalonné]
+ C --> D[Calculer l’EY à partir de la masse et de la dose]
+ D --> E[Goûter le résultat selon la méthode]
+```
+
+---
+
+### 8. Chimie de l’eau et équilibre acido-basique
+
+#### 8.1 Calcium, magnésium et composés du café
+
+Les minéraux dissous peuvent influer sur les interactions et l’extraction. Leur effet dépend de la concentration, de la composition globale de l’eau, du café et de la méthode. Les règles simplifiées du type « magnésium pour l’arôme, calcium pour le corps » ne sont pas universelles.
+
+#### 8.2 Le bicarbonate comme tampon
+
+Le bicarbonate peut réagir avec les acides et atténuer les variations de pH. Un équilibre simplifié s’écrit :
+
+$$\text{HCO}_3^-+\text{H}_3\text{O}^+\rightleftharpoons\text{H}_2\text{CO}_3+\text{H}_2\text{O}\rightleftharpoons2\,\text{H}_2\text{O}+\text{CO}_2\uparrow$$
+
+L’acidité perçue dépend de l’eau, du café et de la méthode de préparation pris ensemble.
+
+#### 8.3 Recommandations historiques de la SCA sur l’eau
+
+Les recommandations publiées se rapportent à une édition donnée et ne doivent pas être présentées comme un optimum chimique intemporel. Une spécification historique de la Specialty Coffee Association of America (SCAA), publiée en 2009, indiquait un TDS de 75–250 mg/L (cible 150 mg/L), une dureté calcique de 17–85 mg/L (cible 68 mg/L), une alcalinité proche de 40 mg/L en équivalent CaCO₃ et un pH de 6,5–7,5 (cible 7,0). Il convient de consulter l’édition en vigueur avant toute application formelle. [Document historique sur l’eau, 2009](https://static1.squarespace.com/static/587af1d4db29d69a1a226b95/t/62d5e2682f806f1ecf0501d4/1658184296410/SCAE%2Bwater-standards.pdf).
+
+```mermaid
+flowchart TD
+ A[Eau de préparation] --> B[Calcium et magnésium : interactions]
+ A --> C[Bicarbonate : capacité tampon]
+ B --> D[Composition globale]
+ C --> D
+ D --> E[Extraction et perception dépendent aussi du café et de la méthode]
+```
+
+---
+
+### 9. Composés aromatiques et perception sensorielle
+
+#### 9.1 Composés volatils et seuils olfactifs
+
+L’impact olfactif dépend de la concentration, du seuil et de la matrice de mesure. Les valeurs approximatives dans l’air ci-dessous sont rapportées dans des revues ; elles peuvent varier selon la source et la méthode.
+
+| Composé | Descripteur aromatique courant | Seuil approximatif dans l’air |
+| :--- | :--- | :---: |
+| 2-furfurylthiol | café torréfié, note soufrée | 0,01–0,02 ng/L |
+| 2-éthyl-3,5-diméthylpyrazine | torréfié, fruits à coque | 0,007–0,014 ng/L |
+| 3-méthylbutanal | malté, fruité | 2–4 ng/L |
+| 4-vinylgaïacol | épicé, clou de girofle | 0,4–0,8 ng/L |
+
+Les seuils seuls ne mesurent ni la qualité globale ni la fraîcheur du café. [Revue sur les arômes du café et les seuils olfactifs](https://pmc.ncbi.nlm.nih.gov/articles/PMC8346979/). Une étude relie les changements du 2-furfurylthiol à des réactions pendant le stockage ; sa diminution n’explique pas à elle seule toutes les évolutions de fraîcheur. [Étude sur les thiols et les mélanoïdines](https://pubmed.ncbi.nlm.nih.gov/11782201/).
+
+#### 9.2 Voies orthonasale et rétronasale
+
+La perception orthonasale se produit lorsqu’on hume le café dans la tasse. La perception rétronasale apparaît lorsque des composés volatils passent de la bouche à la cavité nasale pendant la dégustation et la déglutition. Le cerveau intègre l’odorat, le goût et les sensations en bouche pour former l’expérience aromatique.
+
+```mermaid
+flowchart LR
+ A[Café dans la tasse] --> B[Olfaction orthonasale]
+ A --> C[Goût et sensations en bouche]
+ C --> D[Olfaction rétronasale pendant la dégustation]
+ B --> E[Intégration sensorielle]
+ D --> E
+ C --> E
+```
+
+#### 9.3 La roue des saveurs WCR/SCA
+
+La Coffee Taster's Flavor Wheel, élaborée en collaboration avec World Coffee Research et la Specialty Coffee Association en 2016, propose un vocabulaire commun pour décrire des impressions sensorielles. C’est un outil de communication et d’étalonnage, non un instrument qui mesure le goût ou transforme une impression subjective en fait chimique. [Page officielle de la roue des saveurs de la SCA](https://sca.coffee/store/flavor-wheel).
+
+---
+
+### 10. Conclusion : l’interaction de la physique et de la chimie
+
+Les caractéristiques d’une tasse résultent de processus biologiques, microbiens, thermiques, chimiques et sensoriels qui interagissent. Les équations et les mesures décrivent certains mécanismes, mais ne remplacent ni la diversité des cafés ni la dégustation et les préférences de chacun.
+
+## Références et lectures complémentaires
+
+- [Composition du café vert et différences entre variétés](https://www.mdpi.com/2078-1547/7/2/19)
+- [Revue sur la fermentation et les micro-organismes du café](https://doi.org/10.1016/J.AFRES.2022.100253)
+- [Évolution des acides chlorogéniques pendant la torréfaction](https://pubs.acs.org/doi/10.1021/jf102110u)
+- [Modèle d’extraction du café, University of California, Davis](https://escholarship.org/uc/item/8cd8n7j8)
+- [Porosité et propriétés thermophysiques pendant la torréfaction](https://doi.org/10.1016/j.jfoodeng.2024.112096)

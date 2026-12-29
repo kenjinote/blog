@@ -81,7 +81,7 @@ $$
 
 Therefore, the volume of the sphere is exactly $\frac{2}{3}$ of the volume of the circumscribed cylinder.
 
-He performed a similar calculation for the surface area. The surface area of the sphere $S_{\text{sphere}}$ and the total surface area of the cylinder $S_{\text{cylinder}}$, which combines its lateral and base areas, are as follows:
+He performed a similar calculation for the surface area. The surface area of the sphere $S_{\text{sphere}}$ and the total surface area of the cylinder $S_{\text{cylinder}}$, which combines its lateral surface and both base areas, are as follows:
 
 $$
 S_{\text{sphere}} = 4\pi r^2

@@ -86,6 +86,6 @@ Furthermore, the existence of AOSP nurtures the custom ROM community (such as Li
 
 ## Conclusion
 
-Placing the HAL, which absorbs hardware differences, on top of the robust foundation of the Linux kernel, and further providing the best performance for applications through the ever-evolving ART. The Android architecture can be said to be a masterpiece of modern software engineering, refined to extract maximum efficiency within the harsh constraints of mobile devices.
+Android’s architecture places the HAL, which absorbs hardware differences, on top of the robust Linux kernel and relies on the evolving ART to provide strong application performance. It is a product of modern software engineering, refined to extract maximum efficiency under the demanding constraints of mobile devices.
 
 By understanding this beautifully layered structure (stack) of technologies, from the Linux kernel managing processes deep within the OS, to the app UIs responding instantly to our fingertip taps, your daily smartphone experience should become even more fascinating.

@@ -23,7 +23,7 @@ No entanto, há uma lei absoluta inevitável ao projetar sistemas distribuídos.
 
 ## 1. História e Contexto do Teorema CAP
 
-O Teorema CAP foi proposto no ano 2000 na conferência ACM PODC (Principles of Distributed Computing) pelo cientista da computação da Universidade da Califórnia, Berkeley, Eric Brewer. Inicialmente, foi apresentado como uma "Conjectura (Conjecture)" baseada em empirismo, mas em 2002, foi provado matematicamente por Seth Gilbert e Nancy Lynch do Instituto de Tecnologia de Massachusetts (MIT), e oficialmente estabelecido como um "Teorema (Theorem)".
+O Teorema CAP foi proposto no ano 2000 na conferência ACM PODC (Principles of Distributed Computing) pelo cientista da computação da Universidade da Califórnia, Berkeley, Eric Brewer. Inicialmente, foi apresentado como uma conjetura (Conjecture) baseada na observação, mas em 2002, foi provado matematicamente por Seth Gilbert e Nancy Lynch do Instituto de Tecnologia de Massachusetts (MIT), e oficialmente estabelecido como um "Teorema (Theorem)".
 
 O contexto no qual Brewer propôs este teorema foi a propagação explosiva da internet desde o final dos anos 1990. Os arquitetos da época tentaram manter as **propriedades [ACID](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/)** (Atomicidade, Consistência, Isolamento, Durabilidade) possuídas pelos bancos de dados relacionais tradicionais operando em um único nó ([RDBMS](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/)) num ambiente distribuído. No entanto, tornou-se claro que em um ambiente onde os nós estão geograficamente dispersos e ocorrem diariamente atrasos de rede e falhas, é quase impossível dimensionar o sistema mantendo completamente as propriedades ACID.
 
@@ -90,7 +90,7 @@ Se o Node 2 retornar `0` , uma resposta normal é dada ao cliente e a **Disponib
 
 ---
 
-Como tal, num contexto em que ocorre o constrangimento físico de divisão de rede (P), verifica-se que o sistema deve, como necessidade lógica, **sacrificar a Consistência (C) ou a Disponibilidade (A)** . Este é o núcleo do Teorema CAP.
+Como tal, num contexto em que ocorre o limitação imposta por uma partição da rede (P), verifica-se que o sistema deve, por necessidade lógica, **sacrificar a Consistência (C) ou a Disponibilidade (A)** . Este é o núcleo do Teorema CAP.
 
 ```mermaid
 flowchart TD
@@ -105,7 +105,7 @@ flowchart TD
     end
 ```
 
-O termo "Sistema CA (sistema que atinge consistência e disponibilidade, mas não tem tolerância a partição)" é frequentemente usado, mas refere-se aos [RDBMS](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/) tradicionais operando num único nó. Como não há colaboração entre nós através de uma rede, o conceito de divisão de rede nem mesmo surge em primeiro lugar. Portanto, **num sistema distribuído real, a opção CA não existe e, na prática, é uma escolha entre CP ou AP**.
+O termo "Sistema CA (sistema que atinge consistência e disponibilidade, mas não tem tolerância a partição)" é frequentemente usado, mas refere-se aos [RDBMS](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/) tradicionais operando num único nó. Como não há colaboração entre nós através de uma rede, o conceito de divisão de rede nem mesmo surge em primeiro lugar. Portanto, **num verdadeiro sistema distribuído, a opção CA não existe e, na prática, é uma escolha entre CP ou AP**.
 
 ## 4. Exemplos Reais e Comportamento Detalhado de Sistemas CP e AP
 
@@ -199,9 +199,9 @@ sequenceDiagram
     Note over NodeB: "Dados são sincronizados para V=1"
 ```
 
-Suponha que ocorra uma divisão de rede e que o Node A e o Node B não consigam comunicar. Com as coisas neste estado, se o cliente fizer uma gravação no Node A, o Node A apenas gravará os dados em seu disco local (dependendo de sua configuração do nível de consistência) e retornará imediatamente "Write Successful" ao cliente (alta disponibilidade). A replicação para o Node B falha, mas o Node A lembra temporariamente este fato (Hinted Handoff).
+Suponha que ocorra uma divisão de rede e que o Node A e o Node B não consigam comunicar. Com as coisas neste estado, se o cliente fizer uma gravação no Node A, o Node A apenas gravará os dados em seu disco local (dependendo de sua configuração do nível de consistência) e retornará imediatamente "Write Successful" ao cliente (alta disponibilidade). A replicação para o Node B falha, mas o Node A regista temporariamente esse facto (Hinted Handoff).
 
-Imediatamente após, quando outro cliente ler os dados do Node B, o Node B retornará placidamente os dados antigos que tem, uma vez que ainda não recebeu a atualização mais recente que teve lugar no Node A. Esse é o **estado de consistência sacrificada**.
+Imediatamente após, quando outro cliente ler os dados do Node B, o Node B devolverá normalmente os dados desatualizados que tem, uma vez que ainda não recebeu a atualização mais recente que teve lugar no Node A. Esse é o **estado de consistência sacrificada**.
 
 No entanto, quando a rede é recuperada, o Node A envia os dados de atualização que reteve para o Node B e os dados são sincronizados em segundo plano. Isso é chamado de **Consistência Eventual (Eventual Consistency)**.
 
@@ -221,7 +221,7 @@ Durante uma divisão da rede, ou quando os atrasos da rede fazem com que atualiz
     *Desvantagens*: Risco de substituição indesejada de dados devido à diferença de relógio (Clock Skew) entre os clientes e você deve tolerar que uma atualização seja totalmente perdida (descartada).
 
 2.  **Relógios Vetoriais (Vector Clocks):**
-    O histórico de atualizações (informação de versão) para cada nó é armazenado num formato de lista e o relacionamento causal (Causality) da atualização é rigorosamente verificado. Quando o sistema detecta um conflito que não pode ser resolvido automaticamente (atualizações completamente síncronas sem relacionamento causal), o sistema não substitui os dados arbitrariamente, mas **mantém em vez disso as várias versões conflitantes (Siblings) exatamente como estão**. Em seguida, da próxima vez que um cliente ler os dados, todas essas versões conflitantes são retornadas e a **lógica do aplicativo (ou um usuário humano) fica encarregue da resolução do conflito (Merge)**. Este é um método poderoso, adotado pelo Amazon Dynamo e outros.
+    O histórico de atualizações (informação de versão) para cada nó é armazenado num formato de lista e o relacionamento causal (Causality) da atualização é rigorosamente verificado. Quando o sistema detecta um conflito que não pode ser resolvido automaticamente (atualizações simultâneas sem relação causal), o sistema não substitui os dados arbitrariamente, mas **mantém em vez disso as várias versões conflitantes (Siblings) exatamente como estão**. Em seguida, da próxima vez que um cliente ler os dados, todas essas versões conflitantes são retornadas e a **lógica do aplicativo (ou um usuário humano) fica encarregue da resolução do conflito (Merge)**. Este é um método poderoso, adotado pelo Amazon Dynamo e outros.
     *Vantagens*: Pode evitar a perda de dados.
     *Desvantagens*: A implementação por parte da aplicação é complexa.
 
@@ -288,85 +288,85 @@ def resolve_conflict(conflicting_carts):
             merged_cart.add(item)
     return list(merged_cart)
 ```
-Como tal, pela vantagem da alta disponibilidade alcançada pela escolha de um sistema AP, o desenvolvedor arca com a responsabilidade de implementar adequadamente a "Tentativa de processamento", "Bloqueio otimista (Optimistic Locking)" e "Resolução de conflitos baseada na lógica de negócios (Merge)" no código da aplicação.
+Como tal, pela vantagem da alta disponibilidade alcançada pela escolha de um sistema AP, o desenvolvedor arca com a responsabilidade de implementar adequadamente a "Tratamento de novas tentativas", "Bloqueio otimista (Optimistic Locking)" e "Resolução de conflitos baseada na lógica de negócios (Merge)" no código da aplicação.
 
-## 6. De CAP a PACELC: Trade-off em Tempos Normais
+## 6. De CAP a PACELC: o compromisso em condições normais
 
-O Teorema CAP define como um sistema deve se comportar numa situação "extrema" quando "ocorre uma divisão de rede (Partition)". No entanto, ao operar um sistema de fato, nem sempre o particionamento completo da rede ocorre a cada momento (ainda que seja um risco a esperar).
+O Teorema CAP descreve como um sistema se comporta em situações anómalas, quando ocorre uma **partição da rede**. Na operação quotidiana, porém, uma interrupção total da comunicação entre nós não está sempre a acontecer, embora seja um risco que tenha de ser considerado.
 
-Por isso, o **Teorema PACELC** foi proposto em 2010 por Daniel Abadi na Universidade de Yale (na época). Este é um modelo mais prático que amplia o Teorema CAP para incluir **"trade-offs sob condições normais (quando a rede funciona bem)", não apenas num momento de divisão da rede**.
+Em 2010, Daniel Abadi, então na Universidade de Yale, propôs o **Teorema PACELC**. Este modelo alarga o CAP e inclui também os compromissos assumidos em condições normais, quando a rede funciona corretamente.
 
-O **PACELC** constitui-se das iniciais a seguir:
+**PACELC** reúne as iniciais dos seguintes termos:
 
-*   Se houver um caso de **P**artition (em caso de divisão de rede),
-*   Ele escolhe entre a **A**vailability (Disponibilidade) ou **C**onsistency (Consistência) (Igual ao teorema CAP).
-*   Se não for o caso, **E**lse (no caso de momentos normais quando não for isso),
-*   Ele escolhe entre a **L**atency (Latência) ou **C**onsistency (Consistência).
+*   **P**artition: quando ocorre uma partição da rede,
+*   **A**vailability ou **C**onsistency: escolhe-se entre disponibilidade e consistência, tal como no CAP;
+*   **E**lse: nos restantes casos, isto é, em condições normais,
+*   **L**atency ou **C**onsistency: escolhe-se entre latência e consistência.
 
-Em tempos normais, tentar manter a **Consistência (C)** dos dados estritamente exige que se aguarde a conclusão da replicação (sincronização) aos vários outros nós para os pedidos de escrita antes de se retornar uma confirmação final ao cliente. O "tempo gasto à espera da comunicação na rede" se converte em overhead (sobrecarga) e o tempo de **Latência (L)** do sistema degrada (torna-se mais lento).
+Em condições normais, manter rigorosamente a **consistência (C)** pode exigir que uma escrita espere pela replicação (sincronização) em vários nós antes de confirmar a operação ao cliente. O tempo de ida e volta da comunicação entre nós acrescenta sobrecarga e aumenta a **latência (L)**.
 
-Ao contrário disso, se tenta reduzir a **Latência (L)** do sistema à sua velocidade máxima (rápida), assim que um pedido de gravação for recebido de um cliente no nó local, a resposta de sucesso será retornada de imediato. Isso gera um cenário em que a replicação para outros nós se desenrola de modo assíncrono em segundo plano. Nesse caso, a resposta é bastante rápida, mas ocorre a incongruência de dados durante um espaço de alguns milissegundos a segundos enquanto se finda o processo da replicação, perdendo-se assim a **Consistência (C)**.
+No sentido inverso, para reduzir a **latência (L)**, o sistema pode confirmar a escrita assim que o nó local a recebe e replicá-la de forma assíncrona, em segundo plano. A resposta é mais rápida, mas os dados podem divergir entre nós durante os milissegundos ou segundos necessários à replicação, reduzindo a **consistência (C)**.
 
-Se categorizarmos as bases de dados distribuídas atuais através do Teorema PACELC, veremos 4 configurações:
+O Teorema PACELC permite agrupar as bases de dados distribuídas atuais em quatro padrões:
 
-1.  **PC/EC (Prioridade à consistência em caso de divisão, bem como em tempos normais):**
-    Ex.: VoltDB, CockroachDB. Garante uma forte consistência ([ACID](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/)) sob qualquer situação. No entanto, por causa disso, em qualquer momento (até tempos normais), as transmissões de sincronização entre os nós se mostram requeridas e têm forte interferência sobre a latência; logo, os desempenhos podem cair num cenário onde ocorrem grandes retardos da rede, tais como as regiões múltiplas (multi-region).
-2.  **PC/EL (Prioridade à consistência num momento de divisão e à latência no momento normal):**
-    Ex.: [MongoDB](https://kenji.blog/pt/p/nosql-database-selection-kvs-document-graph-wide-column/) (por padrão), Replicação Assíncrona no MySQL. Perante anomalias, como durante partições, previnem os dados corrompidos (split-brain) mesmo que ao custo de desligar o sistema, todavia, quando tudo está regular (tempos normais), focam muito mais as velocidades (escritas/leituras) permitindo a entrega, mesmo que tardia (dados antigos lidos na hora).
-3.  **PA/EL (Prioridade à disponibilidade no caso de divisão, de igual modo à latência perante horas normais):**
-    Ex.: [Cassandra](https://kenji.blog/pt/p/nosql-database-selection-kvs-document-graph-wide-column/), Amazon DynamoDB, Riak. Arquiteturas com vista a um grande scale out/alta resiliência perante interrupções e com a promessa para não derrubarem o sistema ao tempo que miram a velocidade com latência no mínimo. Adotam a abordagem onde a consistência de forma totalitária tem lugar eventual (consistência eventual).
-4.  **PA/EC (Prioridade da disponibilidade num instante de divisão; e prioridade da consistência aos tempos normais):**
-    Quase nenhum sistema de banco de dados no mundo real implementaria essa categoria, uma vez que seria uma arquitetura desregulada (de concepção que visa funcionar sempre perante tempos incomuns às custas de manter as incongruências ativas enquanto penaliza a latência perante os estados normais, unicamente para forçar coerências nesses momentos tranquilos).
+1.  **PC/EC (consistência durante uma partição e também em condições normais):**
+    Exemplos: VoltDB e CockroachDB. Procuram garantir uma consistência forte, incluindo as propriedades ACID. Como exigem comunicação síncrona entre nós mesmo em condições normais, são sensíveis à latência da rede e podem perder desempenho em ambientes com grandes atrasos, como implantações em várias regiões.
+2.  **PC/EL (consistência durante uma partição; latência em condições normais):**
+    Exemplos: [MongoDB](https://kenji.blog/pt/p/nosql-database-selection-kvs-document-graph-wide-column/) na configuração predefinida e replicação assíncrona do MySQL. Perante uma falha, podem interromper operações para evitar inconsistências como split-brain. Em condições normais, privilegiam o desempenho e aceitam que atrasos na replicação possam, temporariamente, expor dados desatualizados.
+3.  **PA/EL (disponibilidade durante uma partição e latência em condições normais):**
+    Exemplos: [Cassandra](https://kenji.blog/pt/p/nosql-database-selection-kvs-document-graph-wide-column/), Amazon DynamoDB e Riak. Procuram continuar a responder e reduzir a latência, aceitando a consistência eventual. São arquiteturas orientadas para escalabilidade horizontal e elevada disponibilidade.
+4.  **PA/EC (disponibilidade durante uma partição; consistência em condições normais):**
+    Esta combinação manteria o sistema ativo durante uma partição, mesmo com dados inconsistentes, mas sacrificaria latência em condições normais para preservar a consistência. Por esse motivo, é pouco comum em bases de dados de uso prático.
 
-## 7. Afinação das Consistências (Tunable Consistency) perante a Época Moderna de Bancos de Dados
+## 7. Ajustar a consistência em bases de dados modernas (Tunable Consistency)
 
-O material discutido talvez crie a noção que "todos os componentes se dividem seletivamente nos ramos inflexíveis: ou CP, ou AP", porém a esmagadora parte das estruturas de dados [NoSQL](https://kenji.blog/pt/p/nosql-database-selection-kvs-document-graph-wide-column/) sofisticadas atuais (Cassandra, DynamoDB, Cosmos DB, entre outras), oferecem uma **função de "nível em consistência (Tunable Consistency)" ajustável (parametrizada) e adaptada quer por inquéritos das sessões, como por cada requisição singular**.
+A explicação anterior pode dar a impressão de que cada produto de base de dados é sempre CP ou AP. No entanto, muitas bases de dados NoSQL modernas, como Cassandra, DynamoDB e Cosmos DB, permitem aos programadores configurar o **nível de consistência** por consulta ou por sessão. Esta funcionalidade é conhecida como **Tunable Consistency**.
 
-### 7.1. O Controle Empregando a Fórmula de Quorum
+### 7.1. Controlar a consistência com Quorum
 
-Para o Cassandra, a coerência das remessas mantém uma métrica de equilíbrio face as seguintes bases descritivas:
+No Cassandra, por exemplo, a consistência depende do equilíbrio entre estas variáveis:
 
-*   **N:** A quantia total do acervo para onde os arquivos irão (Replication Factor)
-*   **W:** Em caso de escrever, reflete a quantidade nos números do total de nós (Write Consistency Level) em termos de receção à notificação completa e síncrona
-*   **R:** Caso queira ler algo, é quantitativo no qual são as consultas aos votos maioritários exigidos (Read Consistency Level)
+*   **N:** número total de nós de réplica que armazenam os dados (Replication Factor);
+*   **W:** número de nós cuja confirmação de escrita síncrona é aguardada (Write Consistency Level);
+*   **R:** número de nós consultados durante uma leitura (Read Consistency Level).
 
-Ao fixar esse grupo respeitando as exigências presentes num cômputo que virá a seguir, a classe escolhida perante a leitura (R) albergará irrefutavelmente o grupo contendo as anotações do sistema no nódulo referente a nova re-avaliação/gravação da informação nova (W); deste meio, se cria assim **Consistência Forte (Strong Consistency)** assegurada.
+Se a configuração satisfizer a condição abaixo, o conjunto de nós consultados para a leitura (R) terá pelo menos um nó que recebeu a escrita mais recente (W), garantindo **consistência forte (Strong Consistency)**:
 
 `W + R > N`
 
-**Modelos das Modificações/Aplicações Ajustadas:**
+**Exemplos de configuração:**
 
-*   **Elevado Enfoque rumo a Rigorosa Coerência (Quorum Read/Write):** `W = Quorum`, `R = Quorum`
-    (Por exemplo, N=3, W=2 e R=2 a partir de cenários constituídos a três nodos. Requer a validação/resolução mútua de metade e da subsequente parte nas operações da leitura ou escrita. Oferece a resposta que detém o elemento das novidades, entretanto, apresenta-se com latências moderadas.)
-*   **Velocidade Direcionada ao Tempo na Hora em que Decorre Uma Modificação/Redigir (Abordagens AP para a Consistência Eventual):** `W = 1`, `R = All`
-    (Possibilita uma incrível fluidez para os registros devido à terminação na ação após a simples inclusão singular na porta inicial. Para rever essas novidades será exigida a leitura profunda pelo conjunto dos servidores totais - devido à necessidade para aferir com exatidão a estampa de tempo, então, o decorrer de resgate leva tempos prolongados.)
-*   **Abordagem que Privilegia Leitura Veloz e Exata do Tempo (Abordagem tipo AP para a Consistência Eventual):** `W = All`, `R = 1`
-    (Tem as esperas com as escritas demoradas por estarem em repouso até ao término na total submissão nas plataformas de armazenamento - por contraste, o pedido singular torna-se tão incrivelmente breve no futuro dado que de onde vier a chamada é garantia firme à exatidão presente, garantindo a sua imensa rapidez ao ler.)
-*   **Tolerância Extrema Relativamente as Preocupações da Perda com Latência Minuciosa (PA/EL):** `W = 1`, `R = 1`
-    (Emprega-se a limitação circunscrita até ao mais próximo recetor no que é tangível com as transações na ação inicial. Resultando na vertente da mais notória celeridade ou de onde menos existem as faltas de funções - não obstante, gera margens altamente grandes na captura/encontro dos registos em falta de sincronização.)
+*   **Priorizar consistência forte (leituras e escritas Quorum):** `W = Quorum`, `R = Quorum`
+    (Num conjunto de três nós, por exemplo, N=3, W=2 e R=2. A leitura e a escrita aguardam a resposta da maioria dos nós. A leitura obtém os dados mais recentes, com latência moderada.)
+*   **Priorizar a latência de escrita (abordagem AP, consistência eventual):** `W = 1`, `R = All`
+    (A escrita termina assim que um nó a aceita, pelo que é rápida. A leitura consulta todos os nós para identificar o valor mais recente e, por isso, pode ser mais lenta.)
+*   **Priorizar a latência de leitura (abordagem AP, consistência eventual):** `W = All`, `R = 1`
+    (A escrita espera por todos os nós e é mais lenta. A leitura consulta apenas um nó e é rápida; a afirmação de que esse nó tem sempre os dados mais recentes depende da configuração e do funcionamento do sistema.)
+*   **Priorizar ao máximo a disponibilidade e a latência (PA/EL):** `W = 1`, `R = 1`
+    (Tanto a escrita como a leitura terminam num único nó, idealmente o mais próximo. As operações são rápidas e o sistema pode continuar a responder mesmo com falhas noutros nós, mas aumenta a probabilidade de uma leitura devolver dados desatualizados.)
 
-Perante isto, o que está na arquitetura global por parte do construtor de modo algum acaba estático - perante estas formulações das obrigações (onde impera as restrições da organização de capital/negócios) são moldados, dinamicamente, valores atribuídos nos conjuntos base de W ou R. Por outras palavras "Para assuntos ligados às faturas monetárias se torna indissociável que impere Consistência Forte (W=Quorum, R=Quorum)" – pelo inverso – "É preferível um enfoque à rapidez para as gravações das métricas de interações com os perfis do Website devido as quebras destas tolerarem pequenos limites do extravio (W=1)". Graças aos domínios nestes atributos de natureza similar incluídos neste único leque com a constelação destes aglomerados de serviços interligados com base nestas finalidades aos volumes recebidos/inseridos, o utilizador manuseia, isoladamente, os **deslizadores referentes no equilíbrio e de acordo no trade-off na fórmula CAP/PACELC**.
+Assim, em vez de fixarem uma única configuração para todo o sistema, os programadores ajustam W e R de acordo com os requisitos de negócio. Por exemplo, podem exigir consistência forte para dados de faturação (`W=Quorum`, `R=Quorum`) e privilegiar a velocidade de escrita para registos de acesso a um site (`W=1`). O equilíbrio entre os compromissos do CAP/PACELC pode variar consoante o tipo de dados, dentro do mesmo cluster.
 
-### 7.2. Teria a Entidade Google Cloud Spanner Arruinado os Fundamentos Envoltos no Teorema CAP?
+### 7.2. O Google Cloud Spanner contrariou o Teorema CAP?
 
-Nas discussões mais habituais tem havido opiniões apontando como "a estrutura que dita o Google Cloud Spanner apresenta índices altíssimos referentes à prontidão ao disponibilizar acessibilidades acompanhado ao suporte total na Consistência Exterior/Generalista Global (External Consistency) por intermédio das operações transfronteiriças contornando assim a regra contida com base nos veredictos de CAP".
+Por vezes afirma-se que o Google Cloud Spanner superou o Teorema CAP porque oferece elevada disponibilidade e consistência forte à escala global (External Consistency).
 
-Pela contraposição a estas vozes e no entanto com referências feitas às declarações em artigos das teses pertencentes com autoridade às observações realizadas - neste sentido, na essência pela pena de Eric Brewer (o autor): **"O Spanner nunca ignorou (não rompeu) em sua premissa e/ou quebrou nada relativo na sua regra contida perante a premissa de que o mesmo seja um CP"**
+No entanto, como o próprio Eric Brewer, um dos criadores do Spanner, explicou em trabalhos sobre o tema, o Spanner não contraria o Teorema CAP: em sentido rigoroso, é classificado como um sistema **CP**.
 
-No que reside em relação às coisas surpreendentes ao projeto (no Spanner) está um serviço base material do suporte estrutural referenciado nas configurações na **TrueTime API** – mescla-se pelo meio relógios de dimensão/suporte que incluem uma cronologia atómica com rastreio de natureza GPS de onde limita-se "incertezas provenientes no âmbito relativas às medições cronológicas (Clock Uncertainty)", mantendo a restrição dentro desta globalizada arquitetura abaixo na classe equivalente ao teto contido à tolerância do simples milissegundo de diferença. Perante a adoção de um recurso exato sobre dimensões internacionais na gestão de fluxos desta escala espalhados ao redor da Terra é admissível estipular sem as discrepâncias às etapas sucessoras destas ações (Transações).
+A inovação do Spanner está na infraestrutura com suporte de hardware da **TrueTime API**, que combina GPS e relógios atómicos para limitar rigorosamente a incerteza temporal (Clock Uncertainty) em todo o sistema distribuído. Isso permite determinar corretamente a ordem das transações entre nós distribuídos globalmente.
 
-Este programa pertencente à Google trabalha no plano reservado duma formidável armadura isolada à prova para que ocorra acidentes no ambiente real onde resvalam a probabilidade e ao mesmo com restrições perto na escala ao redor para que se limite e chegue à quase total supressão nula num caso relativo à hipótese associada à "divisão (P) das linhas implicando e abdicando-se em nome na perda das disponibilidades (A)" (atingiu-se resiliências até cinco algarismos compostos unicamente com 9 perante as pontuações e métricas sobre a acessibilidade sem impedimentos). Pela tese em sentido conjetural perante a suposição hipotética da desativação global - as falhas em níveis generalistas e abrangências globais (desligamento extremo), este continuaria a proteger o núcleo estrutural em benefício perante a coesão/consistência originando consequentemente à desativação dos serviços na sua forma contínua acessível por retornos nos alertas contendo indicativos ao insucesso/erro (a premissa inerente em ser um CP mantém-se ilesa ao rigor inicial).
+O Spanner funciona na rede privada altamente robusta e redundante da Google, o que torna extremamente improvável uma partição que obrigue a sacrificar a disponibilidade. Essa infraestrutura permite alcançar níveis de disponibilidade muito elevados, mas não elimina o compromisso do CAP. Se ocorrer uma falha física de grande escala que divida a rede, o Spanner foi concebido para preservar a consistência, mesmo que tenha de interromper operações ou devolver erros.
 
-## 8. Perspetivas das Melhores Práticas às Escolhas Decisivas das Regras Em Sistemas Descentralizados
+## 8. Boas práticas para projetar sistemas distribuídos
 
-À elaboração na escolha por plataformas nestas distribuições que abrangem a escala descentralizada as regras no Teorema CAP ou Teorema PACELC impõem-se qual a dura constatação em que, física perante logicamente, "em todas as suas propriedades, nunca vai existir nenhuma magia perfeita à la bala-de-prata".
+O Teorema CAP e o Teorema PACELC lembram-nos de uma realidade física e lógica: não existe uma solução perfeita para todos os casos.
 
-*   A desconexão ou falhas originando fraturas na comunicação entre si (P) figuram como processos inevvestíveis que integram ao modelo das vivências das operações de ligações do mundo palpável (vida real).
-*   Se essa cisão vier a ocorrer, as hipóteses resumem-se numa de duas possibilidades excludentes: Ou defenderemos o sistema por parte que implica um grau estrito na proteção da Consistência de informações (C) encerrando assim o serviço - ou preservar a utilidade aos níveis de Disponibilidades (A) suportando pela falha/fratura dados imprecisamente ajustados num instante presente temporalmente afetado.
-*   Conforme indicações incluídas aos desígnios na lei PACELC, mesmo com momentos na plena normalidade (sem caos ou ruturas), manter-se um acréscimo rígido na subida das propriedades da consistência (C) geram perdas que sacrificarão os limites temporais de rapidez das solicitações: ao passo, as intenções a aligeirarem no plano da latência, levarão indiscutivelmente as abdicações por níveis destas coesões informativas (trade-offs implícitos sempre ativados).
+*   As partições de rede (P) são inevitáveis em redes reais.
+*   Quando ocorre uma partição, é necessário escolher entre preservar a consistência (C), podendo interromper o sistema, ou preservar a disponibilidade (A), aceitando dados temporariamente inconsistentes.
+*   Como mostra o PACELC, mesmo em condições normais há um compromisso: aumentar a consistência (C) pode aumentar a latência (L), enquanto reduzir a latência pode diminuir a consistência.
 
-Arquiteto ou analista nestas engenharias dedicadas perante software e afins são estritamente condicionados perante a evitar abordagens ligeiras escolhendo à base das razões das modas presentes pelo encanto comercial atual de onde repousam justificativas meramente balizadas em pontuações de altas métricas comparativas (referência no benchmark). Muito prioritariamente ao essencial nas elaborações: impera uma inspeção atenta naquilo no qual dita um plano em que "No limite catastrófico a uma possível peripécia perante a eventual adversidade a decorrer nos aparelhos, na infraestrutura concebida, será admissível preferir **termos corrompido algo ou se abdicam, paralisando em estado puro todas as operativas cortando pela limitação generalizada nos nossos utentes (usuários)?**".
+Arquitetos e engenheiros de software não devem escolher uma base de dados apenas por ser popular ou por obter bons resultados em benchmarks. A questão essencial é: **perante uma falha, o pior cenário para o sistema é apresentar dados inconsistentes ou ficar completamente indisponível para os utilizadores?**
 
-No caso que envereda pela ordem puramente financeira, indiscutivelmente a base das bases para uma eleição num formato CP (da mesma espécie num sistema tradicional [RDBMS](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/)) trará e conservará garantias seguras para que as forças nas coerências (Strong) operem incólumes. E, aos que preferem abordagens nas áreas do mercado nas plataformas generalizadas, num modelo de SNS (Social Network) nos quadros de expansão intercontinentais e mundiais que optam assumindo nas vertentes estruturais por modelos à margem das categorias ligadas na arquitetura AP e conformando-se às dinâmicas ao lado dessa eventual coerência/consistência de acordo na base da adoção no âmbito dos preceitos focados em manter ao máximo as disposições às resistências ligadas as imediações para respostas curtas, com um funcionamento incessante focado sem cortes ininterrupto aos níveis das 24 horas por inteiro que percorrem no decurso ao limite pleno abrangente aos 365 dias/ano.
+Para transações financeiras, deve privilegiar-se um sistema CP ou uma base de dados relacional ([RDBMS](https://kenji.blog/pt/p/rdbms-transaction-acid-isolation-level-lock/)) que assegure consistência forte. Para uma rede social global, pode fazer sentido escolher um sistema AP e aceitar consistência eventual em troca de elevada disponibilidade e baixa latência, 24 horas por dia, 365 dias por ano.
 
-A vasta escala e na grande fatia generalizada na dependência restritamente em funções alusivas das especificidades por produtos exclusivos, sem conjunções adicionadas da organização por fora (os processos no que envolve na forma a conceber pelas construções de soluções elaboradas nas programações/códigos em si), jamais terão sustentabilidades exclusivas para se agarrarem ao mesmo. É por aceitar pressupostos subjacentes no âmbito da adoção por estas engrenagens no sistema numa resposta pelo arquétipo AP em onde, nas margens conjunturais no projeto das aplicações sob as formas perante aos padrões de criação nos retornos programados ("estilo a adotar em repetição sistemática", garantias voltadas "ao foco de idempotências garantidas (evitando multiplicações por repetição num retorno)", no modelo nos acertos de eventuais reposições baseada na adoção transacional na modalidade das recuperações (Padrão Saga), incluindo os raciocínios resolutivos lógicos nos conflitos/soluções): com estes escudos e ferramentas nos disfarces na supressão nas carências nestes esquemas operacionais no controlo das incongruências com aptidão numa excelência pautando na resiliência do modelo a que chamamos por uma  **"Aptidão em estruturar de modo que opere sem catástrofe nas imperfeições na falha segura (Fail-safe)"** traduz uma das diretivas com chaves primordiais centrais face nos desígnios para gerar distribuições fiáveis nas era contemporânea dos atuais serviços globais e distribuídos atuais.
+Na maioria dos casos, não basta depender das funcionalidades da infraestrutura ou do produto de base de dados. Partindo do princípio de que a base de dados pode operar como um sistema AP, a aplicação deve compensar as suas limitações e lidar com inconsistências através de padrões como tentativas e reprocessamento, garantia de idempotência, transações de compensação (por exemplo, o padrão Saga) e resolução de conflitos. A capacidade de conceber um sistema tolerante a falhas é uma das principais condições para construir sistemas distribuídos robustos.

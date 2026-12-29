@@ -128,7 +128,7 @@ What a company can and cannot do is determined by three things: "Resources," "Pr
 ## 6. The Innovator's Dilemma in the Modern Era (AI / Web3 Era)
 
 Currently, with the rise of Generative AI (such as ChatGPT), massive tech companies like Google and Apple are said to be facing the Innovator's Dilemma.
-For example, Google has an overwhelmingly accurate search engine (the extreme of sustaining innovation) and an advertising model. Into this space comes Generative AI, which provides direct answers in a conversational format, despite sometimes suffering from hallucinations (factual errors). Because Generative AI threatens to disrupt the existing revenue model of "searching, clicking links, and viewing ads," the search giant faces a dilemma in fully transitioning to AI.
+For example, Google has an overwhelmingly accurate [search engine](/en/p/how-search-engines-work/) (the extreme of sustaining innovation) and an advertising model. Into this space comes Generative AI, which provides direct answers in a conversational format, despite sometimes suffering from hallucinations (factual errors). Because Generative AI threatens to disrupt the existing revenue model of "searching, clicking links, and viewing ads," the search giant faces a dilemma in fully transitioning to AI.
 
 In this way, in the modern era where technological evolution accelerates, the cycle of "disruption" is shorter than ever. In the software and digital realms, where physical constraints are minimal, the erosion from the low-end to the high-end can happen in years or even months, rather than decades.
 

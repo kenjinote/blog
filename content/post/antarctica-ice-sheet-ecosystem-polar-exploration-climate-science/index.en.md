@@ -20,7 +20,7 @@ math: true
 draft: false
 ---
 
-Isolated at the southernmost planetary terminus, the continent of Antarctica constitutes Earth's ultimate terrestrial frontier. Spanning approximately 14 million square kilometers—an area exceeding Europe and nearly twice the size of Australia—this colossal polar landmass is entombed beneath an ice sheet with a mean thickness of 2,160 meters and local maxima exceeding 4,800 meters. The Antarctic Ice Sheet sequesters roughly 90% of the world's solid glacial ice and 70% of its freshwater reserves. Should this cryogenic reservoir undergo complete thermal dissipation, global mean sea level would rise by approximately 58 meters, inundating every coastal metropolis on Earth.
+Isolated at the southernmost planetary terminus, the continent of Antarctica constitutes Earth's ultimate terrestrial frontier. Spanning approximately 14 million square kilometers—an area exceeding Europe and nearly twice the size of Australia—this colossal polar landmass is entombed beneath an ice sheet with a mean thickness of 2,160 meters and local maxima exceeding 4,800 meters. The Antarctic Ice Sheet sequesters roughly 90% of the world's solid glacial ice and 70% of its freshwater reserves. If this ice sheet melted completely, global mean sea level would rise by approximately 58 meters, causing widespread coastal inundation.
 
 Yet, Antarctica is far from an inert, static slab of frozen water. Internally, it behaves as a massive, non-linearly deforming non-Newtonian fluid, where gravity, basal geothermal flux, and subglacial water pressures govern continental-scale plastic creep across millennia. Hidden beneath four kilometers of overburden ice lie vast hydrological networks of subglacial lakes—isolated from the surface biosphere for millions of years—harboring bizarre, chemotrophic microbial ecosystems flourishing under pressures exceeding 40 megapascals in total darkness. Simultaneously, the frigid coastal margins act as the thermodynamic engine of the world ocean, generating Antarctic Bottom Water (AABW) that drives the global meridional overturning circulation and oxygenates the deep abyssal plains.
 
@@ -52,9 +52,9 @@ graph TD
 
 ### 1.1 The East Antarctic Ice Sheet (EAIS): The Ancient Continental Shield
 
-Occupying roughly 10 million square kilometers, the EAIS is an immense dome-shaped cratonic shield resting directly upon ancient Precambrian metamorphic and igneous crystalline continental crust. The vast majority of its underlying bedrock resides well above sea level, defining it as a <strong>terrestrial ice sheet</strong>.
+Occupying roughly 10 million square kilometers, the EAIS is an immense dome-shaped cratonic shield resting directly upon ancient Precambrian and Paleozoic crystalline continental crust. The vast majority of its underlying bedrock resides well above sea level, defining it as a <strong>terrestrial ice sheet</strong>.
 
-Its high-altitude interior plateaus—punctuated by topographic summits such as Dome A (4,093 m above sea level), Dome C (3,233 m), and Dome Fuji (3,810 m)—experience the most extreme cold on the planet, with annual mean surface temperatures descending below $-50^\circ\text{C}$ and absolute minima plunging past $-89.2^\circ\text{C}$ (recorded at Vostok Station in 1983). Mean annual accumulation is miniscule—often less than 50 mm water equivalent per year—qualifying the interior as an hyper-arid polar desert. Consequently, surface ablation is virtually non-existent, conferring extraordinary long-term thermodynamic stability. The EAIS represents approximately <strong>52.2 meters of potential global sea-level rise</strong>.
+Its high-altitude interior plateaus—punctuated by topographic summits such as Dome A (4,093 m above sea level), Dome C (3,233 m), and Dome Fuji (3,810 m)—experience the most extreme cold on the planet, with annual mean surface temperatures descending below $-50^\circ\text{C}$ and absolute minima plunging past $-89.2^\circ\text{C}$ (recorded at Vostok Station in 1983). Mean annual accumulation is miniscule—often less than 50 mm water equivalent per year—qualifying the interior as a hyper-arid polar desert. Consequently, surface ablation is virtually non-existent, conferring extraordinary long-term thermodynamic stability. The EAIS represents approximately <strong>52 meters of potential global sea-level rise</strong>.
 
 ### 1.2 The West Antarctic Ice Sheet (WAIS): The Marine Ice Vulnerability
 
@@ -72,13 +72,13 @@ To describe the motion of an ice sheet across geological epochs, glaciologists m
 
 Natural glacier ice crystallizes exclusively in the hexagonal crystal lattice known as ice Ih. Shear deformation occurs primarily via dislocation glide along parallel basal planes perpendicular to the crystallographic $c$-axis. In a bulk polycrystalline aggregate with randomly oriented grains, the empirical relationship between the strain-rate tensor $\dot{\varepsilon}_{ij}$ and the deviatoric stress tensor $\tau_{ij}$ is formulated by <strong>Glen's Flow Law</strong>:
 
-$$\dot{\varepsilon}_{ij} = A(T, P^*) \, \tau_e^{n-1} \, \tau_{ij}$$
+$$\dot{\varepsilon}_{ij} = A(T, P) \, \tau_e^{n-1} \, \tau_{ij}$$
 
 where $n$ is the creep exponent, empirically established across diverse laboratory and field experiments as $n \approx 3$ (ranging between $2.8$ and $3.2$). The scalar $\tau_e$ denotes the second invariant of the deviatoric stress tensor (the effective shear stress):
 
 $$\tau_e = \sqrt{\frac{1}{2} \sum_{i,j} \tau_{ij} \tau_{ij}}$$
 
-The rate factor $A(T, P^*)$ quantifies the mechanical softness of the ice and is governed by a temperature-dependent Arrhenius relation incorporating pressure-melting point corrections:
+The rate factor $A(T, P)$ quantifies the mechanical softness of the ice and is governed by a temperature-dependent Arrhenius relation incorporating pressure-melting point corrections:
 
 $$A(T) = A_0 \exp\left( -\frac{Q}{R T} \right)$$
 
@@ -188,7 +188,7 @@ graph TD
         ACC["Accretion Ice Layer (Refrozen Lake Water, ~215 m)"]
         LAKE["Subglacial Water Body (Length: 250 km, Depth: Up to 1,000 m)"]
         SED["Subglacial Sediment Layer (Unconsolidated Clastics)"]
-        BASE["Precambrian Continental Crystalline Basement"]
+        BASE["Precambrian and Paleozoic Continental Crystalline Basement"]
 
         ATM --- ICE
         ICE --- ACC
@@ -221,7 +221,7 @@ Metagenomic sequencing, 16S rRNA analysis, and flow cytometry performed on prist
 
 The discovery of a metabolically active biosphere sealed beneath the Antarctic ice sheet fundamentally expanded the boundaries of planetary habitability.
 
-Outer solar system moons—most prominently Jupiter's moon <strong>Europa</strong> and Saturn's moon <strong>Enceladus</strong>—possess global subsurface liquid oceans sheltered beneath outer ice shells tens of kilometers thick. The endurance of life within Lake Vostok proves that complex, self-sustaining biological communities can persist in lightless, high-pressure, oxygen-stressed subglacial environments powered purely by chemolithoautotrophy and geothermal gradients, providing an operational template for future extraterrestrial cryo-drilling missions.
+Outer solar system moons—most prominently Jupiter's moon <strong>Europa</strong> and Saturn's moon <strong>Enceladus</strong>—are thought to possess subsurface liquid oceans beneath thick ice shells. The microorganisms reported from Lake Vostok make it a useful terrestrial analogue for studying whether life could persist in dark, high-pressure subsurface environments and help inform future extraterrestrial cryo-drilling research.
 
 ---
 
@@ -325,7 +325,7 @@ Today, the Antarctic Treaty System governs the only continent on Earth legally d
 
 Deep within the Antarctic interior, successive annual snowfalls accumulate without melting. Under the relentless gravitational pressure of overlying strata, snow metamorphoses into granular firn (density $\approx 550\,\text{kg/m}^3$) and ultimately into solid, impermeable glacial ice (density $\approx 917\,\text{kg/m}^3$) at depths between 60 and 100 meters. During this transition, ambient atmospheric air is permanently trapped in closed gas bubbles (clathrate crystals at depths $>1,200\,\text{m}$).
 
-Deep ice cores extracted from Antarctica provide the <strong>only direct, empirical record of Earth's paleo-atmosphere</strong> spanning nearly one million years.
+Deep ice cores extracted from Antarctica provide direct measurements of ancient atmospheric composition spanning nearly one million years.
 
 ```mermaid
 flowchart LR

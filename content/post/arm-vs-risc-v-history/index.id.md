@@ -1,6 +1,6 @@
 ---
 title: "ARM dan RISC-V: Persaingan Baru di Industri Semikonduktor Seputar Set Instruksi"
-description: "Melintasi sejarah perusahaan Intel, AMD, Apple, dan NVIDIA. Menggali lebih dalam pertarungan arsitektur historis x86, ARM, dan RISC-V, hegemoni di pasar seluler, dampak Apple Silicon, hingga kemunculan RISC-V sebagai ISA sumber terbuka dan signifikansi geopolitik serta teknologisnya."
+description: "Artikel ini menelusuri sejarah Intel, AMD, Apple, dan NVIDIA serta persaingan arsitektur x86, ARM, dan RISC-V, termasuk dominasi ARM di pasar seluler, dampak Apple Silicon, dan arti penting RISC-V sebagai ISA sumber terbuka dalam geopolitik dan teknologi."
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -154,7 +154,7 @@ Selain itu, startup spesialis RISC-V secara bergiliran muncul seperti SiFive, An
 
 ## Bab 6: Risiko Geopolitik dan Signifikansi Strategis RISC-V
 
-### 6.1 Friksi AS-Tiongkok dan Blokade Teknologi Semikonduktor
+### 6.1 Friksi AS-Tiongkok dan Fragmentasi Rantai Pasok Semikonduktor
 
 Di balik penyebaran RISC-V yang cepat, dinamika politik internasional sangat memengaruhi, bukan hanya keunggulan teknologinya. Khususnya, konflik yang makin memanas antara Amerika Serikat dan Tiongkok menyebabkan terbaginya (decoupling) rantai pasokan semikonduktor.
 

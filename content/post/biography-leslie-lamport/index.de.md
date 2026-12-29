@@ -12,7 +12,7 @@ date: 2026-09-26T00:01:07+09:00
 
 ![Porträt einer Person mit Brille vor einem grünen Hintergrund](Leslie_Lamport.jpg)
 
-Verteilte Systeme wie das moderne Internet, Cloud-Computing und Blockchains. Dass diese wie selbstverständlich funktionieren und wir in unserem Alltag von ihnen profitieren, verdanken wir der Existenz eines genialen Informatikers: Leslie Lamport.
+Moderne Anwendungen wie das Internet, Cloud-Computing und Blockchain beruhen auf verteilten Systemen. Dass diese reibungslos funktionieren und unseren Alltag erleichtern, verdanken wir auch dem Informatiker Leslie Lamport.
 
 Lamport, der 2013 den Turing-Preis erhielt, legte den Grundstein für das verteilte Rechnen und löste viele komplexe Probleme mit mathematischer Strenge. In diesem Artikel tauchen wir tief in seine großartigen Errungenschaften ein: die „Lamport-Uhren“, den „Paxos-Algorithmus“, das „Problem der byzantinischen Generäle“ und seine Rolle als Vater von „LaTeX“, das in der akademischen Welt unverzichtbar ist.
 
@@ -28,8 +28,8 @@ Lamport konzentrierte sich nicht auf die physische Uhrzeit, sondern auf die „k
 
 ```mermaid
 graph LR
-    A["イベントA（送信）"] -- "メッセージ" --> B["イベントB（受信）"]
-    B --> C["イベントC（内部処理）"]
+    A["Ereignis A (Senden)"] -- "Nachricht" --> B["Ereignis B (Empfangen)"]
+    B --> C["Ereignis C (interne Verarbeitung)"]
 ```
 
 Die auf dieser einfachen Regel basierende „Lamport-Uhr“ funktioniert so, dass jeder Knoten seinen eigenen Zähler hat, der bei jedem Senden oder Empfangen einer Nachricht aktualisiert und synchronisiert wird. Dadurch wurde es möglich, die Reihenfolge von Ereignissen im gesamten System widerspruchsfrei zu bestimmen. Dieses Paper wurde zu einem der meistzitierten in der Geschichte der Informatik und bildet die Grundlage für die Transaktionssteuerung in heutigen verteilten Datenbanken.
@@ -46,11 +46,11 @@ Der Paxos-Algorithmus definiert die Rollen des Vorschlagenden (Proposer), des Ak
 
 ```mermaid
 graph TD
-    P["Proposer (提案者)"] -- "Prepare要求" --> A1["Acceptor 1"]
-    P -- "Prepare要求" --> A2["Acceptor 2"]
-    P -- "Prepare要求" --> A3["Acceptor 3"]
-    A1 -- "Promise応答" --> P
-    A2 -- "Promise応答" --> P
+    P["Proposer (Vorschlagender)"] -- "Prepare-Anfrage" --> A1["Acceptor 1"]
+    P -- "Prepare-Anfrage" --> A2["Acceptor 2"]
+    P -- "Prepare-Anfrage" --> A3["Acceptor 3"]
+    A1 -- "Promise-Antwort" --> P
+    A2 -- "Promise-Antwort" --> P
 ```
 
 Da das Paper mit dieser griechischen Metapher anfangs zu komplex und exzentrisch war, forderten die Gutachter der Fachzeitschrift Lamport auf, „die Metapher zu entfernen und es neu zu schreiben“. Lamport weigerte sich, und es dauerte etwa 10 Jahre, bis das Paper offiziell veröffentlicht wurde. Später jedoch wurde Paxos (sowie seine Derivate) in realen, geschäftskritischen Systemen wie Googles Chubby oder dem ZAB-Protokoll von Apache ZooKeeper übernommen, was seinen wahren Wert bewies.
@@ -67,9 +67,9 @@ Generäle des byzantinischen Reiches belagern eine feindliche Stadt. Sie müssen
 
 ```mermaid
 graph TD
-    G1["将軍1 (忠実)"] -- "攻撃" --> G2["将軍2 (忠実)"]
-    G1 -- "攻撃" --> G3["将軍3 (裏切り者)"]
-    G3 -- "嘘の伝達(撤退)" --> G2
+    G1["General 1 (loyal)"] -- "Angriff" --> G2["General 2 (loyal)"]
+    G1 -- "Angriff" --> G3["General 3 (Verräter)"]
+    G3 -- "Falsche Nachricht (Rückzug)" --> G2
 ```
 
 Lamport und seine Kollegen bewiesen mathematisch: Wenn N die Gesamtzahl der Knoten und f die Zahl der Verräter ist, können ehrliche Generäle korrekt zu einem Konsens gelangen, solange N >= 3f + 1 gilt (Byzantinische Fehlertoleranz: BFT).

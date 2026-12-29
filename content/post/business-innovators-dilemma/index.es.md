@@ -128,7 +128,7 @@ Lo que una empresa puede y no puede hacer se determina por tres elementos: "Recu
 ## 6. El dilema del innovador en la actualidad (Era de la IA y Web3)
 
 Actualmente, con el auge de la inteligencia artificial generativa (como ChatGPT), se dice que gigantes tecnológicos como Google y Apple se enfrentan al dilema del innovador.
-Por ejemplo, Google posee un motor de búsqueda con una precisión abrumadora (el pináculo de la innovación sostenible) y un modelo publicitario sólido. Sin embargo, ha surgido la IA generativa, que, aunque a veces sufre de errores (alucinaciones), ofrece respuestas directas en formato de diálogo. Dado que la IA generativa amenaza con destruir el modelo de ingresos existente de "buscar, hacer clic en enlaces y ver anuncios", el gigante de las búsquedas enfrenta un dilema respecto a la transición completa hacia la IA.
+Por ejemplo, Google posee un [motor de búsqueda](/es/p/how-search-engines-work/) con una precisión abrumadora (el pináculo de la innovación sostenible) y un modelo publicitario sólido. Sin embargo, ha surgido la IA generativa, que, aunque a veces sufre de errores (alucinaciones), ofrece respuestas directas en formato de diálogo. Dado que la IA generativa amenaza con destruir el modelo de ingresos existente de "buscar, hacer clic en enlaces y ver anuncios", el gigante de las búsquedas enfrenta un dilema respecto a la transición completa hacia la IA.
 
 De esta manera, en la actualidad donde la evolución tecnológica se acelera, el ciclo de "disrupción" es más corto que nunca. En el ámbito del software y lo digital, al haber pocas restricciones físicas, la invasión desde la gama baja a la gama alta puede ocurrir no en décadas, sino en cuestión de años o meses.
 

@@ -1,6 +1,6 @@
 ---
 title: "ARM与RISC-V：围绕指令集的半导体产业新竞争"
-description: "横跨Intel、AMD、Apple、NVIDIA的企业史。深入探讨x86、ARM、RISC-V的架构之战历史、移动市场的霸权、Apple Silicon的冲击，以及开源ISA RISC-V的登场及其地缘政治和技术意义。"
+description: "本文梳理Intel、AMD、Apple与NVIDIA的企业史，回顾x86、ARM与RISC-V的架构竞争、移动市场格局和Apple Silicon的影响，并探讨开源ISA RISC-V的地缘政治与技术意义。"
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -178,6 +178,6 @@ RISC-V迅速普及的背后，不仅有技术上的优势，还受到了国际�
 
 Intel与AMD建立的x86 CISC帝国，在云服务器和PC市场依然拥有坚实的基础。但是，正如Apple Silicon的成功所表明的那样，即使在高性能领域，ARM的威胁也在与日俱增。此外，在AI热潮的背景下，以NVIDIA的GPU为中心的新计算范式正在形成。
 
-而在其底层，开源的RISC-V正悄无声息却又实实在在地开始蚕食所有设备的根基。正如Linux曾要在服务器OS市场确立独特地位并成为互联网的基础技术一样，RISC-V作为“硬件版Linux”，蕴含着成为下一代半导体生态系统通用语言的可能性。
+而在其底层，开源的RISC-V正悄无声息却又实实在在地开始蚕食所有设备的根基。正如Linux曾在服务器操作系统市场确立独特地位，并成为互联网的基础技术一样，RISC-V作为“硬件版Linux”，蕴含着成为下一代半导体生态系统通用语言的可能性。
 
 x86、ARM以及RISC-V。这三种架构在今后也将相互影响，牵引支撑我们社会的数字基础设施的进化。围绕硅霸权的斗争，永无止境。

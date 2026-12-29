@@ -15,7 +15,7 @@ image: eyecatch.jpg
 
 # Pengantar: Pilihan Utama dalam Sistem Terdistribusi
 
-Layanan raksasa yang mendukung internet modern saat ini tidak dibangun di atas satu server tunggal, melainkan oleh sekumpulan besar server (node) yang didistribusikan di seluruh dunia. Dari perusahaan teknologi raksasa seperti Google, Amazon, dan Facebook, hingga startup yang berkembang pesat, penerapan "sistem basis data terdistribusi" menjadi hal yang tidak dapat dihindari untuk mengatasi peningkatan data yang eksplosif.
+Layanan raksasa yang mendukung internet modern saat ini tidak dibangun di atas satu server tunggal, melainkan oleh banyak server (node) yang tersebar di seluruh dunia. Dari perusahaan teknologi raksasa seperti Google, Amazon, dan Facebook, hingga startup yang berkembang pesat, penerapan "sistem basis data terdistribusi" menjadi hal yang tidak dapat dihindari untuk mengatasi peningkatan data yang eksplosif.
 
 Namun, mendistribusikan dan mengelola data di beberapa node membawa tantangan kompleks yang belum pernah dihadapi pada server tunggal. Para arsitek yang berusaha meningkatkan kinerja sistem dan membangun sistem yang tahan terhadap kegagalan, selalu dihadapkan pada keputusan *trade-off* (kompromi) yang ketat di antara faktor-faktor **"Konsistensi" (Consistency)**, **"Ketersediaan" (Availability)**, dan **"Latensi" (Latency)**.
 

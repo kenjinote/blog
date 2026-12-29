@@ -338,6 +338,8 @@ For regulated organizations, OpenAI dots adheres to enterprise privacy standards
 
 The race toward persistent agentic systems has become the defining technological frontier among hyperscalers.
 
+### 7.1 Comparison of Four Leading Agent Platforms
+
 | Evaluation Metric | OpenAI dots | Anthropic Computer Use | Google Project Astra / Gemini | Microsoft Copilot Actions |
 | :--- | :--- | :--- | :--- | :--- |
 | **Architectural Model**| **Always-On Cloud Coworker** | Local OS GUI Interaction | Multimodal Ambient Assistant | Workspace Automator |
@@ -348,7 +350,7 @@ The race toward persistent agentic systems has become the defining technological
 | **Governance** | **Custom Rules & Private Intel**| OS-Level Container Limits | Workspace Admin Policies | Microsoft Purview Security |
 | **Target Audience** | Knowledge Workers, PMs, Devs | Software Engineers & QA | General Consumers & Field | Enterprise Knowledge Workers |
 
-### 7.1 Key Differentiators for OpenAI dots
+### 7.2 Key Differentiators for OpenAI dots
 
 1. **True Disconnected Independence**:
    Unlike Anthropic's Computer Use—which simulates mouse and keyboard actions on an active display and halts if the machine sleeps—dots runs inside an independent cloud VM. Users can assign a mission, shut their laptop, and return to completed artifacts.

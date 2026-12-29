@@ -10,7 +10,7 @@ date: 2026-10-01T22:10:11+09:00
 
 ## Einführung: Die Essenz des mobilen Betriebssystems, das die Welt erobert hat
 
-In der modernen digitalen Gesellschaft sind Smartphones zu einer unverzichtbaren Existenz geworden. Das Betriebssystem (OS), das den Großteil des weltweiten Marktanteils ausmacht, ist "Android". Android ist über ein reines Smartphone-Betriebssystem hinaus zu einer riesigen Plattform herangewachsen, die auf einer Vielzahl von Geräten wie Tablets, Smartwatches, Fernsehern und sogar In-Vehicle-Systemen für Autos läuft.
+In der modernen digitalen Gesellschaft sind Smartphones zu einem unverzichtbaren Bestandteil unseres Alltags geworden. Das Betriebssystem (OS), das den Großteil des weltweiten Marktanteils ausmacht, ist "Android". Android ist über ein reines Smartphone-Betriebssystem hinaus zu einer riesigen Plattform herangewachsen, die auf einer Vielzahl von Geräten wie Tablets, Smartwatches, Fernsehern und sogar In-Vehicle-Systemen für Autos läuft.
 
 In diesem Artikel werden wir im Detail aus einer tiefgreifenden technischen Perspektive erläutern, aus welcher Architektur (hierarchischen Struktur) dieses erstaunlich weit verbreitete Android-Betriebssystem besteht und wie sich seine Kerntechnologien im Laufe der Geschichte entwickelt haben – vom [Linux-Kernel](/de/p/linux-kernel-history-architecture/) über den Hardware Abstraction Layer (HAL) bis hin zum Übergang von Dalvik zur ART (Android Runtime).
 

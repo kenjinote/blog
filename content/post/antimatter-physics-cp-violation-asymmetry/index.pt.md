@@ -132,7 +132,7 @@ No entanto, a partir de uma perspectiva cosmológica, um problema definitivo exi
 A pesquisa de antimatéria continua na vanguarda hoje. O Desacelerador de Antiprótons (AD) do CERN "desacelera" antiprótons de alta energia e os mistura com pósitrons criogênicos para sintetizar átomos de anti-hidrogênio. Grupos internacionais de pesquisa colaborativa como o experimento ALPHA usam garrafas magnéticas (armadilhas de Penning e armadilhas de Ioffe-Pritchard) para aprisionar átomos de anti-hidrogênio neutros e estudar suas propriedades espectroscópicas.
 Desde 2018, foi confirmado com uma precisão de um trilionésimo que a frequência da transição 1S-2S em átomos de anti-hidrogênio combina perfeitamente com a de átomos de hidrogênio, submetendo o teorema CPT a testes rigorosos.
 
-### Medição Direta da Queda Gravitacional da Terra na Antimatéria
+### Medição Direta da Queda Livre da Antimatéria no Campo Gravitacional da Terra
 Outra grande questão na física é: "Como a antimatéria se comporta em resposta à gravidade?". Costumava haver uma hipótese de ficção científica de que a antimatéria poderia experimentar antigravidade e cair para cima. Em 2023, o grupo do experimento ALPHA-g prendeu átomos de anti-hidrogênio em uma armadilha vertical e liberou gradualmente o campo magnético para observar para qual lado eles cairiam. Os resultados forneceram prova direta de que a antimatéria, assim como a matéria normal, é puxada para baixo pela gravidade da Terra. Isso sugeriu fortemente que a relatividade geral de Einstein (o princípio da equivalência) se aplica também à antimatéria.
 
 ### Exploração de Antimatéria Baseada no Espaço (AMS-02) e Futura Exploração Espacial

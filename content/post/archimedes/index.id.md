@@ -20,7 +20,7 @@ Sebagian besar catatan mengenai kehidupan [Archimedes](https://kenji.blog/id/p/a
 
 ## 2.1 Mahkota Emas dan "Eureka!"
 
-Anekdot paling terkenal yang terkait dengan [Archimedes](https://kenji.blog/id/p/archimedes/) adalah otentikasi sebuah mahkota, yang dikenal dengan kata "Eureka!" (Aku menemukannya!). Raja Hiero II dari Sirakusa memberi emas murni kepada seorang pandai emas untuk membuat mahkota, tetapi curiga bahwa pengrajin tersebut telah curang dengan mencampurkan perak ke dalam emas. Sang raja memerintahkan [Archimedes](https://kenji.blog/id/p/archimedes/) untuk mencari cara membongkar penipuan ini tanpa merusak mahkota tersebut.
+Anekdot paling terkenal yang terkait dengan [Archimedes](https://kenji.blog/id/p/archimedes/) adalah pemeriksaan kemurnian sebuah mahkota, yang dikenal dengan kata "Eureka!" (Aku menemukannya!). Raja Hiero II dari Sirakusa memberi emas murni kepada seorang pandai emas untuk membuat mahkota, tetapi curiga bahwa pengrajin tersebut telah curang dengan mencampurkan perak ke dalam emas. Sang raja memerintahkan [Archimedes](https://kenji.blog/id/p/archimedes/) untuk mencari cara membongkar penipuan ini tanpa merusak mahkota tersebut.
 
 Suatu hari, saat melangkah ke bak mandi di tempat pemandian umum, [Archimedes](https://kenji.blog/id/p/archimedes/) memperhatikan bahwa permukaan air naik saat tubuhnya tenggelam. Ia menyadari bahwa fenomena ini dapat digunakan untuk mengukur volume mahkota secara akurat. Dikatakan bahwa ia sangat gembira sehingga lupa memakai pakaiannya dan berlari telanjang ke jalan-jalan, berteriak, "Eureka! Eureka!"
 
@@ -32,7 +32,7 @@ Selama Perang Punik Kedua (218 SM - 201 SM), Sirakusa dikepung oleh jenderal Rep
 
 Senjata yang konon ia ciptakan meliputi yang berikut ini:
 
-- **Cakar [Archimedes](https://kenji.blog/id/p/archimedes/)** (The Claw of [Archimedes](https://kenji.blog/id/p/archimedes/)): Sebuah mesin raksasa mirip bangau yang konon mengangkat kapal musuh dari laut dan membalikkannya.
+- **Cakar [Archimedes](https://kenji.blog/id/p/archimedes/)**: Sebuah mesin raksasa seperti derek yang konon mengangkat kapal musuh dari laut dan membalikkannya.
 - **Sinar Panas** (Heat Ray): Sebuah legenda bahwa ia menggunakan sejumlah besar cermin untuk mengumpulkan sinar matahari dan memfokuskannya pada kapal perang Romawi, sehingga kapal-kapal itu terbakar. Keaslian hal ini masih diperdebatkan hingga hari ini.
 - **Ketapel Kuat** (Catapults): Mereka melemparkan batu-batu besar secara akurat dari kejauhan, menghancurkan formasi musuh.
 
@@ -70,7 +70,7 @@ Yaitu, $3.1408 < \pi < 3.1429$, dan ia telah memperoleh nilai yang akurat hingga
 
 Pencapaian yang paling dibanggakan [Archimedes](https://kenji.blog/id/p/archimedes/) sendiri adalah penemuan teorema mengenai luas permukaan dan volume sebuah bola. Ia membuktikan bahwa terdapat hubungan matematika yang indah antara bola dan silinder yang melingkupinya (sebuah silinder dengan tinggi dan diameter alas sama dengan diameter bola).
 
-Misalkan jari-jari adalah $r$, volume bola $V_{\text{bola}}$ dan volume silinder $V_{\text{silinder}}$ adalah sebagai berikut:
+Untuk jari-jari $r$, volume bola $V_{\text{bola}}$ dan volume silinder $V_{\text{silinder}}$ dinyatakan sebagai berikut:
 
 $$
 V_{\text{bola}} = \frac{4}{3}\pi r^3
@@ -81,7 +81,7 @@ $$
 
 Oleh karena itu, volume bola adalah tepat $\frac{2}{3}$ dari volume silinder yang melingkupinya.
 
-Ia melakukan perhitungan serupa untuk luas permukaan. Luas permukaan bola $S_{\text{bola}}$ dan luas permukaan total silinder $S_{\text{silinder}}$, yang menggabungkan luas sisi dan luas alasnya, adalah sebagai berikut:
+Ia melakukan perhitungan serupa untuk luas permukaan. Luas permukaan bola $S_{\text{bola}}$ dan luas permukaan total silinder $S_{\text{silinder}}$, yang mencakup luas sisi dan luas kedua alasnya, adalah sebagai berikut:
 
 $$
 S_{\text{bola}} = 4\pi r^2
@@ -99,6 +99,18 @@ flowchart TD
     A -->|"Berada di dalam"| B
     %% Ini adalah diagram yang menunjukkan hubungan antara bola dan silinder
 ```
+
+## 3.3 Kuadratur Parabola ("Kuadratur Parabola")
+
+Archimedes juga mengembangkan metode untuk mencari luas yang dibatasi oleh kurva. Ia membuktikan bahwa luas segmen parabola yang terbentuk dari perpotongan parabola dengan garis lurus adalah $\frac{4}{3}$ kali luas segitiga yang memiliki alas dan tinggi yang sama.
+
+Pembuktian ini menggunakan konsep jumlah deret geometri tak hingga. Ia menyisipkan tak terhingga banyak segitiga ke dalam segmen parabola, lalu menghitung jumlah luasnya.
+
+$$
+\sum_{n=0}^{\infty} \left(\frac{1}{4}\right)^n = 1 + \frac{1}{4} + \frac{1}{16} + \frac{1}{64} + \dots = \frac{4}{3}
+$$
+
+Ini adalah salah satu contoh pertama dalam sejarah matematika tentang perhitungan deret tak hingga secara tepat.
 
 ## 3.4 Eksplorasi Angka Raksasa ("Penghitung Pasir")
 

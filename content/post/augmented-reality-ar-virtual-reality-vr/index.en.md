@@ -10,9 +10,9 @@ image: "eyecatch.jpg"
 
 # The Forefront of Rendering Technologies Behind Immersive Experiences
 
-Augmented Reality (AR) and Virtual Reality (VR) are no longer technologies confined to the realm of science fiction. From industrial applications, healthcare, and entertainment, all the way to our daily routines, they are fundamentally transforming our world. However, for these technologies to deliver a truly "immersive" sensation, they require sophisticated image generation and highly precise tracking systems capable of comprehensively deceiving the human brain.
+Augmented Reality (AR) and Virtual Reality (VR) are no longer technologies confined to the realm of science fiction. From industrial applications, healthcare, and entertainment, all the way to our daily routines, they are fundamentally transforming our world. A convincing sense of immersion depends on suitable image rendering and accurate spatial tracking, though the experience varies with the device, software, and environment.
 
-In this article, we will delve deeply into the core mechanisms that support AR and VR—specifically, the intricacies of rendering architectures, spatial awareness technologies, and state-of-the-art computational reduction methods.
+This article introduces core rendering and spatial-tracking techniques used in AR and VR, along with approaches for reducing computational work. Actual performance depends on the hardware and rendering pipeline.
 
 ## The Mechanism of Binocular Stereopsis (Stereo Rendering) in VR
 
@@ -33,7 +33,7 @@ graph TD
     F --> G["Display Output"]
 ```
 
-Since rendering the environment twice naively doubles the computational cost, modern graphics APIs (such as Vulkan and DirectX 12) and advanced game engines employ sophisticated optimization techniques like Single Pass Stereo or Multiview. These innovations allow geometry processing to be executed only once, confining the calculation of left-right disparities solely to the pixel shader stage. This strategic shift translates into a dramatic improvement in overall rendering performance.
+Stereo rendering requires work for both eyes, but the extra cost is not always double. Techniques such as Single Pass Stereo and Multiview can share parts of scene setup or geometry processing. Projection and shading still include per-eye work, so savings depend on the graphics API, engine, and scene; left-right differences are not always handled solely in the pixel shader.
 
 ## The Importance of Motion-to-Photon Latency and VR Sickness
 
@@ -41,12 +41,12 @@ One of the most critical metrics in VR performance is "Motion-to-Photon Latency.
 
 ### The Mechanism of VR Sickness (Simulator Sickness)
 
-When there is a noticeable discrepancy between a human's vestibular system (the sense of balance governed by the inner ear) and the visual information presented to the eyes, the brain experiences confusion. This sensory conflict triggers "VR sickness," characterized by symptoms like nausea and dizziness. Generally, it is said that if the Motion-to-Photon latency exceeds 20 milliseconds (ms), humans become highly susceptible to perceiving this sensory lag.
+When there is a noticeable discrepancy between a human's vestibular system (the sense of balance governed by the inner ear) and the visual information presented to the eyes, the brain experiences confusion. This sensory conflict triggers "VR sickness," characterized by symptoms like nausea and dizziness. More latency can affect stability and comfort, but there is no single threshold for every person or situation. Twenty milliseconds is sometimes cited as a rough design target; perception also depends on motion, refresh rate, prediction, and individual factors.
 
 To aggressively mitigate latency, the following specialized techniques are widely utilized:
 
-- **Asynchronous Timewarp (ATW)**: A technique where, even if the frame rate drops, the system uses the most recently acquired head rotation data to warp the already rendered image just before it is displayed, effectively masking the visual latency.
-- **Asynchronous Spacewarp (ASW)**: A more advanced progression of ATW that predicts not only head rotation but also positional translation (movement in physical space), intelligently generating entirely new intermediate frames based on predicted motion vectors.
+- **Asynchronous Timewarp (ATW)**: Reprojects a previously rendered image using the latest estimate of head rotation. This can reduce visual mismatch during rotation, but does not remove the full system latency and may introduce artifacts during motion or scene changes.
+- **Asynchronous Spacewarp (ASW)**: Some systems use motion estimates and previous frames to synthesize intermediate frames when the frame rate drops. This can smooth motion, but depends on prediction quality and can produce artifacts; accurate prediction of head position is not guaranteed.
 
 ## SLAM and Environmental Mapping in AR
 
@@ -65,25 +65,25 @@ graph LR
     E -- "Feedback" --> B
 ```
 
-Modern smartphones (utilizing frameworks like ARKit or ARCore) and AR glasses predominantly employ a method known as Visual-Inertial SLAM (VI-SLAM). This approach seamlessly integrates visual data captured from the camera with acceleration and angular velocity data derived from the IMU (Inertial Measurement Unit) through a process called sensor fusion, resulting in remarkably fast and highly accurate tracking. In recent years, devices equipped with LiDAR scanners have become increasingly common, enabling robust, stable mapping even in challenging conditions such as dark environments or facing featureless blank walls.
+Many systems combine camera images with acceleration and angular-velocity measurements from an inertial measurement unit (IMU), a method known as visual-inertial SLAM. Sensor fusion supports motion estimation but does not guarantee consistent accuracy in every environment. LiDAR can provide additional depth measurements, including in some low-texture scenes. Performance in darkness and on difficult surfaces depends on the sensor, range, materials, and software; stable mapping is not automatic.
 
 ## Eye Tracking and Foveated Rendering
 
-As display resolutions inexorably march higher toward 4K, 8K, and beyond, the computational burden on the GPU increases exponentially. The breakthrough widely anticipated to overcome this hardware limitation is "Foveated Rendering."
+As the number of pixels to render grows, pixel-processing work can also increase; scene and shader complexity matter too. Foveated rendering can reduce work in areas expected to be less sensitive to detail, but it does not generally eliminate the cost of high-resolution rendering.
 
 ### Optimization Leveraging Human Visual Characteristics
 
-Within the human eye (specifically the retina), the only area capable of recognizing shapes in high resolution and vivid color is an incredibly narrow region known as the "fovea" (which covers roughly a mere 1 to 2 degrees of the visual field). While our peripheral vision is exquisitely sensitive to movement, its capacity for high resolution and precise color discrimination is significantly lower.
+The retina contains a central region called the fovea, where visual acuity is typically higher than in peripheral vision. Detail sensitivity falls away from the point of gaze, while peripheral vision remains important for motion and context. Perceptual boundaries vary; one to two degrees is only an approximation.
 
-Foveated rendering deliberately exploits these physiological characteristics by rendering only the exact central area where the user is looking at maximum resolution, while intentionally and dynamically degrading the resolution in the peripheral areas.
+Foveated rendering uses these differences by allocating more quality near the gaze center and reducing it toward the periphery. The falloff can be fixed or gaze-contingent. In gaze-contingent rendering, eye-tracking accuracy and latency affect where the high-quality region appears.
 
-1. **Eye Tracking**: Infrared cameras intricately embedded within the headset continuously track the microscopic movements of the user's pupils in milliseconds.
-2. **Variable Rate Shading (VRS)**: Driven by the real-time eye-tracking data, the screen is dynamically divided into multiple distinct regions. The central focal area calculates shaders on a precise 1-pixel-per-shader basis, whereas the peripheral regions drastically save computation by calculating shaders for clusters of multiple pixels simultaneously.
+1. **Eye Tracking**: Some headsets use cameras, including infrared cameras, to estimate gaze direction. Accuracy, update rate, and response time depend on the device and calibration.
+2. **Variable Rate Shading (VRS)**: On supported hardware, shading rates can be adjusted across regions. Gaze-contingent foveated rendering may use eye-tracking data to guide those regions; VRS itself does not always require eye tracking. How pixel shading work is grouped depends on the hardware.
 
-By orchestrating these systems, computational rendering loads can be dramatically reduced (in some scenarios by over 50%), entirely without the user perceiving any degradation in visual fidelity or quality.
+Foveated rendering can reduce shading work in some scenes and on some hardware. Savings vary with content, device, and shading rate; an imperceptible loss in visual quality is not guaranteed.
 
 ## Conclusion
 
-The rendering technologies fueling AR and VR are rapidly evolving through an intimately entwined relationship between hardware advancements and software optimizations. The aggregation of these disparate technologies—ranging from the streamlining of stereo rendering and the relentless reduction of latency, to advanced spatial awareness via SLAM and extreme computational savings achieved through eye-tracking—work in concert to deceive our brains, ultimately birthing profoundly deep immersive experiences.
+The rendering technologies fueling AR and VR are rapidly evolving through an intimately entwined relationship between hardware advancements and software optimizations. Together, stereo rendering, latency reduction, SLAM, and gaze-aware rendering can support more consistent AR and VR experiences. Perceived immersion also depends on the display, motion, content, and user comfort.
 
-Looking toward the horizon, as neural rendering powered by AI (machine learning) matures and significantly lighter, lower-power display technologies emerge, we can confidently expect AR and VR to evolve from niche technologies into ubiquitous infrastructure seamlessly integrated into the very fabric of our daily lives.
+Research in AI-based neural rendering and lighter, more energy-efficient displays could expand AR and VR use cases. Wider adoption will depend on technical maturity, cost, comfort, privacy, and practical applications.

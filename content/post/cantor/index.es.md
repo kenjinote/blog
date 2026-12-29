@@ -14,7 +14,7 @@ tags:
 
 # ¿Quién fue [Georg Cantor](https://kenji.blog/es/p/cantor/)?
 
-En la historia de las matemáticas, el concepto de "infinito" fue considerado un tabú durante mucho tiempo. El infinito se trataba estrictamente como un "estado sin fin (infinito potencial)" y se consideraba peligroso tratarlo como un "todo completado (infinito actual)". Sin embargo, a finales del siglo XIX, hubo un hombre que desafió este tabú de frente y esculpió el infinito mismo como un tema de las matemáticas. Ese hombre fue **[Georg Cantor](https://kenji.blog/es/p/cantor/)**.
+En la historia de las matemáticas, el concepto de "infinito" fue considerado un tabú durante mucho tiempo. El infinito se trataba estrictamente como un "proceso que continúa sin fin (infinito potencial)" y se consideraba peligroso tratarlo como un "todo completado (infinito actual)". Sin embargo, a finales del siglo XIX, hubo un hombre que desafió este tabú de frente y abrió el camino para estudiar el infinito mismo como objeto matemático. Ese hombre fue **[Georg Cantor](https://kenji.blog/es/p/cantor/)**.
 
 Su creación de la "Teoría de conjuntos" se ha convertido en la base de todos los campos de las matemáticas modernas. En este artículo, analizaremos en detalle la vida de Cantor y sus asombrosos logros matemáticos.
 
@@ -34,7 +34,7 @@ Cuando Cantor avanzó en su investigación sobre la teoría de conjuntos y publi
 graph TD
     A["Cantor"] -->|"Publicó la revolucionaria teoría de conjuntos"| B["Comunidad Matemática"]
     C["Kronecker"] -->|"Feroz crítica y obstrucción"| A
-    C -->|"Punto de vista constructivista"| B
+    C -->|"Postura constructivista"| B
     A -->|"Angustia mental"| D["Aislamiento en la Universidad de Halle"]
 ```
 
@@ -72,7 +72,7 @@ Aún más sorprendente, Cantor demostró que el conjunto de los números raciona
 
 Entonces, ¿son todos los conjuntos infinitos del mismo tamaño que los números naturales? Cantor respondió "No" a esta pregunta. Demostró que el conjunto de los números reales $\mathbb{R}$ tiene una cardinalidad "estrictamente mayor" que el conjunto de los números naturales. Lo que se utilizó para esa prueba es el famoso **Argumento de la diagonal**.
 
-Representando los números reales entre 0 y 1 como decimales infinitos, suponga que pueden tener una correspondencia uno a uno con los números naturales.
+Representemos los números reales entre 0 y 1 como decimales infinitos y supongamos que pueden ponerse en correspondencia uno a uno con los números naturales.
 
 $$
 \begin{array}{cl}
@@ -102,9 +102,9 @@ Este es el **Teorema de Cantor**. Mediante este teorema, se descubrió que al co
 
 ```mermaid
 graph TD
-    N["Cardinalidad de los números naturales (Aleph-cero)"] -->|"Tomar el conjunto potencia"| P1["Cardinalidad de los números reales (c)"]
-    P1 -->|"Tomar el conjunto potencia"| P2["Infinito aún mayor"]
-    P2 -->|"Tomar el conjunto potencia"| P3["Continuando interminablemente..."]
+    N["Cardinalidad de los números naturales (Aleph-cero)"] -->|"Formar el conjunto potencia"| P1["Cardinalidad de los números reales (c)"]
+    P1 -->|"Formar el conjunto potencia"| P2["Infinito aún mayor"]
+    P2 -->|"Formar el conjunto potencia"| P3["Continuando interminablemente..."]
 ```
 
 ## La Hipótesis del Continuo

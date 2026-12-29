@@ -22,7 +22,7 @@ Jika diberi tugas ini, hampir setiap orang akan menggunakan aritmetika proporsi 
 
 Namun pada tahun 1880, Charles W. Seaton, kepala juru tulis Kantor Sensus Amerika Serikat, menemukan mimpi buruk matematika saat menghitung alokasi kursi DPR AS dengan metode ini (<strong>Metode Hamilton</strong> atau <strong>Metode Sisa Terbesar / Hare-Niemeyer</strong>): ketika total kursi DPR <strong>ditambah satu kursi</strong> dari $299$ menjadi $300$ kursi—tanpa perubahan satu orang pun dalam data sensus—negara bagian <strong>Alabama justru kehilangan kursinya dari $8$ kursi menjadi $7$ kursi</strong>!
 
-Memperbesar kue secara keseluruhan justru memperkecil potongan seorang peserta: <strong>Paradoks Alabama</strong> ini kemudian disusul oleh penemuan <strong>Paradoks Populasi</strong> (negara bagian dengan laju pertumbuhan penduduk lebih cepat kehilangan kursi ke negara bagian yang tumbuh lebih lambat) dan <strong>Paradoks Negara Bagian Baru</strong> (masuknya negara bagian baru beserta jatah kursinya yang pas justru membalikkan perolehan kursi di antara negara-negara bagian lama). Akhirnya pada tahun 1982, matematikawan <strong>Michel Balinski</strong> dan <strong>H. Peyton Young</strong> membuktikan <strong>Teorema Ketidakmungkinan Balinski-Young</strong>: <strong>secara matematis tidak ada metode pembagian kursi yang dapat secara bersamaan menjamin Aturan Kuota dan monotonisitas (bebas paradoks)</strong>.
+Memperbesar kue secara keseluruhan justru memperkecil potongan seorang peserta: <strong>Paradoks Alabama</strong> ini kemudian disusul oleh penemuan <strong>Paradoks Populasi</strong> (negara bagian dengan laju pertumbuhan penduduk lebih cepat kehilangan kursi ke negara bagian yang tumbuh lebih lambat) dan <strong>Paradoks Negara Bagian Baru</strong> (masuknya negara bagian baru beserta jatah kursinya yang pas justru membalikkan perolehan kursi di antara negara-negara bagian lama). Akhirnya pada tahun 1982, matematikawan <strong>Michel Balinski</strong> dan <strong>H. Peyton Young</strong> membuktikan <strong>Teorema Ketidakmungkinan Balinski-Young</strong>: <strong>secara matematis tidak ada metode pembagian kursi yang dapat secara bersamaan menjamin Aturan Kuota dan monotonisitas populasi</strong>.
 
 ---
 
@@ -50,13 +50,30 @@ $$\lfloor q_i \rfloor \le a_i \le \lceil q_i \rceil \quad (\forall i \in \{1, 2,
 
 $$q_i = \lfloor q_i \rfloor + r_i \quad (0 \le r_i < 1), \qquad R = H - \sum_{i=1}^s \lfloor q_i \rfloor = \sum_{i=1}^s r_i \in \{0, 1, \dots, s-1\}$$
 
-$$a_i = \begin{cases} \lfloor q_i \rfloor + 1 & (\text{if } r_i \text{ is among the } R \text{ largest remainders}) \\ \lfloor q_i \rfloor & (\text{otherwise}) \end{cases}$$
+$$a_i = \begin{cases} \lfloor q_i \rfloor + 1 & (r_i \text{ termasuk di antara } R \text{ sisa terbesar}) \\ \lfloor q_i \rfloor & (\text{selain itu}) \end{cases}$$
 
 Berdasarkan konstruksinya, Metode Hamilton <strong>memenuhi Aturan Kuota $100\%$ setiap saat</strong>.
 
 ---
 
-## 3. Anatomi Lengkap Tiga Paradoks Pembagian Kursi Klasik
+## 3. Algoritma Metode Hamilton (sisa terbesar / Hare-Niemeyer)
+
+Metode Hamilton terdiri atas tiga langkah:
+
+1. Hitung kuota eksak $q_i=H(p_i/P)$ setiap negara bagian dan pisahkan bagian bulat dari sisanya: $q_i=\lfloor q_i\rfloor+r_i$, dengan $0\le r_i<1$.
+2. Bagikan kuota bawah terlebih dahulu, lalu hitung jumlah kursi yang tersisa:
+
+$$R=H-\sum_{i=1}^s\lfloor q_i\rfloor=\sum_{i=1}^s r_i, \qquad 0\le R\le s-1$$
+
+3. Pilih $R$ sisa terbesar dan tambahkan satu kursi kepada setiap negara bagian terpilih:
+
+$$a_i=\begin{cases}\lfloor q_i\rfloor+1 & (r_i \text{ termasuk di antara } R \text{ sisa terbesar})\\\lfloor q_i\rfloor & (\text{selain itu})\end{cases}$$
+
+Dengan demikian, setiap negara bagian menerima kuota bawahnya atau satu kursi lebih banyak. Pada 1850, Kongres AS secara resmi mengadopsinya dengan nama <strong>Metode Vinton</strong>, sesuai nama anggota kongres Samuel Vinton. Metode ini selalu memenuhi Aturan Kuota, tetapi paradoks berikut memperlihatkan keterbatasannya.
+
+---
+
+## 4. Anatomi Lengkap Tiga Paradoks Pembagian Kursi Klasik
 
 Antara tahun 1880 dan 1907, data sensus AS mengungkap tiga paradoks matematika pada Metode Hamilton:
 
@@ -76,9 +93,19 @@ flowchart TD
     P3 --> CAUSE
 ```
 
-### 3.1 Paradoks Alabama (1880) dan Bukti Numerik 3 Negara Bagian ($H = 10 \to 11$)
+### 4.1 Paradoks Alabama (1880) dan Bukti Numerik 3 Negara Bagian ($H = 10 \to 11$)
 
-Pada tahun 1880, saat $H$ naik dari $299$ ke $300$, kuota Alabama hanya naik $+0{,}025$ ($7{,}646 \to 7{,}671$), sedangkan Texas ($9{,}640 \to 9{,}672$, $+0{,}032$) dan Illinois ($18{,}640 \to 18{,}702$, $+0{,}062$) meningkatkan sisa desimalnya lebih cepat dan menyalip Alabama secara bersamaan. Mari kita buktikan dengan model $3$ negara bagian ($P = 1000$):
+Pada tahun 1880, saat $H$ naik dari $299$ ke $300$, kuota Alabama hanya naik $+0{,}025$ ($7{,}646 \to 7{,}671$), sedangkan Texas ($9{,}640 \to 9{,}672$, $+0{,}032$) dan Illinois ($18{,}640 \to 18{,}702$, $+0{,}062$) meningkatkan sisa desimalnya lebih cepat dan menyalip Alabama secara bersamaan. Setelah sensus 1880, Charles W. Seaton, pejabat utama Biro Sensus, menghitung pembagian untuk ukuran Dewan Perwakilan dari $H=275$ hingga $H=350$. Perbandingan $H=299$ dan $H=300$ menunjukkan paradoks ini:
+
+| Negara bagian | Kuota eksak ($H=299$) | Kursi ($H=299$) | Kuota eksak ($H=300$) | Kursi ($H=300$) | Perubahan |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Alabama | $7{,}646$ (sisa $0{,}646$) | $8$ | $7{,}671$ (sisa $0{,}671$) | $7$ | $-1$ |
+| Texas | $9{,}640$ (sisa $0{,}640$) | $9$ | $9{,}672$ (sisa $0{,}672$) | $10$ | $+1$ |
+| Illinois | $18{,}640$ (sisa $0{,}640$) | $18$ | $18{,}702$ (sisa $0{,}702$) | $19$ | $+1$ |
+
+Pada $H=299$, sisa Alabama sedikit lebih besar, sehingga mendapat kursi terakhir. Saat $H$ bertambah satu, kuota bertambah sebanding dengan proporsi penduduk; sisa Texas dan Illinois kemudian melampaui Alabama.
+
+Mari kita buktikan dengan model $3$ negara bagian ($P = 1000$):
 
 | Negara Bagian | Populasi $p_i$ | Kuota $q_i$ ($H=10$) | Bulat $\lfloor q_i \rfloor$ & Sisa $r_i$ ($H=10$) | <strong>Kursi $a_i$ ($H=10$)</strong> | Kuota $q_i'$ ($H=11$) | Bulat $\lfloor q_i' \rfloor$ & Sisa $r_i'$ ($H=11$) | <strong>Kursi $a_i'$ ($H=11$)</strong> |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -89,22 +116,56 @@ Pada tahun 1880, saat $H$ naik dari $299$ ke $300$, kuota Alabama hanya naik $+0
 
 Saat $H$ naik dari $10$ ke $11$, negara bagian besar A dan B bertambah $+0{,}433$ dan $+0{,}431$ sedangkan Negara Bagian C yang kecil hanya bertambah $+0{,}136$: sisa A dan B ($0{,}763$ dan $0{,}741$) menyalip $r_C' = 0{,}496$, sehingga Negara Bagian C turun dari <strong>$2$ kursi menjadi $1$ kursi</strong> (melanggar <strong>Monotonisitas Parlemen</strong>).
 
-### 3.2 Paradoks Populasi (1900) dan Paradoks Negara Bagian Baru (1907)
+### 4.2 Paradoks Populasi (1900)
 
-- <strong>Paradoks Populasi</strong>: Antara 1890 dan 1900, Virginia tumbuh $+12{,}0\%$ dibandingkan $+5{,}0\%$ di Maine, tetapi Virginia kehilangan kursi ke Maine. Dalam model kita ($H = 10, P = 1000$): pada Waktu 1, $p_A = 427, p_B = 435, p_C = 138 \implies$ kursi $(4, 4, 2)$ karena $r_C = 0{,}380$ terbesar. Pada Waktu 2, <strong>Negara Bagian C tumbuh $+8{,}70\%$ ($138 \to 150$)</strong>, <strong>Negara Bagian B tumbuh $+6{,}90\%$ ($435 \to 465$)</strong>, dan Negara Bagian A turun ($427 \to 385$). Meski laju pertumbuhan C lebih tinggi daripada B, kenaikan kuota absolut B yang besar ($+0{,}300 \implies r_B' = 0{,}650$) mengalahkan C ($+0{,}120 \implies r_C' = 0{,}500$), sementara A melewati batas bilangan bulat $4$ ke bawah ($q_A' = 3{,}850 \implies r_A' = 0{,}850$). Akibatnya, Negara Bagian C yang tumbuh paling cepat justru kehilangan kursi ($2 \to 1$) ke B ($4 \to 5$).
-- <strong>Paradoks Negara Bagian Baru</strong>: Pada tahun 1907, masuknya Oklahoma dengan $5$ kursi ($H: 386 \to 391$) membuat New York kehilangan satu kursi ke Maine. Dalam model $2$ negara bagian ($H = 10, P = 1000$ dengan $p_A = 842, p_B = 158 \implies a_A = 8, a_B = 2$), masuknya Negara Bagian Baru C ($p_C = 165$) dengan $2$ kursi wajarnya ($H' = 12, P' = 1165$) menurunkan pembagi standar dari $100$ menjadi $97{,}083$. Semua kuota dikalikan $1{,}03004$: kuota besar $q_A$ naik $+0{,}253$ ($8{,}673$, sisa $0{,}673$) dan menyalip sisa Negara Bagian B yang kecil ($1{,}627$, sisa $0{,}627$), mengubah kursi menjadi $(9, 1, 2)$.
+Antara 1890 dan 1900, penduduk Virginia bertambah dari sekitar 1,656 juta menjadi 1,854 juta ($+12{,}0\%$), sedangkan Maine bertambah dari sekitar 661 ribu menjadi 694 ribu ($+5{,}0\%$). Namun, pada pembagian $H=386$, Virginia kehilangan satu kursi (dari $10$ menjadi $9$), sedangkan Maine mendapat satu (dari $3$ menjadi $4$).
 
+Dalam model tiga negara bagian dengan $H=10$ dan jumlah penduduk tetap $P=1000$:
+
+| Negara bagian | Penduduk awal | Kuota awal (sisa) | Kursi awal | Pertumbuhan | Penduduk akhir | Kuota akhir (sisa) | Kursi akhir | Perubahan |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| A | $427$ | $4{,}270$ ($0{,}270$) | $4$ | $-9{,}84\%$ | $385$ | $3{,}850$ ($0{,}850$) | $4$ | $0$ |
+| B | $435$ | $4{,}350$ ($0{,}350$) | $4$ | $+6{,}90\%$ | $465$ | $4{,}650$ ($0{,}650$) | $5$ | $+1$ |
+| C | $138$ | $1{,}380$ ($0{,}380$) | $2$ | $+8{,}70\%$ | $150$ | $1{,}500$ ($0{,}500$) | $1$ | $-1$ |
+| Total | $1000$ | $10{,}000$ (1 kursi sisa) | $10$ | — | $1000$ | $10{,}000$ (2 kursi sisa) | $10$ | — |
+
+Pada awalnya, sisa C adalah yang terbesar sehingga pembagiannya $(4,4,2)$. Kemudian, pertumbuhan relatif C melampaui B, tetapi kenaikan kuota absolut B lebih besar. Penurunan kuota A juga membuat sisanya naik menjadi $0{,}850$. Pembagian baru menjadi $(4,5,1)$: C kehilangan kursi kepada B walaupun laju pertumbuhannya lebih tinggi.
+
+### 4.3 Paradoks Negara Bagian Baru (1907)
+
+Pada 1907, Oklahoma bergabung dengan lima kursi sehingga ukuran Dewan Perwakilan naik dari $386$ menjadi $391$. Setelah penghitungan ulang, New York kehilangan satu kursi kepada Maine, padahal penduduk negara bagian lama tidak berubah.
+
+Dalam model sederhana, dua negara bagian memiliki jumlah penduduk $P=1000$ dan $H=10$ kursi: $p_A=842$, $p_B=158$, sehingga pembagian awal $(8,2)$. Negara bagian C dengan $p_C=165$ kemudian bergabung dengan dua kursi; total baru $P'=1165$, $H'=12$:
+
+| Negara bagian | Penduduk | Kuota awal | Kursi awal | Kuota baru | Sisa baru | Kursi baru |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| A | $842$ | $8{,}420$ | $8$ | $8{,}673$ | $0{,}673$ | $9$ |
+| B | $158$ | $1{,}580$ | $2$ | $1{,}627$ | $0{,}627$ | $1$ |
+| C (baru) | $165$ | — | — | $1{,}700$ | $0{,}700$ | $2$ |
+| Total | $1000 \to 1165$ | $10 \to 12$ | $10$ | $12{,}000$ | 2 kursi sisa | $12$ |
+
+Pembagi standar turun dari $100$ menjadi $1165/12 \approx 97{,}083$, sehingga kuota negara bagian lama dikalikan sekitar $1{,}03004$. Kuota A bertambah $0{,}253$, sedangkan B hanya $0{,}047$. Sisa A melampaui sisa B, lalu B kehilangan kursi meskipun tidak terjadi perubahan penduduk di antara negara bagian lama. Inilah Paradoks Negara Bagian Baru, yang melanggar konsistensi.
 ---
 
-## 4. Teori Terpadu Metode Pembagi (Rata-rata Tertinggi) dan Fungsi Penunjuk $d(n)$
+## 5. Teori Terpadu Metode Pembagi (Rata-rata Tertinggi) dan Fungsi Penunjuk $d(n)$
+
+### 5.1 Prinsip fungsi penunjuk dan pembulatan umum
 
 <strong>Metode Pembagi (Divisor Methods)</strong> membagi setiap populasi $p_i$ dengan pembagi bersama $x > 0$ yang dapat disesuaikan, lalu membulatkan hasil bagi $q = p_i / x$ menggunakan <strong>Fungsi Penunjuk (Signpost Function) $d(n) \in [n, n+1]$</strong>:
 
-$$[q]_d = n \iff d(n-1) \le q \le d(n), \qquad a_i = \left[\frac{p_i}{x}\right]_d, \qquad \sum_{i=1}^s a_i = H$$
+$$[q]_d = n \iff d(n-1) < q < d(n), \qquad a_i = \left[\frac{p_i}{x}\right]_d, \qquad \sum_{i=1}^s a_i = H$$
 
-Dengan menyelesaikan $d(a_i - 1) \le p_i / x \le d(a_i)$ terhadap $x$, diperoleh <strong>kesetaraan eksak dengan Metode Rata-rata Tertinggi (Nilai Prioritas)</strong>:
+Dengan $d(-1)=0$. Jika $q=d(n)$ tepat berada di batas, penetapan kursi mengikuti aturan pemecah seri yang digunakan.
 
-$$\frac{p_i}{d(a_i)} \le x \le \frac{p_i}{d(a_i - 1)} \quad \Longleftrightarrow \quad \text{Priority}(i, n) = \frac{p_i}{d(n)}$$
+### 5.2 Kesetaraan dengan Metode Rata-rata Tertinggi
+
+Jika hasil bagi tidak tepat berada di tanda penunjuk, maka $d(a_i-1)<p_i/x<d(a_i)$. Dengan menyelesaikan terhadap $x$:
+
+$$\frac{p_i}{d(a_i)} < x < \frac{p_i}{d(a_i-1)}$$
+
+Untuk $a_i=0$, batas atas ditafsirkan sebagai $+\infty$; jika tepat pada batas, aturan pemecah seri berlaku. Nilai prioritas untuk kursi berikutnya $(n+1)$ didefinisikan secara terpisah:
+
+$$\text{Priority}(i,n)=\frac{p_i}{d(n)}$$
 
 Memberikan $H$ kursi sama persis dengan memberikan kursi kepada $H$ <strong>nilai prioritas terbesar $\text{Priority}(i, n) = \frac{p_i}{d(n)}$</strong>. Karena urutan global tidak berubah saat $H$ bertambah dan rasio prioritas memenuhi:
 
@@ -112,7 +173,7 @@ $$\frac{p_i'}{p_j'} \ge \frac{p_i}{p_j} \implies \frac{p_i' / d(n)}{p_j' / d(m)}
 
 <strong>semua Metode Pembagi sepenuhnya kebal terhadap ketiga paradoks tersebut!</strong>
 
-### Perbandingan Lima Metode Pembagi Historis
+### 5.3 Perbandingan Lima Metode Pembagi Historis
 
 | Nama Metode (Alias Pemilu) | Pengusul & Tahun | Fungsi Penunjuk $d(n)$ | Barisan Pembagi $d(0), d(1), d(2), \dots$ | Kursi Min. | Bias Ukuran & Kriteria Optimisasi | Risiko terhadap Aturan Kuota |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -130,14 +191,52 @@ $$n < \underbrace{\frac{2n(n+1)}{2n+1}}_{\text{Dean (HM)}} < \underbrace{\sqrt{n
 
 ---
 
-## 5. Teorema Ketidakmungkinan Balinski-Young (1982)
+## 6. Teorema Ketidakmungkinan Balinski-Young (1982)
+
+### 6.1 Contoh pelanggaran kuota oleh Metode Webster
 
 Bahkan <strong>Metode Webster / Sainte-Laguë ($d(n) = n + 0{,}5$, pembulatan ke bilangan bulat terdekat)</strong> yang paling netral sekalipun melanggar Kuota Bawah maupun Kuota Atas:
 1. <strong>Pelanggaran Kuota Bawah ($H = 10, P = 1000$)</strong>: Misalkan Negara Bagian A besar ($p_A = 832 \implies q_A = 8{,}320$, Kuota Bawah <strong>$8$ kursi</strong>) dan tiga negara bagian kecil B, C, D ($p_i = 56 \implies q_i = 0{,}560$). Dengan pembagi $x = 111$, ketiga negara bagian kecil memperoleh $56/111 \approx 0{,}5045 > 0{,}5$ dan dibulatkan ke atas menjadi $1$ kursi masing-masing (total $3$ kursi), sedangkan Negara Bagian A memperoleh $832/111 \approx 7{,}4955 < 7{,}5$ dan dibulatkan ke bawah menjadi <strong>$7$ kursi</strong>—melanggar Kuota Bawahnya ($8$ kursi)!
 2. <strong>Pelanggaran Kuota Atas ($H = 10, P = 1000$)</strong>: Misalkan Negara Bagian A besar ($p_A = 795 \implies q_A = 7{,}950$, Kuota Atas <strong>$8$ kursi</strong>) dan lima negara bagian kecil B–F ($p_i = 41 \implies q_i = 0{,}410$). Dengan $x = 83$, kelima negara bagian kecil memperoleh $41/83 \approx 0{,}4940 < 0{,}5$ ($0$ kursi), sedangkan Negara Bagian A memperoleh $795/83 \approx 9{,}5783 > 9{,}5$ dan memborong seluruh <strong>$10$ kursi</strong>—melampaui Kuota Atasnya sebanyak $2$ kursi!
 
+### 6.2 Pernyataan teorema dan gagasan pembuktian
+
 Pada tahun 1982, Balinski dan Young membuktikan teorema pamungkas mereka:
-- <strong>Teorema 1 (Karakterisasi Metode Pembagi)</strong>: Suatu metode pembagian kursi yang anonim dan homogen memenuhi <strong>Monotonisitas Populasi</strong> jika dan hanya jika metode tersebut adalah <strong>Metode Pembagi</strong>.
+- <strong>Teorema 1 (Karakterisasi Metode Pembagi)</strong>: Metode yang terdefinisi untuk semua masalah pembagian, anonim, homogen, dan konsisten memenuhi <strong>Monotonisitas Populasi</strong> jika dan hanya jika merupakan <strong>Metode Pembagi</strong> dengan fungsi penunjuk monoton tak menurun.
 - <strong>Teorema 2 (Teorema Ketidakmungkinan Balinski-Young, 1982)</strong>: Untuk $s \ge 4$ negara bagian dan $H \ge 7$ kursi, <strong>tidak ada metode pembagian kursi yang dapat secara bersamaan memenuhi Monotonisitas Populasi dan Aturan Kuota ($\lfloor q_i \rfloor \le a_i \le \lceil q_i \rceil$)</strong>.
 
 Saat pembagi bersama $x$ disesuaikan, semua kuota eksak dikalikan dengan faktor yang sama $\lambda = D/x$ ($p_i/x = \lambda q_i$), sehingga pergeseran absolut $\Delta q_A = |1 - \lambda| q_A$ pada negara bagian besar tumbuh sebanding dengan ukurannya $q_A$, yang niscaya melintasi batas bilangan bulat.
+
+```mermaid
+flowchart TD
+    GOAL["Syarat pembagian kursi yang ideal"]
+    MONO["Monotonisitas populasi: pertumbuhan lebih cepat tidak kehilangan kursi"]
+    QUOTA["Aturan kuota: ⌊qᵢ⌋ ≤ aᵢ ≤ ⌈qᵢ⌉"]
+    CHAR["Karakterisasi: dengan asumsi teorema, metode monoton adalah metode pembagi"]
+    LIMIT["Pembagi bersama dapat mendorong kuota negara besar melewati batas"]
+    IMPOSS["Untuk s ≥ 4 dan H ≥ 7, keduanya tidak selalu dapat dipenuhi"]
+    GOAL --> MONO
+    GOAL --> QUOTA
+    MONO --> CHAR --> LIMIT
+    QUOTA --> LIMIT --> IMPOSS
+```
+
+Gagasan pembuktiannya menggabungkan kedua teorema. Dengan syarat pada Teorema 1, monotonisitas populasi membatasi pilihan pada metode pembagi. Jika beberapa negara bagian kecil berada dekat ambang pembulatan, pembagi bersama $x$ mungkin harus dinaikkan melebihi pembagi standar $D=P/H$ agar jumlah kursi tetap $H$. Semua kuota turun dalam proporsi yang sama, tetapi pergeseran absolut pada negara bagian besar lebih besar; kuotanya dapat jatuh di bawah batas bawah. Jika pembagi diturunkan, kuota dapat melampaui batas atas.
+
+Pada 1975, Balinski dan Young juga merancang Metode Kuota yang memenuhi Aturan Kuota dan Monotonisitas Parlemen, tetapi masih dapat mengalami Paradoks Populasi. Menghindari satu paradoks tidak berarti semua paradoks hilang.
+
+---
+
+## 7. Hubungan dengan Teorema Ketidakmungkinan Arrow
+
+Teorema Balinski-Young (1982) sering dibandingkan dengan <strong>Teorema Ketidakmungkinan Arrow</strong> (1951) dalam teori pilihan sosial:
+
+- <strong>Arrow, agregasi preferensi</strong>: dengan tiga atau lebih pilihan, tidak ada aturan pemeringkatan kolektif yang dapat sekaligus memenuhi, misalnya, efisiensi Pareto, independensi alternatif yang tidak relevan (IIA), dan non-diktator.
+- <strong>Balinski-Young, pembagian proporsional</strong>: dalam kondisi teorema, Aturan Kuota dan Monotonisitas Populasi tidak dapat dijamin bersamaan untuk semua kasus.
+
+Hasil ini tidak membuat keadilan matematis menjadi sia-sia. Keduanya menunjukkan bahwa kriteria keadilan yang masuk akal dapat saling bertentangan; desain kelembagaan perlu menjelaskan kompromi yang dipilih.
+
+1. <strong>Mengutamakan Aturan Kuota (Hamilton / sisa terbesar)</strong>: sesuai ketika jumlah kursi tetap dan setiap negara bagian harus berada di antara kuota bawah dan atasnya.
+2. <strong>Mengutamakan monotonisitas dan menghindari paradoks yang dibahas (Metode Pembagi)</strong>: berguna ketika populasi atau jumlah kursi berubah, meski tidak selalu menjamin Aturan Kuota. Jefferson/D'Hondt cenderung menguntungkan negara bagian atau partai besar; Webster/Sainte-Laguë mengupayakan netralitas ukuran; Huntington-Hill mengurangi ukuran ketimpangan relatif dan digunakan di DPR AS; Adams melindungi representasi minimum wilayah kecil.
+
+Persoalan serupa muncul saat membagi sumber daya komputasi, staf antardepartemen, iuran internasional, atau hak suara. Setiap kali proporsi kontinu diubah menjadi unit utuh dengan jumlah total tetap, pilihan tentang keadilan harus dibuat.

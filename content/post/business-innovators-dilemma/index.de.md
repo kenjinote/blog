@@ -109,7 +109,7 @@ Im Gegensatz zu Unternehmen wie Oracle und SAP, die riesige On-Premise-Software 
 Um dieser starken "Falle der Rationalität" zu entkommen und es bestehenden Unternehmen zu ermöglichen, selbst disruptive Innovationen hervorzubringen (oder zu überleben), ist ein Management erforderlich, das bisherige Konventionen auf den Kopf stellt.
 
 ### 1. Gründung unabhängiger Organisationen / Spin-offs
-Versuchen Sie nicht, disruptive Projekte innerhalb der Prozesse und Werte einer bestehenden, riesigen Organisation zu fördern. Für eine Abteilung mit 100 Milliarden Yen Umsatz ist ein neues Geschäft mit 1 Milliarde Yen nur eine "Fehlertoleranz" und wird in Meetings, in denen um Ressourcen gekämpft wird, unweigerlich verlieren.
+Versuchen Sie nicht, disruptive Projekte innerhalb der Prozesse und Werte einer bestehenden, riesigen Organisation zu fördern. Für eine Abteilung mit 100 Milliarden Yen Umsatz ist ein neues Geschäft mit 100 Millionen Yen nur eine "Fehlertoleranz" und wird in Meetings, in denen um Ressourcen gekämpft wird, unweigerlich verlieren.
 Disruptive Technologien benötigen **"eine völlig unabhängige, separate Organisation, die sich auch in kleinen Märkten ausreichend begeistern kann und nach eigenen Rentabilitätsstandards arbeitet"**.
 
 ### 2. Heuristischer Ansatz unter der Prämisse des Scheiterns (Discovery-driven Planning)
@@ -128,7 +128,7 @@ Was ein Unternehmen kann und was nicht, wird durch drei Faktoren bestimmt: "Ress
 ## 6. Das Innovator's Dilemma in der heutigen Zeit (KI & Web3-Ära)
 
 Es wird gesagt, dass große Tech-Unternehmen wie Google und Apple heute aufgrund des Aufstiegs generativer KI (wie ChatGPT) mit dem Innovator's Dilemma konfrontiert sind.
-Zum Beispiel verfügt Google über eine Suchmaschine mit überwältigender Genauigkeit (der Höhepunkt der erhaltenden Innovation) und ein Werbemodell. Nun ist generative KI aufgetaucht, die zwar gelegentlich Fakten verfälscht (Halluzinationen), aber Antworten direkt im Dialog liefert. Da generative KI das bestehende Ertragsmodell von "Suchen, auf Links klicken und Werbung sehen" zerstören könnte, steht der Suchgigant bei einem vollständigen Übergang zu KI vor einem Dilemma.
+Zum Beispiel verfügt Google über eine [Suchmaschine](/de/p/how-search-engines-work/) mit überwältigender Genauigkeit (der Höhepunkt der erhaltenden Innovation) und ein Werbemodell. Nun ist generative KI aufgetaucht, die zwar gelegentlich Fakten verfälscht (Halluzinationen), aber Antworten direkt im Dialog liefert. Da generative KI das bestehende Ertragsmodell von "Suchen, auf Links klicken und Werbung sehen" zerstören könnte, steht der Suchgigant bei einem vollständigen Übergang zu KI vor einem Dilemma.
 
 Auf diese Weise ist in der heutigen Zeit der beschleunigten technologischen Entwicklung der Zyklus der "Disruption" kürzer denn je. Da es im Software- und Digitalbereich weniger physische Einschränkungen gibt, kann die Invasion vom Low-End ins High-End nicht in Jahrzehnten, sondern in Jahren oder Monaten erfolgen.
 

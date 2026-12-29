@@ -1,6 +1,6 @@
 ---
 title: "ARM and RISC-V: The Semiconductor Industry's New Competition Over Instruction Sets"
-description: "Crossing the corporate histories of Intel, AMD, Apple, and NVIDIA. Delving deeply into the historical architectural battles of x86, ARM, and RISC-V, hegemony in the mobile market, the impact of Apple Silicon, the emergence of the open-source ISA RISC-V, and its geopolitical and technological significance."
+description: "A history of the semiconductor industry through Intel, AMD, Apple, and NVIDIA: the x86, ARM, and RISC-V architecture race, the shift to mobile, the impact of Apple Silicon, and the technological and geopolitical significance of RISC-V as an open ISA."
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -154,7 +154,7 @@ Furthermore, startups specializing in RISC-V such as SiFive, Andes Technology, a
 
 ## Chapter 6: Geopolitical Risks and the Strategic Significance of RISC-V
 
-### 6.1 US-China Friction and the Bloc-ization of Semiconductor Technology
+### 6.1 US-China Tensions and the Fragmentation of Semiconductor Supply Chains
 
 Behind the rapid spread of RISC-V, not only technological superiority but also the dynamics of international politics have a major influence. In particular, the intensifying US-China conflict is causing a division (decoupling) in the semiconductor supply chain.
 
@@ -162,7 +162,7 @@ For security reasons, the US government tightened export restrictions on semicon
 
 ### 6.2 China's 'Technological Independence' and RISC-V
 
-Under this critical situation, the open-source 'RISC-V', unswayed by the laws of specific countries or the intentions of companies, was exactly a welcome rain during a drought for China. The Chinese government and companies are making massive investments in RISC-V as the core of a national strategy to achieve technological self-sufficiency (technological independence).
+Under this critical situation, the open-source 'RISC-V', unswayed by the laws of specific countries or the intentions of companies, was a welcome source of relief for China. The Chinese government and companies are making massive investments in RISC-V as the core of a national strategy to achieve technological self-sufficiency (technological independence).
 
 T-Head (PingTouGe), the semiconductor division of the Alibaba Group, developed the high-performance RISC-V processor 'Xuantie' series and open-sourced its designs. Within China, RISC-V-based semiconductor development is advancing with explosive momentum, ranging from IoT devices to data center servers and even AI chips.
 

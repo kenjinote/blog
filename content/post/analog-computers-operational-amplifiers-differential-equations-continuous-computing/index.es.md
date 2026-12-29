@@ -102,6 +102,8 @@ El nodo $V_-$ permanece clavado en $0\,\text{V}$ sin estar conectado físicament
 
 ## 4. Resolver ecuaciones diferenciales mediante cableado: el método Bootstrap de Kelvin
 
+### 4.1 Síntesis del oscilador armónico amortiguado
+
 Para resolver el oscilador armónico amortiguado $m \ddot{x} + c \dot{x} + k x = F(t)$ usando únicamente integradores, el <strong>método de retroalimentación (Bootstrap) de Kelvin</strong> sigue cuatro pasos:
 
 1. <strong>Despejar la derivada de mayor orden</strong>: $\ddot{x}(t) = -\frac{c}{m}\dot{x}(t) - \frac{k}{m}x(t) + \frac{1}{m}F(t)$.
@@ -122,29 +124,91 @@ flowchart LR
 
 ---
 
-## 5. Física de la precisión y el ruido: por qué lo digital destronó a lo analógico
+### 4.2 Escalado de amplitud y tiempo y operaciones no lineales
 
-Toda resistencia $R$ a temperatura absoluta $T > 0\,\text{K}$ genera inevitablemente <strong>ruido térmico de Johnson-Nyquist</strong> en un ancho de banda $\Delta f$:
-
-$$v_{\text{rms}} = \sqrt{4 k_B T R \Delta f}$$
-
-Para representar $b$ bits de precisión ($2^b = V_{\max}/v_{\text{noise}}$) en un cable analógico continuo, la relación señal-ruido en potencia debe ser $\text{SNR}_{\text{power}} = 2^{2b}$. <strong>¡Cada bit adicional de precisión multiplica por cuatro la energía o la capacitancia requerida, haciendo que el costo físico analógico escale exponencialmente como $O(2^{2b})$!</strong> Por ello, las computadoras analógicas electrónicas están limitadas a <strong>3 o 4 dígitos decimales ($10\text{–}14\text{ bits}$, error de $0{,}01\% \text{ a } 0{,}1\%$)</strong>. En una computadora digital, cada transistor solo distingue dos estados ($0$ y $1$), por lo que el costo de hardware para $b$ bits crece solo <strong>lineal o polinómicamente como $O(b \text{ a } b^2)$</strong>.
-
-| Dimensión arquitectónica | Computadora analógica electrónica | Computadora digital (Von Neumann) |
-| :--- | :--- | :--- |
-| <strong>Representación de cantidades</strong> | Variables físicas continuas ($V(t), I(t)$) | Palabras binarias discretas ($b$ bits, coma flotante IEEE 754) |
-| <strong>Mecanismo de integración</strong> | Integración física continua de carga $V = -\frac{1}{RC}\int V_{\text{in}}\,dt$ | Cuadratura numérica discreta (Euler, Runge-Kutta) |
-| <strong>Paralelismo y tiempo de ejecución</strong> | <strong>Paralelismo espacial total</strong> ($O(1)$ tiempo real independiente de $N$) | Ejecución secuencial multiplexada ($O(N \sim N^3)$) |
-| <strong>Techo práctico de precisión</strong> | <strong>$3\text{–}4$ dígitos decimales ($10\text{–}14\text{ bits}$)</strong> | Precisión arbitraria ($64\text{ bits} \approx 16$ dígitos decimales) |
-| <strong>Costo según precisión $b$</strong> | <strong>Crecimiento exponencial $\propto O(2^{2b})$</strong> (ruido térmico $k_B T$) | <strong>Crecimiento lineal / polinómico $\propto O(b \sim b^2)$</strong> |
-
-Durante el programa Apolo, las <strong>computadoras híbridas (Hybrid Computers)</strong> combinaron la velocidad en tiempo real analógica (simulación de vuelo de 6 grados de libertad con hardware en el lazo) con la precisión digital de 64 bits para la navegación translunar.
+El escalado de amplitud (por ejemplo, asignar $\pm 10\,\text{V}$ a una unidad de máquina) y el escalado temporal permiten ajustar el rango y la velocidad de simulación. Para operaciones no lineales pueden usarse multiplicadores de cuadrado diferencial, $XY = \frac{1}{4}[(X+Y)^2-(X-Y)^2]$, y generadores de funciones con diodos; así se resuelven ecuaciones diferenciales no lineales en tiempo real.
 
 ---
 
-## 6. El renacimiento en el siglo XXI: computación en memoria (AIMC), fotónica y chips neuromórficos
+## 5. Física de la precisión y el ruido: por qué lo digital destronó a lo analógico
 
-Hoy, ante el agotamiento de la ley de Moore y el muro energético del movimiento de datos entre memoria y procesador (<strong>cuello de botella de von Neumann</strong>) en el aprendizaje profundo y los grandes modelos de lenguaje (LLM), la computación analógica vive un renacimiento extraordinario:
+Aunque un computador analógico puede resolver sistemas de ecuaciones diferenciales en paralelo y en tiempo real $O(1)$, su precisión física está limitada por el ruido y las tolerancias de los componentes.
 
-- <strong>Computación analógica en memoria (AIMC) con matrices de memristores</strong>: Más del $99\%$ del cómputo en IA consiste en multiplicaciones matriz-vector $y_i = \sum_{j=1}^N W_{ij} x_j$ que solo requieren $4\text{ a }8\text{ bits}$ de precisión. Al almacenar los pesos $W_{ij}$ como conductancias $G_{ij} = 1/R_{ij}$ en una matriz de memristores (ReRAM/PCM), la <strong>ley de Ohm</strong> ($I_{ij} = G_{ij} V_j$) y la <strong>ley de Kirchhoff</strong> ($I_i = \sum_j G_{ij} V_j$) ejecutan toda la multiplicación matricial en nanosegundos en tiempo $O(1)$ directamente dentro de la memoria.
-- <strong>Fotónica de silicio, chips neuromórficos y Neural ODEs</strong>: Los procesadores fotónicos usan interferencia láser en mallas de interferómetros de Mach-Zehnder (MZI) para multiplicar matrices a la velocidad de la luz; los circuitos <strong>neuromórficos subumbral (Subthreshold CMOS)</strong> de Carver Mead emulan directamente las ecuaciones diferenciales de los canales iónicos neuronales, y las <strong>Neural ODEs / redes neuronales líquidas</strong> unen las ecuaciones diferenciales continuas con la inteligencia artificial moderna.
+### 5.1 Ruido térmico, ruido de disparo y deriva del integrador
+
+Toda resistencia $R$ a temperatura absoluta $T>0\,\text{K}$ genera ruido térmico de Johnson-Nyquist en un ancho de banda $\Delta f$:
+
+$$v_{\text{rms}} = \sqrt{4 k_B T R \Delta f}$$
+
+También aparecen ruido de disparo ($i_{\text{rms}}=\sqrt{2eI_{\text{DC}}\Delta f}$), ruido flicker $1/f$ y deriva de la tensión de offset continua $V_{\text{os}}$. En un integrador, incluso un offset de pocos microvoltios se acumula como $-\frac{V_{\text{os}}}{RC}t$ y puede saturar la salida; los amplificadores estabilizados por chopper, introducidos por Edwin Goldberg en 1949, redujeron este problema.
+
+### 5.2 El costo exponencial de aumentar la precisión
+
+El número efectivo de bits (ENOB) para un rango completo $V_{\max}$ y un piso de ruido $v_{\text{noise}}$ es:
+
+$$b_{\text{analog}}=\log_2\left(\frac{V_{\max}}{v_{\text{noise}}}\right)=\frac{1}{2}\log_2(\text{SNR}_{\text{power}})$$
+
+Cuatro cifras decimales (error relativo $10^{-4}$) equivalen aproximadamente a 13,3 bits; diez cifras requieren unos 34 bits. La doble precisión IEEE 754 tiene 53 bits de mantisa y ofrece cerca de 16 cifras decimales. Para representar $b$ bits, la relación señal-ruido de potencia debe ser $2^{2b}$: cada bit adicional exige cuadruplicar la potencia de señal o los recursos que reducen el ruido. Por eso la precisión analógica cuesta exponencialmente $O(2^{2b})$, mientras que ampliar el ancho de palabra digital suele costar $O(b)$ (o $O(b^2)$ en ciertas operaciones).
+
+| Dimensión | Computador analógico electrónico | Computador digital (Von Neumann) |
+| :--- | :--- | :--- |
+| <strong>Representación</strong> | Magnitudes físicas continuas ($V(t), I(t)$) | Palabras binarias discretas de $b$ bits |
+| <strong>Integración</strong> | Carga del condensador: integración física continua | Aproximación numérica en pasos discretos $\Delta t$ |
+| <strong>Paralelismo y tiempo</strong> | Paralelismo espacial; tiempo real $O(1)$ respecto a $N$ | Multiplexación temporal en núcleos finitos; $O(N\sim N^3)$ |
+| <strong>Precisión práctica</strong> | 3–4 cifras decimales (10–14 bits) | Escalable; doble precisión de 64 bits, alrededor de 16 cifras |
+| <strong>Costo al aumentar $b$</strong> | Exponencial, $O(2^{2b})$ | Lineal o polinómico, $O(b\sim b^2)$ |
+| <strong>Hardware según $N$</strong> | Un circuito físico por variable | La misma ALU puede reutilizarse por turnos |
+| <strong>Reprogramación</strong> | Cambiar cables en el panel de conexiones | Cambiar el software almacenado |
+
+---
+
+## 6. La edad de oro de los computadores híbridos en el programa Apolo
+
+En las décadas de 1960 y 1970, la simulación en tiempo real de la dinámica de vuelo de seis grados de libertad (6-DoF), actuadores y motores requería el paralelismo rápido de los computadores analógicos. La navegación lunar de largo alcance, en cambio, necesitaba la precisión de la aritmética digital para evitar que los errores se acumularan.
+
+Los **computadores híbridos** conectaban ambos sistemas mediante convertidores analógico-digitales (A/D) y digital-analógicos (D/A): el subsistema analógico simulaba en tiempo real el movimiento de la nave; el digital calculaba la navegación, interpolaba tablas, ejecutaba la lógica de misión y ajustaba y calibraba el circuito analógico. Sistemas EAI instalados en centros de la NASA, como Marshall y Houston, servían de núcleo físico para simuladores del módulo lunar del Apolo.
+
+---
+
+## 7. El renacimiento del siglo XXI: computación analógica para IA, fotónica y física cuántica
+
+La miniaturización CMOS se acerca a límites atómicos, mientras que el movimiento de datos entre memoria y procesador consume gran parte de la energía de los modelos de aprendizaje profundo y de lenguaje.
+
+### 7.1 El cuello de botella de von Neumann y las cargas de trabajo de IA
+
+Más del 99 % de las operaciones de redes neuronales profundas son multiplicaciones matriz-vector:
+
+$$y_i=\sum_{j=1}^{N} W_{ij}x_j$$
+
+Mover los pesos desde DRAM puede consumir entre 100 y 1.000 veces más energía que la multiplicación digital. Además, muchos modelos funcionan con precisión de 4–8 bits (`INT4`/`INT8`), una zona favorable para el cálculo analógico.
+
+### 7.2 Computación analógica en memoria y matrices de memristores
+
+Una matriz de memristores puede almacenar los pesos como conductancias $G_{ij}=1/R_{ij}$. Al aplicar voltajes $V_j$ a las filas, la ley de Ohm produce $I_{ij}=G_{ij}V_j$ en cada cruce y la ley de Kirchhoff suma las corrientes de columna:
+
+$$I_i=\sum_{j=1}^{N}G_{ij}V_j$$
+
+Así, el producto matriz-vector ocurre dentro de la memoria sin trasladar los pesos entre memoria y procesador.
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Matriz analógica de cruce (computación en memoria)"]
+        V["Vector de entrada: voltajes V₁, V₂, ..., Vₙ en las filas"]
+        G["Conductancias Gᵢⱼ (= 1/Rᵢⱼ) codifican los pesos Wᵢⱼ"]
+        O["Corriente de columna Iᵢ = Σⱼ Gᵢⱼ Vⱼ (leyes de Ohm y Kirchhoff)"]
+        M["Multiplicación matriz-vector en el propio dispositivo"]
+        V --> G --> O --> M
+    end
+```
+
+### 7.3 Procesadores fotónicos, chips neuromórficos y máquinas de Ising
+
+Las redes de interferómetros de Mach-Zehnder realizan multiplicaciones matriciales mediante interferencia óptica. Los chips neuromórficos modelan la dinámica de las neuronas en la región subumbral de los transistores. Las Neural ODE representan redes mediante ecuaciones diferenciales continuas, y las máquinas de Ising aprovechan sistemas físicos para buscar soluciones de optimización.
+
+---
+
+## 8. Conclusión: la síntesis de lo discreto y lo continuo
+
+La computación analógica recuerda que calcular no consiste solo en manipular símbolos abstractos: también puede ser un proceso físico. En el siglo XX, la humanidad eligió la lógica digital para superar los límites de ruido y tolerancia de los componentes analógicos. En el siglo XXI, el costo energético de mover datos impulsa una nueva síntesis.
+
+La lógica digital aporta control preciso y corrección de errores; el cálculo analógico ofrece paralelismo físico de bajo consumo para álgebra lineal, ecuaciones diferenciales y simulación. Su integración en silicio y fotónica puede abrir el camino a la próxima generación de computación.

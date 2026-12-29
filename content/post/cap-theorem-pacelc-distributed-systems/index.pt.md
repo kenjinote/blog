@@ -15,7 +15,7 @@ image: eyecatch.jpg
 
 # Introdução: A Escolha Definitiva em Sistemas Distribuídos
 
-Os gigantescos serviços que sustentam a internet moderna não são construídos em um único servidor, mas sim por incontáveis grupos de servidores (nós) distribuídos ao redor do mundo. Desde grandes empresas de tecnologia, como Google, Amazon e Facebook, até startups em rápido crescimento, a adoção de 'sistemas de banco de dados distribuídos' tornou-se inevitável para lidar com o aumento explosivo de dados.
+Os gigantescos serviços que sustentam a internet moderna não são construídos em um único servidor, mas sim por incontáveis servidores (nós) distribuídos ao redor do mundo. Desde grandes empresas de tecnologia, como Google, Amazon e Facebook, até startups em rápido crescimento, a adoção de 'sistemas de banco de dados distribuídos' tornou-se inevitável para lidar com o aumento explosivo de dados.
 
 No entanto, gerenciar dados distribuídos em vários nós traz desafios complexos que nunca foram enfrentados com um único servidor. Os arquitetos que tentam melhorar o desempenho e construir sistemas tolerantes a falhas são constantemente forçados a tomar decisões difíceis de trade-off (compromisso) entre **'Consistência' (Consistency)**, **'Disponibilidade' (Availability)** e **'Latência' (Latency)**.
 

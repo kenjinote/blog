@@ -12,7 +12,7 @@ date: 2026-09-26T00:01:07+09:00
 
 ![Portrait d’une personne portant des lunettes, sur fond de verdure](Leslie_Lamport.jpg)
 
-Les systèmes distribués, tels que l'Internet moderne, le cloud computing et la blockchain. Derrière le fait qu'ils fonctionnent si naturellement et que nous en bénéficions dans notre vie quotidienne, il y a la présence d'un informaticien de génie : Leslie Lamport.
+L’Internet moderne, le cloud computing et la blockchain reposent sur des systèmes distribués qui fonctionnent au quotidien et nous sont utiles. Derrière ces avancées se trouve un informaticien de génie : Leslie Lamport.
 
 Lauréat du prix Turing en 2013, Lamport a jeté les bases de l'informatique distribuée et a résolu de nombreux problèmes complexes avec une rigueur mathématique. Dans cet article, nous explorerons en profondeur ses plus grandes réalisations : « l'horloge de Lamport », « l'algorithme Paxos », « le problème des généraux byzantins », ainsi que son rôle de créateur de « LaTeX », outil indispensable dans le monde académique.
 
@@ -28,8 +28,8 @@ Lamport s'est concentré sur la « relation de causalité » entre les événeme
 
 ```mermaid
 graph LR
-    A["イベントA（送信）"] -- "メッセージ" --> B["イベントB（受信）"]
-    B --> C["イベントC（内部処理）"]
+    A["Événement A (envoi)"] -- "Message" --> B["Événement B (réception)"]
+    B --> C["Événement C (traitement interne)"]
 ```
 
 Basée sur cette règle simple, « l'horloge de Lamport » implique que chaque nœud possède son propre compteur, qu'il met à jour et synchronise à chaque envoi et réception de message. Cela a permis de déterminer l'ordre des événements dans l'ensemble du système sans aucune contradiction. Cet article est devenu l'un des plus cités de l'histoire de l'informatique et constitue la base du contrôle des transactions dans les bases de données distribuées actuelles.
@@ -46,11 +46,11 @@ L'algorithme Paxos définit les rôles de proposeur (Proposer), d'accepteur (Acc
 
 ```mermaid
 graph TD
-    P["Proposer (提案者)"] -- "Prepare要求" --> A1["Acceptor 1"]
-    P -- "Prepare要求" --> A2["Acceptor 2"]
-    P -- "Prepare要求" --> A3["Acceptor 3"]
-    A1 -- "Promise応答" --> P
-    A2 -- "Promise応答" --> P
+    P["Proposer"] -- "Requête Prepare" --> A1["Acceptor 1"]
+    P -- "Requête Prepare" --> A2["Acceptor 2"]
+    P -- "Requête Prepare" --> A3["Acceptor 3"]
+    A1 -- "Réponse Promise" --> P
+    A2 -- "Réponse Promise" --> P
 ```
 
 Initialement, cet article utilisant la métaphore grecque était si complexe et excentrique que les relecteurs de la revue scientifique lui ont demandé de la supprimer et de réécrire l'article. Lamport a refusé, et il a fallu environ 10 ans avant que l'article ne soit officiellement publié. Cependant, la véritable valeur de Paxos (et de ses dérivés) a été prouvée par la suite lorsqu'il a été adopté dans des systèmes critiques du monde réel, tels que Chubby de Google et le protocole ZAB d'Apache ZooKeeper.
@@ -67,9 +67,9 @@ Des généraux de l'Empire byzantin encerclent une ville ennemie. Ils doivent co
 
 ```mermaid
 graph TD
-    G1["将軍1 (忠実)"] -- "攻撃" --> G2["将軍2 (忠実)"]
-    G1 -- "攻撃" --> G3["将軍3 (裏切り者)"]
-    G3 -- "嘘の伝達(撤退)" --> G2
+    G1["Général 1 (fidèle)"] -- "Attaquer" --> G2["Général 2 (fidèle)"]
+    G1 -- "Attaquer" --> G3["Général 3 (traître)"]
+    G3 -- "Faux message (retraite)" --> G2
 ```
 
 Lamport et ses collègues ont prouvé mathématiquement que, si N est le nombre total de nœuds et f le nombre de traîtres, alors si N >= 3f + 1, les généraux honnêtes peuvent parvenir correctement à un accord (Tolérance aux pannes byzantines : BFT).

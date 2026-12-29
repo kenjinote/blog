@@ -12,7 +12,7 @@ Konosuke Matsushita, yang dikenal sebagai "Dewa Manajemen" dalam sejarah industr
 
 ## Era Magang yang Lahir dari Kesulitan
 
-Konosuke Matsushita lahir pada tahun 1894 (Meiji 27) dalam keluarga petani kaya di Prefektur Wakayama. Namun, keluarga tersebut hancur karena kegagalan ayahnya dalam spekulasi beras. Pada usia yang masih muda, 9 tahun, ia meninggalkan orang tuanya dan pergi ke Osaka sebagai pekerja magang. Tinggal dan bekerja di toko pemanas ruangan dan kemudian di toko sepeda tidaklah mudah, tetapi pada masa inilah Matsushita belajar secara langsung "dasar-dasar bisnis" dan semangat "mengutamakan pelanggan."
+Konosuke Matsushita lahir pada tahun 1894 (Meiji 27) dalam keluarga petani kaya di Prefektur Wakayama. Namun, keluarga tersebut hancur karena kegagalan ayahnya dalam spekulasi beras. Pada usia yang masih muda, 9 tahun, ia meninggalkan orang tuanya dan pergi ke Osaka sebagai pekerja magang. Tinggal dan bekerja di toko anglo dan kemudian di toko sepeda tidaklah mudah, tetapi pada masa inilah Matsushita belajar secara langsung "dasar-dasar bisnis" dan semangat "mengutamakan pelanggan."
 
 Pengalamannya di toko sepeda, khususnya, berdampak besar pada kariernya di kemudian hari. Pada masa itu, sepeda adalah mesin yang mahal dan mutakhir. Melalui perbaikan dan penjualannya, ia tidak hanya mengembangkan minat pada teknologi tetapi juga menanamkan dalam benaknya pentingnya hubungan kepercayaan dalam bisnis. Kesulitan di masa mudanya menjadi cikal bakal "semangat rasa syukur" yang akan ia dukung di kemudian hari.
 
@@ -22,11 +22,11 @@ Pada tahun 1918 (Taisho 7), pada usia 23 tahun, Matsushita mencapai kemandirian 
 
 Esensi sejati Matsushita tidak hanya terletak pada pembuatan produk yang baik tetapi juga pada pemahaman yang akurat tentang kebutuhan masyarakat dan penggabungan teknik penjualan yang inovatif. Ia memproduksi serangkaian produk sukses seperti lampu persegi dan lampu National, memperluas bisnisnya dengan cepat. Pada tahun 1929, ia menetapkan "Tujuan Dasar Manajemen dan Kredo Perusahaan," mengklarifikasi bahwa tujuan perusahaan tidak semata-mata mencari keuntungan, tetapi kontribusi bagi masyarakat.
 
-## Patriotisme Industri dan "Filosofi Air Keran"
+## Pengabdian kepada Masyarakat melalui Industri dan "Filosofi Air Keran"
 
-Bahkan saat menghadapi krisis yang belum pernah terjadi sebelumnya seperti Depresi Showa dan Perang Dunia II, keyakinan Matsushita tetap tak tergoyahkan. "Filosofi Air Keran" yang ia dukung paling langsung mengekspresikan misi Matsushita Electric. Filosofi bahwa "dengan menyediakan pasokan barang berkualitas tinggi tanpa batas dengan harga rendah, seperti air keran, kita akan menghilangkan kemiskinan dari dunia" mengantisipasi era produksi massal dan konsumsi massal, sekaligus berakar pada kemanusiaan yang mendalam.
+Bahkan saat menghadapi krisis yang belum pernah terjadi sebelumnya seperti krisis ekonomi era Showa dan Perang Dunia II, keyakinan Matsushita tetap tak tergoyahkan. "Filosofi Air Keran" yang ia dukung paling langsung mengekspresikan misi Matsushita Electric. Filosofi bahwa "dengan menyediakan pasokan barang berkualitas tinggi tanpa batas dengan harga rendah, seperti air keran, kita akan menghilangkan kemiskinan dari dunia" mengantisipasi era produksi massal dan konsumsi massal, sekaligus berakar pada kemanusiaan yang mendalam.
 
-Setelah perang, ketika ia menghadapi krisis disingkirkan dari jabatan publik oleh GHQ, ia berhasil kembali berkat kampanye petisi yang penuh semangat dari serikat pekerja dan mitra bisnis. Episode ini membuktikan betapa ia dipercaya dan dicintai oleh karyawan dan masyarakat. Matsushita Electric yang dipulihkan mengikuti arus ledakan peralatan rumah tangga, tumbuh pesat menjadi perusahaan global.
+Setelah perang, GHQ memerintahkan Matsushita mengundurkan diri dari posisi pimpinan perusahaan karena kegiatan perusahaan selama perang. Kampanye petisi yang kuat dari serikat pekerja dan para distributor perusahaan membantu mendorong GHQ mencabut perintah itu pada 1947, sehingga Matsushita dan para direktur dapat tetap menjabat. Peristiwa ini menunjukkan besarnya kepercayaan karyawan dan mitra bisnis kepadanya. Setelah itu, Matsushita Electric memanfaatkan pertumbuhan pasar peralatan rumah tangga dan berkembang pesat menjadi perusahaan global.
 
 ## Konosuke Matsushita sebagai Manusia dan Warisannya
 

@@ -44,7 +44,7 @@ Back-end menerima IR yang telah dioptimalkan dan menghasilkan bahasa mesin untuk
 
 ## Pentingnya Representasi Menengah (IR)
 
-Mengapa kompilator tidak menghasilkan bahasa mesin secara langsung, dan repot-repot melalui representasi menengah (IR)? Alasan utamanya terletak pada "standardisasi" dan "kemudahan optimasi".
+Mengapa kompilator menggunakan representasi menengah (IR) alih-alih langsung menghasilkan bahasa mesin? IR memungkinkan komponen digunakan kembali di antara berbagai bahasa dan arsitektur, serta memudahkan optimasi.
 
 Jika IR tidak ada, untuk mendukung M bahasa dan N arsitektur, kita harus menulis $M \times N$ kompilator. Namun, melalui IR, kita hanya perlu menulis M front-end dan N back-end ($M + N$), sehingga dukungan untuk bahasa baru atau CPU baru menjadi sangat mudah. Alasan utama mengapa LLVM begitu populer adalah keberadaan representasi menengah yang kuat dan serbaguna bernama LLVM IR ini.
 
@@ -261,7 +261,7 @@ LLVM secara bertahap menerapkan sejumlah modul optimasi yang disebut "Pass" (pas
 Meskipun bentuk SSA terlihat sangat mahakuasa, ada satu masalah besar. Yaitu, **perangkat keras (CPU) yang sebenarnya tidak beroperasi dalam bentuk SSA**.
 Jumlah register pada CPU fisik (seperti eax, rax, dll.) terbatas, sehingga CPU terus menggunakan kembali (menugaskan ulang) register yang sama untuk melanjutkan perhitungan. Selain itu, pada CPU tidak ada instruksi ajaib yang setara dengan "Fungsi Φ".
 
-Oleh karena itu, back-end kompilator harus "menghancurkan bentuk SSA (De-SSA)" tepat sebelum menyelesaikan semua optimasi dan menghasilkan bahasa mesin.
+Oleh karena itu, setelah semua optimasi selesai, back-end kompilator harus "menghancurkan bentuk SSA (De-SSA)" tepat sebelum menghasilkan kode mesin.
 
 Secara spesifik, proses ini melibatkan penghapusan fungsi Φ dan menggantinya dengan instruksi penyalinan biasa (seperti `MOV`).
 Sebagai contoh, jika terdapat fungsi Φ seperti `x_4 = Φ(x_2, x_3)`, untuk menghapusnya, kompilator akan menyisipkan instruksi salinan `x_4 = x_2` di akhir blok if, dan instruksi salinan `x_4 = x_3` di akhir blok else.

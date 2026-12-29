@@ -33,7 +33,7 @@ Das CAP-Theorem besagt, dass von den folgenden drei Eigenschaften **höchstens z
 
 1. **Konsistenz (Consistency: C)**
 2. **Verfügbarkeit (Availability: A)**
-3. **Ausfalltoleranz / Partitionstoleranz (Partition tolerance: P)**
+3. **Partitionstoleranz (Partition tolerance: P)**
 
 Lassen Sie uns zunächst genau definieren, was diese drei Eigenschaften bedeuten.
 

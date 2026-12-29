@@ -10,7 +10,7 @@ tags: ["Archimède", "Grèce antique", "Géométrie", "Physique", "Calcul infini
 
 # 1. Introduction : Le Plus Grand Intellect du Monde Antique
 
-Archimède (env. 287 av. J.-C. - env. 212 av. J.-C.) était un mathématicien, physicien, ingénieur, inventeur et astronome de la Grèce antique. Il est largement reconnu comme l'un des plus grands scientifiques du monde antique, et ses réalisations ont jeté les bases de la science et des mathématiques modernes. Né à Syracuse (sur l'actuelle île de Sicile, en Italie), où il a passé la majeure partie de sa vie, il a fait preuve d'un talent extraordinaire tant dans l'exploration mathématique pure que dans les inventions d'ingénierie pratiques.
+[Archimède](https://kenji.blog/fr/p/archimedes/) (env. 287 av. J.-C. - env. 212 av. J.-C.) était un mathématicien, physicien, ingénieur, inventeur et astronome de la Grèce antique. Il est largement reconnu comme l'un des plus grands scientifiques du monde antique, et ses réalisations ont jeté les bases de la science et des mathématiques modernes. Né à Syracuse (sur l'actuelle île de Sicile, en Italie), où il a passé la majeure partie de sa vie, il a fait preuve d'un talent extraordinaire tant dans l'exploration mathématique pure que dans les inventions d'ingénierie pratiques.
 
 Dans cet article, nous plongerons profondément dans son génie, des anecdotes dramatiques de sa vie aux étonnantes réalisations mathématiques et physiques qu'il a laissées derrière lui. En retraçant la trajectoire de sa pensée, nous pouvons comprendre comment les connaissances anciennes sont liées à la science moderne. Ses contributions ne sont pas de simples reliques historiques, mais représentent l'attitude même d'explorer les vérités universelles qui coulent sous les fondations de la science et de la technologie modernes.
 
@@ -20,7 +20,7 @@ Une grande partie des archives concernant la vie d'Archimède a été laissée p
 
 ## 2.1 La Couronne d'Or et « Eurêka ! »
 
-L'anecdote la plus célèbre associée à Archimède est l'authentification d'une couronne, connue pour le mot « Eurêka ! » (J'ai trouvé !). Le roi Hiéron II de Syracuse avait donné de l'or pur à un orfèvre pour fabriquer une couronne, mais soupçonnait l'artisan d'avoir triché en mélangeant de l'argent à l'or. Le roi ordonna à Archimède de trouver un moyen de démasquer cette fraude sans endommager la couronne.
+L'anecdote la plus célèbre associée à Archimède est la vérification de la pureté d'une couronne, connue pour le mot « Eurêka ! » (J'ai trouvé !). Le roi Hiéron II de Syracuse avait donné de l'or pur à un orfèvre pour fabriquer une couronne, mais soupçonnait l'artisan d'avoir triché en mélangeant de l'argent à l'or. Le roi ordonna à Archimède de trouver un moyen de démasquer cette fraude sans endommager la couronne.
 
 Un jour, en entrant dans un bain public, Archimède remarqua que le niveau de l'eau montait à mesure que son corps s'enfonçait. Il réalisa que ce phénomène pouvait être utilisé pour mesurer avec précision le volume de la couronne. On dit qu'il était si fou de joie qu'il oublia de s'habiller et se précipita nu dans les rues, courant en criant : « Eurêka ! Eurêka ! »
 
@@ -32,7 +32,7 @@ Pendant la deuxième guerre punique (218 av. J.-C. - 201 av. J.-C.), Syracuse fu
 
 Les armes qu'il aurait conçues comprennent les suivantes :
 
-- **La Griffe d'Archimède** (The Claw of [Archimedes](https://kenji.blog/fr/p/archimedes/)) : Une machine géante en forme de [grue](/fr/p/grue-paradox/) qui aurait soulevé les navires ennemis hors de la mer et les aurait fait chavirer.
+- **La Griffe d'Archimède** : Une machine géante en forme de grue qui aurait soulevé les navires ennemis hors de la mer et les aurait fait chavirer.
 - **Rayon Ardent** (Heat Ray) : Une légende selon laquelle il aurait utilisé un grand nombre de miroirs pour collecter la lumière du soleil et la concentrer sur les navires de guerre romains, les faisant prendre feu. L'authenticité de cela continue d'être débattue aujourd'hui.
 - **Catapultes Puissantes** (Catapults) : Elles projetaient d'énormes pierres avec précision à distance, détruisant les formations ennemies.
 
@@ -70,7 +70,7 @@ C'est-à-dire, $3.1408 < \pi < 3.1429$, et il avait dérivé une valeur précise
 
 La réalisation dont Archimède lui-même était le plus fier était la découverte de théorèmes concernant la surface et le volume d'une sphère. Il a prouvé qu'il existe une belle relation mathématique entre une sphère et un cylindre circonscrit (un cylindre dont la hauteur et le diamètre de la base sont égaux au diamètre de la sphère).
 
-Soit le rayon $r$, le volume de la sphère $V_{\text{sphère}}$ et le volume du cylindre $V_{\text{cylindre}}$ sont les suivants :
+Pour un rayon $r$, les volumes de la sphère $V_{\text{sphère}}$ et du cylindre $V_{\text{cylindre}}$ sont les suivants :
 
 $$
 V_{\text{sphère}} = \frac{4}{3}\pi r^3
@@ -81,7 +81,7 @@ $$
 
 Par conséquent, le volume de la sphère est exactement $\frac{2}{3}$ du volume du cylindre circonscrit.
 
-Il a effectué un calcul similaire pour la surface. La surface de la sphère $S_{\text{sphère}}$ et la surface totale du cylindre $S_{\text{cylindre}}$, qui combine ses surfaces latérale et de base, sont les suivantes :
+Il a effectué un calcul similaire pour la surface. La surface de la sphère $S_{\text{sphère}}$ et la surface totale du cylindre $S_{\text{cylindre}}$, qui comprend sa surface latérale et celles de ses deux bases, sont les suivantes :
 
 $$
 S_{\text{sphère}} = 4\pi r^2
@@ -124,7 +124,7 @@ En conséquence, il a montré que ce nombre ne dépasserait pas $8 \times 10^{63
 
 En 1906, un palimpseste (un manuscrit dont le texte a été gratté et réutilisé) contenant bon nombre des œuvres perdues d'Archimède a été découvert à Constantinople (aujourd'hui Istanbul). Ce « Palimpseste d'Archimède » contenait un traité inestimable intitulé « La Méthode des Théorèmes Mécaniques ».
 
-Dans cet ouvrage, Archimède révèle son « processus de pensée » sur la façon dont il est parvenu à de nombreuses découvertes géométriques. Il divisait les figures en collections de « lignes » ou de « plans » infiniment minces et devinait leurs aires et volumes à l'aide d'un modèle mécanique consistant à les équilibrer sur une balance. Cette approche est essentiellement la même que le « calcul intégral » établi à des époques ultérieures par [Isaac Newton](https://kenji.blog/fr/p/newton/) et [Gottfried Leibniz](https://kenji.blog/fr/p/leibniz/), montrant qu'Archimède était arrivé à quelques pas seulement du concept de calcul infinitésimal.
+Dans cet ouvrage, Archimède révèle son « processus de pensée » sur la façon dont il est parvenu à de nombreuses découvertes géométriques. Il divisait les figures en collections de « lignes » ou de « plans » infiniment minces et estimait leurs aires et volumes à l'aide d'un modèle mécanique consistant à les équilibrer sur une balance. Cette approche est essentiellement la même que le « calcul intégral » établi à des époques ultérieures par [Isaac Newton](https://kenji.blog/fr/p/newton/) et [Gottfried Leibniz](https://kenji.blog/fr/p/leibniz/), montrant qu'Archimède était arrivé à quelques pas seulement du concept de calcul infinitésimal.
 
 ## 3.6 Solides d'Archimède
 

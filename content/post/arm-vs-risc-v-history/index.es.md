@@ -1,6 +1,6 @@
 ---
 title: "ARM y RISC-V: Una nueva competencia en la industria de semiconductores por los conjuntos de instrucciones"
-description: "Un recorrido por la historia corporativa de Intel, AMD, Apple y NVIDIA. Profundizamos en la histórica batalla de arquitecturas entre x86, ARM y RISC-V, la hegemonía en el mercado móvil, el impacto de Apple Silicon y la aparición de la ISA de código abierto RISC-V junto con su importancia geopolítica y tecnológica."
+description: "Esta historia de Intel, AMD, Apple y NVIDIA recorre la competencia entre x86, ARM y RISC-V, el dominio de ARM en el mercado móvil, el impacto de Apple Silicon y la importancia geopolítica y tecnológica de RISC-V como ISA de código abierto."
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -29,7 +29,7 @@ La aparición y popularización de ARM no fue solo un cambio generacional tecnol
 
 En 1971, Intel anunció el "4004", el primer microprocesador del mundo. Originalmente desarrollado para calculadoras de la empresa japonesa Busicom, se convirtió en el punto de partida del crecimiento explosivo de la industria de semiconductores. Tras evolucionar al 8008 y 8080, en 1978 nació la obra maestra histórica, el "8086". Este marcó el comienzo de la familia de arquitecturas "x86" que continúa hasta nuestros días.
 
-El 8086 era un procesador de 16 bits, y tras ser adoptado por las IBM PC, estableció su posición como estándar de facto de la industria. En esa época, la memoria era extremadamente cara y la capacidad de almacenamiento limitada. Por lo tanto, era necesario mantener el tamaño de los programas lo más pequeño posible, haciendo que el enfoque "CISC (Complex Instruction Set Computer)", capaz de ejecutar operaciones complejas con una sola instrucción, fuera lo más lógico.
+El 8086 era un procesador de 16 bits y, tras su adopción en el IBM PC, se convirtió de facto en un estándar de la industria. En esa época, la memoria era extremadamente cara y la capacidad de almacenamiento limitada. Por lo tanto, era necesario mantener el tamaño de los programas lo más pequeño posible, haciendo que el enfoque "CISC (Complex Instruction Set Computer)", capaz de ejecutar operaciones complejas con una sola instrucción, fuera lo más lógico.
 
 ### 1.2 La consolidación del imperio Wintel y el desafío de AMD
 

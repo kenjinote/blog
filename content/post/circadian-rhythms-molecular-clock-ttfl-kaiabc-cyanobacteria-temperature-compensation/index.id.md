@@ -16,137 +16,185 @@ math: true
 draft: false
 ---
 
-Jika seorang manusia, tanaman, lalat buah, atau kultur bakteri fotosintetik ditempatkan di dalam gua bawah tanah yang dalam atau ruang gelap gulita yang sepenuhnya terisolasi dari sinar matahari dan fluktuasi suhu luar, apakah organisme tersebut akan kehilangan orientasi siang dan malam?
+Apakah makhluk hidup kehilangan kemampuan membedakan siang dan malam jika berada dalam kegelapan terus-menerus? Sejumlah tumbuhan, hewan, dan mikroorganisme yang telah diteliti mempertahankan ritme internal mendekati 24 jam ketika isyarat harian yang biasa dihilangkan. Ritme ini disebut ritme sirkadian. Hal itu tidak berarti semua fungsi pada semua spesies dikendalikan oleh jam yang sama atau ritme tersebut sepenuhnya bebas dari lingkungan.
 
-Mengejutkannya, jawabannya adalah tidak. Bahkan dalam kondisi <strong>kegelapan konstan (Constant Darkness, DD)</strong>, hampir semua makhluk hidup di Bumi—mulai dari sianobakteri uniseluler dan jamur hingga tumbuhan, serangga, dan mamalia—tetap mempertahankan <strong>osilasi otonom dengan periode sekitar 24 jam</strong>. Siklus tidur-bangun, fluktuasi suhu inti tubuh, sekresi hormon kortisol dan melatonin, tekanan darah, pengawasan imun, hingga ekspresi 10% sampai 40% dari seluruh gen penyandi protein dikendalikan secara presisi oleh bandul molekuler di dalam setiap sel.
-
-Namun, jika ditinjau dari sudut pandang fisika kimia dan dinamika nonlinier, jam intraseluler 24 jam ini menyimpan tiga paradoks ilmiah yang mendalam:
-
-1. <strong>Paradoks Skala Waktu dan Stabilitas (Dinamika Nonlinier)</strong>: Reaksi biokimia elementer (pengikatan faktor transkripsi, translasi, fosforilasi) berlangsung dalam skala milidetik hingga menit. Selain itu, umpan balik negatif sederhana dengan dua variabel pasti akan mengalami redaman (damping) dan berhenti pada titik kesetimbangan statis. Bagaimana jaringan molekuler melalui <strong>bifurkasi Hopf</strong> dapat menghasilkan <strong>osilasi siklus batas (Limit-Cycle Oscillation)</strong> yang tak teredam dengan periode sepanjang $86.400\text{ detik}$ ($24\text{ jam}$)?
-2. <strong>Dogma Transkripsi Genetik vs. Jam Protein Murni (Biologi Molekuler dan Struktural)</strong>: Selama puluhan tahun, para kronobiolog meyakini bahwa semua ritme sirkadian memerlukan <strong>Loop Umpan Balik Transkripsi-Translasi (TTFL)</strong> yang melibatkan DNA dan mRNA. Namun pada tahun 2005, <strong>Takao Kondo</strong> dan <strong>Masahiro Ishiura</strong> meruntuhkan dogma ini dengan membuktikan bahwa mencampurkan <strong>tiga protein sianobakteri murni (KaiA, KaiB, dan KaiC) ditambah ATP di dalam tabung reaksi</strong>—<strong>tanpa DNA, tanpa mRNA, dan tanpa ribosom</strong>—mampu menghasilkan osilasi fosforilasi 24 jam yang stabil selama berhari-hari!
-3. <strong>Misteri Biofisika Kompensasi Suhu ($Q_{10} \approx 1{,}0$)</strong>: Laju reaksi kimia dan enzimatik biasa mematuhi <strong>persamaan Arrhenius</strong>, $k(T) = A \exp(-E_a / RT)$, yang meningkat dua hingga tiga kali lipat setiap kenaikan suhu $10^\circ\text{C}$ ($Q_{10} \approx 2\text{–}3$). Jika jam biologis mengikuti kinetika Arrhenius biasa, jam tersebut akan berjalan lebih dari dua kali lebih cepat pada siang hari yang panas sehingga gagal berfungsi sebagai penunjuk waktu. Bagaimana jam biologis mempertahankan koefisien suhu yang nyaris konstan pada <strong>$Q_{10} \approx 0{,}95\text{–}1{,}05$</strong>?
+Kronobiologi mengajukan beberapa pertanyaan mendasar: bagaimana suatu siklus dapat berlangsung jauh lebih lama daripada reaksi kimia penyusunnya? Bagaimana ritme itu dipertahankan? Dan mengapa periode beberapa jam biologis berubah lebih sedikit terhadap suhu daripada laju satu reaksi terisolasi? Di sini kita membahas beberapa model dan contoh sambil membedakan hasil pengamatan dari penjelasan teoretis.
 
 ---
 
-## 1. Dari Tanaman Putri Malu *Mimosa pudica* (1729) hingga Mutan *Drosophila* dan Nobel 2017
+## 1. Dari putri malu dalam gelap hingga mutasi lalat buah
 
-Pada tahun 1729, astronom Prancis <strong>Jean-Jacques d'Ortous de Mairan</strong> menempatkan tanaman putri malu (<strong>*Mimosa pudica</strong>*) di dalam gudang anggur bawah tanah dalam <strong>kegelapan konstan (DD)</strong> dan mengamati bahwa daunnya tetap membuka setiap pagi dan menutup setiap malam tanpa sinar matahari. Pada tahun 1832, ahli botani Swiss <strong>Augustin Pyramus de Candolle</strong> membuktikan bahwa dalam kondisi konstan, siklus ini berulang bukan tepat 24,0 jam, melainkan dengan <strong>periode berjalan bebas (Free-Running Period) $\tau \approx 22\text{–}23\,\text{jam}$</strong>.
+### 1.1 Percobaan de Mairan pada 1729 dan periode bebas berjalan $\tau$
 
-Tanpa isyarat waktu eksternal (<strong>Zeitgeber</strong>), setiap spesies menunjukkan periode endogen $\tau$ masing-masing: tikus $\tau \approx 23{,}5\,\text{jam}$, lalat buah *Drosophila melanogaster* $\tau \approx 23{,}8\,\text{jam}$, dan <strong>manusia $\tau \approx 24{,}18\,\text{jam}$</strong> ($24\text{ jam } 11\text{ menit}$, diukur secara presisi oleh Charles Czeisler pada tahun 1999). Penyimpangan kecil $\tau$ dari 24,00 jam membuktikan bahwa osilator tersebut bersifat <strong>endogen</strong>, yang dinamai <strong>ritme sirkadian</strong> oleh <strong>Franz Halberg</strong> pada tahun 1959 (dari bahasa Latin *circa*, "sekitar", dan *dies*, "hari").
+Pada 1729, astronom Prancis Jean-Jacques d’Ortous de Mairan menempatkan tanaman putri malu (*Mimosa pudica*) dalam kegelapan dan mengamati gerak daunnya. Eksperimen berikutnya menunjukkan bahwa sebagian ritme pada tumbuhan dan organisme lain tetap berlangsung tanpa siklus terang-gelap harian. Periode yang terukur setelah isyarat lingkungan dihilangkan disebut periode bebas berjalan, $\tau$. Nilainya tidak selalu tepat 24 jam dan bergantung pada organisme serta kondisinya.
 
-Pada tahun 1971, <strong>Ronald Konopka</strong> dan <strong>Seymour Benzer</strong> (Caltech) menemukan melalui mutagenesis pada *Drosophila* tiga alel mutan pada satu lokus gen tunggal di kromosom X yang dinamai <strong>`period` ($per$)</strong>: <strong>$per^0$</strong> (aritmik), <strong>$per^S$</strong> (periode pendek $\tau \approx 19\,\text{jam}$), dan <strong>$per^L$</strong> (periode panjang $\tau \approx 29\,\text{jam}$). Pada tahun 1984, <strong>Jeffrey C. Hall</strong>, <strong>Michael Rosbash</strong>, dan <strong>Michael W. Young</strong> berhasil mengkloning gen `period` dan mengungkap mekanisme umpan balik negatifnya, yang mengantarkan mereka meraih <strong>Hadiah Nobel Fisiologi atau Kedokteran tahun 2017</strong>.
+### 1.2 Temuan Konopka dan Benzer (1971): gen *period* mengubah periode ritme
 
----
+Di laboratorium Seymour Benzer, Ronald Konopka mengidentifikasi mutasi pada gen *period* lalat buah. Mutasi yang berbeda dapat menghasilkan ritme aktivitas yang lebih pendek, lebih panjang, atau tidak terdeteksi. Temuan ini memberi bukti genetik kuat bahwa perilaku sirkadian terkait dengan gen tertentu. Eksperimen 1971 belum mengungkap keseluruhan mekanisme molekulernya.
 
-## 2. Loop Umpan Balik Transkripsi-Translasi (TTFL) pada Eukariota
+## 2. Loop umpan balik transkripsi–translasi (TTFL) pada mamalia
+
+### 2.1 Loop inti: CLOCK:BMAL1 mengatur PER dan CRY
+
+Pada sel mamalia, protein CLOCK dan BMAL1 mengaktifkan transkripsi beberapa gen, termasuk *Period* (*Per*) dan *Cryptochrome* (*Cry*). Protein PER dan CRY kemudian terbentuk dan menekan kembali aktivasi tersebut. Proses pembentukan, perpindahan lokasi, dan penguraian protein memerlukan waktu sehingga berkontribusi pada osilasi. Ini adalah kerangka yang berguna, bukan gambaran lengkap untuk setiap spesies dan jaringan.
 
 ```mermaid
-flowchart TD
-    subgraph Nucleus["Inti Sel (Nucleus)"]
-        CB["Lengan Positif: Heterodimer CLOCK:BMAL1"]
-        EBOX["Elemen Enhancer E-box (5'-CACGTG-3')"]
-        CB -->|"Mengikat DNA & asetilasi histon (CBP/p300 HAT)"| EBOX
-        EBOX -->|"Mengaktifkan transkripsi (Siang Subjektif)"| MRNA_N["mRNA Per1/2/3 dan Cry1/2"]
-        EBOX -->|"Menggerakkan loop sekunder"| REV_ROR["mRNA Rev-erbα/β dan Rorα/β/γ"]
-        INHIB["Kompleks Represor Inti PER:CRY:CK1δ/ε (~1,9 MDa)"]
-        INHIB -.->|"Inhibisi melalui Pemblokiran & Pelepasan (Larut Malam)"| CB
-        RORE["Elemen RORE pada Promotor Bmal1"]
-        RORE -->|"Menghasilkan transkripsi Bmal1 antifase"| CB
-    end
-
-    subgraph Cytoplasm["Sitoplasma (Cytoplasm)"]
-        MRNA_C["mRNA Per / Cry Sitoplasma"]
-        PROT["Protein Baru PER1/2/3 & CRY1/2"]
-        CK1["Kasein Kinase 1δ/ε (CK1δ/ε)"]
-        PHOS["Kompleks Multifosforilasi PER:CRY:CK1"]
-        DEG["Ubikuitinasi SCF^(β-TrCP / FBXL3) & Proteasom 26S"]
-        REV_PROT["RORα (Aktivator) vs REV-ERBα (Represor)"]
-    end
-
-    MRNA_N -->|"Ekspor nuklir"| MRNA_C
-    MRNA_C -->|"Translasi ribosom"| PROT
-    PROT -->|"Phosphoswitch & tunda fase beberapa jam (Δτ)"| CK1
-    CK1 --> PHOS
-    PHOS -->|"Stabilisasi & impor nuklir (Sore/Malam)"| INHIB
-    PHOS -->|"Degradasi sitoplasma"| DEG
-    INHIB -->|"Pembersihan represor (Fajar)"| DEG
-    REV_ROR -->|"Translasi & kembali ke inti"| REV_PROT
-    REV_PROT -->|"Pengikatan kompetitif"| RORE
+flowchart LR
+  A[CLOCK:BMAL1] -->|transkripsi Per dan Cry| B[mRNA PER dan CRY]
+  B --> C[protein PER dan CRY]
+  C --> D[kompleks masuk ke nukleus]
+  D --|menghambat CLOCK:BMAL1| A
 ```
 
-Pada mamalia, heterodimer <strong>CLOCK:BMAL1</strong> berikatan dengan sekuens <strong>E-box (`5'-CACGTG-3'`)</strong> untuk mengaktifkan transkripsi gen <strong>`Per1/2/3`</strong> dan <strong>`Cry1/2`</strong>. Di sitoplasma, monomer PER difosforilasi oleh <strong>Kasein Kinase $1\delta/\varepsilon$ (CK1$\delta/\varepsilon$)</strong> dan didegradasi melalui <strong>$\text{SCF}^{\beta\text{-TrCP}}$</strong>. Setelah <strong>penundaan fase ($\Delta\tau$) selama 4 hingga 6 jam</strong>, kompleks stabil <strong>PER:CRY:CK1$\delta/\varepsilon$</strong> ($\sim 1{,}9\,\text{MDa}$) masuk ke inti sel dan menghambat CLOCK:BMAL1 melalui <strong>pemblokiran</strong> (CRY1) dan <strong>pelepasan dari DNA</strong> (fosforilasi CLOCK oleh PER2:CK1$\delta/\varepsilon$), serta distabilkan oleh loop sekunder <strong>REV-ERB$\alpha/\beta$ / ROR$\alpha/\beta/\gamma$</strong> pada elemen <strong>RORE</strong>.
+### 2.2 Sindrom fase tidur lanjut familial (FASPS): perubahan satu asam amino dapat menggeser ritme
 
-Pada manusia, mutasi <strong>Ser662Gly pada gen `PER2`</strong> (atau <strong>Thr44Ala pada `CSNK1D`/CK1$\delta$</strong>) menghilangkan fosforilasi penstabil pada klaster FASP, mempercepat degradasi PER2 melalui situs degron Ser478, memperpendek periode menjadi $\tau \approx 21{,}6\,\text{jam}$, dan menyebabkan <strong>Sindrom Fase Tidur Maju Familial (FASPS)</strong>: penderita mengantuk pukul 19.00 dan <strong>terbangun sepenuhnya pada pukul 03.00 dini hari</strong>! Sebaliknya, mutasi $\text{CRY1}\,\Delta 11$ memperpanjang $\tau$ dan menyebabkan sindrom fase tidur tertunda (FDSPS).
+Beberapa perubahan genetik langka pada *PER2* atau kinase terkait telah dikaitkan dengan fase tidur yang lebih awal pada keluarga tertentu. Contoh ini menunjukkan bahwa modifikasi atau kestabilan suatu protein dapat memengaruhi waktu dan periode jam biologis. Tidak semua kasus FASPS memiliki penyebab genetik yang sama, dan satu perubahan tidak menghasilkan efek identik pada setiap orang.
 
----
+### 2.3 Loop tambahan: REV-ERB/ROR serta DBP/E4BP4 membentuk arsitektur bertingkat
 
-## 3. Biologi Matematika Osilator Genetik: Model Goodwin–Goldbeter dan Bifurkasi Hopf
+Faktor transkripsi lain yang terhubung dengan loop inti, seperti REV-ERB dan ROR, memengaruhi ekspresi *Bmal1* dengan arah yang berbeda. DBP dan NFIL3 (juga disebut E4BP4) membantu mengatur waktu ekspresi gen sasaran lainnya. Loop-loop yang saling terhubung ini membentuk ritme dan ekspresi gen sel, bukan rangkaian sederhana satu arah.
 
-Dalam sistem umpan balik negatif dua variabel tanpa tunda waktu ($\dot{M} = f(P) - \gamma_M M,\; \dot{P} = k_s M - \gamma_P P$ dengan $f'(P) < 0$), divergensi medan vektor selalu bernilai negatif di seluruh kuadran positif:
+## 3. Teori osilator matematis: dapatkah umpan balik negatif berosilasi dengan sendirinya?
 
-$$\nabla \cdot \mathbf{F} = \frac{\partial \dot{M}}{\partial M} + \frac{\partial \dot{P}}{\partial P} = -\gamma_M - \gamma_P < 0$$
+### 3.1 Batas kestabilan sistem umpan balik dua variabel (argumen Bendixson–Green)
 
-Berdasarkan <strong>kriteria negatif Bendixson</strong>, orbit tertutup (siklus batas) secara matematis tidak mungkin terbentuk. Untuk melintasi <strong>bifurkasi Hopf</strong>, <strong>Brian Goodwin (1965)</strong> dan <strong>Albert Goldbeter (1995)</strong> merumuskan sistem tiga variabel ($M$, protein sitoplasma $P_C$, protein inti $P_N$):
+Pertimbangkan sistem sederhana dengan jumlah mRNA $M$ dan protein $P$:
 
-$$\frac{dM}{dt} = \frac{v_s K_I^n}{K_I^n + P_N^n} - v_m \frac{M}{K_m + M}, \qquad \frac{dP_C}{dt} = k_s M - v_d \frac{P_C}{K_d + P_C} - k_1 P_C + k_2 P_N, \qquad \frac{dP_N}{dt} = k_1 P_C - k_2 P_N$$
+$$\frac{dM}{dt}=f(P)-\gamma_M M\equiv F_1(M,P),\qquad \frac{dP}{dt}=k_sM-\gamma_P P\equiv F_2(M,P)$$
 
-Osilasi siklus batas yang berkelanjutan memerlukan <strong>tiga syarat matematis</strong>: (1) <strong>umpan balik negatif</strong>, (2) <strong>tunda fase $\Delta\tau$ yang cukup panjang</strong> (pergeseran fase $180^\circ$), dan (3) <strong>nonlinieritas / ultrasensitivitas yang kuat</strong>. Dengan degradasi linier orde pertama, teorema Griffith (1968) menuntut <strong>koefisien Hill $n > \sec^3(\pi/3) = 8$</strong>. Jam biologis nyata melampaui batas ini melalui <strong>kejenuhan enzim Michaelis-Menten (ultrasensitivitas orde nol, $K_d \ll P_C$, Goldbeter 1995)</strong> serta <strong>titrasi molekuler / sekuestrasi stoikiometrik 1:1 CLOCK:BMAL1 oleh PER:CRY (Kim & Forger, 2012)</strong> yang menghasilkan ambang nonlinier tajam bahkan pada $n = 1$.
+Jika $f(P)$ menurun saat $P$ meningkat, sistem ini memiliki umpan balik negatif. Untuk model sederhana ini:
 
----
+$$\nabla\cdot\mathbf{F}=\frac{\partial F_1}{\partial M}+\frac{\partial F_2}{\partial P}=-\gamma_M-\gamma_P<0$$
 
-## 4. Penemuan Mengejutkan Takao Kondo & Masahiro Ishiura (2005): Jam Protein KaiABC dalam Tabung Reaksi
+Dengan teorema Green pada wilayah terbatas yang terhubung sederhana:
 
-Pada tahun 2005, <strong>Masato Nakajima</strong>, <strong>Takao Kondo</strong>, dan rekan-rekannya (*Science*, 2005) membuktikan pada sianobakteri *Synechococcus elongatus* PCC 7942 bahwa mencampurkan hanya <strong>tiga protein murni (KaiA, KaiB, dan KaiC) ditambah ATP</strong> di dalam tabung reaksi—tanpa DNA maupun mRNA—mampu membentuk kembali osilasi fosforilasi 24 jam yang terkompensasi suhu (<strong>osilator pascatranslasi, PTO</strong>).
+$$\iint_{\Omega}(\nabla\cdot\mathbf{F})\,dM\,dP=\oint_{\Gamma}(\mathbf{F}\cdot\mathbf{n})\,ds=0$$
+
+Karena ruas kiri selalu negatif, orbit tertutup tidak dapat terbentuk dalam model dua variabel tersebut. Kesimpulan ini bergantung pada asumsi model dan bukan teorema untuk semua sistem umpan balik biologis.
+
+### 3.2 Osilator Goodwin (1965) dan model minimal Goldbeter (1995)
+
+Model Goodwin menggunakan penekanan mRNA oleh protein dalam bentuk fungsi Hill untuk menghasilkan nonlinieritas dan jeda. Model Goldbeter juga mempelajari osilasi dengan memisahkan beberapa bentuk protein di dalam sel. Keduanya merupakan idealisasi, bukan inventaris lengkap semua reaksi dalam sel.
+
+Hubungan stoikiometrik-titrasi sederhana untuk jumlah aktivator bebas dapat ditulis:
+
+$$A_{\text{free}}=\frac{1}{2}\left[(A_T-I_T-K_d)+\sqrt{(A_T-I_T-K_d)^2+4A_TK_d}\right]$$
+
+Matriks Jacobian hasil linearisasi di sekitar titik tetap:
+
+$$J=\begin{pmatrix}-\gamma_M&f'(P^*)\\k_s&-\gamma_P\end{pmatrix}$$
+
+Salah satu syarat kestabilan lokal yang umum adalah:
+
+$$\operatorname{Tr}(J)=-(\gamma_M+\gamma_P)<0,\qquad \det(J)=\gamma_M\gamma_P-k_sf'(P^*)>0$$
+
+### 3.3 Tiga syarat ketidakstabilan Hopf dan “batas koefisien Hill $n>8$”
+
+Salah satu bentuk persamaan pada model Goodwin tiga variabel adalah:
+
+$$\frac{dM}{dt}=\frac{v_sK_I^n}{K_I^n+P_N^n}-v_m\frac{M}{K_m+M},\quad\frac{dP_C}{dt}=k_sM-v_d\frac{P_C}{K_d+P_C}-k_1P_C+k_2P_N,\quad\frac{dP_N}{dt}=k_1P_C-k_2P_N$$
+
+Untuk bentuk dan asumsi khusus ini, persamaan karakteristik dapat disederhanakan menjadi:
+
+$$(\lambda+k)^3+g=0$$
+
+Dalam bentuk tersebut, ambang osilasi adalah:
+
+$$\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}\implies\frac{g}{k^3}\geq\sec^3\left(\frac{\pi}{3}\right)=2^3=8$$
+
+Hasil ini menunjukkan perlunya nonlinieritas yang kuat pada model tersebut. Nilai $n>8$ bukan hukum universal untuk semua jam biologis; penambahan variabel, mekanisme, dan pilihan model dapat mengubah ambangnya.
+
+## 4. Jam protein KaiABC pada sianobakteri: osilasi tanpa RNA
+
+### 4.1 Kelompok gen `kaiABC` yang mengukur waktu pada sianobakteri
+
+Pada sianobakteri, protein KaiA, KaiB, dan KaiC terkait dengan ritme biokimia harian. Keadaan fosforilasi KaiC berubah seiring waktu, sementara KaiA dan KaiB memengaruhi siklus tersebut. Di dalam sel, mekanisme ini juga berhubungan dengan ekspresi gen dan metabolisme.
+
+### 4.2 Eksperimen *Science* 2005: osilasi dalam tabung reaksi tanpa DNA dan mRNA
+
+Pada 2005, siklus fosforilasi KaiC yang mendekati harian dapat direkonstruksi dalam tabung reaksi dengan protein KaiA, KaiB, KaiC murni serta ATP. Hasil ini menunjukkan bahwa mekanisme biokimia tertentu dapat direkonstitusi. Hasil tersebut tidak membuktikan bahwa seluruh jam sel hidup hanya dijalankan oleh komponen-komponen itu.
+
+### 4.3 Fosforilasi dan dinamika struktural pada osilator protein KaiABC (PTO)
+
+Aktivitas ATPase KaiC, fosforilasi, dan perubahan keadaan strukturnya berkontribusi pada ritme waktu. Laju ATPase yang diukur di laboratorium bergantung pada kondisi dan metode uji. KaiABC lebih tepat dipandang sebagai contoh osilator dengan organisasi molekuler yang berbeda dari TTFL eukariotik, bukan sebagai salinannya.
 
 ```mermaid
-flowchart TD
-    subgraph DayPhase["Siang Subjektif: Fase Fosforilasi Terurut"]
-        U["Heksamer U-KaiC (Tidak Terfosforilasi: Ser431 / Thr432)"]
-        T["Heksamer T-KaiC (Hanya Fosfo-Thr432: pThr432)"]
-        ST["Heksamer ST-KaiC (Fosforilasi Ganda: pSer431 / pThr432)"]
-        U -->|"Dimer KaiA mengikat A-loop cincin CII & memicu autokinase"| T
-        T -->|"Fosforilasi berurutan pada Ser431"| ST
-    end
-
-    subgraph NightPhase["Malam Subjektif: Perubahan Lipatan KaiB, Sekuestrasi KaiA & Defosforilasi"]
-        B_SWITCH["ATPase cincin CI ultra-lambat + Perubahan lipatan metamorfik KaiB (gsKaiB → fsKaiB)"]
-        S["Heksamer S-KaiC (Hanya Fosfo-Ser431: pSer431)"]
-        SEQ["Sekuestrasi stoikiometrik KaiA (Kompleks malam KaiA12-KaiB6-KaiC6) & pertukaran monomer"]
-        ST -->|"Kopling alosterik cincin CII ke cincin CI"| B_SWITCH
-        B_SWITCH -->|"Menghambat KaiA & membalikkan fosforilasi Thr432 (regenerasi ATP)"| S
-        S -->|"fsKaiB menangkap dan mengisolasi dimer KaiA bebas"| SEQ
-        SEQ -->|"Defosforilasi Ser431 & disosiasi kompleks saat fajar"| U
-    end
+flowchart LR
+  A[KaiC: fosforilasi rendah] -->|dibantu KaiA| B[KaiC: fosforilasi meningkat]
+  B --> C[kompleks KaiC-P]
+  C -->|KaiB mengikat KaiA| D[fosforilasi menurun]
+  D --> A
 ```
 
-Heksamer cincin ganda <strong>KaiC</strong> (cincin CI dan CII) adalah ATPase paling lambat di alam, hanya menghidrolisis <strong>$\sim 15\text{ molekul ATP per monomer per hari}$</strong>. Pada siang hari, <strong>KaiA</strong> memicu autofosforilasi terurut pada <strong>Thr432 (T)</strong> dan <strong>Ser431 (S)</strong> ($\text{U} \to \text{T} \to \text{ST}$). Fosforilasi Ser431 secara alosterik memicu hidrolisis ATP di cincin CI, di mana <strong>protein metamorfik KaiB</strong> mengubah lipatan tiga dimensinya secara drastis (<strong>gsKaiB $\to$ fsKaiB</strong> mirip tioredoksin), mengikat cincin CI, dan <strong>mensekuestrasi seluruh KaiA bebas</strong> ke dalam kompleks malam $\text{KaiA}_{12}\text{KaiB}_6\text{KaiC}_6$. Tanpa KaiA, KaiC mengalami defosforilasi dengan meregenerasi ATP dari ADP ($\text{ST} \to \text{S} \to \text{U}$) dan menyinkronkan populasi melalui <strong>pertukaran monomer (monomer shuffling)</strong>.
+## 5. Stabilitas skala waktu: teka-teki kompensasi suhu ($Q_{10}\approx1.0$)
 
-| Karakteristik | Jam Eukariotik (Mamalia, Serangga, Tumbuhan, Jamur) | Jam Inti Sianobakteri (Sistem KaiABC) |
-| :--- | :--- | :--- |
-| <strong>Arsitektur Osilator</strong> | <strong>Loop Umpan Balik Transkripsi-Translasi (TTFL)</strong> | <strong>Osilator Pascatranslasi (PTO)</strong> (terkopel TTFL in vivo) |
-| <strong>Rekonstitusi In Vitro</strong> | Tidak mungkin tanpa inti sel, ribosom, dan proteasom | <strong>Sepenuhnya berhasil</strong> dengan <strong>KaiA + KaiB + KaiC + ATP + $\text{Mg}^{2+}$</strong> |
-| <strong>Elemen Positif</strong> | Faktor transkripsi (<strong>CLOCK:BMAL1</strong>, CLK:CYC, WC-1:WC-2) | <strong>Dimer KaiA</strong> (mengikat A-loop CII & memicu autokinase) |
-| <strong>Elemen Negatif</strong> | Kompleks represor (<strong>PER:CRY</strong>, PER:TIM, FRQ) + <strong>CK1$\delta/\varepsilon$</strong> | <strong>KaiB metamorfik (fsKaiB)</strong> melalui <strong>sekuestrasi stoikiometrik KaiA</strong> |
-| <strong>Sumber Tunda Fase $\Delta\tau$</strong> | Transkripsi, translasi, fosforilasi CK1, impor nuklir | <strong>ATPase CI ultra-lambat ($\sim 15\,\text{ATP/hari}$)</strong> + <strong>fold-switch KaiB</strong> |
-| <strong>Kompensasi Suhu ($Q_{10}$)</strong> | $Q_{10} \approx 0{,}95\text{–}1{,}05$ (autoinhibisi CK1$\delta/\varepsilon$ & phosphoswitch PER2) | $Q_{10} \approx 1{,}0$ (alosteri struktural intrinsik ATPase KaiC) |
+### 5.1 Paradoks hukum Arrhenius: mengapa jam tidak berjalan secepat reaksi kimia biasa?
 
----
+Kenaikan suhu umumnya meningkatkan laju reaksi kimia tunggal. Hubungan Arrhenius dapat ditulis:
 
-## 5. Memecahkan Misteri Kompensasi Suhu ($Q_{10} \approx 1{,}0$)
+$$k(T)=A\exp\left(-\frac{E_a}{RT}\right)$$
 
-Sementara <strong>persamaan Arrhenius</strong> $k(T) = A \exp(-E_a / RT)$ menghasilkan $Q_{10} = \frac{k(T+10)}{k(T)} \approx 2\text{–}3$ untuk reaksi biokimia biasa, jam sirkadian mencapai $Q_{10} \approx 1{,}0$ melalui dua prinsip:
+Untuk kenaikan suhu 10 derajat:
 
-1. <strong>Keseimbangan Antagonis Peter Ruoff (1992)</strong>:
-   Berdasarkan koefisien kontrol periode $C_i^\tau = \frac{\partial \ln \tau}{\partial \ln k_i}$ ($\sum_i C_i^\tau = -1$) dan energi aktivasi $E_{a,i}$:
-   $$\frac{d \ln \tau}{d T} = \sum_{i=1}^{N} \frac{\partial \ln \tau}{\partial \ln k_i} \frac{d \ln k_i}{d T} = \frac{1}{R T^2} \sum_{i=1}^{N} C_i^{\tau} E_{a,i} \approx 0$$
-   Reaksi yang memperpendek periode ($C_i^\tau < 0$) diseimbangkan secara tepat oleh reaksi antagonis yang memperpanjang periode ($C_j^\tau > 0$).
-2. <strong>Kompensasi Intrinsik pada Enzim CK1$\delta/\varepsilon$ dan KaiC</strong>:
-   <strong>Terauchi & Kondo (2007)</strong> membuktikan bahwa aktivitas ATPase basal KaiC murni sudah memiliki $Q_{10} \approx 1{,}0$. Demikian pula, <strong>Yasushi Isojima, Yusuke Shinohara, dan Hiroki R. Ueda (2009, 2017)</strong> menemukan bahwa fosforilasi PER2 oleh <strong>CK1$\delta/\varepsilon$</strong> in vitro terkompensasi suhu ($Q_{10} \approx 1{,}0$), karena percepatan katalitik pada suhu tinggi diimbangi oleh peningkatan afinitas terhadap produk terfosforilasi (inhibisi produk melalui kantong anion Lys224).
+$$Q_{10}=\frac{k(T+10)}{k(T)}=\exp\left(\frac{10E_a}{RT(T+10)}\right)$$
 
----
+Sebagai contoh, jika $E_a=60\,\mathrm{kJ/mol}$ dan suhu sekitar 300 K:
 
-## 6. Nukleus Suprakiasmatik (SCN), Melanopsin, dan Kronomedisin
+$$Q_{10}\approx\exp\left(\frac{10\times60{,}000}{8.314\times300\times310}\right)\approx e^{0.78}\approx2.2$$
 
-Untuk menyinkronkan jam manusia ($\tau \approx 24{,}18\,\text{jam}$) dengan hari matahari 24,00 jam (<strong>photoentrainment</strong>), sekitar 1–2% sel ganglion retina (<strong>ipRGCs</strong>) mengekspresikan fotopigmen <strong>melanopsin (OPN4)</strong> yang peka terhadap <strong>cahaya biru ($\lambda_{\text{max}} \approx 480\,\text{nm}$)</strong>. Melalui traktus retinohipotalamik (RHT), sinyal cahaya melepaskan glutamat dan PACAP di <strong>Nukleus Suprakiasmatik (SCN)</strong>, memfosforilasi <strong>CREB</strong>, dan memicu transkripsi cepat <strong>*Per1/2</strong>* sesuai <strong>Kurva Respons Fase (PRC)</strong>: penundaan fase di awal malam dan percepatan fase saat fajar.
+Nilai berbeda antarreaksi; angka 2–3 hanyalah kisaran umum, bukan nilai tetap untuk semua proses biologis.
 
-Di dalam SCN, sekitar <strong>20.000 neuron</strong> yang terkopel melalui <strong>VIP</strong>, <strong>AVP</strong>, dan <strong>GABA</strong> membentuk jaringan osilator Kuramoto. <strong>Jet lag</strong> terjadi akibat <strong>desinkronisasi internal</strong> antara SCN yang cepat beradaptasi terhadap cahaya dan jam organ perifer (hati, saluran cerna) yang mengikuti jadwal makan. Dalam <strong>kronomedisin</strong>, pemberian statin kerja pendek sebelum tidur, kemoterapi kronomodulasi (5-FU dan oksaliplatin menurut Francis Lévi), serta <strong>infus imunoterapi (inhibitor checkpoint anti-PD-1 seperti pembrolizumab atau nivolumab) pada pagi hari dibandingkan sore hari terbukti hampir menggandakan kelangsungan hidup keseluruhan pasien melanoma dan kanker paru-paru</strong> (*Qian et al., Lancet Oncology, 2021*).
+Koefisien $Q_{10}$ untuk periode jam didefinisikan sebagai:
+
+$$Q_{10}^{(\tau)}=\frac{\tau(T)}{\tau(T+10^\circ\text{C})}\approx0.95\text{–}1.05\quad(\text{mendekati }1.0)$$
+
+### 5.2 Adaptasi tingkat sistem: gagasan koefisien kontrol Peter Ruoff (1992)
+
+Peter Ruoff mengusulkan bahwa pengaruh suhu pada proses yang memperpendek dan memperpanjang periode dapat saling mengimbangi. Jika $k_i$ adalah laju suatu proses dan $C_i^\tau$ koefisien kontrol periode, maka:
+
+$$\frac{d\ln\tau}{dT}=\sum_{i=1}^{N}\left(\frac{\partial\ln\tau}{\partial\ln k_i}\right)\frac{d\ln k_i}{dT}=\frac{1}{RT^2}\sum_{i=1}^{N}C_i^\tau E_{a,i}$$
+
+Dengan definisi:
+
+$$C_i^\tau\equiv\frac{\partial\ln\tau}{\partial\ln k_i}=\frac{k_i}{\tau}\frac{\partial\tau}{\partial k_i}$$
+
+Pada beberapa model, jumlah koefisien kontrol tersebut memenuhi:
+
+$$\sum_{i=1}^{N}C_i^\tau=-1$$
+
+Jika kontribusi antarproses berlawanan arah, jumlahnya dapat mendekati nol:
+
+$$\sum_{i=1}^{N}C_i^\tau E_{a,i}=\sum_{i\in\text{proses pemendek periode}}|C_i^\tau|(-E_{a,i})+\sum_{j\in\text{proses pemanjang periode}}C_j^\tau E_{a,j}\approx0$$
+
+Ini adalah gagasan berbasis model; dengan sendirinya, gagasan tersebut tidak menetapkan penyebab biologis kompensasi pada setiap spesies.
+
+### 5.3 Perbandingan pada tingkat molekul: CK1δ/ε dan kompensasi suhu ATPase KaiC
+
+Pada jam mamalia, fosforilasi PER oleh CK1δ/ε berhubungan dengan kestabilan protein dan periode jam. Aktivitas ATPase KaiC telah diukur dalam konteks sistem jam sianobakteri. Proses protein yang berbeda memiliki ketergantungan suhu yang berbeda pula; kompensasi periode dapat muncul dari interaksi beberapa proses, bukan dari satu enzim saja pada semua organisme.
+
+## 6. Isyarat cahaya, nukleus suprakiasmatik (SCN), dan sinkronisasi jaringan saraf
+
+### 6.1 Mengapa periode internal manusia bukan “tepat 24 jam”? Kurva respons fase (PRC) dan melanopsin
+
+Periode internal manusia bervariasi antarindividu dan menurut metode penelitian. Salah satu studi dengan kondisi terkontrol melaporkan rerata sekitar 24,18 jam; angka itu bukan nilai tetap bagi setiap orang. Sel ganglion retina yang peka terhadap cahaya menyampaikan informasi melalui melanopsin ke jam otak. Dampak cahaya dapat memajukan atau menunda fase bergantung pada waktunya, dan pola itu digambarkan dengan kurva respons fase (PRC).
+
+### 6.2 Sekitar 20.000 neuron SCN dan “jam terpadu”
+
+SCN adalah wilayah di hipotalamus yang berisi banyak neuron yang saling terhubung. Sel-sel memiliki osilasi sendiri, dan sinyal antarsel dapat menyelaraskan ritme kelompok. Angka sekitar 20.000 neuron bukan hitungan universal yang tepat untuk manusia; jumlahnya merupakan perkiraan yang bergantung pada spesies dan metode. SCN juga bukan satu-satunya jam tubuh: jaringan lain memiliki jam lokal.
+
+### 6.3 Garis depan kronomedisin dan kronoterapi
+
+Kronomedisin mempelajari hubungan waktu biologis dengan kesehatan dan pengobatan. Petunjuk waktu terdapat pada sebagian label obat dan sejumlah studi klinis telah menguji waktu pemberian terapi. Studi observasional satu pusat pada melanoma menemukan hubungan antara waktu pemberian imunoterapi dan hasil pasien, tetapi tidak membuktikan sebab-akibat. Uji acak fase III satu pusat pada 2026 membandingkan dua jadwal kemoterapi-imunoterapi untuk kanker paru stadium lanjut; temuannya terbatas pada konteks terapi tersebut. Bukti ini tidak membentuk aturan universal untuk semua kanker atau obat. Keputusan terapi harus dibahas dengan tim medis.
+
+## 7. Kesimpulan: jam biologis berinteraksi dengan lingkungan
+
+Jam sirkadian menunjukkan bahwa jaringan gen dan protein dapat menghasilkan ritme serta menyelaraskannya dengan cahaya dan isyarat lingkungan lain. TTFL dan KaiABC menggambarkan arsitektur osilator yang berbeda. Kompensasi suhu dapat muncul dari interaksi banyak proses. Rinciannya bergantung pada spesies, jaringan, dan kondisi percobaan; hasil laboratorium perlu dibedakan dari bukti klinis.
+
+## Referensi
+
+- [Rekonstruksi fosforilasi KaiC *in vitro*, *Science* (2005)](https://pubmed.ncbi.nlm.nih.gov/15831759/)
+- [Aktivitas ATPase KaiC dan jam sianobakteri (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2042214/)
+- [Fosforilasi terkait CK1ε/δ dan periode sirkadian mamalia (2009)](https://sys-pharm.m.u-tokyo.ac.jp/pdf/Isojima_2009.pdf)
+- [Periode bebas berjalan manusia dalam kondisi terkontrol (Czeisler et al., 1999)](https://pubmed.ncbi.nlm.nih.gov/10381883/)
+- [Studi observasional waktu imunoterapi melanoma (2021)](https://pubmed.ncbi.nlm.nih.gov/34780711/)
+- [Uji acak kemoterapi-imunoterapi NSCLC stadium lanjut (2026)](https://pubmed.ncbi.nlm.nih.gov/41629425/)

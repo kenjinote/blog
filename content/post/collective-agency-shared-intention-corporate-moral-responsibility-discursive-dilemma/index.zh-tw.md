@@ -42,6 +42,26 @@ draft: false
 | <strong>道德責任的核心承擔者</strong> | 僅限於有直接過錯的高管、工程師或操作員 | 組織實體本身承擔不可還原的集體責任（同時不免除個體的共犯責任） |
 | <strong>面對系統性災難的解釋力</strong> | 容易陷入「責任真空」（因為沒有單一人員擁有完整惡意） | 能夠精準捕捉結構性激勵、企業文化與制度設計本身的道德缺陷 |
 
+### 1.3 為什麼個人主義還原會失效？
+
+樸素的還原論在高度制度化的組織面前會遇到理論與實務上的困難。組織的決策與行動至少呈現出三種難以還原為某個成員心理狀態的特徵：
+
+1. <strong>成員更替後的身分連續性</strong>：公司、國家與大學的成員可以全部更換，但組織仍被視為同一個主體，繼續承擔契約義務，也可能繼續承擔對過去不法行為的賠償與道歉責任。
+2. <strong>制度程序所產生的集體判斷</strong>：董事會表決、內部簽核規則或演算法流程形成的組織決定，並不總能對應到任何一名成員的個人意圖。正如下一章將展示的，依照某種一致的聚合程序，組織可能接受某個沒有成員個人接受、甚至多數成員拒絕的命題。
+3. <strong>責任在分工中的消散</strong>：傳統個人歸責通常要求行為或因果貢獻（*actus reus*）與故意或過失（*mens rea*）在同一行為者身上結合。複雜組織中的知識碎片化與權限分散，卻可能造成「採取行動的人不知道風險，知道風險的人無權採取行動」的局面。如果堅持只有個人可以承擔責任，就可能得出系統造成巨大傷害卻無人負有道德責任的結論。
+
+| 比較維度 | 方法論個人主義與還原論 | 集體道德主體論與非還原論實在論 |
+| :--- | :--- | :--- |
+| <strong>存在地位</strong> | 組織只是個人集合、契約關係或法律擬制 | 組織依賴個人而存在，同時可作為具有自主性的主體來理解 |
+| <strong>意圖所在</strong> | 只存在於個人的心理狀態中 | 可透過共同承諾、CID結構與集體決策程序實現 |
+| <strong>理性標準</strong> | 看個別成員的推理是否一致 | 也考察組織整體跨時間、跨命題的邏輯一致性 |
+| <strong>道德責任</strong> | 歸結為特定個人的 *mens rea* 與 *actus reus* | 組織可能承擔不能完全化約為個人責任的企業責任 |
+| <strong>多手問題</strong> | 無人單獨滿足歸責條件時，容易把結果視為事故或不幸 | 也審視制度設計與組織文化本身是否存在道德過失 |
+
+這並不要求假定存在神祕的「集體精神」。更困難的問題是：在只承認個人與物理環境的前提下，如何說明共同意圖與組織主體性？20世紀80年代末以來發展的共有意圖分析哲學，正是對此問題的一種回應。
+
+---
+
 ---
 
 ## 第二章：共有意圖（Shared Intention）與共同行動的微觀基礎
@@ -51,7 +71,7 @@ draft: false
 ### 2.1 約翰·塞爾（John Searle）：不可還原的「我們意圖」（We-Intentions）
 塞爾在《社會實在的建構》（1995）中堅決反對將「我們意圖做 $J$」還原為「我意圖做我的部分，且我相信你也意圖做你的部分」。他指出，即便兩個商業競爭對手互相知道對方在做什麼並配合默契，只要缺乏真正的合作精神，就不是共同行動。因此，塞爾提出人類大腦在生物學上就具備一種原始的、不可還原的心理算子——<strong>「我們意圖」（We-intention）</strong>。個體心靈內部的意圖形式直接就是：
 
-$$\text{We-intend}(J) \xrightarrow{\text{causes}} \text{Individual My-part}(A_i)$$
+$$\text{We-intend}(J) \xrightarrow{\text{by means of}} \text{Individual My-part}(A_i)$$
 
 ### 2.2 邁克爾·布拉特曼（Michael Bratman）：共有意圖的計畫理論（Planning Theory）
 布拉特曼認為塞爾的「神秘原始算子」是不必要的。在他看來，只要在個體的日常計畫意圖（planning intentions）之間建立起正確的<strong>相互鎖定與嚙合結構（interlocking and meshing web）</strong>，就能在不引入超個體心靈的情況下解釋共有意圖。對於個體 $A$ 和 $B$，他們擁有共有意圖 $I(\text{we } J)$ 當且僅當滿足以下條件（並在共同知識 Common Knowledge 中公開）：
@@ -105,14 +125,14 @@ flowchart TD
 
 $$F: \{0, 1\}^{n \times |X|} \to \{0, 1\}^{|X|}$$
 
-列表與佩蒂特證明，<strong>不存在任何判斷聚合函數 $F$ 能夠同時滿足以下四個看似天經地義的公理</strong>：
+列表與佩蒂特證明，<strong>不存在任何判斷聚合函數 $F$ 能夠同時滿足以下四個看似合理的條件</strong>：
 1. <strong>普遍定義域（Universal Domain）</strong>：接受所有邏輯一致且完備的個人判斷組合作為輸入；
 2. <strong>集體理性（Collective Rationality）</strong>：輸出的集體判斷集必須在邏輯上保持一致且完備；
-3. <strong>匿名性（Anonymity）</strong>：所有個體的權重相等（不存在獨裁者）；
+3. <strong>匿名性（Anonymity）</strong>：聚合結果不因成員身分或投票順序而改變，即所有成員受到同等對待；這比「沒有獨裁者」（非獨裁性）要求更強；
 4. <strong>系統性 / 獨立性（Systematicity / Independence）</strong>：集體對任意命題 $\phi$ 的判斷僅取決於個體們對命題 $\phi$ 本身的投票，且所有命題採用相同的聚合規則。
 
 ### 3.3 為什麼必須「使理性集體化」（Collectivizing Reason）？
-佩蒂特指出，一個組織要想在社會中作為一個可信的、負責任的理性主體（conversable agent）存續，就不能在公開承認前提 $P$ 和 $Q$ 為真的同時，荒謬地否定 $P \land Q$ 的邏輯結論。因此，組織必須放棄命題逐一按多數投票的「系統性/獨立性」公理，轉而採用<strong>基於前提的程序</strong>——即<strong>「使理性集體化」（Collectivizing Reason）</strong>。
+佩蒂特指出，一個組織要想在社會中作為一個可信的、負責任的理性主體（conversable agent）存續，就不能在公開承認前提 $P$ 和 $Q$ 為真的同時，荒謬地否定 $P \land Q$ 的邏輯結論。放棄命題逐一獨立聚合、改用<strong>基於前提的程序</strong>，是應對這一困境的一種方式；這不是不可能性定理所唯一規定的制度選擇。此類程序也可稱為<strong>「使理性集體化」（Collectivizing Reason）</strong>。
 
 但這一步具有震撼性的本體論後果：一旦採用基於前提的程序（如上表中委員會最終批准客機復飛 $R=\text{True}$，儘管三分之二的成員個人反對復飛！），<strong>組織的集體意圖與判斷就徹底在本體論上「湧現」（emerge）並脫離了個體心理狀態的簡單加總</strong>。既然組織擁有了不可還原為任何個人的自治心靈（autonomous mind），它就必須作為獨立的道德主體承擔責任！
 
@@ -167,23 +187,68 @@ flowchart TD
 
 進入21世紀，當組織內部的決策節點從人類官僚替換為深度學習模型與自主演算法時，「多手問題」進一步演變為兩個全新的技術倫理危機：
 
-### 5.1 安德烈亞斯·馬蒂亞斯（Andreas Matthias）的「責任鴻溝」（Responsibility Gap）
-馬蒂亞斯（2004）指出，傳統的製造商嚴格責任或操作員過失責任，建立在「系統行為可根據設計規則被理性預測」的前提之上。然而，現代深度強化學習與大型語言模型具有<strong>執行時自主學習與權重的不可解釋性（opacity）</strong>。如果一個醫療診斷AI或自動駕駛系統在訓練後透過自我演化做出了連研發工程師也無法預見的致命決策，要求工程師為其承擔個人道德過錯是不公正的；但AI本身又沒有痛苦感受與財產可供懲罰。這就造成了既無法歸責於人、也無法歸責於機器的<strong>「責任鴻溝」</strong>。
+### 5.1 個人仍承擔「制度設計與角色履行責任」（Design and Role Responsibility）
 
-### 5.2 瑪德琳·克萊爾·艾利什（Madeleine Clare Elish）的「道德緩衝潰縮區」（Moral Crumple Zones）
+承認企業承擔集體責任，並不意味著管理者與員工的個人責任會隨之減輕。集體責任與個人責任處於不同層面，可以同時成立並相互補充。
+
+即使「推理困境」或「多手問題」使某項最終結果 $R$ 無法歸結為一個人的單獨判斷，組織中的個人仍承擔重要的元層面責任：
+
+1. <strong>制度設計與組織改進責任</strong>：管理者是否設計並維持了會過濾現場安全警訊的內部決策結構（CID）？即使沒有人直接意圖造成事故，參與設計、維持這類結構且未採取合理改進措施的人，仍須為其選擇負責。
+2. <strong>認知責任、異議與共謀責任</strong>：Christopher Kutz 在《共謀：集體時代的倫理與法律》（*Complicity: Ethics and Law for a Collective Age*, 2000）中指出，參與者即使只對整體傷害作出有限的因果貢獻，只要帶著參與意圖履行有害共同計畫中的角色，也可能承擔共謀責任。僅以「我只是一個齒輪」或「我只負責前提 $P$」辯解，並不能免除個人反思自身工作如何連到組織結論 $R$，以及在適當情況下提出異議的責任。
+
+### 5.2 安德烈亞斯·馬蒂亞斯（Andreas Matthias）的「責任鴻溝」（Responsibility Gap）
+馬蒂亞斯（2004）討論的是學習型自動機帶來的歸責難題。傳統上，人們可以依據設計缺陷追究製造商責任，或依據操作失誤追究操作員責任；但如果系統在學習與運行過程中形成了設計者難以預見、也難以有效控制的行為，既有責任架構可能無法清楚找到合適的責任承擔者。這種難題稱為<strong>「責任鴻溝」</strong>。具體系統是否會在部署後更新參數，取決於其設計與運行方式；不能據此籠統地說所有現代深度學習系統或大型語言模型都會在運行時自主學習。責任鴻溝也不表示人類組織自動免責，而是要求進一步檢視設計、部署、監督與治理各環節的責任。
+
+### 5.2.1 瑪德琳·克萊爾·艾利什（Madeleine Clare Elish）的「道德緩衝區」（Moral Crumple Zone）
 人類學家瑪德琳·艾利什（2019）透過研究航空自動駕駛與特斯拉輔助駕駛事故，揭示了一種極其虛偽的制度現象——<strong>「道德緩衝潰縮區」（Moral Crumple Zones）</strong>。
 
 在汽車工程中，「潰縮區（crumple zone）」是指車頭特意設計為在撞擊時變形吸能，從而保護車內乘客的機械結構。而在人機混合系統（Human-in-the-Loop）中，<strong>處於最末端的人類操作員（如安全員、值班護士、副駕駛）往往被制度性地當成了替龐大的技術企業吸收法律與道德衝擊的「道德潰縮區」</strong>。企業拿走了自動化帶來的全部效率與商業讚譽，卻在使用者協議中要求人類操作員在0.5秒內接管失控的複雜演算法；一旦發生事故，企業便將全部罪責推給一線人員的「操作失誤」或「注意力不集中」，從而使演算法設計缺陷與企業激進的商業部署全身而退。
 
+人類控制不必意味著操作員即時干預每個模型推理步驟。Santoni de Sio 與 van den Hoven 提出的<strong>有意義的人類控制（Meaningful Human Control, MHC）</strong>關注系統是否能追蹤（track）相關人類的道德理由，並使系統行為可追溯（trace）到設計、部署或運作鏈條中的人類行動者。這種控制需要透過技術設計與組織治理共同實現；它將責任問題引向部署該系統的組織及其治理安排。
+
 ### 5.3 艾麗斯·馬里昂·楊（Iris Marion Young）的「社會聯結模型」與前瞻性制度設計
-為了跨越「多手問題」與「道德潰縮區」，政治哲學家艾麗斯·馬里昂·楊在《正義的責任》（*Responsibility for Justice*, 2011）中區分了兩種責任模式：
-1. <strong>向後看的罪責模型（Backward-Looking Liability Model）</strong>：旨在尋找過去的直接因果罪犯並加以懲罰。在結構性不公與複雜人機系統中，這種模型往往失效或淪為尋找替罪羊的工具；
-2. <strong>向前看的社會聯結模型（Forward-Looking Social Connection Model）</strong>：凡是透過制度、供應鏈、技術架構參與並從某個結構性過程獲益的主體，都共同承擔著<strong>面向未來的政治與道德義務</strong>——即透過集體行動去改革那個產生傷害的制度結構（CID）。
+為了回應「多手問題」與「道德緩衝區」，政治哲學家艾麗斯·馬里昂·楊在《正義的責任》（*Responsibility for Justice*, 2011）中區分了兩種責任模式：
+1. <strong>向後看的罪責模型（Backward-Looking Liability Model）</strong>：旨在查明過去的行為、因果關係與可歸責過失，並據此處理責任。在結構性不公與複雜人機系統中，若一味將其縮減為尋找單一罪犯，可能失效或淪為尋找替罪羊的工具；
+2. <strong>向前看的社會聯結模型（Forward-Looking Social Connection Model）</strong>：凡是透過制度、供應鏈或技術架構參與某個結構性過程的主體，都應依照各自的權力、特權、利益與集體行動能力，承擔<strong>面向未來的政治責任</strong>——透過共同努力改變產生不公的結構。社會聯結模型並不把所有參與者的責任說成完全相同。
+
+| 比較維度 | 歸責模式（Liability Model） | 社會聯結模型（Social Connection Model） |
+| :--- | :--- | :--- |
+| <strong>時間方向</strong> | 回顧過去，認定行為、損害與責任 | 面向未來，改變持續產生不公的結構 |
+| <strong>適用問題</strong> | 可識別個人或組織的違法、過失與損害 | 氣候變遷、供應鏈剝削與結構性歧視等 |
+| <strong>責任根據</strong> | 過錯與直接或制度性因果貢獻 | 對產生不公的社會經濟過程的結構性參與 |
+| <strong>責任方式</strong> | 追責、懲罰、賠償或制裁 | 承擔共同改變制度的政治義務 |
+| <strong>實現方式</strong> | 對個人或法人採取法律與道德救濟 | 透過集體行動推動制度改革 |
+
+楊的觀點並不取代對企業組織決策的追責。若某個企業的CID結構參與造成傷害，仍應檢視其後果與責任；同時，若不公源自更廣泛的市場與社會結構，相關參與者還需共同改變這些規則。前一種追責與後一種面向未來的責任可以並行。
 
 ---
 
 ## 結語：重塑混合集體（Hybrid Collectives）的憲政問責
 
-從瑟洛男爵對「無靈魂企業」的嘲諷，到塞爾、布拉特曼與吉爾伯特對「共有意圖」的精微剖析，再到佩蒂特的「推理困境」與弗倫奇的「CID結構」，現代哲學已經無可辯駁地證明：<strong>企業與高度組織化的系統絕非個體的簡單算術加總，而是擁有自主理性邏輯與強大因果力量的集體能動者</strong>。
+從瑟洛男爵對「無靈魂企業」的嘲諷，到塞爾、布拉特曼與吉爾伯特對「共有意圖」的分析，再到佩蒂特的「推理困境」與弗倫奇的「CID結構」，本文展示了支持集體能動性實在論的幾條重要論證。它們提示我們：某些企業與高度組織化的系統可能不只是個人行動的簡單加總，而能憑藉其決策程序形成相對自主的集體判斷與行動。
 
-在人類與自主AI交織成「混合集體（Hybrid Collectives）」的今天，承認集體層面的不可還原責任，絕不是為了替腐敗的高管開脫，而是為了打破「多手問題」的免責護盾與「道德潰縮區」的替罪羊機制——迫使我們從單純懲罰末梢個體的舊範式，走向對企業憲政結構、激勵演算法與技術治理架構的深度道德重構。
+在人與AI交織成「混合集體（Hybrid Collectives）」的今天，討論集體責任不應替管理者或第一線人員免除各自應負的責任。我們需要同時檢視個人角色、組織決策結構、激勵機制與技術治理，並避免把複雜系統造成的全部過錯都推給末端操作員。
+
+---
+
+## 主要參考文獻（Key References）
+
+- Bratman, Michael E. (1992). “Shared Cooperative Activity.” *The Philosophical Review*, 101(2), 327–341.
+- Bratman, Michael E. (2014). *Shared Agency: A Planning Theory of Acting Together*. Oxford University Press.
+- Elish, Madeleine Clare (2019). “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” *Engaging Science, Technology, and Society*, 5, 40–60. [DOI](https://doi.org/10.17351/ests2019.260)
+- French, Peter A. (1979). “The Corporation as a Moral Person.” *American Philosophical Quarterly*, 16(3), 207–215.
+- French, Peter A. (1984). *Collective and Corporate Responsibility*. Columbia University Press.
+- Gilbert, Margaret (1989). *On Social Facts*. Princeton University Press.
+- Gilbert, Margaret (1990). “Walking Together: A Paradigmatic Social Phenomenon.” *Midwest Studies in Philosophy*, 15(1), 1–14.
+- Kornhauser, Lewis A., & Sager, Lawrence G. (1986). “Unpacking the Court.” *The Yale Law Journal*, 96(1), 82–117.
+- Kutz, Christopher (2000). *Complicity: Ethics and Law for a Collective Age*. Cambridge University Press.
+- Lewis, H. D. (1948). “Collective Responsibility.” *Philosophy*, 23(84), 3–18.
+- List, Christian, & Pettit, Philip (2002). “Aggregating Sets of Judgments: An Impossibility Result.” *Economics and Philosophy*, 18(1), 89–110.
+- List, Christian, & Pettit, Philip (2011). *Group Agency: The Possibility, Design, and Status of Corporate Agents*. Oxford University Press.
+- Matthias, Andreas (2004). “The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata.” *Ethics and Information Technology*, 6(3), 175–183. [DOI](https://doi.org/10.1007/s10676-004-3422-1)
+- Pettit, Philip (2001). *A Theory of Freedom: From the Psychology to the Politics of Agency*. Oxford University Press.
+- Santoni de Sio, Filippo, & van den Hoven, Jeroen (2018). “Meaningful Human Control over Autonomous Systems: A Philosophical Account.” *Frontiers in Robotics and AI*, 5, 15. [DOI](https://doi.org/10.3389/frobt.2018.00015)
+- Searle, John R. (1990). “Collective Intentions and Actions.” In *Intentions in Communication*, 401–415. MIT Press.
+- Thompson, Dennis F. (1980). “Moral Responsibility of Public Officials: The Problem of Many Hands.” *American Political Science Review*, 74(4), 905–916.
+- UK Department for Transport (1987). *Formal Investigation: Herald of Free Enterprise*. [Official report](https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf)
+- Young, Iris Marion (2011). *Responsibility for Justice*. Oxford University Press.

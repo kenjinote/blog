@@ -128,7 +128,7 @@ Apa yang dapat dan tidak dapat dilakukan oleh sebuah perusahaan ditentukan oleh 
 ## 6. Dilema Inovator di Era Modern (Era AI & Web3)
 
 Saat ini, dengan bangkitnya AI generatif (seperti ChatGPT), raksasa teknologi seperti Google dan Apple dikatakan sedang menghadapi dilema inovator.
-Misalnya, Google memiliki mesin pencari dengan akurasi yang luar biasa (puncak inovasi berkelanjutan) dan model periklanan. Kemudian muncul AI generatif yang, meskipun terkadang memberikan fakta yang salah (halusinasi), mampu memberikan jawaban langsung dalam format percakapan. Karena AI generatif berpotensi menghancurkan model pendapatan yang ada (mencari, mengklik tautan, dan melihat iklan), raksasa pencari ini menghadapi dilema dalam beralih sepenuhnya ke AI.
+Misalnya, Google memiliki [mesin pencari](/id/p/how-search-engines-work/) dengan akurasi yang luar biasa (puncak inovasi berkelanjutan) dan model periklanan. Kemudian muncul AI generatif yang, meskipun terkadang memberikan fakta yang salah (halusinasi), mampu memberikan jawaban langsung dalam format percakapan. Karena AI generatif berpotensi menghancurkan model pendapatan yang ada (mencari, mengklik tautan, dan melihat iklan), raksasa pencari ini menghadapi dilema dalam beralih sepenuhnya ke AI.
 
 Dengan demikian, di era modern di mana evolusi teknologi semakin cepat, siklus "destruksi" menjadi lebih singkat dari sebelumnya. Di ranah perangkat lunak dan digital, karena batasan fisiknya sedikit, pergeseran dari kelas bawah ke kelas atas dapat terjadi dalam hitungan bulan atau tahun, bukan lagi puluhan tahun.
 

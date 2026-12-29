@@ -79,12 +79,12 @@ Originating in Canada, Cirque du Soleil created a completely new market in the c
 Traditional circuses spent a lot of money on star performers and animal shows, mainly targeting families with children. However, due to criticism from the perspective of animal welfare and the rise of other entertainment (such as video games), profitability was deteriorating.
 
 Cirque du Soleil applied the four actions as follows:
-*   **Eliminate**: Costly "animal shows," "star performers," and "multiple ring simultaneous progression"
+*   **Eliminate**: Costly "animal shows," "star performers," and "simultaneous performances in multiple rings"
 *   **Reduce**: Excessive emphasis on thrill and danger
 *   **Raise**: The facilities of a single tent, artistry, and a refined environment
 *   **Create**: Thematic elements, theatrical and ballet elements, artistic music and dance
 
-As a result, they created a new entertainment blending circus and theater, successfully capturing "non-customers" such as adults and corporate entertainment demand. Ticket prices could be set much higher than traditional circuses, realizing a highly profitable structure.
+As a result, they created a new entertainment blending circus and theater, successfully capturing "non-customers" such as adults and companies seeking corporate hospitality experiences. Ticket prices could be set much higher than traditional circuses, realizing a highly profitable structure.
 
 ### Case 2: Nintendo Wii (Gaming Industry)
 
@@ -103,12 +103,12 @@ By stepping out of the technological race, they significantly reduced manufactur
 In the Japanese barber and beauty industry, QB House built an innovative business model.
 Conventional barbershops typically provided services other than haircuts, such as hair washing, shaving, and massages, taking about an hour and costing several thousand yen.
 
-*   **Eliminate**: Hair washing, shaving, massages, reservations, staff nomination
+*   **Eliminate**: Hair washing, shaving, massages, reservations, choosing a particular barber
 *   **Reduce**: Stay time (shortened to 10 minutes), wasted space in the store
 *   **Raise**: Accessibility such as inside train stations, hygiene (hair dust suction by air washer)
 *   **Create**: Clear and affordable pricing of 1000 yen (at the time), advance payment by ticket machine
 
-They responded to the latent needs of customers such as "business people with no time" and "just wanting a haircut is enough," realizing a high turnover rate by specializing only in haircuts.
+They responded to the latent needs of customers such as "business people with no time" and "just wanting a haircut is enough," serving more customers in less time by specializing in haircuts.
 
 ## 6. "Six Paths" to Systematically Explore Blue Oceans
 

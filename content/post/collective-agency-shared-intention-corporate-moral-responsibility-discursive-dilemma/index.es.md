@@ -22,25 +22,33 @@ Este artículo examina, en la intersección de la ontología social (*Social Ont
 
 ---
 
-## 1. Individualismo metodológico frente a realismo no reduccionista
+## 1. Individualismo metodológico frente a la agencia moral colectiva
 
-Antes de explicar cómo actúa un colectivo, debemos responder a una pregunta metafísica fundamental: ¿son los colectivos verdaderos agentes reales?
+Al atribuir responsabilidad a una organización surge primero una pregunta ontológica: ¿puede un grupo tener creencias, deseos, intenciones o agencia propia?
 
 ### 1.1 Individualismo metodológico y eliminativismo
-Desde Max Weber y Friedrich Hayek hasta filósofos analíticos como H. D. Lewis y Manuel Velasquez, el <strong>individualismo metodológico</strong> sostiene que solo los seres humanos biológicos poseen conciencia, libre albedrío e intencionalidad. Según Velasquez, decir que «una empresa intentó engañar a los consumidores» no es más que una metáfora retórica o una abreviatura que significa que ciertos directivos o empleados actuaron con esa intención. Atribuir culpa moral a una organización carente de experiencia subjetiva (*qualia*) sería cometer un <strong>error categorial (*Category Mistake*)</strong> en el sentido de Gilbert Ryle y conduciría a la injusticia del castigo colectivo.
 
-### 1.2 Realismo no reduccionista de la agencia grupal
-En contraposición, Peter French, Margaret Gilbert, así como Christian List y Philip Pettit, han desarrollado un <strong>realismo no reduccionista sobre la agencia de grupo (*Non-Reductive Realism about Group Agency*)</strong>. En *Group Agency* (2011), List y Pettit demuestran que ser un «agente» no requiere un cerebro biológico, sino satisfacer tres condiciones <strong>funcionalistas</strong> mínimas:
-1. <strong>Estados representacionales (*Representational states*)</strong>: capacidad de formar creencias o juicios sobre hechos del entorno;
-2. <strong>Estados motivacionales (*Motivational states*)</strong>: capacidad de establecer metas, preferencias o valores normativos;
-3. <strong>Capacidad de intervención racional (*Capacity to intervene*)</strong>: capacidad de actuar en el mundo de acuerdo con dichas creencias y metas respetando normas de coherencia racional.
+El individualismo metodológico explica los fenómenos sociales, en último término, a partir de las creencias, deseos y acciones de personas individuales y de sus interacciones. Max Weber sostuvo que, desde la sociología comprensiva, entidades como el Estado, una cooperativa o una empresa se tratan como formas de organización de acciones individuales; solo las personas actúan en sentido subjetivo estricto. Friedrich Hayek y Karl Popper también criticaron las explicaciones holistas que atribuyen a un grupo una mente independiente de sus integrantes.
 
-| Dimensión comparativa | Individualismo metodológico / Eliminativismo (Weber, Velasquez) | Realismo no reduccionista / Funcionalismo (French, List y Pettit) |
+H. D. Lewis aplicó esta posición a la responsabilidad colectiva: la culpa moral pertenece fundamentalmente a las personas, y responsabilizar a alguien por algo que no hizo ni pudo controlar supondría una regresión a la barbarie. Manuel Velasquez defendió una postura reductiva afín en ética empresarial. Según ella, decir «la empresa A contaminó el río» debe poder traducirse en afirmaciones sobre personas concretas; tras esa reducción no quedaría una responsabilidad moral propia de la empresa. La cuestión no es si una empresa tiene conciencia biológica o experiencia subjetiva, sino si sus procedimientos organizados pueden constituir una agencia propia a la que quepa atribuir responsabilidad.
+
+### 1.2 Por qué la reducción individualista encuentra límites
+
+En las organizaciones institucionalizadas aparecen tres fenómenos que no se explican fácilmente reduciéndolo todo a intenciones individuales:
+
+1. <strong>Identidad a pesar del cambio de integrantes</strong>: empresas, Estados y universidades continúan siendo los mismos agentes institucionales aunque cambien todas sus plantillas y directivos. Siguen asumiendo contratos y obligaciones, responden por daños anteriores y pueden deber una disculpa o reparación.
+2. <strong>Decisiones que emergen de los procedimientos</strong>: votaciones, reglamentos y flujos automatizados de aprobación producen decisiones organizativas que no tienen por qué corresponder uno a uno con el estado mental de una persona. El dilema discursivo muestra cómo un juicio colectivo puede diferir de la conclusión personal de la mayoría.
+3. <strong>Evaporación de la responsabilidad</strong>: la atribución tradicional de responsabilidad individual suele requerir que la acción o contribución causal (*actus reus*) y el conocimiento, la intención o la negligencia (*mens rea*) coincidan en una misma persona. En organizaciones complejas, quien actúa puede no conocer el riesgo sistémico, mientras que quien lo conoce puede carecer de control. Si solo se admite responsabilidad individual, podría concluirse que nadie responde por un daño enorme.
+
+| Dimensión comparativa | Individualismo metodológico / reduccionismo (Weber, Lewis, Velasquez) | Agencia moral colectiva / realismo no reduccionista (French, Gilbert, List y Pettit) |
 | :--- | :--- | :--- |
-| <strong>Estatus ontológico del grupo</strong> | Ficción jurídica, metáfora retórica, mera suma de acciones individuales | Sistema de acción autónomo que superviene (*supervenes*) sobre los individuos pero es irreductible |
-| <strong>Atribución de intenciones</strong> | Solo existe en mentes biológicas; la «intención corporativa» es figurada | Se instancia realmente a nivel sistémico mediante la estructura CID o la agregación de juicios |
-| <strong>Sujeto de responsabilidad moral</strong> | Limitado únicamente a directivos, ingenieros u operadores con culpa directa | La entidad organizacional asume una responsabilidad irreductible (sin eximir la complicidad individual) |
-| <strong>Poder explicativo ante crisis</strong> | Cae en un «vacío de responsabilidad» cuando ningún individuo tiene dolo completo | Captura con precisión los incentivos estructurales, la cultura corporativa y el diseño institucional |
+| <strong>Estatus ontológico</strong> | La organización es una suma de personas, una red de contratos o una ficción jurídica | Agente institucional que superviene sobre las personas, pero posee capacidad de acción propia |
+| <strong>Origen de las intenciones</strong> | Estados psicológicos de personas individuales | Compromisos conjuntos, estructura CID y procedimientos de agregación |
+| <strong>Criterio de racionalidad</strong> | Coherencia del razonamiento de cada integrante | Coherencia lógica y diacrónica de la organización en su conjunto |
+| <strong>Atribución de responsabilidad moral</strong> | Se reduce a *mens rea* y *actus reus* de personas identificables | Puede existir responsabilidad propia de la organización además de responsabilidades individuales |
+| <strong>Respuesta al problema de las muchas manos</strong> | Si nadie satisface las condiciones, el daño corre el riesgo de quedar como accidente sin responsable | Los defectos del diseño institucional y de la cultura organizativa también pueden atribuirse a la organización |
+
+¿Cómo fundamentar una intención compartida irreducible sin postular una misteriosa «mente grupal» y manteniendo una ontología fisicalista? Una respuesta surgió en la filosofía analítica de la intención compartida.
 
 ---
 
@@ -51,14 +59,14 @@ Cuando dos transeúntes corren simultáneamente hacia el mismo techo bajo un agu
 ### 2.1 John Searle: las «intenciones-Nosotros» irreductibles (We-Intentions)
 En *La construcción de la realidad social* (1995), John Searle rechaza todo intento de reducir «Nosotros tenemos la intención de hacer $J$» a «Yo tengo la intención de hacer mi parte + creo que tú tienes la intención de hacer la tuya». Sin un verdadero espíritu cooperativo, incluso la coordinación perfecta entre competidores sigue siendo individual. Searle postula, por tanto, un operador mental biológicamente primitivo e irreductible en la mente individual: la <strong>intención-Nosotros (*We-intention*)</strong>:
 
-$$\text{We-intend}(J) \xrightarrow{\text{causes}} \text{Individual My-part}(A_i)$$
+$$\text{We-intend}(J) \xrightarrow{\text{by means of}} \text{I-intend}(\text{my part } A \text{ of } J)$$
 
 ### 2.2 Michael Bratman: la teoría planificadora de la intención compartida (Planning Theory)
 Michael Bratman considera innecesario el operador primitivo de Searle. Según su *Planning Theory*, la intención compartida surge cuando las intenciones planificadoras ordinarias de los individuos forman una <strong>red entrelazada con subplanes acoplados (*interlocking and meshing subplans*)</strong>. Dos agentes $A$ y $B$ comparten la intención $I(\text{we } J)$ si y solo si:
 
 $$I(\text{we } J) \iff \begin{cases} \text{(1a) } A \text{ intends that we } J, \text{ and (1b) } B \text{ intends that we } J \\ \text{(2) } A \text{ and } B \text{ intend that we } J \text{ by way of each other's intentions and meshing subplans} \\ \text{(3) Conditions (1) and (2) are Common Knowledge between } A \text{ and } B \end{cases}$$
 
-El «acoplamiento de subplanes (*meshing subplans*)» implica que ambos se comprometen a negociar para evitar que sus planes parciales entren en conflicto y a ayudarse mutuamente ante obstáculos.
+El «acoplamiento de subplanes (*meshing subplans*)» exige que los planes parciales sean compatibles. Además, las personas deben responder mutuamente a sus acciones, ayudarse ante obstáculos y actuar sin coerción ni engaño; estos acuerdos y condiciones deben ser conocimiento común (*common knowledge*) entre ambas.
 
 ### 2.3 Margaret Gilbert: la teoría del sujeto plural (Plural Subject Theory) y el compromiso conjunto
 Margaret Gilbert señala un punto ciego crucial en Bratman: la <strong>obligación normativa (*Normative Obligation*)</strong>. Si acordamos dar un paseo juntos y a mitad de camino usted se da la vuelta sin decir palabra, no solo falla mi predicción: tengo el <strong>derecho legítimo a reprochárselo (*standing to rebuke*)</strong>. Para Gilbert, la acción conjunta descansa en un <strong>compromiso conjunto (*Joint Commitment*)</strong> que funde a varios individuos en un <strong>sujeto plural (*Plural Subject*)</strong> normativamente vinculado.
@@ -108,11 +116,11 @@ $$F: \{0, 1\}^{n \times |X|} \to \{0, 1\}^{|X|}$$
 puede <strong>satisfacer simultáneamente los cuatro axiomas siguientes</strong>:
 1. <strong>Dominio universal (*Universal Domain*)</strong>: admite como entrada cualquier perfil de juicios individuales consistentes y completos;
 2. <strong>Racionalidad colectiva (*Collective Rationality*)</strong>: produce como salida un juicio colectivo lógicamente consistente y completo;
-3. <strong>Anonimato (*Anonymity*)</strong>: todos los individuos tienen igual peso (no hay dictador);
+3. <strong>Anonimato (*Anonymity*)</strong>: todos los individuos reciben el mismo trato; esta condición excluye a un dictador fijo y es más fuerte que la mera no dictadura;
 4. <strong>Sistematicidad / Independencia (*Systematicity / Independence*)</strong>: el juicio colectivo sobre cualquier proposición $\phi$ depende únicamente de los votos individuales sobre $\phi$, aplicando la misma regla a todas las proposiciones.
 
 ### 3.3 ¿Por qué es necesario «colectivizar la razón» (Collectivizing Reason)?
-Pettit demuestra que para que una organización funcione en la sociedad como un agente racional creíble (*conversable agent*), no puede afirmar públicamente $P$ y $Q$ mientras niega su conjunción lógica $P \land Q$. Debe, por tanto, abandonar el axioma de sistematicidad y adoptar el <strong>procedimiento basado en las premisas</strong>, es decir, <strong>«colectivizar la razón» (*collectivize reason*)</strong>.
+El teorema solo demuestra que no es posible satisfacer simultáneamente los cuatro axiomas. Una organización podría restringir los perfiles admisibles (renunciar al dominio universal), tratar de forma desigual a sus integrantes (renunciar al anonimato), aceptar juicios colectivos incompletos o inconsistentes, o abandonar la sistematicidad. Si una organización no dictatorial admite todos los perfiles individuales consistentes y exige juicios colectivos completos y consistentes, el procedimiento basado en las premisas es una vía para <strong>«colectivizar la razón» (*collectivize reason*)</strong>, aunque permita que la conclusión colectiva difiera de la mayoría.
 
 La consecuencia ontológica es decisiva: en cuanto la organización colectiviza la razón en el nivel de las premisas, <strong>emerge una mente corporativa autónoma cuyos juicios e intenciones son irreductibles a la suma de las opiniones individuales de sus miembros</strong>. Y al poseer una mente racional propia, la corporación es un sujeto autónomo de responsabilidad moral.
 
@@ -129,6 +137,8 @@ flowchart TD
 ---
 
 ## 4. Estructura de decisión interna (CID) y el «problema de las muchas manos»
+
+Peter French llevó la idea de agencia colectiva a la ética empresarial: una estructura organizativa puede unir acciones individuales en una acción atribuible a la empresa. Dennis Thompson analizó las dificultades de responsabilidad que genera esa misma división del trabajo.
 
 ### 4.1 La estructura CID de Peter French (Corporate Internal Decision Structure)
 Ya en 1979, en *The Corporation as a Moral Person*, Peter French argumentó que las empresas son personas morales de pleno derecho gracias a su <strong>estructura de decisión interna (*CID Structure*)</strong>, compuesta por:
@@ -150,6 +160,8 @@ Pero en una gran corporación, la especialización escinde sistemáticamente el 
 
 En consecuencia, para cada individuo $i \in \{1, \dots, n\}$ se cumple $\neg(E(i) \land K(i))$, ¡mientras que el sistema organizacional en su conjunto poseía tanto el conocimiento como el control! Si negamos la responsabilidad moral corporativa, las catástrofes sistémicas quedan impunes bajo una <strong>irresponsabilidad organizada</strong>.
 
+Un caso histórico es el vuelco del ferry <em>Herald of Free Enterprise</em> el 6 de marzo de 1987. El barco salió con las puertas de proa abiertas; entró agua en la cubierta de vehículos y el ferry zozobró. La investigación oficial criticó tanto las actuaciones a bordo como la organización y la gestión en tierra. Concluyó que la responsabilidad por el fallo de gestión era compartida y que la compañía estaba afectada «from top to bottom» por la negligencia. El proceso penal posterior contra la compañía operadora fracasó porque no pudo probarse la culpabilidad individual requerida de una persona identificable con la empresa. El caso ilustra cómo puede constatarse un fallo organizativo grave mientras las reglas de atribución individual dificultaban condenar penalmente a la empresa. [Informe oficial de la investigación](https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf), [informe de la Law Commission](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf).
+
 ```mermaid
 flowchart TD
     subgraph ManyHands["El 'problema de las muchas manos' y la fragmentación de la culpa"]
@@ -167,23 +179,67 @@ flowchart TD
 
 En el siglo XXI, al sustituirse los nodos burocráticos por modelos de aprendizaje profundo y algoritmos autónomos, el problema de las muchas manos deriva en dos nuevas crisis éticas:
 
-### 5.1 La «brecha de responsabilidad» (Responsibility Gap) de Andreas Matthias
-Andreas Matthias (2004) advirtió que la responsabilidad tradicional del fabricante o del operador presupone que el comportamiento de la máquina es predecible a partir de sus reglas de diseño. Sin embargo, los sistemas modernos de aprendizaje por refuerzo profundo y los grandes modelos lingüísticos modifican sus pesos internos durante la ejecución y presentan <strong>opacidad epistémica</strong>. Cuando una IA médica o un vehículo autónomo toma una decisión letal impredecible incluso para sus creadores, resulta injusto culpar moralmente al programador, mientras que la máquina carece de conciencia o patrimonio para ser castigada: surge así una <strong>«brecha de responsabilidad» (*Responsibility Gap*)</strong>.
+### 5.1 Responsabilidad individual por el diseño institucional y el desempeño del propio rol
 
-### 5.2 Las «zonas de deformación moral» (Moral Crumple Zones) de Madeleine Clare Elish
+Aunque el resultado de una catástrofe no pueda atribuirse a la intención de una sola persona, quienes integran la organización siguen teniendo responsabilidades personales de nivel superior:
+
+1. <strong>Responsabilidad por diseñar y mantener las instituciones</strong>: la dirección puede responder por crear o mantener una estructura CID que impide que las señales de riesgo lleguen a las decisiones, o por no corregir defectos conocidos. No hace falta que haya querido causar directamente el accidente.
+2. <strong>Virtud epistémica, objeción y complicidad</strong>: Christopher Kutz sostiene que una persona que participa intencionalmente en un proyecto colectivo dañino puede compartir responsabilidad aunque su aportación causal individual sea marginal. «Solo era una pieza del engranaje» no elimina el deber de examinar cómo se conecta el propio trabajo con el proyecto colectivo, advertir sobre riesgos y objetar cuando corresponda.
+
+### 5.2 La «brecha de responsabilidad» (Responsibility Gap) de Andreas Matthias
+Andreas Matthias (2004) describe un problema que aparece cuando un autómata de aprendizaje se comporta durante su funcionamiento de una manera que sus diseñadores no previeron ni pueden controlar adecuadamente. La atribución tradicional suele presuponer que el comportamiento de la máquina puede deducirse de sus reglas de diseño; en los sistemas que aprenden, esa capacidad de predicción puede ser limitada. La máquina no es un sujeto adecuado de culpa moral, pero tampoco siempre es posible atribuir las consecuencias solo a sus diseñadores o a quienes la operan si carecían de suficiente previsión y control: surge así una <strong>«brecha de responsabilidad» (*Responsibility Gap*)</strong>. Esto no significa que todos los modelos desplegados actualicen sus parámetros mientras funcionan; muchos modelos lingüísticos usan pesos fijos durante la inferencia.
+
+### 5.3 Las «zonas de deformación moral» (Moral Crumple Zones) de Madeleine Clare Elish
 La antropóloga Madeleine Clare Elish (2019), analizando accidentes de aviación automatizada y conducción asistida, reveló el fenómeno de las <strong>«zonas de deformación moral» (*Moral Crumple Zones*)</strong>.
 
 En ingeniería automotriz, la zona de deformación mecánica (*crumple zone*) está diseñada para aplastarse en un choque y absorber la energía cinética protegiendo a los pasajeros. En los sistemas sociotécnicos (*Human-in-the-Loop*), en cambio, <strong>el operador humano situado al final de la cadena (el conductor de seguridad, la enfermera de guardia, el copiloto) es utilizado institucionalmente como «zona de deformación moral» para absorber todo el impacto legal y mediático, protegiendo a la corporación tecnológica y a su defectuosa arquitectura algorítmica</strong>. La empresa acapara el prestigio y los beneficios de la automatización, pero exige contractualmente que el humano tome el control de un algoritmo complejo en medio segundo; cuando ocurre la tragedia, todo se atribuye al «error humano» del operador de primera línea.
 
-### 5.3 El «modelo de conexión social» (Social Connection Model) de Iris Marion Young
+Por ello, no basta con analizar la máquina ni con culpar a la persona situada al final de la cadena. La responsabilidad también abarca el sistema sociotécnico de desarrollo, despliegue y supervisión. La teoría del <strong>control humano significativo (*Meaningful Human Control*)</strong> establece dos condiciones: el sistema debe responder a razones morales humanas y a los hechos pertinentes del entorno (<em>tracking</em>), y los resultados deben poder rastrearse hasta al menos una persona a lo largo de la cadena de diseño y operación (<em>tracing</em>). La organización conserva responsabilidades institucionales de gobernanza y supervisión.
+
+### 5.4 El «modelo de conexión social» (Social Connection Model) de Iris Marion Young
 Para superar el problema de las muchas manos y las zonas de deformación moral, la filósofa política Iris Marion Young (*Responsibility for Justice*, 2011) distingue entre:
 1. <strong>El modelo retrospectivo de culpabilidad (*Backward-Looking Liability Model*)</strong>: busca aislar a un culpable causal pasado, pero fracasa ante injusticias estructurales o convierte a los eslabones más débiles en chivos expiatorios;
 2. <strong>El modelo prospectivo de conexión social (*Forward-Looking Social Connection Model*)</strong>: todos los agentes que participan y se benefician de un proceso estructural o algorítmico comparten una <strong>obligación política y moral orientada al futuro</strong> para reformar colectivamente las estructuras de decisión (CID) que producen daño.
 
+| Eje de comparación | Modelo de responsabilidad por daños (*Liability Model*) | Modelo de conexión social (*Social Connection Model*) |
+| :--- | :--- | :--- |
+| <strong>Horizonte temporal</strong> | <strong>Retrospectivo</strong>: identifica una conducta pasada y su relación causal con el daño | <strong>Prospectivo</strong>: transforma procesos estructurales en curso |
+| <strong>Problema central</strong> | Delito, negligencia o daño imputable a una persona u organización concreta | Injusticia estructural, como explotación en cadenas de suministro, cambio climático o discriminación |
+| <strong>Fundamento</strong> | Intención o negligencia (*mens rea*) y contribución causal (*actus reus*) | Participación en los procesos sociales y económicos que producen injusticia |
+| <strong>Actitud moral</strong> | Identifica y condena a quien es culpable | Impone una obligación política compartida de transformar las instituciones |
+| <strong>Vía de acción</strong> | Sanción, indemnización o castigo | Reforma institucional mediante acción colectiva |
+
+Ambas perspectivas pueden coexistir: una organización puede rendir cuentas retrospectivamente por su estructura CID, mientras que quienes viven, trabajan o se benefician de estructuras injustas pueden asumir además una responsabilidad prospectiva para cambiarlas en común.
+
 ---
 
-## Conclusión: Reconstruir la responsabilidad constitucional de los colectivos híbridos
+## Conclusión: El «sentido moral» de las instituciones
 
-Desde el sarcasmo del barón Thurlow sobre la corporación «sin alma», pasando por las teorías de la intención compartida de Searle, Bratman y Gilbert, hasta el dilema discursivo de Pettit y la estructura CID de French, la filosofía contemporánea ha demostrado de forma irrefutable que <strong>las corporaciones y los sistemas altamente organizados no son meras sumas aritméticas de individuos, sino agentes colectivos emergentes con lógica racional propia y enorme poder causal</strong>.
+La ontología social y la ética contemporáneas pueden responder a la pregunta del barón Edward Thurlow. Es cierto que las empresas no tienen un alma biológica ni un cuerpo humano que castigar. Sin embargo, cuando las personas enlazan sus planes (Bratman), se comprometen mutuamente (Gilbert) y crean procedimientos institucionales que mantienen la coherencia lógica a lo largo del tiempo (List y Pettit, y la estructura CID de French), surge un agente colectivo real que no puede reducirse a la suma de las conciencias individuales.
 
-Hoy, cuando humanos y algoritmos autónomos se entrelazan formando <strong>«colectivos híbridos» (*Hybrid Collectives*)</strong>, reconocer la responsabilidad moral irreductible de las organizaciones no busca exonerar a los ejecutivos negligentes, sino demoler el escudo de impunidad del «problema de las muchas manos» y el mecanismo de chivo expiatorio de las «zonas de deformación moral», sometiendo la constitución misma de las corporaciones y la gobernanza algorítmica al escrutinio de la justicia.
+Una organización que celebra contratos, obtiene beneficios y ejerce un gran poder causal no queda exenta de responsabilidad porque ninguna persona concentrara por sí sola todas las intenciones dañinas. El «sentido moral» de una organización no es un alma misteriosa: se manifiesta en la calidad ética de su estructura de decisión y deliberación, en si escucha las advertencias, detiene operaciones ante riesgos y evita que el problema de las muchas manos o las zonas de deformación moral descarguen la responsabilidad sobre una sola persona.
+
+## Referencias principales
+
+- <strong>Bratman, Michael E.</strong> (1992). “Shared Cooperative Activity.” *The Philosophical Review*, 101(2), 327–341.
+- <strong>Bratman, Michael E.</strong> (2014). *Shared Agency: A Planning Theory of Acting Together*. Oxford University Press.
+- <strong>Elish, Madeleine Clare</strong> (2019). “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” *Engaging Science, Technology, and Society*, 5, 40–60. https://doi.org/10.17351/ests2019.260
+- <strong>French, Peter A.</strong> (1979). “The Corporation as a Moral Person.” *American Philosophical Quarterly*, 16(3), 207–215.
+- <strong>French, Peter A.</strong> (1984). *Collective and Corporate Responsibility*. Columbia University Press.
+- <strong>Great Britain, Department of Transport.</strong> (1987). *The Herald of Free Enterprise: Report of the Court (No. 8074).* https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf
+- <strong>Gilbert, Margaret</strong> (1989). *On Social Facts*. Princeton University Press.
+- <strong>Gilbert, Margaret</strong> (1990). “Walking Together: A Paradigmatic Social Phenomenon.” *Midwest Studies in Philosophy*, 15(1), 1–14.
+- <strong>Kornhauser, Lewis A., & Sager, Lawrence G.</strong> (1986). “Unpacking the Court.” *The Yale Law Journal*, 96(1), 82–117.
+- <strong>Kutz, Christopher</strong> (2000). *Complicity: Ethics and Law for a Collective Age*. Cambridge University Press.
+- <strong>Law Commission.</strong> (1996). *Legislating the Criminal Code: Involuntary Manslaughter (Law Com No 237).* https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf
+- <strong>Lewis, H. D.</strong> (1948). “Collective Responsibility.” *Philosophy*, 23(84), 3–18.
+- <strong>List, Christian, & Pettit, Philip</strong> (2002). “Aggregating Sets of Judgments: An Impossibility Result.” *Economics and Philosophy*, 18(1), 89–110.
+- <strong>List, Christian, & Pettit, Philip</strong> (2011). *Group Agency: The Possibility, Design, and Status of Corporate Agents*. Oxford University Press.
+- <strong>Matthias, Andreas</strong> (2004). “The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata.” *Ethics and Information Technology*, 6(3), 175–183. https://doi.org/10.1007/s10676-004-3422-1
+- <strong>Pettit, Philip</strong> (2001). *A Theory of Freedom: From the Psychology to the Politics of Agency*. Oxford University Press.
+- <strong>Santoni de Sio, Filippo, & van den Hoven, Jeroen.</strong> (2018). “Meaningful Human Control over Autonomous Systems: A Philosophical Account.” *Frontiers in Robotics and AI*, 5, Article 15. https://doi.org/10.3389/frobt.2018.00015
+- <strong>Searle, John R.</strong> (1990). “Collective Intentions and Actions.” In P. R. Cohen, J. Morgan, & M. E. Pollack (Eds.), *Intentions in Communication* (pp. 401–415). MIT Press.
+- <strong>Searle, John R.</strong> (1995). *The Construction of Social Reality*. Free Press.
+- <strong>Thompson, Dennis F.</strong> (1980). “Moral Responsibility of Public Officials: The Problem of Many Hands.” *American Political Science Review*, 74(4), 905–916.
+- <strong>Young, Iris Marion</strong> (2011). *Responsibility for Justice*. Oxford University Press.
+- <strong>Corporate Manslaughter and Corporate Homicide Act 2007</strong>, c. 19, sections 1 and 20. https://www.legislation.gov.uk/ukpga/2007/19/body

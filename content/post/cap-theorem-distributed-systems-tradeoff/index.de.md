@@ -45,7 +45,7 @@ Lassen Sie uns zunächst die strengen Definitionen dieser drei Eigenschaften im 
 
 In verteilten Systemen werden Daten über mehrere Knoten repliziert, um die Verfügbarkeit und Leistung zu verbessern. In einem System, das Konsistenz garantiert, wird, sobald eine Aktualisierung von Daten auf einem Knoten abgeschlossen ist und ein beliebiger anderer Client versucht, Daten von einem beliebigen Knoten zu lesen, immer das neueste Aktualisierungsergebnis zurückgegeben (oder es wird ein Fehler zurückgegeben, wenn die neuesten Daten z. B. aufgrund nicht rechtzeitiger Synchronisierung nicht bereitgestellt werden können).
 
-Das bedeutet, dass sich das gesamte System so verhalten muss, als ob es „ein einzelner Knoten wäre, der nur die einzigen aktuellen Daten enthält“. Es ist unter keinen Umständen akzeptabel, dass ein Client **veraltete Daten (Stale Data)** liest.
+Das bedeutet, dass sich das gesamte System so verhalten muss, als ob es sich um „einen einzelnen Knoten handeln würde, der ausschließlich die jeweils neuesten Daten speichert“. Es ist unter keinen Umständen akzeptabel, dass ein Client **veraltete Daten (Stale Data)** liest.
 
 ### 2.2. A: Availability (Verfügbarkeit)
 
@@ -322,7 +322,7 @@ Moderne verteilte Datenbanken lassen sich nach dem PACELC-Theorem in die folgend
 
 Aus den bisherigen Erläuterungen könnte man den Eindruck gewinnen, dass „festgelegt ist, ob ein Datenbankprodukt CP oder AP ist“. Jedoch bieten viele der raffinierten modernen [NoSQL](https://kenji.blog/de/p/nosql-database-selection-kvs-document-graph-wide-column/)-Datenbanken (Cassandra, DynamoDB, Cosmos DB usw.) eine Funktion, mit der Entwickler **„die Konsistenzstufe“ flexibel pro Abfrage oder Sitzung konfigurieren (tunen) können**, was als **Tunable Consistency** bezeichnet wird.
 
-### 7.1. Kontrolle mittels Quorum (Beschlussfähigkeit)
+### 7.1. Kontrolle mittels Quorum (erforderliche Mindestzahl)
 
 Am Beispiel von Cassandra wird die Datenkonsistenz durch die Balance folgender Variablen gesteuert:
 
@@ -343,7 +343,7 @@ Hier kann **starke Konsistenz (Strong Consistency)** garantiert werden, wenn die
 *   **Priorität auf Leselatenz (AP-artig, Eventual Consistency):** `W = All`, `R = 1`
     (Da auf den Abschluss des Schreibvorgangs auf allen Maschinen gewartet wird, ist das Schreiben langsam. Da jedoch garantiert ist, dass die Daten von jedem gelesenen Knoten die neuesten sind, reicht beim Lesen eine Abfrage an eine Maschine, was es rasend schnell macht.)
 *   **Ultimative Priorität auf Verfügbarkeit und Latenz (PA/EL):** `W = 1`, `R = 1`
-    (Sowohl das Lesen als auch das Schreiben werden nur auf dem nächstgelegenen Knoten abgeschlossen. Es ist am schnellsten und fällt am wenigsten aus, aber die Wahrscheinlichkeit, alte Daten zu lesen, ist am höchsten.)
+    (Sowohl das Lesen als auch das Schreiben werden nur auf dem nächstgelegenen Knoten abgeschlossen. Es ist am schnellsten und am ausfallsichersten, allerdings ist hier auch die Wahrscheinlichkeit am höchsten, veraltete Daten zu lesen.)
 
 Auf diese Weise legen Entwickler nicht die Architektur des gesamten Systems fest, sondern passen die Werte von W und R dynamisch an die Geschäftsanforderungen an. Man kann selbst **den Schieberegler für den Trade-off von CAP/PACELC bedienen**, je nach Art der behandelten Daten innerhalb desselben Datenbankclusters (z. B. „Abrechnungsdaten der Benutzer benötigen absolute starke Konsistenz (W=Quorum, R=Quorum)“, „Zugriffsprotokolle der Website priorisieren Schreibgeschwindigkeit, auch wenn einige verloren gehen (W=1)“).
 
@@ -369,4 +369,4 @@ Architekten und Softwareingenieure dürfen eine Datenbank nicht einfach auswähl
 
 Bei Finanztransaktionen sollte zweifellos ein CP-System (oder ein [RDBMS](https://kenji.blog/de/p/rdbms-transaction-acid-isolation-level-lock/)) gewählt und starke Konsistenz gewährleistet werden. Andererseits sollte man bei einem globalen Social-Media-Dienst ein AP-System wählen und 24/7-Hochverfügbarkeit sowie niedrige Latenz anstreben, selbst wenn dies bedeutet, Eventual Consistency in Kauf zu nehmen.
 
-In vielen Fällen kann man sich nicht allein auf die Funktionen der Infrastruktur oder des Datenbankprodukts verlassen. Mit der Voraussetzung, dass sich die Datenbank wie ein AP-System verhält, ist die **„ausfallsichere Designfähigkeit (Fail-safe Design)“** der größte Schlüssel zum Aufbau moderner, robuster verteilter Systeme: Sie gleicht die Schwächen der Infrastruktur und Dateninkonsistenzen gekonnt durch Implementierungsmuster auf Anwendungsseite (Wiederholungslogik, Sicherstellung der Idempotenz, ausgleichende Transaktionen (wie das Saga-Pattern), Logik zur Konfliktauflösung) aus.
+In vielen Fällen kann man sich nicht allein auf die Funktionen der Infrastruktur oder des Datenbankprodukts verlassen. Mit der Voraussetzung, dass sich die Datenbank wie ein AP-System verhält, ist die **Fähigkeit, ausfallsichere Entwürfe zu entwickeln (Fail-safe Design),** der wichtigste Faktor beim Aufbau moderner, robuster verteilter Systeme: Sie gleicht die Schwächen der Infrastruktur und Dateninkonsistenzen gekonnt durch Implementierungsmuster auf Anwendungsseite (Wiederholungslogik, Sicherstellung der Idempotenz, ausgleichende Transaktionen (wie das Saga-Pattern), Logik zur Konfliktauflösung) aus.

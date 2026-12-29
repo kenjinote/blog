@@ -10,9 +10,9 @@ image: "eyecatch.jpg"
 
 # La vanguardia de las tecnologías de renderizado que sustentan las experiencias inmersivas
 
-La Realidad Aumentada (AR) y la Realidad Virtual (VR) ya no son tecnologías exclusivas de la ciencia ficción. Están transformando fundamentalmente nuestro mundo, abarcando desde la industria, la medicina y el entretenimiento hasta nuestra vida cotidiana. Sin embargo, para que estas tecnologías ofrezcan una verdadera sensación de "inmersión", se requiere de una generación de imágenes y un seguimiento (tracking) tan precisos que logren engañar por completo al cerebro humano.
+La Realidad Aumentada (AR) y la Realidad Virtual (VR) ya no son tecnologías exclusivas de la ciencia ficción. Están transformando fundamentalmente nuestro mundo, abarcando desde la industria, la medicina y el entretenimiento hasta nuestra vida cotidiana. Para ofrecer una sensación convincente de inmersión, estos sistemas necesitan una representación visual adecuada y un seguimiento espacial preciso. La experiencia depende del dispositivo, el software y las condiciones de uso.
 
-En este artículo, profundizaremos detalladamente en los mecanismos de renderizado que conforman la tecnología central de la AR y la VR, así como en las tecnologías de reconocimiento espacial y los últimos métodos para la reducción de la carga computacional.
+Este artículo presenta técnicas centrales de renderizado y seguimiento espacial en AR y VR, junto con algunos métodos para reducir el trabajo computacional. El rendimiento real depende del hardware y de la canalización de renderizado.
 
 ## El mecanismo de la visión estereoscópica binocular (Renderizado Estéreo) en la VR
 
@@ -33,7 +33,7 @@ graph TD
     F --> G["Salida a la pantalla"]
 ```
 
-Dado que renderizar dos veces de manera simple duplica el coste computacional, las APIs gráficas modernas (como Vulkan, DirectX 12) y los motores de videojuegos han adoptado técnicas de optimización como el Single Pass Stereo (Estéreo de un solo pase) y el Multiview. Gracias a esto, el procesamiento de la geometría se realiza una sola vez y las diferencias entre la izquierda y la derecha se calculan únicamente en la etapa de los pixel shaders, logrando así una mejora drástica en el rendimiento.
+El renderizado estereoscópico requiere trabajo para ambos ojos, pero el coste adicional no siempre se duplica. Técnicas como Single Pass Stereo y Multiview pueden compartir parte de la preparación de la escena o del procesamiento de geometría. La proyección y el sombreado aún requieren trabajo específico para cada ojo; el ahorro depende de la API gráfica, el motor y la escena, y las diferencias no se calculan siempre solo en los pixel shaders.
 
 ## La importancia de la latencia Motion-to-Photon y el mareo en la VR
 
@@ -41,12 +41,12 @@ Uno de los indicadores más críticos en la realidad virtual es la "latencia Mot
 
 ### El mecanismo del mareo en la VR (Simulator Sickness)
 
-Cuando se produce una discrepancia entre el sentido vestibular humano (el sentido del equilibrio proporcionado por los canales semicirculares, etc.) y la información visual, el cerebro experimenta confusión, lo que provoca el "mareo de la VR", acompañado de náuseas y vértigo. Generalmente, se dice que cuando la latencia Motion-to-Photon supera los 20 milisegundos (ms), a los seres humanos les resulta más fácil percibir esta discrepancia.
+Cuando se produce una discrepancia entre el sentido vestibular humano (el sentido del equilibrio proporcionado por los canales semicirculares, etc.) y la información visual, el cerebro experimenta confusión, lo que provoca el "mareo de la VR", acompañado de náuseas y vértigo. Una latencia mayor puede afectar la estabilidad y la comodidad, pero no existe un único umbral válido para todas las personas y situaciones. A veces se citan 20 milisegundos como objetivo aproximado de diseño; la percepción también depende del movimiento, la frecuencia de actualización, la predicción y factores individuales.
 
 Para reducir esta latencia, se utilizan enfoques y tecnologías como los siguientes:
 
-- **Asynchronous Timewarp (ATW)**: Una tecnología que, incluso si la tasa de fotogramas disminuye, utiliza la información más reciente de la rotación de la cabeza para distorsionar la imagen ya renderizada, ocultando así el retraso visual.
-- **Asynchronous Spacewarp (ASW)**: Una tecnología que predice no solo la rotación, sino también el movimiento de traslación (cambio de posición) de la cabeza para generar fotogramas intermedios.
+- **Asynchronous Timewarp (ATW)**: reproyecta una imagen ya renderizada usando la estimación más reciente de la rotación de la cabeza. Puede reducir el desajuste visual durante la rotación, pero no elimina toda la latencia del sistema y puede introducir artefactos durante el movimiento o los cambios de escena.
+- **Asynchronous Spacewarp (ASW)**: algunos sistemas usan estimaciones de movimiento e imágenes anteriores para sintetizar fotogramas intermedios cuando cae la frecuencia de fotogramas. Esto puede suavizar el movimiento, pero depende de la calidad de la predicción y puede producir artefactos; no garantiza predecir correctamente la posición de la cabeza.
 
 ## SLAM y el mapeo del entorno en la AR
 
@@ -65,25 +65,25 @@ graph LR
     E -- "Retroalimentación" --> B
 ```
 
-Los teléfonos inteligentes (con ARKit o ARCore) y las gafas de AR utilizan principalmente un método llamado Visual-Inertial SLAM (VI-SLAM). Este método logra un seguimiento de alta velocidad y gran precisión mediante la integración (fusión de sensores) de la información visual proveniente de la cámara y de los datos de aceleración y velocidad angular de la IMU (Unidad de Medición Inercial). En los últimos años, los dispositivos equipados con escáneres LiDAR también se han popularizado, permitiendo un mapeo estable incluso en lugares oscuros o en paredes que carecen de características distintivas.
+Muchos sistemas combinan imágenes de la cámara con medidas de aceleración y velocidad angular de una unidad de medición inercial (IMU), enfoque conocido como SLAM visual-inercial. La fusión de sensores ayuda a estimar el movimiento, pero no garantiza una precisión constante en todos los entornos. LiDAR puede aportar medidas de profundidad, incluso en algunas escenas con pocas texturas. El rendimiento en la oscuridad y sobre superficies difíciles depende del sensor, el alcance, los materiales y el software; el mapeo estable no está garantizado.
 
 ## Seguimiento ocular (Eye Tracking) y el Renderizado Foveado
 
-A medida que las resoluciones de las pantallas mejoran a 4K y 8K, la carga sobre la GPU aumenta de manera exponencial. Un avance que está llamando la atención para superar este límite es el "Renderizado Foveado" (Foveated Rendering).
+Al aumentar el número de píxeles que se renderizan, también puede crecer el trabajo de procesamiento por píxel; además influyen la complejidad de la escena y de los shaders. El renderizado foveado puede reducir el trabajo en zonas menos sensibles al detalle, pero no elimina de forma general el coste de las resoluciones altas.
 
 ### Optimización aprovechando las características visuales humanas
 
-En el ojo humano (específicamente en la retina), el área donde la resolución es más alta y los colores se perciben con mayor nitidez es una región extremadamente estrecha llamada "Fóvea" (Fovea), que abarca aproximadamente de 1 a 2 grados del campo visual. La visión periférica es muy sensible al movimiento, pero su capacidad para distinguir resoluciones y colores disminuye notablemente.
+En la retina hay una región central llamada fóvea, donde la agudeza visual suele ser mayor que en la visión periférica. La percepción de detalles disminuye al alejarse del centro de mirada, mientras que la periferia sigue siendo importante para el movimiento y el contexto. Los límites perceptivos varían entre personas; uno o dos grados es solo una aproximación.
 
-El Renderizado Foveado saca provecho de esta característica anatómica, renderizando en alta resolución únicamente el área central hacia la cual el usuario está mirando fijamente, mientras que reduce intencionalmente la resolución de las áreas periféricas.
+El renderizado foveado aprovecha estas diferencias asignando mayor calidad cerca del centro de la mirada y reduciéndola hacia la periferia. La transición puede ser fija o dependiente de la mirada. En esta última, la precisión y latencia del seguimiento ocular influyen en la ubicación de la zona de mayor calidad.
 
-1. **Seguimiento ocular (Eye Tracking)**: Una cámara infrarroja integrada en el casco de realidad virtual rastrea los movimientos de las pupilas del usuario en cuestión de milisegundos.
-2. **Sombreado de tasa variable (Variable Rate Shading, VRS)**: Basándose en los datos del seguimiento ocular, la pantalla se divide en múltiples regiones; los shaders calculan cada píxel individualmente en el área central, mientras que en las áreas periféricas se agrupan varios píxeles para calcularlos en conjunto.
+1. **Seguimiento ocular (Eye Tracking)**: algunos cascos usan cámaras, incluidas cámaras infrarrojas, para estimar la dirección de la mirada. La precisión, la frecuencia de actualización y el tiempo de respuesta dependen del dispositivo y de su calibración.
+2. **Sombreado de tasa variable (Variable Rate Shading, VRS)**: en el hardware compatible, se pueden ajustar las tasas de sombreado en distintas regiones. El renderizado foveado dependiente de la mirada puede usar datos de seguimiento ocular para guiar esas regiones; VRS por sí solo no siempre requiere seguimiento ocular. La forma de agrupar el trabajo de sombreado depende del hardware.
 
-De este modo, es posible reducir drásticamente la carga de cálculo de renderizado (en algunos casos más del 50%), sin que el usuario perciba ninguna degradación en la calidad visual.
+El renderizado foveado puede reducir el trabajo de sombreado en algunas escenas y dispositivos. El ahorro varía según el contenido, el hardware y la tasa de sombreado; no se garantiza que la pérdida de calidad sea imperceptible.
 
 ## Conclusión
 
-Las tecnologías de renderizado para AR y VR están evolucionando gracias a una estrecha interrelación entre los avances del hardware y la optimización del software. El conjunto de estas tecnologías —que incluye la mejora en la eficiencia del renderizado estéreo, la reducción extrema de la latencia, el reconocimiento espacial avanzado mediante SLAM y la disminución de la carga computacional gracias al seguimiento ocular— engaña a nuestro cerebro para generar una profunda sensación de inmersión.
+Las tecnologías de renderizado para AR y VR están evolucionando gracias a una estrecha interrelación entre los avances del hardware y la optimización del software. En conjunto, el renderizado estéreo, la reducción de latencia, SLAM y el renderizado guiado por la mirada pueden contribuir a experiencias de AR y VR más coherentes. La inmersión percibida también depende de la pantalla, el movimiento, el contenido y la comodidad del usuario.
 
-En el futuro, con la llegada del renderizado neuronal (Neural Rendering) impulsado por inteligencia artificial (Machine Learning) y de tecnologías de visualización más ligeras y de menor consumo energético, es muy probable que la AR y la VR sigan evolucionando hasta convertirse en infraestructuras cotidianas perfectamente integradas en nuestra vida diaria.
+La investigación en renderizado neuronal basado en IA y las pantallas más ligeras y eficientes podrían ampliar los usos de AR y VR. Su adopción dependerá de la madurez técnica, el coste, la comodidad, la privacidad y los casos de uso.

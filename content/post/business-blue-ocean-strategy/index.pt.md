@@ -47,7 +47,7 @@ Nas teorias estratégicas convencionais, acreditava-se que "diferenciação (for
 
 No entanto, a Inovação de Valor inverte esse senso comum. Seu objetivo é alcançar o "aumento do valor (diferenciação)" para o comprador e a "redução de custos" para a empresa **simultaneamente**.
 
-A Inovação de Valor não é sinônimo de inovação tecnológica. Mesmo sem o uso de tecnologia de ponta, é possível criar um valor exponencial para o cliente simplesmente repensando as combinações de tecnologias existentes e os métodos de prestação de serviços. Ao aumentar os fatores que elevam o valor para os compradores e reduzir ou remover elementos desnecessários, é delineada uma curva de valor sem precedentes.
+A Inovação de Valor não é sinônimo de inovação tecnológica. Mesmo sem o uso de tecnologia de ponta, é possível criar um valor muito maior para o cliente simplesmente repensando as combinações de tecnologias existentes e os métodos de prestação de serviços. Ao aumentar os fatores que elevam o valor para os compradores e reduzir ou remover elementos desnecessários, é delineada uma curva de valor sem precedentes.
 
 ## 4. Framework para Formulação de Estratégias: Matriz de Ação (Grid ERRC)
 
@@ -81,10 +81,10 @@ O circo tradicional investia fortemente em artistas estrela e espetáculos com a
 O Cirque du Soleil aplicou as 4 ações da seguinte maneira:
 *   **Eliminar**: "Espetáculos com animais", "artistas estrela" e "múltiplos picadeiros simultâneos", que encareciam os custos.
 *   **Reduzir**: Apelos excessivos a risco e perigo.
-*   **Elevar**: Um único ambiente sofisticado com instalações e arte próprias.
+*   **Elevar**: Instalações para apresentações sob uma única lona, qualidade artística e um ambiente sofisticado.
 *   **Criar**: Temática, elementos de teatro e balé, bem como música e dança artísticas.
 
-Como resultado, conseguiu criar um novo entretenimento unindo circo e teatro e capturar os "não-clientes", como adultos ou demanda corporativa. Foi capaz de fixar preços de ingressos bem mais altos que os dos circos tradicionais, alcançando alta lucratividade.
+Como resultado, conseguiu criar um novo entretenimento unindo circo e teatro e atrair os "não-clientes", como adultos e empresas que buscavam opções de entretenimento para eventos corporativos. Foi capaz de fixar preços de ingressos bem mais altos que os dos circos tradicionais, alcançando alta lucratividade.
 
 ### Caso 2: Nintendo Wii (Indústria de Videogames)
 
@@ -103,12 +103,12 @@ Abdicando da corrida tecnológica, a Nintendo reduziu substancialmente os custos
 Na indústria japonesa de barbearia, a QB House construiu um modelo de negócios revolucionário.
 As barbearias convencionais ofereciam serviços além do corte, como lavagem de cabelo, barbear e massagem, o que exigia geralmente cerca de 1 hora de tempo e a cobrança de vários milhares de ienes.
 
-*   **Eliminar**: Lavagem de cabelo, barbear, massagem, agendamento e escolha de profissional.
+*   **Eliminar**: Lavagem de cabelo, barbear, massagem, agendamento e escolha de um profissional específico.
 *   **Reduzir**: Tempo de permanência (reduzido a 10 minutos) e espaço inútil da loja.
 *   **Elevar**: Facilidade de acesso (como dentro de estações de trem) e higiene (aspiração de pelos através de lavadores a ar).
 *   **Criar**: Sistema de preços claro e acessível de 1000 ienes (na época), com pagamento antecipado em máquinas.
 
-Atendendo às necessidades potenciais dos clientes, como "pessoas de negócios sem tempo" ou "pessoas para quem apenas o corte de cabelo é suficiente", conseguiu uma alta taxa de rotatividade ao se concentrar apenas no corte.
+Atendendo às necessidades potenciais dos clientes, como "pessoas de negócios sem tempo" ou "pessoas para quem apenas o corte de cabelo é suficiente", conseguiu atender mais clientes em menos tempo ao se concentrar apenas no corte.
 
 ## 6. As "6 Vias (Caminhos)" Para Explorar Sistematicamente os Oceanos Azuis
 
@@ -119,7 +119,7 @@ Novos espaços de mercado não surgem apenas da intuição de um gênio. Kim e M
 3.  **Observar a cadeia de compradores**: Mudar o alvo repensando quem é o foco: os compradores diretos, os usuários ou os influenciadores.
 4.  **Observar os produtos e serviços complementares**: Analisar os comportamentos e sofrimentos dos clientes antes, durante e após o uso do produto e fornecer uma solução total.
 5.  **Repensar o apelo emocional ou funcional para os compradores**: Se a indústria compete em funcionalidade, adicionar apelo emocional; se compete com base em apelo emocional, enfatizar a funcionalidade.
-6.  **Olhar para o tempo (tendências futuras)**: Prever como as tendências futuras irreversíveis afetarão o valor para o cliente e se antecipar para criar valor.
+6.  **Olhar para o tempo (tendências futuras)**: Prever como as tendências futuras inevitáveis afetarão o valor para o cliente e se antecipar para criar valor.
 
 ## 7. Criação e Utilização da Tela Estratégica (Strategy Canvas)
 

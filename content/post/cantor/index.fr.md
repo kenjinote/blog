@@ -14,7 +14,7 @@ tags:
 
 # Qui était [Georg Cantor](https://kenji.blog/fr/p/cantor/) ?
 
-Dans l'histoire des mathématiques, le concept d'« infini » a longtemps été considéré comme un tabou. L'infini était strictement traité comme un « état sans fin (infini potentiel) » et il était jugé dangereux de le traiter comme un « tout achevé (infini actuel) ». Cependant, à la fin du 19ème siècle, un homme a défié ce tabou de front et a fait de l'infini lui-même un sujet de mathématiques. Cet homme était **[Georg Cantor](https://kenji.blog/fr/p/cantor/)**.
+Dans l'histoire des mathématiques, le concept d'« infini » a longtemps été considéré comme un tabou. L'infini était strictement traité comme un « état sans fin (infini potentiel) » et il était jugé dangereux de le traiter comme un « tout achevé (infini actuel) ». Cependant, à la fin du XIXe siècle, un homme a défié ce tabou de front et a fait de l'infini lui-même un objet d'étude mathématique. Cet homme était **[Georg Cantor](https://kenji.blog/fr/p/cantor/)**.
 
 Sa création de la « Théorie des ensembles » est devenue le fondement de tous les domaines des mathématiques modernes. Dans cet article, nous examinerons en détail la vie de Cantor et ses étonnantes réalisations mathématiques.
 
@@ -34,7 +34,7 @@ Lorsque Cantor a fait progresser ses recherches sur la théorie des ensembles et
 graph TD
     A["Cantor"] -->|"A publié la théorie révolutionnaire des ensembles"| B["Communauté mathématique"]
     C["Kronecker"] -->|"Critiques féroces et obstruction"| A
-    C -->|"Point de vue constructiviste"| B
+    C -->|"Position constructiviste"| B
     A -->|"Détresse mentale"| D["Isolement à l'Université de Halle"]
 ```
 
@@ -70,7 +70,7 @@ Encore plus surprenant, Cantor a prouvé que l'ensemble des nombres rationnels (
 
 ### L'argument de la diagonale de Cantor
 
-Alors, tous les ensembles infinis sont-ils de la même taille que les entiers naturels ? Cantor a répondu « Non » à cette question. Il a prouvé que l'ensemble des nombres réels $\mathbb{R}$ a une cardinalité « strictement supérieure » à l'ensemble des entiers naturels. Ce qui a été utilisé pour cette preuve est le célèbre **Argument de la diagonale**.
+Alors, tous les ensembles infinis sont-ils de la même taille que les entiers naturels ? Cantor a répondu « Non » à cette question. Il a prouvé que l'ensemble des nombres réels $\mathbb{R}$ a une cardinalité « strictement supérieure » à l'ensemble des entiers naturels. Pour cette démonstration, il a utilisé le célèbre **argument diagonal de Cantor**.
 
 En représentant les nombres réels entre 0 et 1 comme des décimales infinies, supposons qu'ils puissent avoir une correspondance biunivoque avec les entiers naturels.
 
@@ -109,7 +109,7 @@ graph TD
 
 ## L'hypothèse du continu
 
-Existe-t-il une cardinalité intermédiaire entre la cardinalité des entiers naturels $\aleph_0$ et la cardinalité des nombres réels $\mathfrak{c}$ ? Cantor a émis l'hypothèse qu'« aucune telle cardinalité intermédiaire n'existe ». C'est l' **[Hypothèse du continu](/fr/p/continuum-hypothesis/) (HC)**.
+Existe-t-il une cardinalité intermédiaire entre la cardinalité des entiers naturels $\aleph_0$ et la cardinalité des nombres réels $\mathfrak{c}$ ? Cantor a émis l'hypothèse qu'« aucune telle cardinalité intermédiaire n'existe ». Il s'agit de l'**[hypothèse du continu](/fr/p/continuum-hypothesis/) (HC)**.
 
 Cantor a passé une grande partie de ses dernières années à essayer de prouver cette hypothèse, mais il n'a finalement pas pu la résoudre. Plus tard, grâce aux recherches de [Kurt Gödel](https://kenji.blog/fr/p/godel/) et Paul Cohen, il a été découvert que l'[hypothèse du continu](/fr/p/continuum-hypothesis/) est une proposition indépendante qui ne peut « ni être prouvée ni être réfutée » à partir des axiomes standard de la théorie des ensembles (axiomes ZFC), donnant une fois de plus un grand choc à la communauté mathématique.
 

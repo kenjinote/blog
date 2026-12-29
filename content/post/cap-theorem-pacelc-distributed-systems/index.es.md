@@ -15,7 +15,7 @@ image: eyecatch.jpg
 
 # Introducción: La elección definitiva en los sistemas distribuidos
 
-Los gigantescos servicios que sustentan la Internet moderna no están construidos sobre un único servidor, sino sobre un innumerable grupo de servidores (nodos) distribuidos por todo el mundo. Desde gigantes tecnológicos como Google, Amazon y Facebook, hasta startups de rápido crecimiento, la adopción de "sistemas de bases de datos distribuidas" se ha vuelto inevitable para hacer frente al crecimiento explosivo de los datos.
+Los gigantescos servicios que sustentan la Internet moderna no están construidos sobre un único servidor, sino sobre innumerables servidores (nodos) distribuidos por todo el mundo. Desde gigantes tecnológicos como Google, Amazon y Facebook, hasta startups de rápido crecimiento, la adopción de "sistemas de bases de datos distribuidas" se ha vuelto inevitable para hacer frente al crecimiento explosivo de los datos.
 
 Sin embargo, distribuir y gestionar datos en múltiples nodos conlleva desafíos complejos que no se enfrentaban en un entorno de servidor único. Los arquitectos que intentan mejorar el rendimiento del sistema y construir sistemas tolerantes a fallos se ven constantemente obligados a tomar decisiones difíciles de compromiso (trade-offs) entre tres elementos: **"Consistencia (Consistency)"**, **"Disponibilidad (Availability)"** y **"Latencia (Latency)"**.
 

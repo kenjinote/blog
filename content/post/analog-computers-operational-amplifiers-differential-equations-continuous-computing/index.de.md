@@ -106,6 +106,8 @@ Der Knoten $V_-$ liegt damit auf einer <strong>virtuellen Masse (Virtual Ground)
 
 ## 4. Differentialgleichungen durch Verdrahtung lösen: Kelvins Bootstrap-Methode
 
+### 4.1 Vollständige Synthese des gedämpften harmonischen Oszillators
+
 Um die Differentialgleichung eines gedämpften harmonischen Oszillators $m \ddot{x} + c \dot{x} + k x = F(t)$ ausschließlich mit Integrierern zu lösen, wendet man <strong>Kelvins Rückkopplungsmethode (Bootstrap-Verfahren)</strong> an:
 
 1. <strong>Nach der höchsten Ableitung auflösen</strong>: $\ddot{x}(t) = -\frac{c}{m}\dot{x}(t) - \frac{k}{m}x(t) + \frac{1}{m}F(t)$.
@@ -124,11 +126,15 @@ flowchart LR
     INV -->|"- (k/m) x(t)"| SUM
 ```
 
+### 4.2 Amplituden- und Zeitskalierung sowie nichtlineare Operationen
+
 Durch <strong>Amplitudenskalierung</strong> (z. B. $\pm 10\,\text{V}$ als 1 Machine Unit), <strong>Zeitskalierung</strong> (repetierendes Rechnen im Millisekunden-Takt) und <strong>Parabelmultiplizierer (Quarter-Square Multipliers)</strong> nach $XY = \frac{1}{4}[(X+Y)^2 - (X-Y)^2]$ lassen sich auch hochgradig nichtlineare Differentialgleichungen in Echtzeit lösen.
 
 ---
 
 ## 5. Physik der Präzision und des Rauschens: Warum Digital über Analog triumphierte
+
+### 5.1 Thermisches Rauschen und Drift
 
 Warum wurden Analogrechner trotz ihrer $O(1)$-Echtzeitparallelität in den 1970er Jahren von Digitalrechnern verdrängt? Der fundamentale Grund liegt im <strong>thermischen Rauschen und der exponentiellen Skalierung der Präzisionskosten</strong>:
 
@@ -136,7 +142,15 @@ An jedem Widerstand $R$ bei absoluter Temperatur $T > 0\,\text{K}$ entsteht durc
 
 $$v_{\text{rms}} = \sqrt{4 k_B T R \Delta f}$$
 
-Hinzu kommen Schrotrauschen, $1/f$-Rauschen und Offset-Drift $V_{\text{os}}$ (die erst 1949 durch Edwin Goldbergs <strong>Chopper-stabilisierten Verstärker</strong> drastisch reduziert werden konnte). Um eine Genauigkeit von $b$ Bits ($2^b = V_{\max}/v_{\text{noise}}$) auf einer analogen Leitung darzustellen, muss das Signal-Rausch-Leistungsverhältnis $\text{SNR}_{\text{power}} = 2^{2b}$ betragen. <strong>Jedes zusätzliche Bit an Genauigkeit erfordert im Analogen eine Vervierfachung der Signalleistung bzw. Kapazität – ein exponentieller Ressourcenaufwand von $O(2^{2b})$!</strong> Praktisch sind elektronische Analogrechner daher auf <strong>3 bis 4 Dezimalstellen ($10\text{–}14\text{ Bit}$, $0{,}01\%\text{–}0{,}1\%$ Fehler)</strong> begrenzt. Im Digitalrechner hingegen unterscheidet jeder Transistor nur zwei Zustände ($0$ und $1$), sodass der Hardwareaufwand für $b$ Bits lediglich <strong>linear bzw. polynomiell mit $O(b \text{ bis } b^2)$</strong> wächst!
+Hinzu kommen Schrotrauschen, $1/f$-Rauschen und Offset-Drift $V_{\text{os}}$ (die erst 1949 durch Edwin Goldbergs <strong>Chopper-stabilisierten Verstärker</strong> drastisch reduziert werden konnte).
+
+### 5.2 Die exponentielle Energiebarriere der Präzisionskosten
+
+Vier Dezimalstellen Genauigkeit ($0{,}01\%=10^{-4}$, etwa 13,3 Bit) erfordern Bauteiltoleranzen und Temperaturkoeffizienten von höchstens $0{,}01\%$. Zehn Dezimalstellen benötigen etwa 34 Bit; IEEE-754-Doppelpräzision verwendet 53 Mantissenbits und erreicht ungefähr 16 Dezimalstellen. Die effektive Bitzahl (ENOB) ergibt sich bei Vollbereich $V_{\max}$ und Rauschboden $v_{\text{noise}}$ aus:
+
+$$b_{\text{analog}}=\log_2\left(\frac{V_{\max}}{v_{\text{noise}}}\right)=\frac{1}{2}\log_2(\text{SNR}_{\text{power}})$$
+
+Um eine Genauigkeit von $b$ Bits ($2^b = V_{\max}/v_{\text{noise}}$) auf einer analogen Leitung darzustellen, muss das Signal-Rausch-Leistungsverhältnis $\text{SNR}_{\text{power}} = 2^{2b}$ betragen. <strong>Jedes zusätzliche Bit an Genauigkeit erfordert im Analogen eine Vervierfachung der Signalleistung bzw. Kapazität – ein exponentieller Ressourcenaufwand von $O(2^{2b})$!</strong> Praktisch sind elektronische Analogrechner daher auf <strong>3 bis 4 Dezimalstellen ($10\text{–}14\text{ Bit}$, $0{,}01\%\text{–}0{,}1\%$ Fehler)</strong> begrenzt. Im Digitalrechner hingegen unterscheidet jeder Transistor nur zwei Zustände ($0$ und $1$), sodass der Hardwareaufwand für $b$ Bits lediglich <strong>linear bzw. polynomiell mit $O(b \text{ bis } b^2)$</strong> wächst!
 
 | Merkmal | Elektronischer Analogrechner | Digitalrechner (Von-Neumann-Architektur) |
 | :--- | :--- | :--- |
@@ -146,13 +160,44 @@ Hinzu kommen Schrotrauschen, $1/f$-Rauschen und Offset-Drift $V_{\text{os}}$ (di
 | <strong>Maximale Rechengenauigkeit</strong> | <strong>$3\text{–}4$ Dezimalstellen ($10\text{–}14\text{ Bit}$)</strong> | Beliebig skalierbar ($64\text{-Bit IEEE 754} \approx 16$ Dezimalstellen) |
 | <strong>Kostenwachstum mit Präzision $b$</strong> | <strong>Exponentiell $\propto O(2^{2b})$</strong> (begrenzt durch $k_B T$-Rauschen) | <strong>Linear / Polynomiell $\propto O(b \sim b^2)$</strong> |
 
-Im Apollo-Raumfahrtprogramm kombinierten <strong>Hybridrechner (Hybrid Computers)</strong> die Echtzeit-Differentialgleichungslösung analoger Subsysteme (für Hardware-in-the-Loop-Flugsimulatoren) mit der hohen Präzision digitaler Bahnnavigationsrechner.
+## 6. Das goldene Zeitalter hybrider Rechner im Apollo-Programm
+
+Hybride Rechner verbanden die Echtzeitgeschwindigkeit analoger Differentialgleichungslöser mit der Präzision digitaler Arithmetik. A/D- und D/A-Wandler koppelten beide Systeme: Der Analogteil simulierte die Flugdynamik mit sechs Freiheitsgraden, Aktuatoren und Triebwerken in Echtzeit; der Digitalteil übernahm präzise Mondnavigation, Tabelleninterpolation, Missionslogik sowie die automatische Einstellung und Kalibrierung der Analogschaltungen. EAI-Systeme in NASA-Zentren wie Marshall und Houston dienten als physikalischer Kern von Apollo-Landefähren-Simulatoren.
 
 ---
 
-## 6. Die Renaissance im 21. Jahrhundert: Analoges KI-Computing, Photonik und Neuromorphik
+## 7. Die Renaissance im 21. Jahrhundert: Analoges KI-Computing, Photonik und Neuromorphik
+
+### 7.1 Von-Neumann-Flaschenhals und Energiebedarf der Matrix-Vektor-Multiplikation
+
+Über 99 % moderner KI-Rechenoperationen sind Matrix-Vektor-Multiplikationen; der Transport der Gewichte aus externem DRAM kann 100- bis 1000-mal mehr Energie kosten als eine digitale Multiplikation.
 
 Heute stößt die digitale CMOS-Skalierung an atomare Grenzen, während Deep-Learning-Modelle unter dem enormen Energieverbrauch des Datentransfers zwischen Speicher und Prozessor (<strong>Von-Neumann-Flaschenhals</strong>) leiden. Da künstliche neuronale Netze für Matrix-Vektor-Multiplikationen $y_i = \sum_{j=1}^N W_{ij} x_j$ keine 64-Bit-Genauigkeit benötigen, sondern mit $4\text{–}8\text{ Bit}$ (`INT4`/`INT8`) auskommen, erlebt das analoge Rechnen ein spektakuläres Comeback:
 
+### 7.2 Analoges In-Memory-Computing und Crossbar-Arrays
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Analoges Crossbar-Array (In-Memory-Computing)"]
+        V["Eingangsvektor: Spannungen auf Zeilenleitungen"]
+        G["Speicherzellen: Gewichte als Leitwerte an den Kreuzungspunkten"]
+        I["Ohmsches Gesetz: Multiplikation Iij = Gij · Vj"]
+        K["Kirchhoffsche Knotenregel: Summierung Ii = Σj Gij · Vj"]
+        V --> G --> I --> K
+    end
+```
+
 - <strong>Analog In-Memory Computing (AIMC) mit Memristor-Crossbars</strong>: Gewichte $W_{ij}$ werden als Leitwerte $G_{ij} = 1/R_{ij}$ in nichtflüchtigen Memristor-Arrays (ReRAM, PCM) gespeichert. Das Anlegen eines Spannungsvektors $V_j$ führt über das <strong>Ohmsche Gesetz</strong> ($I_{ij} = G_{ij} V_j$) und die <strong>Kirchhoffsche Knotenregel</strong> ($I_i = \sum_j G_{ij} V_j$) eine komplette Matrixmultiplikation in wenigen Nanosekunden direkt im Speicher in $O(1)$ Zeit bei einem Bruchteil der Energie aus!
+### 7.3 Photonik, neuromorphe Chips und neuronale Differentialgleichungen
+
 - <strong>Silizium-Photonik, Neuromorphe Chips und Neural ODEs</strong>: Kohärente optische Prozessoren berechnen Matrixmultiplikationen durch Lichtinterferenz in Mach-Zehnder-Interferometern mit Lichtgeschwindigkeit; <strong>neuromorphe Subthreshold-CMOS-Schaltungen</strong> (nach Carver Mead) bilden die exponentielle Ionenkanal-Physik biologischer Neuronen direkt im Silizium nach, und <strong>Liquid Neural Networks / Neural ODEs</strong> vereinen kontinuierliche Differentialgleichungen mit moderner Künstlicher Intelligenz.
+
+Ising-Maschinen und Quantenannealing bilden Optimierungsprobleme auf den Ising-Hamiltonoperator $H=-\sum_{i<j}J_{ij}\sigma_i\sigma_j-\sum_i h_i\sigma_i$ ab.
+
+---
+
+## 8. Fazit: Die Synthese diskreter und kontinuierlicher Berechnung
+
+Die Idee des Analogrechners, ohne Zahlensymbole zu zählen, ist kein Relikt. Berechnung ist nicht nur abstrakte Symbolverarbeitung, sondern kann ein physikalischer Prozess der Natur sein. Die digitale Revolution überwand Rauschen und Bauteiltoleranzen; angesichts von Miniaturisierungs- und Energiegrenzen kehren elektrische Gesetze, Ladungsintegration und Lichtinterferenz zurück.
+
+Wenn digitale Systeme präzise Logik und Fehlerkorrektur mit der parallelen, energiearmen Lösung linearer Algebra und Differentialgleichungen durch analoge Systeme verbinden, verschmelzen diskrete und kontinuierliche Berechnung auf Silizium und mit Licht.

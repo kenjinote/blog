@@ -47,7 +47,7 @@ Le back-end reçoit l'IR optimisée et génère le langage machine pour une arch
 
 ## L'importance de la Représentation Intermédiaire (IR)
 
-Pourquoi le compilateur ne génère-t-il pas directement le langage machine, en prenant la peine de passer par une Représentation Intermédiaire (IR) ? La raison principale réside dans "l'uniformisation" et la "facilité d'optimisation".
+Pourquoi le compilateur passe-t-il par une Représentation Intermédiaire (IR) au lieu de générer directement le langage machine ? Cela permet de réutiliser les composants entre langages et architectures et facilite les optimisations.
 
 Si l'IR n'existait pas, pour prendre en charge M langages et N architectures, il faudrait écrire $M \times N$ compilateurs. Cependant, en passant par l'IR, il suffit d'écrire M front-ends et N back-ends ($M + N$), ce qui simplifie considérablement l'adaptation à de nouveaux langages ou de nouveaux CPU. La raison principale de la diffusion massive de LLVM réside dans l'existence de cette représentation intermédiaire puissante et générique qu'est l'IR LLVM.
 

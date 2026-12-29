@@ -22,25 +22,33 @@ Dieser Beitrag untersucht aus der Perspektive der Sozialontologie (*Social Ontol
 
 ---
 
-## 1. Methodologischer Individualismus versus nicht-reduktiver Realismus
+## 1. Methodologischer Individualismus versus kollektive moralische Handlungsfähigkeit
 
-Bevor wir klären können, wie Kollektive handeln, müssen wir eine grundlegende metaphysische Frage beantworten: Sind Kollektive überhaupt reale Akteure?
+Wer Organisationen moralische Verantwortung zuschreibt, stößt zunächst auf eine ontologische Frage: Können Gruppen überhaupt Überzeugungen, Wünsche, Absichten oder Handlungsfähigkeit besitzen?
 
 ### 1.1 Methodologischer Individualismus und Eliminativismus
-Von Max Weber und Friedrich August von Hayek bis zu analytischen Ethikern wie H. D. Lewis und Manuel Velasquez vertritt der <strong>methodologische Individualismus</strong> die These, dass ausschließlich biologische menschliche Individuen Bewusstsein, Gewissen und Willensfreiheit besitzen. Velasquez argumentiert, die Aussage „Unternehmen X beabsichtigte, Verbraucher zu täuschen“ sei lediglich eine rhetorische Metapher oder Abkürzung für den Sachverhalt, dass bestimmte Manager oder Ingenieure innerhalb des Unternehmens täuschen wollten. Organisationen ohne phänomenales Bewusstsein (*Qualia*) moralische Schuld zuzuschreiben, begehe einen <strong>Kategorienfehler (Category Mistake)</strong> im Sinne Gilbert Ryles und führe zu ungerechter Kollektivhaftung.
 
-### 1.2 Nicht-reduktiver Realismus kollektiver Akteure
-Demgegenüber haben Peter French, Margaret Gilbert sowie Christian List und Philip Pettit einen <strong>nicht-reduktiven Realismus über Gruppenakteure (*Non-Reductive Realism about Group Agency*)</strong> entwickelt. In *Group Agency* (2011) zeigen List und Pettit, dass der Status eines Akteurs (*agent*) kein biologisches Gehirn voraussetzt, sondern auf drei <strong>funktionalistischen</strong> Mindestbedingungen beruht:
-1. <strong>Repräsentationale Zustände (Representational states)</strong>: Die Fähigkeit, Überzeugungen oder Urteile über Tatsachen in der Umwelt zu bilden.
-2. <strong>Motivationale Zustände (Motivational states)</strong>: Die Fähigkeit, Ziele, Präferenzen oder normative Vorgaben zu verfolgen.
-3. <strong>Rationale Interventionsfähigkeit (Capacity to intervene)</strong>: Die Fähigkeit, auf Basis dieser Überzeugungen und Ziele unter Wahrung rationaler Konsistenz in die Welt einzugreifen.
+Der methodologische Individualismus erklärt soziale Phänomene letztlich durch die Überzeugungen, Wünsche und Handlungen einzelner Menschen sowie deren Wechselwirkungen. Max Weber zufolge sind Staaten, Genossenschaften und Unternehmen aus der Perspektive der verstehenden Soziologie keine buchstäblichen Personen; nur einzelne Menschen handeln in einem strengen subjektiven Sinn. Friedrich Hayek und Karl Popper wandten sich ebenfalls gegen holistische Erklärungen, die Gruppen einen von ihren Mitgliedern unabhängigen Geist zuschreiben.
 
-| Vergleichsdimension | Methodologischer Individualismus / Eliminativismus (Weber, Velasquez) | Nicht-reduktiver Realismus / Funktionalismus (French, List & Pettit) |
+H. D. Lewis übertrug diese Position auf die kollektive Verantwortung: Moralische Schuld sei grundsätzlich individuell; Menschen für etwas verantwortlich zu machen, das sie weder getan noch kontrolliert haben, zerstöre den Sinn moralischer Verantwortung. Manuel Velasquez vertrat in der Unternehmensethik eine verwandte reduktionistische Position. Demnach muss die Aussage „Unternehmen A hat die Umwelt verschmutzt“ auf Handlungen bestimmter Personen zurückführbar sein; nach dieser Rückführung bleibt keine eigenständige moralische Verantwortung des Unternehmens übrig. Die Frage ist dabei nicht, ob Unternehmen biologisches Bewusstsein oder phänomenales Erleben besitzen, sondern ob ihre organisierten Verfahren eine eigenständige, zurechenbare Handlungsfähigkeit begründen können.
+
+### 1.2 Warum die individualistische Reduktion an Grenzen stößt
+
+Bei stark institutionalisierten Organisationen sprechen drei Phänomene gegen eine vollständige Reduktion auf einzelne Absichten:
+
+1. <strong>Identität trotz wechselnder Mitgliedschaft</strong>: Unternehmen, Staaten und Universitäten bestehen als dieselben institutionellen Akteure fort, obwohl ihre Beschäftigten und Leitungen vollständig wechseln. Sie übernehmen weiterhin Verträge und Pflichten, haften für frühere Schäden und können zur Entschuldigung verpflichtet sein.
+2. <strong>Entstehung durch Verfahren</strong>: Mehrheitsbeschlüsse, Geschäftsordnungen und algorithmische Freigabeverfahren bilden Organisationsentscheidungen, die keiner einzelnen psychischen Absicht eins zu eins entsprechen müssen. Das diskursive Dilemma zeigt, dass ein kollektiv angenommenes Urteil von den persönlichen Schlussfolgerungen der Mehrheit abweichen kann.
+3. <strong>Verantwortung kann sich auflösen</strong>: Individuelle Schuld setzt typischerweise voraus, dass kausaler Beitrag oder Handlung (*actus reus*) und Wissen, Vorsatz oder Fahrlässigkeit (*mens rea*) derselben Person zugerechnet werden können. In arbeitsteiligen Organisationen weiß mitunter die handelnde Person nicht genug, während die informierte Person keine Kontrolle über die Handlung hat. Wer dennoch nur individuelle Verantwortung anerkennt, muss unter Umständen schließen, dass trotz großen Schadens niemand verantwortlich ist.
+
+| Vergleichsdimension | Methodologischer Individualismus / Reduktionismus (Weber, Lewis, Velasquez) | Theorie kollektiver Handlungsfähigkeit / nicht-reduktiver Realismus (French, Gilbert, List & Pettit) |
 | :--- | :--- | :--- |
-| <strong>Ontologischer Status der Gruppe</strong> | Juristische Fiktion, bloße Metapher, Aggregat individueller Handlungen | Auf Individuen supervenierendes, aber irreduzibles autonomes Handlungssystem |
-| <strong>Zuschreibung von Intentionen</strong> | Existiert nur in biologischen Köpfen; „Unternehmensabsicht“ ist figurativ | Wird durch interne Entscheidungsstrukturen (CID) oder Urteilsaggregation real instanziiert |
-| <strong>Träger moralischer Verantwortung</strong> | Ausschließlich direkt schuldhafte Manager, Ingenieure oder Operatoren | Die Korporation selbst trägt irreduzible Kollektivschuld (neben individueller Mitschuld) |
-| <strong>Erklärungskraft bei Systemkrisen</strong> | Führt oft zu „Verantwortungslücken“, da kein Einzelner den vollen Vorsatz hat | Erfasst strukturelle Fehlanreize, Unternehmenskultur und institutionelles Design präzise |
+| <strong>Ontologischer Status</strong> | Organisation als Zusammenschluss von Personen oder rechtliche Fiktion | Auf Einzelpersonen supervenierender, aber eigenständig handlungsfähiger Akteur |
+| <strong>Ort der Intention</strong> | Psychische Zustände einzelner Menschen | Gemeinsame Verpflichtungen, interne Entscheidungsstrukturen (CID) und Aggregationsverfahren |
+| <strong>Rationalitätsmaßstab</strong> | Kohärenz der Überlegungen einzelner Mitglieder | Zeitliche und logische Kohärenz der Organisation als Ganzer |
+| <strong>Zuschreibung moralischer Verantwortung</strong> | Zerlegung in das *mens rea* und *actus reus* identifizierbarer Personen | Zusätzlich kann eine Verantwortung der Organisation bestehen, die sich nicht in individueller Schuld erschöpft |
+| <strong>Antwort auf das Problem der vielen Hände</strong> | Fehlt eine einzelne schuldige Person, droht der Schaden als Unfall ohne moralisch Verantwortlichen zu gelten | Auch Mängel in institutionellem Design und Organisationskultur können der Organisation zugerechnet werden |
+
+Wie lässt sich eine nicht-reduzierbare gemeinsame Absicht begründen, ohne einen mystischen „Gruppengeist“ anzunehmen und zugleich bei einer physikalistischen Ontologie zu bleiben? Eine Antwort darauf bietet die analytische Philosophie geteilter Intentionalität.
 
 ---
 
@@ -51,14 +59,14 @@ Wenn zwei Passanten bei plötzlichem Platzregen zufällig gleichzeitig unter das
 ### 2.1 John Searle: Irreduzible „Wir-Intentionen“ (We-Intentions)
 In *The Construction of Social Reality* (1995) weist John Searle jeden Versuch zurück, „Wir beabsichtigen $J$“ auf eine Kombination aus „Ich beabsichtige meinen Teil“ plus wechselseitige Erwartungen zu reduzieren. Selbst wenn zwei Konkurrenten das Verhalten des jeweils anderen exakt kennen und einplanen, fehlt ohne echten Kooperationsgeist das gemeinsame Handeln. Searle postuliert daher einen biologisch verankerten, irreduziblen mentalen Operator im individuellen Geist – die <strong>Wir-Intention (*We-intention*)</strong>:
 
-$$\text{We-intend}(J) \xrightarrow{\text{causes}} \text{Individual My-part}(A_i)$$
+$$\text{We-intend}(J) \xrightarrow{\text{by means of}} \text{I-intend} (\text{my part } A \text{ of } J)$$
 
 ### 2.2 Michael Bratman: Die Planungstheorie geteilter Intentionalität (Planning Theory)
 Michael Bratman hält Searles „mysteriösen primitiven Operator“ für überflüssig. Nach seiner *Planning Theory of Intention* entsteht geteilte Intentionalität durch ein spezifisches <strong>ineinandergreifendes Netzwerk individueller Planungsintentionen (*interlocking and meshing web of intentions*)</strong>. Zwei Akteure $A$ und $B$ teilen die Intention $I(\text{we } J)$ genau dann, wenn gilt:
 
 $$I(\text{we } J) \iff \begin{cases} \text{(1a) } A \text{ intends that we } J, \text{ and (1b) } B \text{ intends that we } J \\ \text{(2) } A \text{ and } B \text{ intend that we } J \text{ by way of each other's intentions and meshing subplans} \\ \text{(3) Conditions (1) and (2) are Common Knowledge between } A \text{ and } B \end{cases}$$
 
-„Ineinandergreifende Teilpläne (*meshing subplans*)“ bedeuten dabei, dass die Beteiligten sich verpflichten, ihre jeweiligen Ausführungsschritte widerspruchsfrei aufeinander abzustimmen und sich bei Hindernissen gegenseitig zu unterstützen.
+„Ineinandergreifende Teilpläne (*meshing subplans*)“ bedeuten, dass die Beteiligten ihre Ausführungsschritte widerspruchsfrei aufeinander abstimmen. Außerdem müssen sie wechselseitig aufeinander reagieren können: Sie planen nicht unter Zwang oder Täuschung, sondern helfen einander bei der Durchführung und bei Hindernissen. Diese Bedingungen und ihre wechselseitige Absicht müssen zwischen ihnen gemeinsames Wissen (*common knowledge*) sein.
 
 ### 2.3 Margaret Gilbert: Die Theorie des pluralen Subjekts (Plural Subject Theory)
 Margaret Gilbert deckt einen blinden Fleck in Bratmans Modell auf: die <strong>normative Bindung (*Normative Obligation*)</strong>. Wenn zwei Personen vereinbaren, gemeinsam spazieren zu gehen, und eine Person plötzlich wortlos umdreht, ist nicht bloß eine prognostische Erwartung enttäuscht – der andere hat das <strong>Recht zum Tadel (*standing to rebuke*)</strong>. Für Gilbert beruht geteilte Intentionalität auf einer <strong>gemeinsamen Selbstverpflichtung (*Joint Commitment*)</strong>, durch die mehrere Individuen zu einem <strong>pluralen Subjekt (*Plural Subject*)</strong> verschmelzen, aus dem kein Einzelner ohne Zustimmung der anderen einseitig austreten darf.
@@ -96,6 +104,8 @@ Die drei Experten geben nun folgende individuell vollkommen konsistente Urteile 
 | <strong>Mitglied 3</strong> | Falsch (False) | Wahr (True) | Wahr (True) | <strong>Falsch (False)</strong> |
 | <strong>Mehrheitsvotum (Majority)</strong> | <strong>Wahr (2/3 True)</strong> | <strong>Wahr (2/3 True)</strong> | <strong>Wahr (3/3 True)</strong> | <strong>Falsch (1/3 True) / Paradoxon!</strong> |
 
+Die Regel selbst wird einstimmig bejaht. Bei getrennter Mehrheitsaggregation gelten zugleich $P$ und $Q$ als wahr, während die Mehrheit $R$ verneint. Das aggregierte Urteilsbündel ist daher logisch inkonsistent.
+
 Betrachten wir die letzte Zeile:
 * <strong>Konklusionsbasiertes Verfahren (*Conclusion-Based Procedure*)</strong>: Stimmt das Gremium direkt über die Konklusion $R$ ab, wird die Flugfreigabe mit 1:2 Stimmen <strong>abgelehnt ($R = \text{False}$)</strong>.
 * <strong>Prämissenbasiertes Verfahren (*Premise-Based Procedure*)</strong>: Stimmt das Gremium zuerst separat über die Prämissen $P$ und $Q$ ab, wird $P$ mit 2:1 als wahr und $Q$ ebenfalls mit 2:1 als wahr festgestellt. Aus der einstimmig akzeptierten Regel $R \leftrightarrow (P \land Q)$ folgt dann zwingend die kollektive Entscheidung: <strong>Die Flugfreigabe wird erteilt ($R = \text{True}$)</strong> – obwohl zwei Drittel der Mitglieder persönlich gegen die Freigabe sind!
@@ -130,6 +140,8 @@ flowchart TD
 
 ## 4. Interne Entscheidungsstrukturen (CID) und das „Problem der vielen Hände“
 
+Peter French übertrug die Idee eines eigenständigen kollektiven Akteurs in die Unternehmensethik: Eine Organisationsstruktur kann einzelne Handlungen zu einer zurechenbaren Unternehmenshandlung verbinden. Dennis Thompson beschrieb die Verantwortungsschwierigkeiten, die aus derselben Arbeitsteilung entstehen.
+
 ### 4.1 Peter Frenchs CID-Struktur (Corporate Internal Decision Structure)
 Bereits 1979 argumentierte Peter French in *The Corporation as a Moral Person*, dass Unternehmen vollwertige moralische Personen sind, weil sie über eine <strong>Corporate Internal Decision (CID) Structure</strong> verfügen. Diese besteht aus zwei Komponenten:
 1. <strong>Organisationsablaufplan (*Organizational Flow Chart*)</strong>: Die syntaktische Struktur der Kompetenzebenen, Berichtswege und Prüfschleifen.
@@ -150,6 +162,8 @@ In komplexen Großorganisationen spaltet die Arbeitsteilung diese beiden Bedingu
 
 Folglich gilt für jedes einzelne Individuum $i \in \{1, \dots, n\}$ innerhalb der Organisation $\neg(E(i) \land K(i))$, während das Gesamtsystem sowohl über das Wissen als auch über die Handlungsmacht verfügte! Ohne ein Konzept korporativer Kollektivverantwortung entsteht eine fatale <strong>organisierte Unverantwortlichkeit</strong>.
 
+Ein historisches Beispiel ist der Untergang der Fähre <em>Herald of Free Enterprise</em> am 6. März 1987. Das Schiff lief mit geöffneten Bugtoren aus; Wasser strömte auf das Fahrzeugdeck und brachte die Fähre zum Kentern. Die amtliche Untersuchung kritisierte sowohl das Verhalten an Bord als auch die Organisation und Führung an Land. Sie hielt fest, dass die Verantwortung für das Versagen des Managements geteilt war und die Gesellschaft „from top to bottom“ von Nachlässigkeit geprägt gewesen sei. Ein späteres Strafverfahren gegen die Betreibergesellschaft scheiterte, weil sich die erforderliche individuelle Schuld eines mit dem Unternehmen identifizierbaren Entscheidungsträgers nicht nachweisen ließ. Der Fall veranschaulicht, wie ein schweres Organisationsversagen festgestellt werden kann, während die damaligen Regeln für individuelle Zurechnung eine strafrechtliche Verurteilung des Unternehmens erschwerten. [Amtlicher Untersuchungsbericht](https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf), [Bericht der Law Commission](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf).
+
 ```mermaid
 flowchart TD
     subgraph ManyHands["Das 'Problem der vielen Hände' und die Fragmentierung der Schuld"]
@@ -163,27 +177,70 @@ flowchart TD
 
 ---
 
-## 5. Algorithmische Akteure, KI-Verantwortungslücken und „Moralische Knautschzonen“
+## 5. Entlastet kollektive Verantwortung Einzelne? Verantwortung, institutionelles Design und KI
 
-Im 21. Jahrhundert, in dem bürokratische Entscheidungsknoten zunehmend durch Deep-Learning-Modelle und autonome Algorithmen ersetzt werden, verschärft sich das Problem der vielen Hände zu zwei neuen technikethischen Krisen:
+Kollektive Verantwortung darf nicht dazu dienen, die Einzelnen hinter einer Organisation zu entlasten. Sie ergänzt persönliche Verantwortung auf der Ebene des institutionellen Designs, der Rolle und des Umgangs mit Warnungen. Zugleich verschärft der Einsatz autonomer Systeme das Problem der Zurechnung.
 
-### 5.1 Andreas Matthias’ „Verantwortungslücke“ (Responsibility Gap)
-Andreas Matthias (2004) wies darauf hin, dass traditionelle Produkthaftung und Bedienerverantwortung voraussetzen, dass das Systemverhalten anhand der Konstruktionsregeln vorhersehbar ist. Moderne selbstlernende KI-Systeme (wie Deep Reinforcement Learning oder große Sprachmodelle) verändern jedoch ihre internen Gewichtungen im laufenden Betrieb und zeichnen sich durch <strong>epistemische Opazität (Black-Box-Charakter)</strong> aus. Trifft ein autonomes Waffensystem oder ein medizinisches Diagnose-KI-System eine tödliche Fehlentscheidung, die selbst für die Programmierer unvorhersehbar war, lässt sich die Schuld weder gerecht auf den Entwickler noch auf die empfindungsunfähige Maschine übertragen – es klafft eine <strong>Verantwortungslücke (*Responsibility Gap*)</strong>.
+### 5.1 Individuelle Verantwortung für institutionelles Design und die eigene Rolle
 
-### 5.2 Madeleine Clare Elishs „Moralische Knautschzonen“ (Moral Crumple Zones)
+Auch wenn sich ein Schaden nicht auf eine einzelne Absicht zurückführen lässt, bleiben persönliche Pflichten bestehen:
+
+1. <strong>Verantwortung als Gestaltende und Bewahrende</strong>: Führungskräfte können dafür verantwortlich sein, eine CID-Struktur entworfen oder aufrechterhalten zu haben, in der Warnungen aus der Praxis nicht in Entscheidungen einflossen, oder bekannte Mängel nicht behoben zu haben. Dafür muss ihnen nicht die Absicht nachgewiesen werden, den späteren Schaden unmittelbar herbeizuführen.
+2. <strong>Erkenntnistugend, Widerspruch und Komplizenschaft</strong>: Christopher Kutz argumentiert, dass Personen durch ihre Beteiligungsabsicht an einem schädlichen gemeinsamen Vorhaben mitverantwortlich sein können, selbst wenn ihr einzelner Beitrag nur einen geringen zusätzlichen Kausaleffekt hat. Die Aussage „Ich war nur ein Rädchen“ entbindet nicht von der Pflicht, die eigene Rolle und ihren Beitrag zum gemeinsamen Vorhaben kritisch zu prüfen, Warnungen zu äußern und gegebenenfalls Widerspruch einzulegen.
+
+### 5.2 Andreas Matthias’ „Verantwortungslücke“ (Responsibility Gap)
+Andreas Matthias (2004) beschreibt ein Problem für den Fall, dass lernende Automaten sich im Einsatz auf eine Weise verhalten, die ihre Entwickler nicht vorhergesehen haben und nicht angemessen kontrollieren können. Traditionelle Zurechnung setzt oft voraus, dass sich das Systemverhalten aus den festgelegten Konstruktionsregeln ableiten lässt. Bei lernenden Systemen kann diese Vorhersagbarkeit eingeschränkt sein. Die Maschine selbst ist kein geeigneter Träger moralischer Schuld; zugleich ist es schwierig, die Folgen allein Entwicklerinnen und Entwicklern oder Bedienenden zuzurechnen, wenn ihnen ausreichende Vorhersage und Kontrolle fehlten. Matthias bezeichnet diese Spannung als <strong>Verantwortungslücke (*Responsibility Gap*)</strong>.
+
+### 5.3 Madeleine Clare Elishs „Moralische Knautschzonen“ (Moral Crumple Zones)
 Die Anthropologin Madeleine Clare Elish (2019) hat anhand von Flugzeugabstürzen und Unfällen mit Fahrerassistenzsystemen ein hochgradig heuchlerisches Muster aufgedeckt: <strong>„Moralische Knautschzonen“ (*Moral Crumple Zones*)</strong>.
 
 In der Automobiltechnik dient die mechanische Knautschzone dazu, sich beim Aufprall zu verformen und die Energie zu absorbieren, um die Insassen zu schützen. In komplexen Mensch-Maschine-Systemen (*Human-in-the-Loop*) hingegen <strong>fungiert der menschliche Operator am Ende der Kette (der Sicherheitsfahrer, die Krankenschwester, der Copilot) als „moralische Knautschzone“, die den gesamten rechtlichen und moralischen Aufprall absorbiert, um das Technologieunternehmen und dessen fehlerhafte Systemarchitektur zu schützen</strong>. Unternehmen verbuchen die Effizienzgewinne der Automatisierung für sich, verlangen aber in ihren Nutzungsbedingungen, dass der Mensch ein plötzlich versagendes System innerhalb von Sekundenbruchteilen übernimmt. Scheitert dies, wird der Unfall als „menschliches Versagen“ deklariert, während das strukturelle Systemdesign unangetastet bleibt.
 
-### 5.3 Iris Marion Youngs „Modell sozialer Verbundenheit“ (Social Connection Model)
+Das Problem lässt sich deshalb nicht lösen, indem man nur die Maschine oder nur die einzelne Bedienperson betrachtet. Verantwortung muss auch die soziotechnische Struktur aus Entwicklung, Einsatzorganisation, Aufsicht und Modell umfassen. Der Ansatz der <strong>Meaningful Human Control</strong> nennt dafür zwei Anforderungen: Das System soll auf relevante moralische Gründe und Umstände in seiner Einsatzumgebung reagieren können (<em>tracking</em>); zugleich soll sich das Ergebnis auf mindestens einen Menschen entlang der Entwicklungs- und Betriebskette zurückführen lassen (<em>tracing</em>). Auch wenn niemand jeden internen Rechenschritt in Echtzeit steuert, bleiben Gestaltung und Aufsicht des soziotechnischen Gesamtsystems eine institutionelle Verantwortung.
+
+### 5.4 Iris Marion Youngs „Modell sozialer Verbundenheit“ (Social Connection Model)
 Um das Problem der vielen Hände und die Falle der moralischen Knautschzonen zu überwinden, unterscheidet die politische Philosophin Iris Marion Young in *Responsibility for Justice* (2011) zwei Modelle von Verantwortung:
 1. <strong>Rückwärtsgewandtes Haftungsmodell (*Backward-Looking Liability Model*)</strong>: Sucht nach dem einzelnen kausalen Schuldigen in der Vergangenheit – und versagt regelmäßig bei strukturellem Unrecht oder opfert schwache Glieder in der Kette als Sündenböcke.
 2. <strong>Vorwärtsgewandtes Modell sozialer Verbundenheit (*Forward-Looking Social Connection Model*)</strong>: Alle Akteure, die durch Institutionen, Lieferketten oder technologische Architekturen an einem strukturellen Prozess teilhaben und von ihm profitieren, tragen eine <strong>gemeinsame, zukunftsgerichtete Pflicht</strong>, die schadenserzeugenden Entscheidungsstrukturen (CID) selbst kollektiv umzugestalten.
 
+| Vergleichsachse | Haftungsmodell | Modell sozialer Verbundenheit |
+| :--- | :--- | :--- |
+| <strong>Zeithorizont</strong> | <strong>Rückwärtsgewandt</strong>: bestimmt eine vergangene Handlung und ihren Schaden | <strong>Zukunftsgerichtet</strong>: verändert laufende strukturelle Prozesse |
+| <strong>Gegenstand</strong> | Rechtswidrigkeit, Fahrlässigkeit oder Straftat einer bestimmten Person oder Organisation | Strukturelle Ungerechtigkeit, etwa Ausbeutung in Lieferketten, Klimawandel oder Diskriminierung |
+| <strong>Grund der Verantwortung</strong> | Vorsatz oder Fahrlässigkeit (*mens rea*) sowie direkte oder institutionelle Verursachung (*actus reus*) | Beteiligung an sozialen und wirtschaftlichen Prozessen, die Ungerechtigkeit hervorbringen |
+| <strong>Vorwurf</strong> | Zurechnung von Schuld und gegebenenfalls Sanktion | Gemeinsame politische Pflicht, Institutionen zu verändern |
+| <strong>Umsetzung</strong> | Strafe, Schadensersatz oder Sanktion gegen einzelne Akteure oder Unternehmen | Institutionelle Reform durch kollektives Handeln der beteiligten Akteure |
+
+Beide Perspektiven können nebeneinander gelten: Organisationen können für ihre CID-Strukturen rückblickend zur Rechenschaft gezogen werden, während Menschen, die in ungerechten Strukturen leben, arbeiten oder von ihnen profitieren, zugleich eine zukunftsgerichtete Pflicht übernehmen können, diese Strukturen gemeinsam zu verändern.
+
 ---
 
-## Fazit: Konstitutionelle Rechenschaftspflicht für hybride Kollektive
+## Fazit: Rechenschaft und ein institutionelles „Gewissen“
 
-Von Baron Thurlows Spott über die „seelenlose Korporation“ über Searles, Bratmans und Gilberts Analysen geteilter Intentionalität bis hin zu Pettits diskursivem Dilemma und Frenchs CID-Struktur hat die moderne Philosophie unwiderlegbar gezeigt: <strong>Unternehmen und hochgradig vernetzte Organisationen sind keine bloßen Summen von Einzelpersonen, sondern emergente kollektive Akteure mit eigener Rationalitätslogik und enormer kausaler Macht.</strong>
+Die moderne Sozialontologie und Ethik können auf Baron Edward Thurlows Frage antworten: Unternehmen haben keine Seele im biologischen Sinn und keinen Körper, den man bestrafen könnte. Doch wenn Menschen gemeinsame Pläne bilden (Bratman), sich wechselseitig normativ verpflichten (Gilbert) und institutionelle Verfahren schaffen, die logische Kohärenz über die Zeit sichern (List und Pettit sowie Frenchs CID-Struktur), entsteht ein kollektiver Akteur, der sich nicht auf die Summe individueller Bewusstseinszustände reduzieren lässt.
 
-In einer Welt, in der Menschen und autonome Algorithmen zu <strong>hybriden Kollektiven (*Hybrid Collectives*)</strong> verschmelzen, dient die Anerkennung irreduzibler korporativer Verantwortung nicht dazu, verantwortungslose Manager zu entlasten. Sie ist vielmehr das unverzichtbare Instrument, um den Schutzschild des „Problems der vielen Hände“ und den Sündenbock-Mechanismus „moralischer Knautschzonen“ zu durchbrechen – und die Unternehmensverfassung sowie das Design soziotechnischer Systeme selbst unter moralische Rechenschaftspflicht zu stellen.
+Eine Organisation, die als rationaler Akteur Verträge schließt, Vorteile erhält und erhebliche Wirkung entfaltet, kann sich nicht allein damit entlasten, dass keine einzelne Person alle schädlichen Absichten in sich vereinte. Ihr „Gewissen“ ist keine mystische Seele. Es zeigt sich in der ethischen Qualität ihrer internen Entscheidungs- und Beratungsstrukturen: ob Risiken gemeldet und ernst genommen werden, ob Warnungen Entscheidungen stoppen können und ob das System verhindert, dass Verantwortung auf einzelne Beschäftigte am Ende einer automatisierten oder bürokratischen Kette abgewälzt wird.
+
+## Literatur
+
+- <strong>Bratman, Michael E.</strong> (1992). “Shared Cooperative Activity.” *The Philosophical Review*, 101(2), 327–341.
+- <strong>Bratman, Michael E.</strong> (2014). *Shared Agency: A Planning Theory of Acting Together*. Oxford University Press.
+- <strong>Elish, Madeleine Clare</strong> (2019). “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” *Engaging Science, Technology, and Society*, 5, 40–60. https://doi.org/10.17351/ests2019.260
+- <strong>French, Peter A.</strong> (1979). “The Corporation as a Moral Person.” *American Philosophical Quarterly*, 16(3), 207–215.
+- <strong>French, Peter A.</strong> (1984). *Collective and Corporate Responsibility*. Columbia University Press.
+- <strong>Great Britain, Department of Transport.</strong> (1987). *The Herald of Free Enterprise: Report of the Court (No. 8074).* https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf
+- <strong>Gilbert, Margaret</strong> (1989). *On Social Facts*. Princeton University Press.
+- <strong>Gilbert, Margaret</strong> (1990). “Walking Together: A Paradigmatic Social Phenomenon.” *Midwest Studies in Philosophy*, 15(1), 1–14.
+- <strong>Kornhauser, Lewis A., & Sager, Lawrence G.</strong> (1986). “Unpacking the Court.” *The Yale Law Journal*, 96(1), 82–117.
+- <strong>Law Commission.</strong> (1996). *Legislating the Criminal Code: Involuntary Manslaughter (Law Com No 237).* https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf
+- <strong>Kutz, Christopher</strong> (2000). *Complicity: Ethics and Law for a Collective Age*. Cambridge University Press.
+- <strong>Lewis, H. D.</strong> (1948). “Collective Responsibility.” *Philosophy*, 23(84), 3–18.
+- <strong>List, Christian, & Pettit, Philip</strong> (2002). “Aggregating Sets of Judgments: An Impossibility Result.” *Economics and Philosophy*, 18(1), 89–110.
+- <strong>List, Christian, & Pettit, Philip</strong> (2011). *Group Agency: The Possibility, Design, and Status of Corporate Agents*. Oxford University Press.
+- <strong>Matthias, Andreas</strong> (2004). “The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata.” *Ethics and Information Technology*, 6(3), 175–183. https://doi.org/10.1007/s10676-004-3422-1
+- <strong>Pettit, Philip</strong> (2001). *A Theory of Freedom: From the Psychology to the Politics of Agency*. Oxford University Press.
+- <strong>Searle, John R.</strong> (1990). “Collective Intentions and Actions.” In P. R. Cohen, J. Morgan, & M. E. Pollack (Eds.), *Intentions in Communication* (pp. 401–415). MIT Press.
+- <strong>Searle, John R.</strong> (1995). *The Construction of Social Reality*. Free Press.
+- <strong>Santoni de Sio, Filippo, & van den Hoven, Jeroen.</strong> (2018). “Meaningful Human Control over Autonomous Systems: A Philosophical Account.” *Frontiers in Robotics and AI*, 5, Article 15. https://doi.org/10.3389/frobt.2018.00015
+- <strong>Thompson, Dennis F.</strong> (1980). “Moral Responsibility of Public Officials: The Problem of Many Hands.” *American Political Science Review*, 74(4), 905–916.
+- <strong>Young, Iris Marion</strong> (2011). *Responsibility for Justice*. Oxford University Press.

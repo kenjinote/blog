@@ -102,6 +102,8 @@ Simpul $V_-$ terkunci pada potensial $0\,\text{V}$ meskipun tidak terhubung seca
 
 ## 4. Memecahkan Persamaan Diferensial lewat Pengabelan: Metode Bootstrap Kelvin
 
+### 4.1 Sintesis rangkaian osilator harmonik teredam
+
 Untuk menyelesaikan persamaan osilator harmonik teredam $m \ddot{x} + c \dot{x} + k x = F(t)$ hanya dengan integrator, <strong>metode umpan balik (Bootstrap) Kelvin</strong> dilakukan dalam empat langkah:
 
 1. <strong>Isolasi turunan orde tertinggi</strong>: $\ddot{x}(t) = -\frac{c}{m}\dot{x}(t) - \frac{k}{m}x(t) + \frac{1}{m}F(t)$.
@@ -122,29 +124,90 @@ flowchart LR
 
 ---
 
-## 5. Fisika Presisi dan Derau: Mengapa Digital Menggeser Analog?
+### 4.2 Penskalaan amplitudo dan waktu serta operasi nonlinear
 
-Setiap resistor $R$ pada suhu mutlak $T > 0\,\text{K}$ menghasilkan <strong>derau termal Johnson-Nyquist</strong> pada lebar pita $\Delta f$:
-
-$$v_{\text{rms}} = \sqrt{4 k_B T R \Delta f}$$
-
-Untuk menyajikan presisi $b$ bit ($2^b = V_{\max}/v_{\text{noise}}$) pada satu kabel analog kontinu, rasio daya sinyal terhadap derau harus mencapai $\text{SNR}_{\text{power}} = 2^{2b}$. <strong>Setiap tambahan 1 bit presisi melipatgandakan kebutuhan daya atau kapasitansi sebesar empat kali lipat—sehingga biaya fisik komputasi analog meningkat secara eksponensial sebesar $O(2^{2b})$!</strong> Akibatnya, presisi praktis komputer analog elektronik dibatasi hingga <strong>3–4 digit desimal ($10\text{–}14\text{ bit}$, galat $0,01\%\text{–}0,1\%$)</strong>. Sebaliknya, pada komputer digital setiap transistor hanya membedakan dua keadaan ($0$ dan $1$), sehingga biaya perangkat keras untuk presisi $b$ bit hanya tumbuh secara <strong>linear atau polinomial sebesar $O(b \text{ hingga } b^2)$</strong>.
-
-| Dimensi Arsitektur | Komputer Analog Elektronik | Komputer Digital (Von Neumann) |
-| :--- | :--- | :--- |
-| <strong>Representasi Kuantitas</strong> | Variabel fisik kontinu ($V(t), I(t)$) | Kata biner diskrit ($b$ bit, *floating-point* IEEE 754) |
-| <strong>Mekanisme Integrasi</strong> | Akumulasi muatan fisik kontinu $V = -\frac{1}{RC}\int V_{\text{in}}\,dt$ | Kuadratur numerik diskrit (Euler, Runge-Kutta) |
-| <strong>Paralelisme & Waktu Eksekusi</strong> | <strong>Paralelisme spasial penuh</strong> ($O(1)$ waktu-nyata independen dari $N$) | Eksekusi sekuensial *time-multiplexed* ($O(N \sim N^3)$) |
-| <strong>Batas Presisi Praktis</strong> | <strong>$3\text{–}4$ digit desimal ($10\text{–}14\text{ bit}$)</strong> | Presisi arbitrer ($64\text{ bit} \approx 16$ digit desimal) |
-| <strong>Skala Biaya terhadap Presisi $b$</strong> | <strong>Pertumbuhan eksponensial $\propto O(2^{2b})$</strong> (derau termal $k_B T$) | <strong>Pertumbuhan linear / polinomial $\propto O(b \sim b^2)$</strong> |
-
-Dalam program luar angkasa Apollo, <strong>Komputer Hibrida (Hybrid Computers)</strong> menggabungkan kecepatan waktu-nyata analog (simulasi penerbangan 6 derajat kebebasan *Hardware-in-the-Loop*) dengan presisi digital 64-bit untuk navigasi orbit translunar.
+Penskalaan amplitudo (misalnya, $\pm 10\,\text{V}$ sebagai satu unit mesin) dan penskalaan waktu menyesuaikan rentang sinyal serta kecepatan simulasi. Pengali quarter-square berdasarkan identitas $XY=\frac{1}{4}[(X+Y)^2-(X-Y)^2]$ dan generator fungsi dioda dapat mendekati operasi nonlinear untuk menyelesaikan persamaan diferensial nonlinear secara real-time.
 
 ---
 
-## 6. Kebangkitan Abad ke-21: Komputasi Dalam-Memori (AIMC), Fotonika, dan Chip Neuromorfik
 
-Kini, saat Hukum Moore mendekati batas atomik dan model kecerdasan buatan (*Deep Learning* & LLM) menghadapi krisis energi akibat perpindahan data antara memori dan prosesor (<strong>kemacetan von Neumann</strong>), komputasi analog bangkit kembali secara spektakuler:
+## 5. Fisika presisi dan derau: mengapa digital menggeser analog?
 
-- <strong>Analog In-Memory Computing (AIMC) dengan Crossbar Memristor</strong>: Lebih dari $99\%$ beban komputasi AI adalah perkalian matriks-vektor $y_i = \sum_{j=1}^N W_{ij} x_j$ yang hanya membutuhkan presisi rendah $4\text{–}8\text{ bit}$. Dengan menyimpan bobot $W_{ij}$ sebagai konduktansi $G_{ij} = 1/R_{ij}$ pada susunan memristor (ReRAM/PCM), <strong>Hukum Ohm</strong> ($I_{ij} = G_{ij} V_j$) dan <strong>Hukum Arus Kirchhoff</strong> ($I_i = \sum_j G_{ij} V_j$) mengeksekusi seluruh perkalian matriks dalam hitungan nanodetik dalam waktu $O(1)$ langsung di dalam sel memori!
-- <strong>Fotonika Silikon, Chip Neuromorfik, dan Neural ODE</strong>: Prosesor fotonik memanfaatkan interferensi laser pada jejaring interferometer Mach-Zehnder (MZI) untuk mengalikan matriks dengan kecepatan cahaya; rangkaian <strong>CMOS sub-ambang neuromorfik</strong> gagasan Carver Mead meniru langsung persamaan diferensial kanal ion neuron biologis, sementara <strong>Neural ODEs dan Liquid Neural Networks</strong> menyatukan kembali persamaan diferensial waktu-kontinu dengan kecerdasan buatan modern.
+Komputer analog menyelesaikan sistem persamaan diferensial secara paralel dalam waktu real-time $O(1)$, tetapi presisi fisiknya dibatasi oleh derau dan toleransi komponen.
+
+### 5.1 Derau termal, derau tembakan, dan hanyutan integrator
+
+Pada suhu mutlak $T>0\,\text{K}$, resistor $R$ menghasilkan derau termal Johnson-Nyquist dalam lebar pita $\Delta f$:
+
+$$v_{\text{rms}}=\sqrt{4k_BTR\Delta f}$$
+
+Selain itu terdapat derau tembakan $i_{\text{rms}}=\sqrt{2eI_{\text{DC}}\Delta f}$, derau flicker $1/f$ berfrekuensi rendah, serta hanyutan tegangan offset DC $V_{\text{os}}$ akibat perubahan suhu. Integrator mengakumulasi offset kecil sebagai $-\frac{V_{\text{os}}}{RC}t$ dan dapat membuat keluaran jenuh. Penguat stabilisasi chopper yang diperkenalkan Edwin Goldberg pada 1949 mengurangi masalah ini.
+
+### 5.2 Biaya eksponensial untuk meningkatkan presisi
+
+Untuk rentang penuh $V_{\max}$ dan lantai derau $v_{\text{noise}}$, jumlah bit efektif (ENOB) adalah:
+
+$$b_{\text{analog}}=\log_2\left(\frac{V_{\max}}{v_{\text{noise}}}\right)=\frac{1}{2}\log_2(\text{SNR}_{\text{power}})$$
+
+Empat digit desimal (galat relatif $10^{-4}$) setara dengan sekitar 13,3 bit; sepuluh digit memerlukan sekitar 34 bit. Presisi ganda IEEE 754 memiliki mantisa 53 bit dan mencapai kira-kira 16 digit desimal. Untuk menyatakan $b$ bit secara analog, rasio daya sinyal terhadap derau harus mencapai $2^{2b}$: setiap bit tambahan memerlukan daya sinyal empat kali lebih besar atau sumber daya fisik tambahan untuk menekan derau. Karena itu biaya presisi analog tumbuh eksponensial $O(2^{2b})$, sementara biaya digital biasanya tumbuh linear atau polinomial $O(b)$ hingga $O(b^2)$.
+
+| Dimensi | Komputer analog elektronik | Komputer digital (Von Neumann) |
+| :--- | :--- | :--- |
+| <strong>Representasi informasi</strong> | Besaran fisik kontinu $V(t), I(t)$ | Kata biner diskret selebar $b$ bit |
+| <strong>Integrasi</strong> | Integrasi fisik kontinu muatan kapasitor | Aproksimasi numerik pada langkah waktu $\Delta t$ |
+| <strong>Paralelisme dan waktu</strong> | Paralelisme spasial; real-time $O(1)$ terhadap $N$ | Multiplexing waktu pada ALU terbatas; $O(N\sim N^3)$ |
+| <strong>Presisi praktis</strong> | 3–4 digit desimal (10–14 bit) | Dapat ditingkatkan; presisi ganda 64 bit sekitar 16 digit |
+| <strong>Biaya untuk presisi $b$</strong> | Eksponensial $O(2^{2b})$ | Linear/polinomial $O(b\sim b^2)$ |
+| <strong>Perangkat keras menurut $N$</strong> | Satu rangkaian fisik untuk tiap variabel | ALU yang sama dapat digunakan ulang |
+| <strong>Pemrograman ulang</strong> | Mengubah kabel panel secara manual | Mengubah perangkat lunak tersimpan |
+
+---
+
+## 6. Era keemasan komputer hibrida dalam program Apollo
+
+Pada 1960-an dan 1970-an, simulasi real-time dinamika penerbangan enam derajat kebebasan (6-DoF), aktuator, dan mesin membutuhkan paralelisme komputer analog. Navigasi lunar jarak jauh membutuhkan presisi digital agar galat tidak terakumulasi.
+
+**Komputer hibrida** menghubungkan kedua sistem dengan konverter analog-ke-digital (A/D) dan digital-ke-analog (D/A) berkecepatan tinggi. Bagian analog menyimulasikan dinamika penerbangan dan propulsi secara real-time; bagian digital menangani navigasi lunar presisi, interpolasi tabel, logika misi, serta penyetelan dan kalibrasi rangkaian analog secara otomatis. Sistem EAI di pusat NASA seperti Marshall dan Houston menjadi inti fisik simulator modul lunar Apollo.
+
+---
+
+## 7. Kebangkitan abad ke-21: komputasi analog untuk AI, fotonika, dan fisika kuantum
+
+Penskalaan CMOS mendekati batas atomik, sementara perpindahan data antara memori dan prosesor menghabiskan banyak energi pada pembelajaran mendalam dan model bahasa besar.
+
+### 7.1 Bottleneck von Neumann dan energi komputasi AI
+
+Lebih dari 99% operasi jaringan saraf dalam modern berupa perkalian matriks-vektor:
+
+$$y_i=\sum_{j=1}^{N}W_{ij}x_j$$
+
+Memindahkan bobot dari DRAM dapat menghabiskan energi 100–1.000 kali lebih besar daripada perkalian digital. Banyak model juga memadai dengan presisi 4–8 bit (`INT4`/`INT8`), kondisi yang cocok untuk komputasi analog.
+
+### 7.2 Komputasi analog dalam memori dan crossbar memristor
+
+Matriks memristor (ReRAM/PCM) menyimpan bobot sebagai konduktansi $G_{ij}=1/R_{ij}$. Tegangan $V_j$ pada kabel baris menghasilkan arus $I_{ij}=G_{ij}V_j$ menurut hukum Ohm; hukum arus Kirchhoff menjumlahkan arus kolom:
+
+$$I_i=\sum_{j=1}^{N}G_{ij}V_j$$
+
+```mermaid
+flowchart TD
+    subgraph Crossbar ["Crossbar analog (komputasi dalam memori)"]
+        V["Vektor input: tegangan V₁, V₂, ..., Vₙ pada baris"]
+        G["Konduktansi Gᵢⱼ (= 1/Rᵢⱼ) menyimpan bobot Wᵢⱼ"]
+        O["Arus kolom Iᵢ = Σⱼ Gᵢⱼ Vⱼ (hukum Ohm dan Kirchhoff)"]
+        M["Perkalian matriks-vektor berlangsung di dalam memori"]
+        V --> G --> O --> M
+    end
+```
+
+### 7.3 Prosesor fotonik, chip neuromorfik, dan mesin Ising
+
+Jaringan interferometer Mach-Zehnder (MZI) menggunakan interferensi cahaya untuk mengalikan matriks. Chip neuromorfik memodelkan dinamika neuron pada wilayah subthreshold transistor. Neural ODE dan jaringan saraf cair menyatakan jaringan sebagai persamaan diferensial kontinu, sedangkan mesin Ising menggunakan sistem fisik untuk mencari solusi optimasi.
+
+---
+
+## 8. Kesimpulan: sintesis diskret dan kontinu
+
+Gagasan komputer analog—menghitung tanpa menghitung digit—bukan peninggalan masa lalu. Komputasi merupakan manipulasi simbol abstrak sekaligus proses fisik alam. Pada abad ke-20, logika digital dipilih untuk mengatasi batas derau dan toleransi komponen; pada abad ke-21, biaya energi pemindahan data membuat paralelisme hukum fisika kembali menarik.
+
+Komputasi digital menyediakan kontrol logika presisi dan koreksi kesalahan; komputasi analog menyelesaikan aljabar linear, persamaan diferensial, dan simulasi fisik secara paralel dengan energi rendah. Perpaduan keduanya pada silikon dan fotonik dapat membuka jalan bagi komputasi generasi berikutnya.

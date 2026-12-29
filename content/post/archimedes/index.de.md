@@ -70,7 +70,7 @@ Das heißt, $3.1408 < \pi < 3.1429$, und er hatte damit einen auf zwei Dezimalst
 
 Die Errungenschaft, auf die [Archimedes](https://kenji.blog/de/p/archimedes/) selbst am meisten stolz war, war die Entdeckung von Sätzen über die Oberfläche und das Volumen einer Kugel. Er bewies, dass es eine schöne mathematische Beziehung zwischen einer Kugel und einem umbeschriebenen Zylinder (einem Zylinder, dessen Höhe und Grundflächendurchmesser dem Durchmesser der Kugel entsprechen) gibt.
 
-Sei der Radius $r$, das Volumen der Kugel $V_{\text{Kugel}}$ und das Volumen des Zylinders $V_{\text{Zylinder}}$ sind wie folgt:
+Bei einem Radius $r$ lauten das Volumen der Kugel $V_{\text{Kugel}}$ und das Volumen des Zylinders $V_{\text{Zylinder}}$ wie folgt:
 
 $$
 V_{\text{Kugel}} = \frac{4}{3}\pi r^3

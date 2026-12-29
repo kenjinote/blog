@@ -47,7 +47,7 @@ In klassischen Strategietheorien geht man davon aus, dass „Differenzierung“ 
 
 Die Wertinnovation widerlegt diese gängige Annahme. Ihr Ziel ist es, **gleichzeitig** eine „Wertsteigerung (Differenzierung)“ für den Käufer und eine „Kostensenkung“ für das Unternehmen zu erreichen.
 
-Wertinnovation ist nicht gleichbedeutend mit technologischer Innovation. Auch ohne modernste Technologien kann allein durch die Kombination bestehender Technologien oder die Überarbeitung der Bereitstellung von Dienstleistungen ein exponentieller Wert für den Kunden geschaffen werden. Indem man Faktoren, die den Wert für den Käufer erhöhen, steigert und unnötige Faktoren reduziert oder eliminiert, lässt sich eine beispiellose Wertkurve zeichnen.
+Wertinnovation ist nicht gleichbedeutend mit technologischer Innovation. Auch ohne modernste Technologien kann allein durch die Kombination bestehender Technologien oder die Überarbeitung der Bereitstellung von Dienstleistungen ein deutlich höherer Kundennutzen geschaffen werden. Indem man Faktoren, die den Wert für den Käufer erhöhen, steigert und unnötige Faktoren reduziert oder eliminiert, lässt sich eine beispiellose Wertkurve zeichnen.
 
 ## 4. Framework zur Strategieentwicklung: Aktionsmatrix (ERRC-Gitter)
 
@@ -103,12 +103,12 @@ Indem sich Nintendo aus dem technologischen Wettlauf zurückzog, konnten die Her
 In der japanischen Friseurbranche hat QB House ein bahnbrechendes Geschäftsmodell aufgebaut.
 Bei herkömmlichen Friseursalons wurden neben dem Haarschnitt oft auch Haarwäsche, Rasur und Massagen angeboten, was in der Regel etwa eine Stunde dauerte und mehrere tausend Yen kostete.
 
-*   **Eliminieren**: Haarwäsche, Rasur, Massage, Reservierungen, Namensnennung (Stylistenauswahl)
+*   **Eliminieren**: Haarwäsche, Rasur, Massage, Reservierungen, Auswahl eines bestimmten Friseurs
 *   **Reduzieren**: Aufenthaltsdauer (auf 10 Minuten verkürzt), ungenutzte Ladenflächen
 *   **Steigern**: Gute Erreichbarkeit (z. B. in Bahnhöfen), Hygiene (Absaugen von Haarschnittresten mit dem Air Washer)
 *   **Kreieren**: Ein klarer, erschwinglicher Preis von 1000 Yen (damals), Vorauszahlung am Automaten
 
-Indem man die potenziellen Bedürfnisse von „Geschäftsleuten ohne Zeit“ oder Kunden, denen ein „einfacher Haarschnitt ausreicht“, bediente und sich ausschließlich auf das Schneiden konzentrierte, konnte eine hohe Kundenrotation erzielt werden.
+Indem man die potenziellen Bedürfnisse von „Geschäftsleuten ohne Zeit“ oder Kunden, denen ein „einfacher Haarschnitt ausreicht“, bediente und sich ausschließlich auf das Schneiden konzentrierte, konnten in kürzerer Zeit mehr Kunden bedient werden.
 
 ## 6. Die „6 Pfade“ zur systematischen Erkundung des Blue Ocean
 

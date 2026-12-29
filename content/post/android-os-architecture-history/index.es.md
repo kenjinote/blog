@@ -12,7 +12,7 @@ date: 2026-10-01T22:10:11+09:00
 
 En la sociedad digital moderna, los teléfonos inteligentes se han vuelto indispensables. Entre ellos, el sistema operativo (SO) que abarca la mayor cuota de mercado mundial es "Android". Android ha dejado de ser un simple SO para teléfonos inteligentes, convirtiéndose en una enorme plataforma que funciona en una amplia variedad de dispositivos, como tabletas, relojes inteligentes, televisores e incluso sistemas integrados en automóviles.
 
-En este artículo, explicaremos detalladamente la arquitectura (estructura jerárquica) en la que se basa este asombrosamente popular sistema operativo Android, y cómo sus tecnologías principales han evolucionado a lo largo de la historia, desde una profunda perspectiva técnica que incluye el [kernel de Linux](/es/p/linux-kernel-history-architecture/), la Capa de Abstracción de Hardware (HAL) y la transición de Dalvik a ART (Android Runtime).
+En este artículo explicaremos en detalle la arquitectura (estructura jerárquica) de Android y la evolución histórica de sus tecnologías centrales, con una perspectiva técnica que abarca el [kernel de Linux](/es/p/linux-kernel-history-architecture/), la Capa de Abstracción de Hardware (HAL) y la transición de Dalvik a ART (Android Runtime).
 
 ## Visión general de la arquitectura de Android
 
@@ -56,7 +56,7 @@ El marco de aplicaciones (application framework) de Android solo necesita llamar
 
 ## La evolución de Android Runtime: De Dalvik a ART
 
-Al hablar de la historia de Android, no se puede ignorar la evolución del **runtime** (entorno de ejecución) para ejecutar aplicaciones. Las aplicaciones de Android se escriben principalmente en Java o Kotlin, pero estos no son lenguaje de máquina que la CPU pueda entender directamente. El motor para ejecutar esto de manera eficiente es el runtime.
+Al hablar de la historia de Android, no se puede ignorar la evolución del **runtime** (entorno de ejecución) para ejecutar aplicaciones. Las aplicaciones de Android se escriben principalmente en Java o Kotlin, pero su código no está en un lenguaje de máquina que la CPU pueda entender directamente. El motor para ejecutar esto de manera eficiente es el runtime.
 
 ### Máquina virtual Dalvik y compilador JIT (Android 4.4 y anteriores)
 
@@ -86,6 +86,6 @@ Además, la existencia de AOSP ha fomentado comunidades de ROM personalizadas (c
 
 ## Conclusión
 
-Sobre la sólida base del kernel de Linux, se ubica HAL para absorber las diferencias de hardware, y ART en constante evolución para brindar el máximo rendimiento a las aplicaciones. La arquitectura de Android puede considerarse una obra maestra de la ingeniería de software moderna, refinada para extraer la máxima eficiencia dentro de las severas limitaciones de los dispositivos móviles.
+La arquitectura de Android sitúa HAL sobre la sólida base del kernel de Linux para absorber las diferencias de hardware y se apoya en ART, en constante evolución, para ofrecer un alto rendimiento a las aplicaciones. Es una obra maestra de la ingeniería de software moderna, perfeccionada para extraer la máxima eficiencia dentro de las severas limitaciones de los dispositivos móviles.
 
 Al comprender esta estructura jerárquica (stack) de tecnologías bellamente superpuestas, desde el kernel de Linux que gestiona los procesos en lo profundo del SO hasta la UI de las aplicaciones que responde instantáneamente al toque de nuestros dedos, la experiencia diaria con su teléfono inteligente seguramente se volverá aún más fascinante.

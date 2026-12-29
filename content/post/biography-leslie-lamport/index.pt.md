@@ -28,8 +28,8 @@ Em vez do tempo físico, Lamport focou na "causalidade" entre os eventos. Se um 
 
 ```mermaid
 graph LR
-    A["イベントA（送信）"] -- "メッセージ" --> B["イベントB（受信）"]
-    B --> C["イベントC（内部処理）"]
+    A["Evento A (envio)"] -- "Mensagem" --> B["Evento B (recebimento)"]
+    B --> C["Evento C (processamento interno)"]
 ```
 
 Os "Relógios de Lamport", baseados nessa regra simples, funcionam com cada nó mantendo seu próprio contador, atualizando e sincronizando o contador toda vez que envia ou recebe uma mensagem. Isso tornou possível determinar a ordem dos eventos em todo o sistema sem contradições. Este artigo se tornou um dos mais citados na história da ciência da computação e serve como base para o controle de transações em bancos de dados distribuídos modernos.
@@ -46,11 +46,11 @@ O algoritmo Paxos define os papéis de Propositor (Proposer), Aceitador (Accepto
 
 ```mermaid
 graph TD
-    P["Proposer (提案者)"] -- "Prepare要求" --> A1["Acceptor 1"]
-    P -- "Prepare要求" --> A2["Acceptor 2"]
-    P -- "Prepare要求" --> A3["Acceptor 3"]
-    A1 -- "Promise応答" --> P
-    A2 -- "Promise応答" --> P
+    P["Proposer (Propositor)"] -- "Solicitação Prepare" --> A1["Acceptor 1"]
+    P -- "Solicitação Prepare" --> A2["Acceptor 2"]
+    P -- "Solicitação Prepare" --> A3["Acceptor 3"]
+    A1 -- "Resposta Promise" --> P
+    A2 -- "Resposta Promise" --> P
 ```
 
 Inicialmente, esse artigo que utilizava a metáfora grega foi considerado tão difícil e excêntrico que os revisores do jornal acadêmico pediram para ele "remover a metáfora e reescrever". Lamport recusou, e demorou cerca de 10 anos até que o artigo fosse formalmente publicado. No entanto, posteriormente, quando o Paxos (e suas variantes) passou a ser adotado em sistemas de missão crítica no mundo real, como o Chubby do Google e o protocolo ZAB do Apache ZooKeeper, seu verdadeiro valor foi provado.
@@ -67,12 +67,12 @@ Generais do Império Bizantino estão cercando uma cidade inimiga. Eles devem co
 
 ```mermaid
 graph TD
-    G1["将軍1 (忠実)"] -- "攻撃" --> G2["将軍2 (忠実)"]
-    G1 -- "攻撃" --> G3["将軍3 (裏切り者)"]
-    G3 -- "嘘の伝達(撤退)" --> G2
+    G1["General 1 (Leal)"] -- "Atacar" --> G2["General 2 (Leal)"]
+    G1 -- "Atacar" --> G3["General 3 (Traidor)"]
+    G3 -- "Mensagem falsa (Recuar)" --> G2
 ```
 
-Lamport e seus colegas provaram matematicamente que, sendo *N* o número total de nós e *f* o número de traidores, se *N* >= 3*f* + 1, os generais honestos podem alcançar um acordo corretamente. Isso é conhecido como Tolerância a Falhas Bizantinas (BFT - Byzantine Fault Tolerance).
+Lamport e seus colegas provaram matematicamente que, sendo *N* o número total de nós e *f* o número de traidores, se N >= 3f + 1, os generais honestos podem alcançar um acordo corretamente. Isso é conhecido como Tolerância a Falhas Bizantinas (BFT - Byzantine Fault Tolerance).
 
 Esse conceito foi estudado por muito tempo em áreas que exigem confiabilidade extremamente alta, como sistemas de controle de aeronaves, mas ganhou destaque recentemente como o núcleo da tecnologia "blockchain". O Proof of Work do Bitcoin também pode ser considerado uma solução probabilística para o problema dos generais bizantinos em um sentido amplo.
 

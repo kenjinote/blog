@@ -10,7 +10,7 @@ tags: ["Arquímedes", "Antigua Grecia", "Geometría", "Física", "Cálculo"]
 
 # 1. Introducción: El Mayor Intelecto del Mundo Antiguo
 
-Arquímedes (c. 287 a.C. - c. 212 a.C.) fue un matemático, físico, ingeniero, inventor y astrónomo griego antiguo. Es ampliamente reconocido como uno de los científicos más grandes del mundo antiguo, y sus logros sentaron las bases de la ciencia y las matemáticas modernas. Nacido en Siracusa (en la actual isla de Sicilia, Italia), donde pasó la mayor parte de su vida, demostró un talento extraordinario tanto en la exploración matemática pura como en inventos de ingeniería práctica.
+[Arquímedes](https://kenji.blog/es/p/archimedes/) (c. 287 a.C. - c. 212 a.C.) fue un matemático, físico, ingeniero, inventor y astrónomo griego antiguo. Es ampliamente reconocido como uno de los científicos más grandes del mundo antiguo, y sus logros sentaron las bases de la ciencia y las matemáticas modernas. Nacido en Siracusa (en la actual isla de Sicilia, Italia), donde pasó la mayor parte de su vida, demostró un talento extraordinario tanto en la exploración matemática pura como en inventos de ingeniería práctica.
 
 En este artículo, profundizaremos en su genio, desde las dramáticas anécdotas de su vida hasta los asombrosos logros matemáticos y físicos que dejó. Al rastrear la trayectoria de su pensamiento, podemos entender cómo el conocimiento antiguo está conectado con la ciencia moderna. Sus contribuciones no son meras reliquias históricas, sino que representan la actitud misma de explorar verdades universales que fluyen bajo los cimientos de la ciencia y la tecnología modernas.
 
@@ -20,7 +20,7 @@ Gran parte de los registros sobre la vida de Arquímedes fueron dejados por hist
 
 ## 2.1 La Corona de Oro y "¡Eureka!"
 
-La anécdota más famosa asociada con Arquímedes es la autenticación de una corona, conocida por la palabra "¡Eureka!" (¡Lo he encontrado!). El rey Hierón II de Siracusa le dio a un orfebre oro puro para hacer una corona, pero sospechó que el artesano había engañado mezclando plata en el oro. El rey ordenó a Arquímedes encontrar una manera de exponer este fraude sin dañar la corona.
+La anécdota más famosa asociada con Arquímedes es la verificación de la pureza de una corona, conocida por la palabra "¡Eureka!" (¡Lo he encontrado!). El rey Hierón II de Siracusa le dio a un orfebre oro puro para hacer una corona, pero sospechó que el artesano había engañado mezclando plata en el oro. El rey ordenó a Arquímedes encontrar una manera de exponer este fraude sin dañar la corona.
 
 Un día, al entrar en una bañera en un baño público, Arquímedes notó que el nivel del agua subía a medida que su cuerpo se hundía. Se dio cuenta de que este fenómeno podría usarse para medir con precisión el volumen de la corona. Se dice que estaba tan rebosante de alegría que olvidó ponerse la ropa y salió corriendo a las calles desnudo, gritando "¡Eureka! ¡Eureka!"
 
@@ -32,7 +32,7 @@ Durante la Segunda Guerra Púnica (218 a.C. - 201 a.C.), Siracusa fue sitiada po
 
 Las armas que se dice que ideó incluyen las siguientes:
 
-- **La Garra de Arquímedes** (The Claw of [Archimedes](https://kenji.blog/es/p/archimedes/)): Una máquina gigante parecida a una grúa que se dice que levantaba barcos enemigos del mar y los volcaba.
+- **La Garra de Arquímedes**: Una máquina gigante parecida a una grúa que se dice que levantaba barcos enemigos del mar y los volcaba.
 - **Rayo de Calor** (Heat Ray): Una leyenda de que usó una gran cantidad de espejos para recoger la luz solar y enfocarla en los buques de guerra romanos, provocando que se incendiaran. La autenticidad de esto sigue siendo objeto de debate hoy en día.
 - **Catapultas Poderosas** (Catapults): Lanzaban enormes piedras con precisión desde la distancia, destruyendo las formaciones enemigas.
 
@@ -50,7 +50,7 @@ La verdadera grandeza de Arquímedes radica en su perspicacia matemática. Ampli
 
 ## 3.1 Aproximación de Pi ("Sobre la Medida del Círculo")
 
-Arquímedes determinó una aproximación precisa para Pi ($\pi$), la relación entre la circunferencia de un círculo y su diámetro. Utilizó el "método de exhaución", que consistía en apretar la circunferencia del círculo desde arriba y desde abajo utilizando polígonos regulares inscritos y circunscritos.
+Arquímedes determinó una aproximación precisa para Pi ($\pi$), la relación entre la circunferencia de un círculo y su diámetro. Utilizó el "método de exhaución", que consistía en acotar la circunferencia del círculo por arriba y por abajo utilizando polígonos regulares inscritos y circunscritos.
 
 Comenzó con un hexágono regular y duplicó sucesivamente el número de lados, realizando finalmente el cálculo utilizando un polígono regular de 96 lados. Como resultado, demostró que el valor de Pi $\pi$ cae dentro del siguiente rango:
 
@@ -70,7 +70,7 @@ Es decir, $3.1408 < \pi < 3.1429$, y había derivado un valor preciso a dos deci
 
 El logro del que el propio Arquímedes estaba más orgulloso fue el descubrimiento de teoremas sobre el área superficial y el volumen de una esfera. Demostró que existe una hermosa relación matemática entre una esfera y un cilindro circunscrito (un cilindro con una altura y diámetro de la base iguales al diámetro de la esfera).
 
-Siendo el radio $r$, el volumen de la esfera $V_{\text{esfera}}$ y el volumen del cilindro $V_{\text{cilindro}}$ son los siguientes:
+Para un radio $r$, los volúmenes de la esfera $V_{\text{esfera}}$ y del cilindro $V_{\text{cilindro}}$ son los siguientes:
 
 $$
 V_{\text{esfera}} = \frac{4}{3}\pi r^3
@@ -81,7 +81,7 @@ $$
 
 Por lo tanto, el volumen de la esfera es exactamente $\frac{2}{3}$ del volumen del cilindro circunscrito.
 
-Realizó un cálculo similar para el área superficial. El área superficial de la esfera $S_{\text{esfera}}$ y el área superficial total del cilindro $S_{\text{cilindro}}$, que combina sus áreas lateral y de las bases, son las siguientes:
+Realizó un cálculo similar para el área superficial. El área superficial de la esfera $S_{\text{esfera}}$ y el área superficial total del cilindro $S_{\text{cilindro}}$, que suma el área lateral y las áreas de ambas bases, son las siguientes:
 
 $$
 S_{\text{esfera}} = 4\pi r^2
@@ -124,7 +124,7 @@ Como resultado, demostró que el número no excedería $8 \times 10^{63}$ (en no
 
 En 1906, se descubrió en Constantinopla (la actual Estambul) un palimpsesto (un manuscrito cuyo texto fue raspado y reutilizado) que contenía muchas de las obras perdidas de Arquímedes. Este "Palimpsesto de Arquímedes" contenía un tratado invaluable titulado "El Método de los Teoremas Mecánicos".
 
-En esta obra, Arquímedes revela su "proceso de pensamiento" sobre cómo llegó a numerosos descubrimientos geométricos. Dividió las figuras en colecciones de "líneas" o "planos" infinitamente delgados y adivinó sus áreas y volúmenes utilizando un modelo mecánico de equilibrarlos en una balanza. Este enfoque es esencialmente el mismo que el "cálculo integral" establecido en épocas posteriores por [Isaac Newton](https://kenji.blog/es/p/newton/) y [Gottfried Leibniz](https://kenji.blog/es/p/leibniz/), mostrando que Arquímedes había llegado a solo unos pasos del concepto de cálculo.
+En esta obra, Arquímedes revela su "proceso de pensamiento" sobre cómo llegó a numerosos descubrimientos geométricos. Dividió las figuras en colecciones de "líneas" o "planos" infinitamente delgados y estimó sus áreas y volúmenes utilizando un modelo mecánico de equilibrarlos en una balanza. Este enfoque es esencialmente el mismo que el "cálculo integral" establecido en épocas posteriores por [Isaac Newton](https://kenji.blog/es/p/newton/) y [Gottfried Leibniz](https://kenji.blog/es/p/leibniz/), mostrando que Arquímedes había llegado a solo unos pasos del concepto de cálculo.
 
 ## 3.6 Sólidos Arquimedianos
 

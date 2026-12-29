@@ -56,7 +56,7 @@ Le framework d'application Android n'a besoin que d'appeler cette interface stan
 
 ## L'évolution de l'Android Runtime : de Dalvik à ART
 
-Lorsque l'on parle de l'histoire d'Android, on ne peut ignorer l'évolution du **Runtime** (environnement d'exécution), qui est l'environnement d'exécution des applications. Les applications Android sont principalement écrites en Java ou Kotlin, mais ce n'est pas du code machine que le CPU peut comprendre tel quel. Le runtime est le moteur qui exécute cela efficacement.
+Lorsque l'on parle de l'histoire d'Android, on ne peut ignorer l'évolution du **Runtime**, l'environnement dans lequel les applications s'exécutent. Les applications Android sont principalement écrites en Java ou Kotlin, mais ce n'est pas du code machine que le CPU peut comprendre tel quel. Le runtime est le moteur qui exécute cela efficacement.
 
 ### Machine virtuelle Dalvik et compilateur JIT (Android 4.4 et versions antérieures)
 
@@ -86,6 +86,6 @@ De plus, l'existence de l'AOSP a nourri une communauté de ROM personnalisées (
 
 ## Conclusion
 
-Placer le HAL pour absorber les différences matérielles sur la fondation robuste du noyau Linux, et fournir les meilleures performances aux applications avec un ART en constante évolution. L'architecture Android peut être considérée comme un chef-d'œuvre de l'ingénierie logicielle moderne, affinée pour extraire une efficacité maximale dans les contraintes sévères des appareils mobiles.
+L'architecture Android place le HAL au-dessus du noyau Linux robuste pour absorber les différences matérielles et s'appuie sur l'ART en constante évolution pour offrir de bonnes performances aux applications. C'est un chef-d'œuvre de l'ingénierie logicielle moderne, conçu pour tirer le meilleur parti des contraintes sévères des appareils mobiles.
 
 Du noyau Linux qui gère les processus au plus profond du système d'exploitation, à l'interface utilisateur des applications qui répondent instantanément aux pressions de nos doigts, comprendre cette structure hiérarchique technologique magnifiquement superposée (stack) rendra sans aucun doute l'expérience quotidienne du smartphone encore plus fascinante.

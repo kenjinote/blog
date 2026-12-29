@@ -47,15 +47,15 @@ Dans la théorie stratégique conventionnelle, on considérait que la « différ
 
 Cependant, l'Innovation Valeur bouleverse ce bon sens. Elle vise à atteindre **simultanément** une « augmentation de la valeur (différenciation) » pour l'acheteur et une « réduction des coûts » pour l'entreprise.
 
-L'Innovation Valeur n'est pas synonyme d'innovation technologique. Même sans utiliser de technologies de pointe, une combinaison de technologies existantes ou une révision de la méthode de prestation de services peut suffire à créer une valeur exponentielle pour les clients. En augmentant les éléments qui rehaussent la valeur pour l'acheteur et en réduisant ou éliminant les éléments inutiles, vous dessinez une courbe de valeur sans précédent.
+L'Innovation Valeur n'est pas synonyme d'innovation technologique. Même sans utiliser de technologies de pointe, une combinaison de technologies existantes ou une révision de la méthode de prestation de services peut suffire à créer une valeur nettement supérieure pour les clients. En augmentant les éléments qui rehaussent la valeur pour l'acheteur et en réduisant ou éliminant les éléments inutiles, vous dessinez une courbe de valeur sans précédent.
 
 ## 4. Cadre d'élaboration de la stratégie : La grille ERRC (Les quatre actions)
 
 L'outil concret pour réaliser l'Innovation Valeur et briser le compromis valeur-coût est la grille « des quatre actions » (ERRC). Elle pose les quatre questions suivantes concernant les facteurs de concurrence qui sont considérés comme la norme de l'industrie :
 
 1.  **Exclure (Eliminate)** : Parmi les éléments considérés comme acquis dans l'industrie, lesquels doivent être éliminés ? (Clé de la réduction des coûts)
-2.  **Atténuer (Reduce)** : Quels éléments doivent être considérés bien en deçà de la norme de l'industrie ? (Clé de la réduction des coûts)
-3.  **Renforcer (Raise)** : Quels éléments doivent être considérés bien au-delà de la norme de l'industrie ? (Clé de l'amélioration de la valeur)
+2.  **Atténuer (Reduce)** : Quels éléments faut-il réduire bien en deçà de la norme de l'industrie ? (Clé de la réduction des coûts)
+3.  **Renforcer (Raise)** : Quels éléments faut-il renforcer bien au-delà de la norme de l'industrie ? (Clé de l'amélioration de la valeur)
 4.  **Créer (Create)** : Quels éléments qui n'ont jamais été offerts par l'industrie doivent être créés ? (Clé de l'amélioration de la valeur)
 
 Grâce à ces quatre actions, la structure des coûts est radicalement améliorée tout en offrant une nouvelle valeur aux clients.
@@ -84,7 +84,7 @@ Le Cirque du Soleil a appliqué les quatre actions comme suit :
 *   **Renforcer** : Installations d'un seul chapiteau, aspect artistique, environnement sophistiqué
 *   **Créer** : Thématique, éléments théâtraux et de ballet, musique et danse artistiques
 
-En conséquence, ils ont créé un nouveau divertissement fusionnant le cirque et le théâtre, et ont réussi à attirer des « non-clients » tels que les adultes et la demande de divertissement d'entreprise. Le prix des billets a pu être fixé beaucoup plus haut que celui des cirques traditionnels, ce qui a permis d'obtenir une structure hautement rentable.
+En conséquence, ils ont créé un nouveau divertissement fusionnant le cirque et le théâtre, et ont réussi à attirer des « non-clients », comme les adultes et les entreprises recherchant des prestations de divertissement pour leurs événements. Le prix des billets a pu être fixé beaucoup plus haut que celui des cirques traditionnels, ce qui a permis d'obtenir une structure hautement rentable.
 
 ### Exemple 2 : Nintendo Wii (Industrie du jeu vidéo)
 
@@ -108,7 +108,7 @@ Les salons de coiffure traditionnels offraient des services autres que la coupe 
 *   **Renforcer** : Accessibilité (comme dans les gares), hygiène (aspiration des cheveux par "Air Washer")
 *   **Créer** : Tarification claire et abordable de 1 000 yens (à l'époque), paiement préalable par distributeur de billets
 
-En répondant aux besoins latents des « hommes d'affaires pressés » et des clients pour qui « une simple coupe de cheveux suffit », ils ont atteint un taux de rotation élevé en se spécialisant uniquement dans la coupe.
+En répondant aux besoins latents des « hommes d'affaires pressés » et des clients pour qui « une simple coupe de cheveux suffit », ils ont pu servir davantage de clients en moins de temps en se spécialisant uniquement dans la coupe.
 
 ## 6. Les « Six Pistes » pour explorer systématiquement l'Océan Bleu
 

@@ -44,7 +44,7 @@ El backend toma el IR optimizado y genera el código máquina para una arquitect
 
 ## La importancia de la Representación Intermedia (IR)
 
-¿Por qué los compiladores no generan directamente el código máquina y en su lugar pasan por la molestia de usar una Representación Intermedia (IR)? La mayor razón de esto radica en la "estandarización" y la "facilidad de optimización".
+¿Por qué los compiladores no generan directamente el código máquina y en su lugar usan una Representación Intermedia (IR)? Sus principales ventajas son la reutilización de componentes entre lenguajes y arquitecturas, y la facilidad para optimizar.
 
 Si no existiera un IR, para soportar M lenguajes y N arquitecturas, sería necesario escribir $M \times N$ compiladores. Sin embargo, al mediar a través de un IR, solo es necesario escribir M frontends y N backends ($M + N$), lo que facilita drásticamente el soporte para nuevos lenguajes y nuevas CPUs. La principal razón por la que LLVM se ha vuelto tan popular se debe a la existencia de esta poderosa y versátil representación intermedia llamada LLVM IR.
 

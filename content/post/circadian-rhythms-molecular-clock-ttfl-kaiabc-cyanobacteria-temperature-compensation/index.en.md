@@ -18,13 +18,13 @@ draft: false
 
 If a human being, a potted plant, a fruit fly, or a culture of photosynthetic bacteria is sealed inside a deep subterranean cavern or a windowless bunker completely isolated from sunlight, ambient temperature fluctuations, and every external cue of Earth's rotation, does the organism lose track of day and night?
 
-Remarkably, the answer is no. Across virtually every domain of life—from unicellular cyanobacteria and fungi to plants, insects, and mammals—living systems continue to oscillate with an endogenous period of <strong>approximately 24 hours</strong>. Sleep-wake cycles, core body temperature fluctuations, endocrine surges of cortisol and melatonin, blood pressure, hepatic metabolism, immune surveillance, and the transcriptional output of 10% to 40% of the entire protein-coding genome are all orchestrated by self-sustaining molecular pendulums ticking inside individual cells.
+Many organisms studied to date retain rhythms close to 24 hours in constant conditions, including cyanobacteria, fungi, plants, insects, and mammals. Their rhythms can persist without the usual daily light cues, although their periods and mechanisms vary. Sleep, body temperature, hormone secretion, metabolism, and gene expression show circadian regulation in many settings; the fraction of rhythmic genes depends on tissue, species, and measurement method.
 
 Yet when examined through the lens of chemical physics and nonlinear dynamics, the existence of an intracellular 24-hour clock presents three profound scientific paradoxes:
 
 1. <strong>The Timescale and Stability Paradox (Nonlinear Dynamics)</strong>: Elementary biochemical reactions—transcription factor binding, phosphorylation, translation, and proteolysis—occur on timescales of milliseconds to minutes. Moreover, simple negative feedback loops in chemistry and control theory almost invariably damp out and settle into a static steady state. How does a soup of jostling macromolecules generate a <strong>self-sustained limit-cycle oscillation</strong> via a <strong>Hopf bifurcation</strong> with a period stretched out to $86,400\text{ seconds}$ ($24\text{ hours}$)?
-2. <strong>The Dogma of Genetic Transcription vs. Pure Protein Clocks (Molecular & Structural Biology)</strong>: For decades, chronobiologists believed that all circadian rhythms required a <strong>Transcription-Translation Feedback Loop (TTFL)</strong> cycling between nuclear DNA, cytoplasmic mRNA, and protein repressors. Then, in 2005, <strong>Takao Kondo</strong> and <strong>Masahiro Ishiura</strong>'s group shattered this dogma by demonstrating that mixing just <strong>three purified cyanobacterial proteins (KaiA, KaiB, and KaiC) plus ATP in a test tube</strong>—with <strong>zero DNA, zero mRNA, and zero ribosomes</strong>—produces a rock-solid 24-hour phosphorylation oscillation that persists for days.
-3. <strong>The Biophysical Mystery of Temperature Compensation ($Q_{10} \approx 1.0$)</strong>: Ordinary chemical and enzymatic reaction rates obey the <strong>Arrhenius equation</strong>, $k(T) = A \exp(-E_a / RT)$, accelerating two- to three-fold for every $10^\circ\text{C}$ rise in temperature ($Q_{10} \approx 2\text{–}3$). If a biological clock obeyed standard Arrhenius kinetics, a $10^\circ\text{C}$ afternoon warming would cause the clock to run more than twice as fast, rendering it useless as a timepiece. How do biological clocks defy thermal acceleration to maintain an invariant period with a temperature coefficient of <strong>$Q_{10} \approx 0.95\text{–}1.05$</strong>?
+2. <strong>Transcriptional clocks and protein oscillators (molecular biology)</strong>: Many eukaryotic clocks are described by a <strong>Transcription-Translation Feedback Loop (TTFL)</strong>, but not every biological rhythm depends on the same architecture. In 2005, <strong>Masato Nakajima</strong>, <strong>Takao Kondo</strong>, and colleagues showed that a mixture of purified KaiA, KaiB, and KaiC with ATP, magnesium, buffer, and other assay components can reconstitute a circadian KaiC phosphorylation rhythm in vitro. DNA and mRNA are not required for that biochemical oscillation; this result does not mean the complete cellular clock consists only of those components.
+3. <strong>The biophysical question of temperature compensation ($Q_{10} \approx 1$)</strong>: Many individual chemical reactions speed up as temperature rises; the Arrhenius equation, $k(T) = A \exp(-E_a / RT)$, describes this dependence over applicable ranges. A reaction may have a $Q_{10}$ near 2–3, but values vary by reaction and temperature range. Some circadian oscillators change period comparatively little across a physiological range, though compensation is neither exact nor identical in every organism. How can interacting processes produce this relative stability?
 
 In this article, we trace the science of circadian clocks from <strong>Jean-Jacques d'Ortous de Mairan's 1729 *Mimosa pudica* experiment</strong> and the <strong>2017 Nobel Prize in Physiology or Medicine</strong> to the differential equations of the <strong>Goodwin–Goldbeter oscillator</strong>, the structural allostery of the <strong>cyanobacterial KaiABC hexamer</strong>, the physical chemistry of <strong>temperature compensation</strong>, and the clinical frontier of <strong>chronomedicine</strong>.
 
@@ -47,7 +47,7 @@ In modern chronobiology, the intrinsic period exhibited by an organism isolated 
 - <strong>*Drosophila melanogaster* (fruit fly)</strong>: $\tau \approx 23.8\,\text{h}$
 - <strong>*Homo sapiens* (human)</strong>: $\tau \approx 24.18\,\text{h}$ (precisely measured as $24\text{ h } 11\text{ min} \pm 12\text{ min}$ by Charles Czeisler and colleagues in 1999 using forced desynchrony protocols)
 
-The fact that $\tau$ is *approximately*—but not exactly—$24.00\text{ hours}$ is the smoking gun proving that the rhythm is <strong>endogenous</strong>. If organisms were merely responding to subtle geophysical cues penetrating dark chambers (such as cosmic rays, barometric tides, or geomagnetic fluctuations tied to Earth's rotation), their period in constant darkness would be locked at exactly $24.00\text{ hours}$. Because $\tau$ deviates slightly from 24 hours and varies heritably across species and individuals, the oscillator must reside inside the organism itself. In 1959, <strong>Franz Halberg</strong> coined the term <strong>circadian</strong> (from the Latin *circa*, "about," and *dies*, "day") to describe these self-sustained $\sim 24\text{-hour}$ biological rhythms.
+A free-running period that differs from exactly 24 hours is consistent with an endogenous oscillator and, together with other experiments, supports that interpretation. The period alone is not proof against every possible environmental influence: constant-condition experiments cannot exclude all subtle cues, and the period varies with species, individual, and experimental protocol. In 1959, <strong>Franz Halberg</strong> coined the term <strong>circadian</strong> (from the Latin *circa*, "about," and *dies*, "day") to describe these self-sustained $\sim 24\text{-hour}$ biological rhythms.
 
 ### 1.2 Konopka & Benzer (1971) and the 2017 Nobel Prize
 
@@ -117,17 +117,17 @@ flowchart TD
 4. <strong>Proteasomal Clearance and Cycle Renewal (Late Night/Dawn)</strong>:
    Once transcription of *Per* and *Cry* is shut down, mRNA levels plummet. During the late night, progressive phosphorylation of nuclear PER by CK1$\delta/\varepsilon$ triggers $\text{SCF}^{\beta\text{-TrCP}}$-mediated degradation, while nuclear CRY1/2 proteins are phosphorylated by AMPK and ubiquitinated by the nuclear E3 ligase <strong>$\text{SCF}^{\text{FBXL3}}$</strong> (counterbalanced in the cytoplasm by <strong>$\text{SCF}^{\text{FBXL21}}$</strong>). By dawn, the nuclear PER:CRY repressor pool is exhausted, freeing CLOCK:BMAL1 to re-bind E-boxes and initiate the next 24-hour cycle.
 
-### 2.2 Familial Advanced Sleep Phase Syndrome (FASPS): Waking Up at 3:00 AM
+### 2.2 Familial advanced sleep phase and clock-gene variants
 
 The clinical relevance of CK1$\delta/\varepsilon$-mediated phosphorylation of PER2 was dramatically demonstrated in 2001 by <strong>Louis Ptáček</strong>, <strong>Ying-Hui Fu</strong>, and colleagues in their study of <strong>Familial Advanced Sleep Phase Syndrome (FASPS)</strong>.
 
-Individuals with FASPS exhibit an extreme, autosomal-dominant "morning lark" phenotype: they experience overwhelming sleepiness around 6:00–7:00 PM every evening and <strong>wake up spontaneously around 3:00–4:00 AM</strong>. When monitored in temporal isolation without time cues, affected family members display an endogenous free-running period shortened by nearly 3 hours ($\tau \approx 21.6\,\text{h}$ vs. $24.18\,\text{h}$ in controls).
+FASPS is characterized by a familial tendency toward earlier sleep onset and waking. The timing and severity differ among affected families and individuals; a single free-running period should not be generalized to all people with the syndrome.
 
 Genetic sequencing revealed that FASPS is caused either by a missense mutation in the human <strong>`PER2` gene (Ser662Gly, or hPER2-S662G)</strong> or by a catalytic mutation in <strong>`CSNK1D` encoding CK1$\delta$ (Thr44Ala)</strong>. These mutations exposed a remarkable <strong>Phosphoswitch Mechanism</strong> on the PER2 protein:
 - <strong>Region 1 (The FASP Stabilizing Cluster, Ser662–Ser674)</strong>: Normally, priming phosphorylation at Ser662 (Ser659 in mice) allows CK1$\delta/\varepsilon$ to sequentially phosphorylate four downstream serines (`S-X-X-S` motifs). Phosphorylation of this FASP cluster <strong>stabilizes PER2</strong> by inhibiting phosphorylation at the degron site.
 - <strong>Region 2 (The $\beta$-TrCP Degron Site, Ser478)</strong>: Phosphorylation at Ser478 by CK1$\delta/\varepsilon$ recruits $\text{SCF}^{\beta\text{-TrCP}}$, triggering rapid <strong>proteasomal degradation</strong> of PER2.
 
-In FASPS patients carrying the <strong>hPER2-S662G</strong> mutation, the priming serine cannot be phosphorylated. Consequently, the stabilizing FASP switch fails, shifting the balance toward Ser478 phosphorylation and premature PER2 degradation. Because nuclear PER2 disappears hours too early each night, transcriptional repression terminates prematurely and the circadian clock runs 3 hours fast! Conversely, in 2017, Michael Young's lab identified a common dominant mutation in <strong>`CRY1` (exon 11 skipping, $\text{CRY1}\,\Delta 11$)</strong> that deletes an autoinhibitory C-terminal tail, strengthens CRY1 binding to CLOCK:BMAL1, lengthens $\tau$, and causes <strong>Familial Delayed Sleep Phase Syndrome (FDSPS)</strong>—turning carriers into chronic "night owls" unable to fall asleep until 3:00–5:00 AM.
+The <strong>hPER2-S662G</strong> variant disrupts phosphorylation of the FASP region and is associated with a shorter molecular period and advanced sleep timing in studied families. PER2 phosphorylation affects its stability and repressor activity through several interacting sites; this simplified phosphoswitch model should not be read as a universal three-hour shift in every carrier. Conversely, in 2017, Michael Young's lab identified a rare variant in <strong>`CRY1` (exon 11 skipping, $\text{CRY1}\,\Delta 11$)</strong> that deletes an autoinhibitory C-terminal tail, strengthens CRY1 binding to CLOCK:BMAL1, lengthens $\tau$, and causes <strong>Familial Delayed Sleep Phase Syndrome (FDSPS)</strong>—turning carriers into chronic "night owls" unable to fall asleep until 3:00–5:00 AM.
 
 ### 2.3 Interlocking Secondary Loops: REV-ERB$\alpha$ / ROR$\alpha$ and the Three-Phase Transcriptional Architecture
 
@@ -146,7 +146,7 @@ As demonstrated in synthetic biology experiments by <strong>Hiroki R. Ueda</stro
 
 Why does a negative feedback loop oscillate at all? In introductory biology, it is often assumed that whenever gene $A$ activates repressor $B$ and $B$ inhibits $A$, the concentrations will naturally oscillate. However, nonlinear dynamical systems theory proves that <strong>a simple two-variable negative feedback loop without explicit time delay can never sustain limit-cycle oscillations</strong>.
 
-### 3.1 Proof of Impossibility in 2D Negative Feedback via Bendixson's Criterion
+### 3.1 Bendixson’s criterion for this two-variable model
 
 Consider a general two-variable Transcription-Translation Feedback Loop tracking mRNA concentration $M(t) \ge 0$ and repressor protein concentration $P(t) \ge 0$:
 
@@ -183,7 +183,7 @@ Here:
 - $v_m, K_m$ and $v_d, K_d$ are the maximum rates and Michaelis constants for enzymatic degradation of mRNA ($M$) and cytoplasmic protein ($P_C$).
 - $k_s$ is the translation rate constant, while $k_1$ and $k_2$ are the rate constants for nuclear import and export.
 
-### 3.3 The Three Mathematical Ingredients for a Hopf Bifurcation and Griffith's $n > 8$ Theorem
+### 3.3 Hopf conditions and the Goodwin-model $n > 8$ threshold
 
 As formalized by Béla Novák and John Tyson (2008), generating sustained <strong>Limit-Cycle Oscillations via a Supercritical Hopf Bifurcation</strong> in a genetic feedback loop requires <strong>three mathematical ingredients</strong>:
 
@@ -197,9 +197,9 @@ $$(\lambda + \gamma)^3 + G = 0$$
 
 where $G = k_s k_1 |f'(P_N^*)| > 0$ is the linearized loop gain. For a pair of complex conjugate eigenvalues $\lambda = \pm i\omega$ to cross the imaginary axis (Hopf bifurcation), each of the three first-order stages must contribute a phase lag of $\pi/3 = 60^\circ$. By the Routh–Hurwitz stability criterion:
 
-$$\frac{G}{\gamma^3} > \sec^3\left(\frac{\pi}{3}\right) = 2^3 = 8$$
+$$\cos\left(\frac{\pi}{3}\right) = \frac{1}{2} \implies \frac{G}{\gamma^3} \ge \sec^3\left(\frac{\pi}{3}\right) = 2^3 = 8$$
 
-Because the logarithmic sensitivity $\left|\frac{d\ln h(P_N)}{d\ln P_N}\right| = \frac{n P_N^n}{K_I^n + P_N^n}$ of a Hill function is strictly bounded above by $n$, Griffith's inequality proves that a 3-variable Goodwin model with linear degradation <strong>cannot oscillate unless the Hill coefficient satisfies $n > 8$</strong> (for $N$ linear cascade steps, $n > \sec^N(\pi/N)$).
+Because the logarithmic sensitivity $\left|\frac{d\ln h(P_N)}{d\ln P_N}\right| = \frac{n P_N^n}{K_I^n + P_N^n}$ of a Hill function is strictly bounded above by $n$, Under these specific assumptions, the classical 3-variable Goodwin model with linear degradation requires a steep repression response, expressed in the familiar threshold $n > 8$. This is a model-specific condition, not a universal requirement for biological clocks; additional states, nonlinear degradation, and other interactions change the threshold.
 
 A Hill coefficient of $n > 8$ requires at least 9 repressor molecules to bind DNA with extreme allosteric cooperativity—a biochemically implausible requirement. How do real circadian clocks overcome <strong>Griffith's $n > 8$ barrier</strong>?
 
@@ -212,15 +212,15 @@ A Hill coefficient of $n > 8$ requires at least 9 repressor molecules to bind DN
 
 ---
 
-## 4. Takao Kondo & Masahiro Ishiura's Astonishing 2005 Discovery: The Cyanobacterial KaiABC Clock in a Test Tube
+## 4. The cyanobacterial KaiABC oscillator and its in-vitro reconstitution
 
-Until the late 1990s, two dogmas dominated chronobiology: first, that prokaryotes (bacteria) lacked circadian clocks because they divide faster than once every 24 hours; and second, that all circadian rhythms depended on a nuclear Transcription-Translation Feedback Loop (TTFL).
+Early views sometimes treated bacterial rhythms as unlikely because many bacteria divide faster than 24 hours, and many eukaryotic clock models emphasized transcription-translation feedback. Work on cyanobacteria and the Kai proteins showed that a circadian biochemical oscillator can also be organized post-translationally.
 
-Both dogmas were demolished by <strong>Takao Kondo</strong>, <strong>Masahiro Ishiura</strong>, <strong>Carl Johnson</strong>, and <strong>Susan Golden</strong> studying the unicellular cyanobacterium <strong>*Synechococcus elongatus* PCC 7942</strong>. Cyanobacteria face a fundamental biochemical conflict: oxygen-evolving photosynthesis during the day generates $\text{O}_2$, which irreversibly destroys <strong>nitrogenase</strong>, the enzyme responsible for nitrogen fixation. Cyanobacteria evolved circadian clocks to temporally segregate incompatible metabolic pathways across the 24-hour cycle.
+Work on the cyanobacterium <strong>*Synechococcus elongatus* PCC 7942</strong> established the importance of Kai proteins in its circadian system. Cyanobacteria coordinate daily physiology, including photosynthesis and nitrogen metabolism, through clock-regulated processes; specific relationships vary among species and conditions.
 
 In 1998, Ishiura, Kondo, and colleagues identified the three-gene clock cluster <strong>`kaiA`, `kaiB`, and `kaiC`</strong> (named after the Japanese word *Kai* [回], meaning "cycle" or "rotation"). Then, in 2005, <strong>Masato Nakajima</strong>, <strong>Keiko Imai</strong>, <strong>Hiroshi Ito</strong>, <strong>Taeko Nishiwaki</strong>, and <strong>Takao Kondo</strong> published a landmark paper in *Science* (*Nakajima et al., 2005*) that stunned the scientific world:
 
-> <strong>Mixing just three purified recombinant proteins—KaiA, KaiB, and KaiC—together with ATP and $\text{Mg}^{2+}$ in a test tube, in the complete absence of DNA, mRNA, ribosomes, or cellular compartments, reconstitutes a self-sustained, temperature-compensated 24-hour oscillation of KaiC phosphorylation that persists for days!</strong>
+> <strong>Under defined in-vitro conditions, purified KaiA, KaiB, and KaiC together with ATP, magnesium, buffer, and other assay components can reconstitute a sustained circadian oscillation in KaiC phosphorylation without DNA or mRNA.</strong> This is a reconstituted biochemical oscillator, not a complete cell or a claim that the proteins function without reaction conditions.
 
 ```mermaid
 flowchart TD
@@ -243,27 +243,31 @@ flowchart TD
     end
 ```
 
-### 4.1 Molecular Architecture of the KaiABC Post-Translational Oscillator (PTO)
+### 4.1 The KaiABC post-translational oscillator
 
 How do three proteins and ATP create a 24-hour clock in a test tube? Two decades of structural biology by Takao Kondo, Shuji Akiyama, Andy LiWang, and Erin O'Shea have revealed an extraordinary macromolecular machine:
 
-1. <strong>The Double-Doughnut KaiC Hexamer and the Slowest ATPase in Nature</strong>:
-   <strong>KaiC</strong> ($58\,\text{kDa}$ monomer) assembles into a homohexamer shaped like a <strong>double ring (CI N-terminal ring and CII C-terminal ring)</strong> binding 12 ATP molecules. While typical cellular AAA+ ATPases hydrolyze $10\text{ to }100\text{ ATPs per second}$, the KaiC CI domain hydrolyzes an astonishingly slow <strong>$\sim 15\text{ ATP molecules per monomer per 24-hour day}$</strong> ($\sim 0.6\,\text{ATP}\,\text{h}^{-1}$)! High-resolution X-ray crystal structures by <strong>Jun Abe</strong> and <strong>Shuji Akiyama</strong> (2015) revealed that cis-to-trans isomerization barriers of a peptide bond near the catalytic site and steric hindrance of the lytic water molecule act as an atomic-scale escapement mechanism that slows catalysis down to the circadian timescale.
+1. <strong>KaiC hexamer structure and ATPase activity</strong>:
+   <strong>KaiC</strong> ($58\,\text{kDa}$ monomer) assembles into a homohexamer shaped like a <strong>double ring (CI N-terminal ring and CII C-terminal ring)</strong> binding 12 ATP molecules. In the reported assay, KaiC showed very low ATPase activity—about <strong>$\sim 15\text{ ATP molecules per monomer per day}$</strong>. This value is condition-dependent and should not be treated as a universal rate or proof that KaiC is the slowest ATPase in nature. High-resolution X-ray crystal structures by <strong>Jun Abe</strong> and <strong>Shuji Akiyama</strong> (2015) revealed that cis-to-trans isomerization barriers of a peptide bond near the catalytic site and steric hindrance of the lytic water molecule act as an atomic-scale escapement mechanism that slows catalysis down to the circadian timescale.
+### 4.2 The ordered four-state phosphorylation cycle
+
 2. <strong>The Ordered 4-State Phosphorylation Cycle ($\text{U} \to \text{T} \to \text{ST} \to \text{S} \to \text{U}$)</strong>:
    Each KaiC subunit in the CII ring contains two adjacent autophosphorylation residues: <strong>Ser431 (S)</strong> and <strong>Thr432 (T)</strong> (*Nishiwaki et al., 2007; Rust et al., 2007*). Rather than phosphorylating randomly, the KaiC hexamer cycles unidirectionally through four distinct states over 24 hours:
    - <strong>$\text{U (Unphosphorylated)} \to \text{T (pThr432)}$</strong>: During the subjective morning, <strong>KaiA dimers</strong> bind to the exposed C-terminal tentacles (<strong>A-loops</strong>) of the U-KaiC CII domain, tethering them in an active conformation that promotes ATP uptake and autophosphorylation at the kinetically favored <strong>Thr432</strong> residue.
    - <strong>$\text{T (pThr432)} \to \text{ST (pSer431/pThr432)}$</strong>: Continued stimulation by KaiA drives secondary phosphorylation at <strong>Ser431</strong>, peaking in doubly phosphorylated <strong>ST-KaiC</strong> around subjective dusk.
+### 4.3 Allosteric communication and KaiB conformational switching
+
 3. <strong>Allosteric Ring Communication and the Metamorphic Fold-Switch of KaiB</strong>:
    Phosphorylation of Ser431 introduces negative charge at the CII subunit interface, tightening the CII ring and allosterically triggering ATP hydrolysis in the lower <strong>CI ring</strong>. This exposes the <strong>B-loop</strong> binding interface on the ADP-bound CI ring.
    At this juncture, <strong>KaiB</strong> undergoes one of the rarest phenomena in protein physics: <strong>metamorphic fold-switching</strong> (*Chang et al., Science, 2015*). In solution, bulk KaiB exists as a stable homotetramer in a ground-state fold (<strong>gsKaiB</strong>, $\beta\alpha\beta\beta\alpha\alpha\beta$ topology) that cannot bind KaiC. However, a tiny fraction of monomeric KaiB spontaneously refolds its C-terminal half into a completely different tertiary structure—a <strong>thioredoxin-like fold-switched state (fsKaiB, $\beta\alpha\beta\alpha\beta\beta\alpha$ topology)</strong>! Because the free-energy barrier between gsKaiB and fsKaiB is large, this slow conformational transition, coupled with ultra-slow CI ATP hydrolysis, creates the <strong>multi-hour phase delay ($\Delta\tau$)</strong> required for oscillation.
 4. <strong>Stoichiometric Sequestration of KaiA and ATP Synthesis During Dephosphorylation</strong>:
    Once six <strong>fsKaiB</strong> monomers bind cooperatively to the CI ring of ST/S-KaiC to form the $\text{KaiB}_6\text{KaiC}_6$ complex, the exposed lateral surfaces of fsKaiB avidly <strong>capture and sequester free KaiA dimers</strong> into an autoinhibited <strong>$\text{KaiA}_{12}\text{KaiB}_6\text{KaiC}_6$ night complex</strong>. Just as in Kim and Forger's molecular titration mechanism, once the fraction of S-KaiC crosses a threshold, the entire pool of free KaiA in the test tube is depleted.
-   Deprived of KaiA, all KaiC hexamers switch to autodephosphorylation. Remarkably, KaiC does not simply hydrolyze its phosphate groups into inorganic phosphate ($\text{P}_i$); instead, it <strong>transfers the phosphoryl group from pThr432 and pSer431 back onto bound ADP to regenerate ATP</strong> (*Nishiwaki & Kondo, 2012*)! Thr432 dephosphorylates first ($\text{ST} \to \text{S}$), followed by Ser431 ($\text{S} \to \text{U}$). During this dephosphorylation phase, <strong>monomer shuffling</strong> between KaiC hexamers (*Ito et al., 2007*) and competitive KaiA sequestration synchronize trillions of hexamers in the test tube into a single macroscopic oscillation.
+   Deprived of KaiA, all KaiC hexamers switch to autodephosphorylation. Remarkably, KaiC does not simply hydrolyze its phosphate groups into inorganic phosphate ($\text{P}_i$); instead, it <strong>transfers the phosphoryl group from pThr432 and pSer431 back onto bound ADP to regenerate ATP</strong> (*Nishiwaki & Kondo, 2012*)! Thr432 dephosphorylates first ($\text{ST} \to \text{S}$), followed by Ser431 ($\text{S} \to \text{U}$). During this dephosphorylation phase, <strong>monomer shuffling</strong> between KaiC hexamers (*Ito et al., 2007*) and competitive KaiA sequestration help synchronize KaiC phosphorylation states across the in-vitro reaction mixture.
 
 | Feature | Eukaryotic Clocks (Mammals, Insects, Plants, Fungi) | Cyanobacterial Core Clock (KaiABC System) |
 | :--- | :--- | :--- |
 | <strong>Core Oscillator Architecture</strong> | <strong>Transcription-Translation Feedback Loop (TTFL)</strong> | <strong>Post-Translational Oscillator (PTO)</strong> (coupled to an outer TTFL in vivo) |
-| <strong>In Vitro Reconstitution</strong> | Impossible without nuclei, ribosomes, and proteasomes | <strong>Fully reconstituted</strong> with purified <strong>KaiA + KaiB + KaiC + ATP + $\text{Mg}^{2+}$</strong> |
+| <strong>In-vitro phosphorylation assay</strong> | Not represented by one universal assay | <strong>Reconstitutable</strong> with purified <strong>KaiA, KaiB, KaiC, ATP, $\text{Mg}^{2+}$</strong> and assay buffer/components |
 | <strong>Positive Element (Activator)</strong> | bHLH-PAS / GATA Transcription Factors (<strong>CLOCK:BMAL1</strong>, CLK:CYC, WC-1:WC-2) | <strong>KaiA Dimer</strong> (binds CII A-loop to stimulate KaiC autokinase activity) |
 | <strong>Negative Element (Repressor)</strong> | Repressor Complexes (<strong>PER:CRY</strong>, PER:TIM, FRQ) + <strong>CK1$\delta/\varepsilon$</strong> | <strong>Fold-Switched KaiB (fsKaiB)</strong> mediating <strong>stoichiometric KaiA sequestration</strong> |
 | <strong>Origin of Phase Delay ($\Delta\tau$)</strong> | Transcription, translation, multi-site CK1 phosphorylation, nuclear import | <strong>Ultra-slow CI ATPase ($\sim 15\,\text{ATP/day}$)</strong> + <strong>Metamorphic KaiB fold-switching</strong> |
@@ -272,7 +276,7 @@ How do three proteins and ATP create a 24-hour clock in a test tube? Two decades
 
 ---
 
-## 5. Solving the Deepest Biophysical Mystery: Temperature Compensation ($Q_{10} \approx 1.0$)
+## 5. Temperature compensation and $Q_{10}$
 
 ### 5.1 The Arrhenius Paradox: Why Ordinary Biochemical Reactions Fail as Clocks
 
@@ -286,11 +290,11 @@ $$Q_{10} = \frac{k(T + 10)}{k(T)} = \exp\left(\frac{10 E_a}{R T (T + 10)}\right)
 
 For typical biochemical and enzymatic reactions at physiological temperatures ($T \approx 300\,\text{K}$), activation energies lie in the range $E_a \approx 50\text{ to }80\,\text{kJ/mol}$, yielding:
 
-$$Q_{10} \approx 2.0 \text{ to } 3.0$$
+$$Q_{10} \approx \exp\left(\frac{10 \times 60,000}{8.314 \times 300 \times 310}\right) \approx e^{0.78} \approx 2.2 \quad (\text{often } Q_{10} \approx 2.0\text{–}3.0)$$
 
 That is, ordinary cellular reactions—including the eukaryotic cell division cycle—speed up <strong>two- to three-fold</strong> for every $10^\circ\text{C}$ increase in temperature. If a circadian clock were a simple chain of Arrhenius reactions with $Q_{10} = 2.5$, a fruit fly, plant, or cyanobacterium whose clock ran with a 24-hour period at $20^\circ\text{C}$ would see its period shrink to $24 / 2.5 = 9.6\text{ hours}$ on a warm $30^\circ\text{C}$ afternoon! Even in homeothermic mammals, peripheral tissue temperatures and febrile states fluctuate by several degrees, which would desynchronize cellular clocks across the body.
 
-In 1954, <strong>Colin Pittendrigh</strong> demonstrated in *Drosophila pseudoobscura* that the eclosion clock maintains virtually the same 24-hour period across $16^\circ\text{C}$, $21^\circ\text{C}$, and $26^\circ\text{C}$. Across all circadian organisms, the period $\tau$ exhibits <strong>Temperature Compensation</strong>:
+In 1954, <strong>Colin Pittendrigh</strong> reported relative stability of the *Drosophila pseudoobscura* eclosion rhythm across $16^\circ\text{C}$, $21^\circ\text{C}$, and $26^\circ\text{C}$. Many studied circadian oscillators exhibit some degree of <strong>temperature compensation</strong>:
 
 $$Q_{10}^{(\tau)} = \frac{\tau(T)}{\tau(T + 10^\circ\text{C})} \approx 0.95 \text{ to } 1.05 \quad (\approx 1.0)$$
 
@@ -314,7 +318,7 @@ If every reaction in the oscillator had $C_i^\tau < 0$ (meaning speeding up any 
 
 However, in a feedback oscillator with competing branches, certain reactions—such as stabilizing phosphorylation of PER2 at the FASP site, dephosphorylation, or nuclear export—possess <strong>positive period control coefficients ($C_j^\tau > 0$)</strong>: accelerating those reactions *lengthens* the oscillation period! Temperature compensation ($d\ln \tau / dT \approx 0$, or $Q_{10} \approx 1.0$) is achieved when evolution tunes the activation energies $E_{a,i}$ so that period-shortening reactions ($C_i^\tau < 0$) and period-lengthening reactions ($C_j^\tau > 0$) cancel out in <strong>Antagonistic Balance</strong>:
 
-$$\sum_{i=1}^{N} C_i^{\tau} E_{a,i} = 0$$
+$$\sum_{i=1}^{N} C_i^{\tau} E_{a,i} = \sum_{i \in \text{period-shortening processes}} |C_i^{\tau}| (-E_{a,i}) + \sum_{j \in \text{period-lengthening processes}} C_j^{\tau} E_{a,j} \approx 0$$
 
 This equation also explains why single point mutations in clock genes (such as $per^S$, $per^L$, or *tau* mutant CK1$\varepsilon$) often simultaneously alter the period $\tau$ *and* impair temperature compensation: changing a single rate constant shifts the control coefficients $C_i^\tau$ away from the balanced hyperplane $\sum C_i^\tau E_{a,i} = 0$.
 
@@ -330,17 +334,17 @@ Remarkably, nature did not rely solely on network-wide antagonistic balance; it 
 
 ---
 
-## 6. Master Pacemaker Synchronization in the SCN, Melanopsin Photoentrainment, and Chronomedicine
+## 6. Light, the suprachiasmatic nucleus, and chronomedicine
 
 ### 6.1 Melanopsin ipRGCs (480 nm Blue Light) and the Phase Response Curve (PRC)
 
-Because the human endogenous free-running period averages $\tau \approx 24.18\,\text{h}$, our internal clock would drift later by $\sim 11\text{ minutes}$ every day without daily resetting. Synchronization (<strong>photoentrainment</strong>) to Earth's exact $24.00\text{-hour}$ rotation is mediated by a specialized non-visual photoreceptor system in the retina discovered between 1998 and 2002 by Ignacio Provencio, Satchidananda Panda, Samer Hattar, and Russell Foster.
+A widely cited forced-desynchrony study estimated an average intrinsic human circadian period near $24.18\,\text{h}$ under its controlled conditions; individual estimates and methods vary ([Czeisler et al., *Science*, 1999](https://pubmed.ncbi.nlm.nih.gov/10381883/)). A period slightly longer than 24 hours would drift later without daily resetting. Synchronization (<strong>photoentrainment</strong>) to Earth's exact $24.00\text{-hour}$ rotation is mediated by a specialized non-visual photoreceptor system in the retina discovered between 1998 and 2002 by Ignacio Provencio, Satchidananda Panda, Samer Hattar, and Russell Foster.
 
 Even in mice or blind patients lacking functional rod and cone photoreceptors, circadian photoentrainment remains intact as long as the eyes are present. This is because $\sim 1\text{–}2\%$ of retinal ganglion cells express the photopigment <strong>Melanopsin (OPN4)</strong>, rendering them <strong>intrinsically photosensitive Retinal Ganglion Cells (ipRGCs)</strong> with a peak spectral sensitivity in the <strong>blue light range ($\lambda_{\text{max}} \approx 480\,\text{nm}$)</strong>.
 
 When $480\,\text{nm}$ blue light strikes melanopsin, ipRGCs fire action potentials along the monosynaptic <strong>Retinohypothalamic Tract (RHT)</strong> directly to the <strong>Suprachiasmatic Nucleus (SCN)</strong> of the hypothalamus, releasing <strong>glutamate</strong> and <strong>PACAP</strong> (pituitary adenylate cyclase-activating polypeptide). In SCN neurons, $\text{Ca}^{2+}$ influx and cAMP signaling activate CaMKII, PKA, and MAPK/ERK cascades that phosphorylate the transcription factor <strong>CREB</strong> at Ser133. Phospho-CREB binds to <strong>CRE (cAMP Response Elements)</strong> in the promoters of <strong>`Per1` and `Per2`</strong>, triggering an acute burst of *Per1/2* transcription within 15 to 30 minutes.
 
-This acute light-induced *Per* surge explains the universal shape of the circadian <strong>Phase Response Curve (PRC)</strong>:
+Light-induced changes in clock-gene expression contribute to phase resetting. In many mammalian systems, the PRC commonly shows patterns such as:
 - <strong>Subjective Day (Dead Zone)</strong>: Endogenous *Per* transcription is already high; a light pulse causes minimal additional effect and negligible phase shift.
 - <strong>Early Subjective Night (Phase Delay)</strong>: Endogenous *Per* mRNA is normally falling; light-induced *Per1/2* transcription pushes levels back up, delaying the descent and <strong>shifting the clock backward</strong> (staying up later, waking up later—the exact mechanism by which late-night smartphone and LED screens emitting $480\,\text{nm}$ blue light induce circadian delay).
 - <strong>Late Subjective Night / Early Dawn (Phase Advance)</strong>: Endogenous *Per* mRNA is at its trough and about to rise; morning light prematurely boosts *Per1/2* transcription, <strong>advancing the clock forward</strong> to lock the $24.18\,\text{h}$ human pacemaker onto the $24.00\,\text{h}$ solar day.
@@ -353,21 +357,19 @@ To create a rock-solid reference clock, the mammalian <strong>Suprachiasmatic Nu
 
 This hierarchical architecture explains the misery of <strong>Jet Lag (Circadian Desynchrony)</strong>. When you fly across eight time zones, the ventral SCN receives direct RHT light input and begins shifting its phase, but strong intercellular AVP/VIP coupling creates network inertia that limits the SCN's phase shift to roughly <strong>1 to 1.5 hours per day</strong> (as Hitoshi Okamura and colleagues showed, blocking V1a/V1b vasopressin receptors in the SCN eliminates this interneuronal resistance and virtually abolishes jet lag in mice!). Worse still, <strong>peripheral clocks</strong> in the liver, pancreas, gut, and heart do not receive direct light input; they are entrained by body temperature rhythms, autonomic innervation, glucocorticoid surges, and <strong>feeding-fasting cycles</strong>. For a week after transmeridian travel, the brain's SCN, the liver's metabolic clock, and the gut's digestive clock oscillate out of phase with one another—a state of <strong>internal desynchronization</strong> that impairs cognition, metabolism, and immunity.
 
-### 6.3 Chronomedicine and Cancer Chronotherapy: Why the Time of Infusion Saves Lives
+### 6.3 Chronomedicine: what studies of treatment timing can and cannot show
 
-Because the core TTFL regulates up to 40% of the mammalian transcriptome—including cytochrome P450 drug-metabolizing enzymes, efflux transporters, DNA excision repair factors (such as <strong>XPA</strong>), cell-cycle checkpoints (<strong>WEE1</strong>, <strong>p21</strong>), and immune trafficking—the efficacy and toxicity of medical treatments depend profoundly on the <strong>biological time of administration (Chronomedicine / Chronotherapy)</strong>:
+Circadian regulation affects some drug-metabolizing enzymes, DNA-repair pathways, cell-cycle processes, and immune functions. This has motivated chronomedicine research into whether the <strong>time of administration</strong> can alter a treatment’s efficacy or toxicity; effects depend on the drug, disease, and study design:
 
-1. <strong>Cardiovascular and Metabolic Pharmacology</strong>: Over half of the World Health Organization's top 100 best-selling drugs target proteins whose expression oscillates circadianly (*Zhang et al., PNAS, 2014*). For instance, hepatic cholesterol biosynthesis is gated by CLOCK:BMAL1 regulation of <strong>HMG-CoA reductase</strong>, which peaks during the night in humans; consequently, short-half-life statins (such as simvastatin) lower LDL cholesterol significantly more effectively when taken at bedtime rather than in the morning.
-2. <strong>Cytotoxic Chemotherapy (Francis Lévi's Chronomodulated Infusions)</strong>: In colorectal cancer, <strong>Francis Lévi</strong> and colleagues demonstrated that delivering <strong>5-fluorouracil (5-FU)</strong> and <strong>oxaliplatin</strong> via chronomodulated pumps—peaking 5-FU at 4:00 AM (when dihydropyrimidine dehydrogenase catabolism is highest and bone marrow/mucosal DNA synthesis is lowest) and oxaliplatin at 4:00 PM—dramatically reduces severe mucositis and peripheral neuropathy while improving objective tumor response rates compared to constant-rate infusion.
-3. <strong>Cancer Immunotherapy (Immune Checkpoint Inhibitors)</strong>: Perhaps the most striking clinical breakthrough in modern chronomedicine involves <strong>anti-PD-1 / anti-PD-L1 immune checkpoint inhibitors</strong> (pembrolizumab, nivolumab, ipilimumab). Dendritic cell migration to lymph nodes, antigen presentation, and $\text{CD8}^+$ cytotoxic T-cell infiltration into tumors are all governed by intrinsic leukocyte circadian clocks, peaking in humans during the <strong>morning and early afternoon</strong>. In landmark clinical studies of advanced melanoma, non-small-cell lung cancer, and renal cell carcinoma (*Qian et al., The Lancet Oncology, 2021*, and subsequent randomized trials), patients who received their immunotherapy infusions predominantly in the <strong>morning / early afternoon</strong> achieved <strong>nearly double the progression-free and overall survival</strong> compared to patients infused in the late afternoon! Without altering a single molecule of the drug or adding a cent to treatment cost, aligning clinical medicine with the molecular phase of the circadian clock is transforming human survival.
+1. <strong>Cardiovascular pharmacology</strong>: Cholesterol synthesis has daily variation. Short-acting statins such as simvastatin are commonly prescribed for evening use, while dosing instructions differ among medicines and patients ([DailyMed prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=751b79c6-bba8-4d29-b69c-a2ac6453fec8)). This example does not imply that all medicines work better at night; patients should follow their prescription.
+2. <strong>Chronomodulated chemotherapy</strong>: Studies have tested timed 5-fluorouracil and oxaliplatin infusions for colorectal cancer. Results across randomized trials have not been uniform, so reduced toxicity or improved response should not be presented as a guaranteed outcome ([meta-analysis of five randomized trials](https://pubmed.ncbi.nlm.nih.gov/19936767/); [later systematic review](https://pubmed.ncbi.nlm.nih.gov/26892158/)).
+3. <strong>Immune checkpoint inhibitors</strong>: Circadian rhythms can influence immune-cell activity, which motivates research on treatment timing. Qian et al. reported an association between later infusion timing and shorter overall survival in a single-center observational study of patients with advanced melanoma; the study did not establish causation or demonstrate a general effect across cancer types. A single-center, randomized phase III trial in 210 patients with advanced non-small-cell lung cancer reported longer progression-free survival when the first four cycles of chemoimmunotherapy were given earlier in the day ([Huang et al., *Nature Medicine*, 2026](https://pubmed.ncbi.nlm.nih.gov/41629425/)). This finding concerns one combination regimen and population; it does not establish a general timing rule for immunotherapy alone or other cancers. Independent replication is needed. Patients should follow their oncology team's treatment plan.
 
 ---
 
-## 7. Conclusion: Four Billion Years of Planetary Rotation Encoded in Macromolecules
+## 7. Conclusion: molecular clocks in environmental context
 
-From Jean-Jacques d'Ortous de Mairan's dark wine cellar in 1729 to the crystal structures of CLOCK:BMAL1, PER:CRY:CK1$\delta/\varepsilon$, and the cyanobacterial KaiABC hexamer, the study of circadian rhythms reveals one of evolution's most profound engineering triumphs.
-
-To survive on a planet rotating every 24 hours under blazing sunlight and freezing darkness, life could not afford to merely react to dawn after the sun had already risen; it had to <strong>anticipate</strong> the coming day hours in advance. Across billions of years, evolution sculpted nonlinear feedback loops with precisely calibrated multi-hour phase delays, stoichiometric molecular titration, metamorphic protein fold-switching, and temperature-compensated catalytic pockets ($Q_{10} \approx 1.0$) that defy the thermal chaos of the Arrhenius equation. Every cell in our body carries within it a living molecular pendulum—an unbroken four-billion-year memory of Earth's rotation.
+From de Mairan’s observations to studies of CLOCK:BMAL1, PER:CRY:CK1δ/ε, and the cyanobacterial KaiABC system, chronobiology shows how molecular networks can generate rhythms and respond to environmental signals. The TTFL and KaiABC systems illustrate distinct oscillator architectures. Their operation varies with species, tissue, and conditions; model results and laboratory findings should not be mistaken for one universal mechanism or direct clinical guidance.
 
 ---
 
@@ -383,11 +385,13 @@ To survive on a planet rotating every 24 hours under blazing sunlight and freezi
 8. Goldbeter, A. (1995). A model for circadian oscillations in the *Drosophila* period protein (PER). *Proceedings of the Royal Society of London B*, 261(1362), 319–324.
 9. Ishiura, M., Kutsuna, S., Aoki, S., Iwasaki, H., Andersson, C. R., Tanabe, A., Golden, S. S., Johnson, C. H., & Kondo, T. (1998). Expression of a gene cluster *kaiABC* as a circadian feedback process in cyanobacteria. *Science*, 281(5382), 1519–1523.
 10. Toh, K. L., Jones, C. R., He, Y., Eide, E. J., Hinz, W. A., Virshup, D. M., Ptáček, L. J., & Fu, Y.-H. (2001). An h*Per2* phosphorylation site mutation in familial advanced sleep phase syndrome. *Science*, 291(5506), 1040–1043.
-11. Nakajima, M., Imai, K., Ito, H., Nishiwaki, T., Murayama, Y., Iwasaki, H., Oyama, T., & Kondo, T. (2005). Reconstitution of circadian oscillation of cyanobacterial KaiC phosphorylation in vitro. *Science*, 308(5720), 414–415.
-12. Terauchi, K., Kitayama, Y., Nishiwaki, T., Miwa, K., Murayama, Y., Oyama, T., & Kondo, T. (2007). ATPase activity of KaiC determines the basic timing for circadian clock of cyanobacteria. *PNAS*, 104(41), 16377–16381.
-13. Isojima, Y., Nakajima, M., Ukai, H., Fujishima, H., Yamada, R. G., Masumoto, K. H., ... & Ueda, H. R. (2009). CKI$\varepsilon/\delta$-dependent phosphorylation is a temperature-insensitive, period-determining process in the mammalian circadian clock. *PNAS*, 106(37), 15744–15749.
+11. Nakajima, M., Imai, K., Ito, H., Nishiwaki, T., Murayama, Y., Iwasaki, H., Oyama, T., & Kondo, T. (2005). Reconstitution of circadian oscillation of cyanobacterial KaiC phosphorylation in vitro. *Science*, 308(5720), 414–415. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15831759/).
+12. Terauchi, K., Kitayama, Y., Nishiwaki, T., Miwa, K., Murayama, Y., Oyama, T., & Kondo, T. (2007). ATPase activity of KaiC determines the basic timing for circadian clock of cyanobacteria. *PNAS*, 104(41), 16377–16381. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2042214/).
+13. Isojima, Y., Nakajima, M., Ukai, H., Fujishima, H., Yamada, R. G., Masumoto, K. H., ... & Ueda, H. R. (2009). CKI$\varepsilon/\delta$-dependent phosphorylation is a temperature-insensitive, period-determining process in the mammalian circadian clock. *PNAS*, 106(37), 15744–15749. [Full text](https://sys-pharm.m.u-tokyo.ac.jp/pdf/Isojima_2009.pdf).
 14. Kim, J. K., & Forger, D. B. (2012). A mechanism for robust circadian timekeeping via stoichiometric balance. *Molecular Systems Biology*, 8(1), 630.
 15. Abe, J., Hiyama, T. B., Mukaiyama, A., Son, S., Mori, T., Saito, S., ... & Akiyama, S. (2015). Atomic-scale origins of slowness in the cyanobacterial circadian clock. *Science*, 349(6245), 312–316.
 16. Chang, Y. G., Cohen, S. E., Phong, C., Myers, W. K., Kim, Y. I., Tseng, R., ... & LiWang, A. (2015). A protein fold switch joins the circadian oscillator to clock output in cyanobacteria. *Science*, 349(6245), 324–328.
 17. Shinohara, Y., Koyama, Y. M., Ukai-Tadenuma, M., Hirokawa, T., Kikuchi, M., Yamada, R. G., ... & Ueda, H. R. (2017). Temperature-sensitive substrate and product binding underlie temperature-compensated phosphorylation in the clock. *Molecular Cell*, 67(5), 783–798.
-18. Qian, D. C., Kleber, T., Brammer, B., Xu, K. M., Switchenko, J. M., Janopaul-Naylor, J. R., ... & Buchwald, Z. S. (2021). Effect of immunotherapy time-of-day infusion on overall survival among patients with advanced melanoma in the USA (MEMOIR): a propensity score-matched analysis of a single-centre, longitudinal study. *The Lancet Oncology*, 22(12), 1777–1786.
+18. Czeisler, C. A. et al. (1999). Stability, precision, and near-24-hour period of the human circadian pacemaker. *Science*, 284(5423), 2177–2181. [PubMed](https://pubmed.ncbi.nlm.nih.gov/10381883/).
+19. Qian, D. C., Kleber, T., Brammer, B., Xu, K. M., Switchenko, J. M., Janopaul-Naylor, J. R., ... & Buchwald, Z. S. (2021). Effect of immunotherapy time-of-day infusion on overall survival among patients with advanced melanoma in the USA (MEMOIR): a propensity score-matched analysis of a single-centre, longitudinal study. *The Lancet Oncology*, 22(12), 1777–1786. [PubMed](https://pubmed.ncbi.nlm.nih.gov/34780711/).
+20. Huang, Z. et al. (2026). Time-of-day immunochemotherapy in non-small cell lung cancer: a randomized phase 3 trial. *Nature Medicine*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41629425/).

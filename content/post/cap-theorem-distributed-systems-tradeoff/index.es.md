@@ -27,7 +27,7 @@ El teorema CAP fue propuesto en la conferencia ACM PODC (Principles of Distribut
 
 El trasfondo detrás de la propuesta de Brewer fue la adopción explosiva de Internet desde fines de la década de 1990. En ese momento, los arquitectos intentaban mantener las **propiedades [ACID](https://kenji.blog/es/p/rdbms-transaction-acid-isolation-level-lock/)** (Atomicidad, Consistencia, Aislamiento, Durabilidad) de las bases de datos relacionales tradicionales ([RDBMS](https://kenji.blog/es/p/rdbms-transaction-acid-isolation-level-lock/)) de un solo nodo en entornos distribuidos. Sin embargo, en entornos donde los nodos están distribuidos geográficamente y los retrasos o fallas en la red ocurren de forma rutinaria, se hizo evidente que era casi imposible escalar un sistema manteniendo perfectamente las propiedades ACID.
 
-El teorema CAP apoyó teóricamente la realidad de que "no se puede tener todo perfectamente" en los sistemas distribuidos y se convirtió en una guía importante que obliga a los diseñadores de sistemas a realizar **compromisos** (trade-offs, sacrificar algo para ganar algo).
+El teorema CAP respaldó teóricamente la realidad de que "no se puede tener todo perfectamente" en los sistemas distribuidos y se convirtió en una guía importante que obliga a los diseñadores de sistemas a realizar **compromisos** (trade-offs, sacrificar algo para ganar algo).
 
 ## 2. Definición estricta de los 3 elementos del CAP
 
@@ -195,13 +195,13 @@ sequenceDiagram
     NodeB-->>Client: V=0 ("Devuelve datos antiguos = Consistencia sacrificada")
     
     Note over NodeA, NodeB: "Recuperación de la red (Partition Resolved)"
-    NodeA->>NodeB: Hinted Handoff enviados / Anti-entropy
+    NodeA->>NodeB: Enviar Hinted Handoff / Anti-entropy
     Note over NodeB: "Los datos se sincronizan a V=1"
 ```
 
 Supongamos que ocurre una partición de red y el Node A y el Node B no pueden comunicarse. Si un cliente escribe en el Node A en este estado, el Node A (dependiendo de la configuración del nivel de consistencia) escribirá los datos solo en su disco local y devolverá inmediatamente un "éxito de escritura" al cliente (alta disponibilidad). La replicación al Node B falla, pero el Node A memoriza temporalmente este hecho (Hinted Handoff).
 
-Inmediatamente después de esto, si otro cliente lee datos del Node B, debido a que el Node B aún no ha recibido la actualización más reciente realizada en el Node A, devuelve con calma los datos antiguos que tiene. Esta es una situación donde se **sacrifica la consistencia**.
+Inmediatamente después de esto, si otro cliente lee datos del Node B, debido a que el Node B aún no ha recibido la actualización más reciente realizada en el Node A, devuelve los datos antiguos que conserva. Esta es una situación donde se **sacrifica la consistencia**.
 
 Sin embargo, cuando la red se recupera, el Node A envía los datos de actualización memorizados al Node B, y los datos se sincronizan en segundo plano. Esto se llama **Consistencia Eventual (Eventual Consistency)**.
 
@@ -218,7 +218,7 @@ Cuando las mismas claves se actualizan en diferentes nodos simultáneamente, ya 
 1.  **LWW (Last Write Wins: Última escritura gana):**
     Cada solicitud de actualización se sella con una marca de tiempo por el cliente o nodo. En caso de conflicto, simplemente **la actualización con la marca de tiempo más nueva se toma como correcta, y la actualización antigua se descarta (se sobrescribe)**. A menudo se utiliza de forma predeterminada en [Cassandra](https://kenji.blog/es/p/nosql-database-selection-kvs-document-graph-wide-column/) y otros.
     *Ventaja*: El sistema puede resolver automáticamente los conflictos y la implementación es sencilla.
-    *Desventaja*: Existe el riesgo de sobrescritura de datos no intencionada debido a desviaciones de los relojes entre clientes (Clock Skew), y se debe aceptar que una actualización puede perderse (perderse) por completo.
+    *Desventaja*: Existe el riesgo de sobrescritura de datos no intencionada debido a desviaciones de los relojes entre clientes (Clock Skew), y se debe aceptar que una de las actualizaciones puede perderse por completo.
 
 2.  **Relojes Vectoriales (Vector Clocks):**
     El historial de actualizaciones (información de la versión) en cada nodo se mantiene en un formato de lista, y la causalidad (Causality) de las actualizaciones se rastrea estrictamente. Si el sistema detecta un conflicto que no puede resolverse automáticamente (actualizaciones realizadas exactamente al mismo tiempo, sin relación causal), el sistema no sobrescribe arbitrariamente los datos y guarda **las múltiples versiones conflictivas (Siblings) tal como están**. Luego, la próxima vez que un cliente lee los datos, devuelve todas esas versiones múltiples y **delega la resolución de conflictos (fusión) a la lógica del lado de la aplicación (o al usuario humano)**. Es una técnica poderosa adoptada en Amazon Dynamo.
@@ -258,7 +258,7 @@ def update_shopping_cart(user_id, new_item, database):
                 resolved_cart.append(new_item)
             
             # 4. Escribe en la base de datos adjuntando el contexto de la versión (Optimistic Locking)
-            # En el lado de la BD, se verifica si el context provisto coincide con el último context de la BD
+            # En el lado de la BD, se verifica si el contexto proporcionado coincide con el contexto más reciente de la base de datos
             success = database.write(user_id, resolved_cart, version_context)
             
             if success:
@@ -369,4 +369,4 @@ Arquitectos e ingenieros de software no deben seleccionar una base de datos simp
 
 Si se trata de una transacción financiera, definitivamente debes seleccionar un sistema CP (o [RDBMS](https://kenji.blog/es/p/rdbms-transaction-acid-isolation-level-lock/)) para garantizar una fuerte consistencia. Por otro lado, si se trata de un servicio SNS global, podrías optar por un sistema AP y perseguir una alta disponibilidad y baja latencia las 24 horas del día, los 365 días del año, incluso aceptando la consistencia eventual.
 
-Y en muchos casos, no puede depender únicamente de las características de la infraestructura o de los productos de bases de datos. Asumiendo que la base de datos actuará como un sistema AP, **"la capacidad de diseño a prueba de fallos (fail-safe)"** para cubrir con éxito las deficiencias de la infraestructura y las inconsistencias de datos a través de patrones de implementación en el lado de la aplicación (procesamiento de reintento, garantizar la idempotencia, transacciones compensatorias (Saga Pattern, etc.), lógicas de resolución de conflictos) es la clave principal para construir un sistema distribuido robusto y moderno.
+Y en muchos casos, no puede depender únicamente de las características de la infraestructura o de los productos de bases de datos. Asumiendo que la base de datos actuará como un sistema AP, **"la capacidad para diseñar sistemas a prueba de fallos (fail-safe)"** para cubrir con éxito las deficiencias de la infraestructura y las inconsistencias de datos a través de patrones de implementación en el lado de la aplicación (procesamiento de reintento, garantizar la idempotencia, transacciones compensatorias (Saga Pattern, etc.), lógicas de resolución de conflictos) es la clave principal para construir un sistema distribuido robusto y moderno.

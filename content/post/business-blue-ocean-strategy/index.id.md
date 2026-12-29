@@ -47,11 +47,11 @@ Dalam teori strategi konvensional, diyakini ada hubungan tarik-ulur antara "dife
 
 Namun, inovasi nilai mematahkan pemikiran umum ini. Tujuannya adalah untuk mencapai "peningkatan nilai (diferensiasi)" bagi pembeli dan "pengurangan biaya" bagi perusahaan secara **bersamaan**.
 
-Inovasi nilai tidak identik dengan inovasi teknologi. Tanpa menggunakan teknologi tercanggih sekalipun, hanya dengan meninjau kombinasi teknologi yang ada atau cara penyediaan layanan, sangat mungkin untuk menciptakan nilai yang melompat jauh bagi pelanggan. Dengan menambah elemen yang meningkatkan nilai bagi pembeli, serta mengurangi dan menghilangkan elemen yang tidak perlu, perusahaan dapat menggambarkan kurva nilai yang belum pernah ada sebelumnya.
+Inovasi nilai tidak identik dengan inovasi teknologi. Tanpa menggunakan teknologi tercanggih sekalipun, hanya dengan meninjau kombinasi teknologi yang ada atau cara penyediaan layanan, sangat mungkin untuk menciptakan nilai yang jauh lebih besar bagi pelanggan. Dengan menambah elemen yang meningkatkan nilai bagi pembeli, serta mengurangi dan menghilangkan elemen yang tidak perlu, perusahaan dapat menggambarkan kurva nilai yang belum pernah ada sebelumnya.
 
 ## 4. Kerangka Kerja Formulasi Strategi: Matriks Aksi (Skema ERRC)
 
-Alat konkret untuk mewujudkan inovasi nilai dan mendobrak tarik-ulur antara nilai dan biaya adalah "Kerangka Kerja 4 Langkah (Skema ERRC / ERRC Grid)". Kerangka kerja ini mengajukan empat pertanyaan berikut terhadap faktor-faktor persaingan yang telah menjadi hal yang umum dalam industri:
+Alat konkret untuk mewujudkan inovasi nilai dan mendobrak tarik-ulur antara nilai dan biaya adalah "Kerangka Kerja Empat Tindakan (ERRC Grid)". Kerangka kerja ini mengajukan empat pertanyaan berikut terhadap faktor-faktor persaingan yang telah menjadi hal yang umum dalam industri:
 
 1.  **Eliminate (Hapus)**: Dari elemen-elemen yang sudah menjadi standar industri, mana yang harus dihapus? (Kunci pengurangan biaya)
 2.  **Reduce (Kurangi)**: Elemen mana yang harus dikurangi secara drastis dibandingkan dengan standar industri? (Kunci pengurangan biaya)
@@ -108,7 +108,7 @@ Tukang cukur konvensional umumnya menyediakan layanan selain memotong rambut, se
 *   **Tingkatkan**: Kemudahan akses seperti di dalam stasiun, dan kebersihan (menyedot sisa rambut dengan pembersih udara "Air Washer").
 *   **Ciptakan**: Penetapan harga yang jelas dan terjangkau sebesar 1.000 yen (saat itu), dan pembayaran di muka menggunakan mesin tiket.
 
-Dengan merespons kebutuhan terpendam dari "pelaku bisnis yang tidak memiliki waktu" atau pelanggan yang merasa "potong rambut saja sudah cukup", serta berfokus hanya pada pemotongan rambut, mereka berhasil mencapai tingkat pergantian pelanggan (turnover) yang tinggi.
+Dengan merespons kebutuhan terpendam dari "pelaku bisnis yang tidak memiliki waktu" atau pelanggan yang merasa "potong rambut saja sudah cukup", serta berfokus hanya pada pemotongan rambut, mereka dapat melayani lebih banyak pelanggan dalam waktu singkat.
 
 ## 6. 6 Jalur (Paths) untuk Menjelajahi Blue Ocean secara Sistematis
 

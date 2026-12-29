@@ -1,5 +1,5 @@
 ---
-title: "What are Elements: The Ultimate Building Blocks of the Universe"
+title: "What Are Elements? The Building Blocks of the Universe"
 description: "From hydrogen to superheavy elements. The secrets of matter revealed by Mendeleev's periodic table."
 slug: chemical-elements-periodic-table
 date: 2026-10-02T02:40:00+09:00
@@ -8,7 +8,7 @@ tags: ["science", "chemistry", "elements", "physics"]
 image: eyecatch.jpg
 ---
 
-# What are Elements: The Ultimate Building Blocks of the Universe
+# What Are Elements? The Building Blocks of the Universe
 
 The universe is full of astonishing diversity. Blazing stars, cold ice planets, microscopic bacteria, and you yourself reading this article right now. All these seemingly completely different things are made of just one common foundation. That is "elements".
 
@@ -35,7 +35,7 @@ graph TD
 
 ## 2. Stars: The Giant Alchemical Furnaces of the Universe
 
-While the early universe contained only light elements, all the heavy elements that form the rich world we know today were created inside stars. When Carl Sagan said, 'We are made of star-stuff,' it was not merely a poetic expression, but a strict scientific fact.
+While the early universe contained only light elements, all the heavy elements that form the rich world we know today were created inside stars. When Carl Sagan said, 'We are made of star-stuff,' it was more than a poetic expression; it was a scientific fact.
 
 ### Nuclear Fusion Inside Stars
 

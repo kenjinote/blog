@@ -18,29 +18,39 @@ draft: false
 
 책임을 오직 고립된 개인의 고의나 과실로만 환원한다면, 거대한 구조적 악은 조직 분업의 틈새로 증발해 버립니다. 반대로 "기업 자체가 도덕적으로 유죄다"라고 주장하면, 회의론자들은 정관, 이사회 결의, 알고리즘으로 이루어진 추상적 법적 허구물이 어떻게 심적 상태나 도덕적 행위성(moral agency)을 가질 수 있는지 반문합니다.
 
+이 질문은 18세기 영국의 에드워드 설로 남작이 던진 유명한 말, “저주받을 영혼도 없고 걷어차일 육체도 없는 기업에 양심이 있으리라 기대했는가?”로 요약됩니다. 그렇다면 누구도 혼자 결정하지 않은 조직적 피해에 대해 조직을 자율적 행위자로 도덕적·법적으로 책임 물을 수 있을까요?
+
 본고에서는 사회존재론(Social Ontology), 행위철학, 사회선택이론(Social Choice Theory)의 교차점에서 집단 행위성(Collective Agency)과 기업의 도덕적 책임(Corporate Moral Responsibility)을 지탱하는 5대 핵심 이론적 기둥을 체계적으로 해부합니다.
 
 ---
 
-## 제1장: 방법론적 개인주의와 비환원주의적 기업 실재론의 대결
+## 제1장: 방법론적 개인주의와 집단적 도덕 행위성
 
-집단이 어떻게 행동하는지 묻기 전에, 우리는 근본적인 형이상학적 질문과 마주해야 합니다. 집단은 과연 실재하는 행위 주체인가?
+조직에 책임을 묻기 전에 먼저 존재론적 질문을 살펴봐야 합니다. 집단도 믿음, 욕구, 의도 또는 행위자성을 가질 수 있을까요?
 
-### 1.1 방법론적 개인주의와 제거주의(Eliminativism)
-막스 베버(Max Weber), 프리드리히 하이에크(Friedrich Hayek)부터 분석윤리학자 H.D. 루이스(H.D. Lewis)와 마누엘 벨라스케스(Manuel Velasquez)에 이르기까지, <strong>방법론적 개인주의(Methodological Individualism)</strong>는 오직 생물학적 인간 개인만이 의식, 양심, 자유의지를 가진다고 주장합니다. 벨라스케스에 따르면 "어느 기업이 소비자를 기만하려 의도했다"는 말은 수사적 은유나 약어에 불과하며, 그 실제 의미는 "기업 내부의 특정 임원이나 직원이 기만하려 했다"는 것으로 남김없이 환원됩니다. 주관적 체험(qualia)이 없는 조직에 도덕적 책임을 묻는 것은 길버트 라일(Gilbert Ryle)이 말한 <strong>범주 오류(Category Mistake)</strong>를 범하는 것이며, 무고한 구성원에게 연좌제를 적용하는 부정의로 이어진다는 것입니다.
+### 1.1 방법론적 개인주의와 제거주의
 
-### 1.2 비환원주의적 집단 행위성 실재론
-이에 맞서 피터 프렌치(Peter French), 마거릿 길버트(Margaret Gilbert), 크리스티안 리스트(Christian List), 필립 페팃(Philip Pettit) 등은 <strong>비환원주의적 집단 행위성 실재론(Non-Reductive Realism about Group Agency)</strong>을 발전시켰습니다. 리스트와 페팃은 『집단 행위성』(*Group Agency*, 2011)에서 어떤 시스템이 '행위자(agent)'가 되기 위해 생물학적 두뇌나 현상적 의식이 필요한 것이 아니라, 다음 세 가지 <strong>기능주의적(Functionalist)</strong> 최소 조건을 충족하는지가 핵심이라고 논증합니다.
-1. <strong>표상적 상태(Representational states)</strong>: 환경의 사실에 대해 믿음이나 판단을 형성하는 능력.
-2. <strong>동기적 상태(Motivational states)</strong>: 목표, 선호, 가치를 설정하는 능력.
-3. <strong>합리적 개입 능력(Capacity to intervene)</strong>: 위 믿음과 목표에 따라 합리성 규범을 준수하며 세계에 개입해 행위하는 능력.
+방법론적 개인주의는 사회 현상을 궁극적으로 개인의 믿음, 욕구, 행동과 그 상호작용으로 설명합니다. 막스 베버는 이해사회학의 관점에서 국가, 협동조합, 기업을 개인 행위가 조직된 형태로 다루며, 엄격한 주관적 의미에서 행위하는 주체는 개인뿐이라고 보았습니다. 프리드리히 하이에크와 칼 포퍼도 집단에 구성원과 독립된 정신을 부여하는 전체론적 설명을 비판했습니다.
 
-| 비교 차원 | 방법론적 개인주의 / 제거주의 (Weber, Velasquez) | 비환원주의적 기업 실재론 / 기능주의 (French, List & Pettit) |
+H. D. 루이스는 이 입장을 집단 책임에 적용했습니다. 도덕적 죄책은 기본적으로 개인에게 있으며, 자신이 하지 않았고 통제할 수도 없었던 일에 사람을 책임지우는 것은 야만으로의 퇴행이라는 주장입니다. 기업윤리학자 마누엘 벨라스케스도 이와 가까운 환원주의적 입장을 취했습니다. 이 관점에서는 “A 기업이 강을 오염시켰다”는 말을 구체적인 개인들의 행위로 모두 환원해야 하며, 그 뒤에는 기업 고유의 도덕적 책임이 남지 않습니다. 핵심은 기업에 생물학적 의식이나 주관적 경험이 있는지가 아니라, 조직의 절차가 책임을 물을 수 있는 독자적 행위성을 형성하는지입니다.
+
+### 1.2 개인주의적 환원의 한계
+
+제도화된 조직에는 개인의 의도만으로 설명하기 어려운 세 가지 현상이 있습니다.
+
+1. <strong>구성원이 바뀌어도 유지되는 정체성</strong>: 기업, 국가, 대학은 임직원이 모두 바뀌어도 같은 제도적 행위자로 남습니다. 과거 계약과 의무를 이어받고, 이전의 손해에 대한 배상이나 사과 의무를 질 수 있습니다.
+2. <strong>절차에서 생겨나는 결정</strong>: 다수결, 내부 규정, 자동 승인 절차는 어느 한 개인의 심리 상태와 일치하지 않을 수 있는 조직 결정을 만듭니다. 담론적 딜레마는 집단의 판단이 개인 다수의 결론과 달라질 수 있음을 보여 줍니다.
+3. <strong>책임의 증발</strong>: 전통적인 개인 책임에서는 인과적 기여나 행위(*actus reus*)와 지식·의도·과실(*mens rea*)이 보통 한 사람에게 함께 있어야 합니다. 복잡한 조직에서는 행동한 사람은 시스템 위험을 몰랐고, 위험을 안 사람은 통제 권한이 없는 상황이 생깁니다. 개인 책임만 인정하면 큰 피해가 발생해도 책임자가 없다는 결론에 이를 수 있습니다.
+
+| 비교 차원 | 방법론적 개인주의 / 환원주의 (Weber, Lewis, Velasquez) | 집단적 도덕 행위성 / 비환원주의적 실재론 (French, Gilbert, List & Pettit) |
 | :--- | :--- | :--- |
-| <strong>집단의 존재론적 지위</strong> | 법적 허구(legal fiction), 수사적 은유, 개인 행위의 단순 합 | 개인들에 수반(Supervene)하지만 환원 불가능한 자율적 행위 시스템 |
-| <strong>의도와 믿음의 귀속</strong> | 생물학적 개인의 마음에만 존재; '기업의 의도'는 비유일 뿐 | 내부 의사결정 구조(CID)나 판단 집계 절차를 통해 시스템 수준에서 실재화 |
-| <strong>도덕적 책임의 핵심 주체</strong> | 직접적 과실이 있는 특정 임원, 엔지니어, 작업자에 국한 | 조직 실체 자체가 비환원적 집단 책임을 부담 (개인의 공범 책임도 병존) |
-| <strong>구조적 참사에 대한 설명력</strong> | 단일 개인에게 완전한 고의가 없을 때 '책임의 공백'에 빠짐 | 구조적 인센티브, 기업 문화, 제도 설계 자체의 도덕적 결함을 정확히 포착 |
+| <strong>존재론적 지위</strong> | 조직은 개인의 집합, 계약의 묶음 또는 법적 허구 | 개인에 수반하지만 독자적인 행위 능력을 지닌 제도적 행위자 |
+| <strong>의도의 위치</strong> | 개인의 심리 상태 | 공동 헌신, 내부 의사결정 구조(CID), 판단 집계 절차 |
+| <strong>합리성의 기준</strong> | 개별 구성원의 추론 일관성 | 조직 전체의 논리적·통시적 일관성 |
+| <strong>도덕적 책임의 귀속</strong> | 식별 가능한 개인의 *mens rea*와 *actus reus*로 환원 | 개인 책임과 함께 조직 고유의 책임도 성립 가능 |
+| <strong>다수의 손 문제에 대한 응답</strong> | 아무도 요건을 충족하지 않으면 피해는 책임자 없는 사고가 될 위험 | 제도 설계와 조직 문화의 결함도 조직에 귀속 가능 |
+
+신비한 ‘집단 정신’을 가정하지 않으면서 개인주의적 물리주의를 유지한 채, 환원 불가능한 공동 의도와 조직의 행위성을 어떻게 설명할 수 있을까요? 공유 의도에 관한 분석철학이 이에 답합니다.
 
 ---
 
@@ -51,14 +61,14 @@ draft: false
 ### 2.1 존 설(John Searle): 환원 불가능한 '우리-의도'(We-Intentions)
 존 설은 『사회적 실재의 구성』(1995)에서 "우리가 $J$를 의도한다"를 "나는 내 몫을 의도하고, 너도 네 몫을 의도한다고 믿는다"로 환원하는 모든 시도를 거부합니다. 상호 믿음과 조율이 있더라도 진정한 협력 정신이 없다면 공동 행위가 아니기 때문입니다. 따라서 설은 인간의 생물학적 마음 안에 원초적이고 환원 불가능한 심리적 연산자인 <strong>'우리-의도'(We-intention)</strong>가 직접 존재한다고 주장합니다.
 
-$$\text{We-intend}(J) \xrightarrow{\text{causes}} \text{Individual My-part}(A_i)$$
+$$\text{We-intend}(J) \xrightarrow{\text{by means of}} \text{I-intend}(\text{my part } A \text{ of } J)$$
 
 ### 2.2 마이클 브래트먼(Michael Bratman): 공유 의도의 계획 이론(Planning Theory)
 브래트먼은 설의 '신비로운 원초적 연산자'를 도입할 필요가 없다고 봅니다. 그에 따르면 개인들의 일상적인 계획 의도(planning intentions)들 사이에 적절한 <strong>상호 맞물림과 하위 계획의 조화(interlocking and meshing subplans)</strong>가 구축되면 공유 의도가 성립합니다. 개인 $A$와 $B$가 공유 의도 $I(\text{we } J)$를 갖는 필요충분조건은 다음과 같습니다.
 
 $$I(\text{we } J) \iff \begin{cases} \text{(1a) } A \text{ intends that we } J, \text{ and (1b) } B \text{ intends that we } J \\ \text{(2) } A \text{ and } B \text{ intend that we } J \text{ by way of each other's intentions and meshing subplans} \\ \text{(3) Conditions (1) and (2) are Common Knowledge between } A \text{ and } B \end{cases}$$
 
-여기서 '하위 계획의 조화(meshing subplans)'란 세부 사항에서 완전한 일치가 없더라도 서로의 하위 계획이 충돌하지 않도록 조율하고 상호 지원할 것을 의도함을 뜻합니다.
+여기서 '하위 계획의 조화(meshing subplans)'란 각자의 하위 계획이 서로 양립함을 뜻합니다. 또한 당사자들은 강요나 기만 없이 서로의 행동에 호응하고, 장애가 생기면 돕고, 이러한 조건과 의도가 서로에게 공통 지식(common knowledge)이 되도록 해야 합니다.
 
 ### 2.3 마거릿 길버트(Margaret Gilbert): 복수 주체 이론(Plural Subject Theory)과 공동 헌신
 길버트는 브래트먼 모델이 놓친 결정적 요소를 지적합니다. 바로 <strong>규범적 의무(Normative Obligation)</strong>입니다. 두 사람이 함께 산책하기로 하고 걷다가 한 사람이 아무 말 없이 돌아서 가버린다면, 남은 사람은 단순한 예측 실패를 넘어 상대를 <strong>질책할 자격(standing to rebuke)</strong>을 가집니다. 길버트에 따르면 공유 의도의 핵심은 개인적 계획의 우연한 일치가 아니라, 당사자들이 명시적·묵시적 의사표시를 통해 맺은 <strong>공동 헌신(Joint Commitment)</strong>이며, 이를 통해 다수의 개인이 하나의 <strong>복수 주체(Plural Subject)</strong>로 묶입니다.
@@ -108,11 +118,11 @@ $$F: \{0, 1\}^{n \times |X|} \to \{0, 1\}^{|X|}$$
 리스트와 페팃은 <strong>다음 네 가지 당연해 보이는 공리를 동시에 만족하는 판단 집계 함수 $F$는 수학적으로 존재하지 않음</strong>을 증명했습니다.
 1. <strong>보편적 정의역(Universal Domain)</strong>: 논리적으로 일관되고 완전한 모든 개인 판단 프로필을 입력으로 허용한다.
 2. <strong>집단적 합리성(Collective Rationality)</strong>: 출력된 집단 판단 집합은 논리적으로 일관되고 완전해야 한다.
-3. <strong>익명성(Anonymity)</strong>: 모든 개인의 가중치는 동등하다(독재자가 존재하지 않는다).
+3. <strong>익명성(Anonymity)</strong>: 모든 개인을 대칭적으로 대우한다. 이는 고정된 독재자를 배제하며 단순한 비독재성보다 강한 조건이다.
 4. <strong>체계성 / 독립성(Systematicity / Independence)</strong>: 임의의 명제 $\phi$에 대한 집단 판단은 오직 그 명제 $\phi$에 대한 개인들의 투표에만 의존하며 모든 명제에 동일한 규칙이 적용된다.
 
 ### 3.3 왜 '이성을 집단화'(Collectivizing Reason)해야 하는가?
-페팃은 조직이 사회 속에서 신뢰할 수 있고 대화 가능한 합리적 행위자(conversable agent)로 기능하려면, 전제 $P$와 $Q$가 참임을 공식 인정하면서 동시에 결론 $R$을 부정하는 자기모순을 저지를 수 없다고 지적합니다. 따라서 조직은 명제별 독립 다수결(체계성 공리)을 포기하고 <strong>전제 기반 절차</strong>, 즉 <strong>'이성의 집단화'(Collectivizing Reason)</strong>를 채택해야 합니다.
+이 정리는 네 공리를 동시에 만족시킬 수 없다는 점만 보여 줍니다. 조직은 허용되는 판단 프로필을 제한하거나(보편적 정의역 포기), 구성원을 불평등하게 대우하거나(익명성 포기), 불완전하거나 모순된 집단 판단을 받아들이거나, 체계성을 포기할 수 있습니다. 모든 일관된 개인 판단을 허용하고 완전하고 일관된 집단 판단을 요구하는 비독재적 조직에서 전제 기반 절차는 <strong>'이성의 집단화'(Collectivizing Reason)</strong>의 한 방법입니다. 이 절차에서는 집단의 결론이 다수 구성원의 개인 결론과 달라질 수 있습니다.
 
 그러나 이 선택은 충격적인 존재론적 귀결을 낳습니다. 전제 기반 절차를 채택하는 순간(위 표에서 구성원의 3분의 2가 개인적으로 운항 재개에 반대함에도 위원회는 운항 재개를 승인함!), <strong>조직의 집단적 판단과 의도는 개인들의 심리 상태의 단순 합으로부터 완전히 창발(emerge)하여 독립</strong>하게 됩니다. 조직이 어떤 개인에게도 환원되지 않는 자율적 마음(autonomous mind)을 가진 이상, 조직은 독립된 도덕적 주체로서 책임을 져야만 합니다!
 
@@ -129,6 +139,8 @@ flowchart TD
 ---
 
 ## 제4장: 기업 내부 의사결정 구조(CID)와 '다수의 손 문제'(Problem of Many Hands)
+
+피터 프렌치는 집단 행위성의 개념을 기업윤리학에 적용했습니다. 조직 구조는 개인의 행위들을 기업의 행위로 묶어 책임을 귀속할 수 있게 합니다. 데니스 톰슨은 같은 분업 구조에서 생기는 책임 문제를 분석했습니다.
 
 ### 4.1 피터 프렌치의 CID 구조(Corporate Internal Decision Structure)
 1979년 피터 프렌치는 『도덕적 인격체로서의 기업』(*The Corporation as a Moral Person*)에서 기업이 진정한 데이비드슨적 의도적 행위자(intentional agent)인 근거로 <strong>기업 내부 의사결정 구조(CID Structure)</strong>를 제시했습니다. CID 구조는 두 가지 요소로 구성됩니다.
@@ -150,6 +162,8 @@ $$C(x) \iff E(x) \land K(x)$$
 
 결과적으로 조직 내 모든 개인 $i \in \{1, \dots, n\}$에 대해 $\neg(E(i) \land K(i))$가 성립하지만, 조직 전체 수준에서는 위험을 인지하면서도 위험 행위를 실행한 셈이 됩니다! 기업 수준의 집단적 도덕 책임을 부정한다면, 모든 구조적 참사는 '아무도 책임지지 않는 자연재해'로 둔갑하고 맙니다.
 
+역사적 사례로는 1987년 3월 6일 발생한 페리 <em>Herald of Free Enterprise</em> 전복 사고가 있습니다. 선박이 선수문을 연 채 출항한 뒤 차량 갑판으로 바닷물이 유입되어 배가 전복됐습니다. 공식 조사 보고서는 선상 과실뿐 아니라 육상 조직과 경영의 실패도 비판했습니다. 보고서는 경영 실패에 책임이 공유되어 있었고 회사가 “위에서 아래까지” 나태함에 감염되어 있었다고 지적했습니다. 이후 운영 회사에 대한 형사 기소는 회사와 동일시할 수 있는 한 개인의 필요한 과실을 입증하지 못해 실패했습니다. 이 사례는 심각한 조직 실패가 확인되어도 개인 단위의 귀속 규칙 때문에 회사의 형사 책임을 묻기 어려울 수 있음을 보여 줍니다. [공식 조사 보고서](https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf), [영국 법률위원회 보고서](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf).
+
 ```mermaid
 flowchart TD
     subgraph ManyHands["'다수의 손 문제'와 조직 책임의 파편화 메커니즘"]
@@ -167,23 +181,67 @@ flowchart TD
 
 21세기에 들어 조직의 의사결정 노드가 인간 관료에서 딥러닝 모델과 자율 알고리즘으로 대체되면서, '다수의 손 문제'는 두 가지 새로운 기술윤리 위기로 진화했습니다.
 
-### 5.1 안드레아스 마티아스(Andreas Matthias)의 '책임 격차'(Responsibility Gap)
-마티아스(2004)는 전통적인 제조물 책임이나 운영자 과실 책임이 '시스템의 행동을 설계 규칙에 따라 합리적으로 예측할 수 있다'는 전제 위에 서 있다고 지적합니다. 그러나 현대 심층강화학습과 거대언어모델은 <strong>런타임 자율 학습과 가중치의 불투명성(opacity)</strong>을 특징으로 합니다. 의료 진단 AI나 자율주행 시스템이 배포 후 자기 진화를 통해 개발자조차 예측할 수 없었던 치명적 결정을 내렸다면, 엔지니어에게 개인적 도덕 과실을 묻는 것은 부당합니다. 반면 AI 자체는 고통을 느낄 의식도, 처벌받을 재산도 없습니다. 이로 인해 인간에게도 기계에게도 책임을 귀속시킬 수 없는 <strong>'책임 격차'(Responsibility Gap)</strong>가 발생합니다.
+### 5.1 제도 설계와 역할 수행에 대한 개인의 책임
 
-### 5.2 매들린 클레어 엘리시(Madeleine Clare Elish)의 '도덕적 크럼플 존'(Moral Crumple Zones)
+파국의 결과를 한 사람의 의도에 귀속할 수 없더라도 조직 구성원에게는 상위 수준의 개인적 책임이 남습니다.
+
+1. <strong>제도를 설계하고 유지할 책임</strong>: 경영진은 현장의 위험 신호가 의사결정에 반영되지 못하는 CID 구조를 설계·유지했거나 알려진 결함을 고치지 않은 책임을 질 수 있습니다. 사고를 직접 의도했음을 입증해야 하는 것은 아닙니다.
+2. <strong>인식적 덕목, 이의 제기와 공모 책임</strong>: 크리스토퍼 쿠츠는 해로운 공동 프로젝트에 의도적으로 참여한 사람이 개인의 인과적 기여가 작더라도 공동 책임을 질 수 있다고 논합니다. “나는 톱니바퀴에 불과했다”는 말만으로는 자신의 업무가 전체 프로젝트에 어떻게 연결되는지 살피고 위험을 알리며 필요한 경우 이의를 제기할 책임이 사라지지 않습니다.
+
+### 5.2 안드레아스 마티아스(Andreas Matthias)의 '책임 격차'(Responsibility Gap)
+마티아스(2004)는 학습하는 오토마톤이 운영 중 설계자가 예상하지 못하고 적절히 통제할 수도 없는 방식으로 행동할 때 생기는 문제를 설명했습니다. 전통적인 책임 귀속은 기계의 행동을 설계 규칙에서 예측할 수 있다고 가정하는 경우가 많지만, 학습 시스템에서는 그 예측 가능성이 제한될 수 있습니다. 기계는 도덕적 비난의 적절한 주체가 아니며, 설계자나 운영자에게 충분한 예측과 통제 능력이 없었다면 결과를 그들에게만 귀속하기도 어렵습니다. 이것이 <strong>'책임 격차'(Responsibility Gap)</strong>입니다. 그렇다고 배포된 모든 모델이 운영 중 매개변수를 갱신한다는 뜻은 아닙니다. 다수의 대형 언어 모델은 추론 시점에 고정된 가중치를 사용합니다.
+
+### 5.3 매들린 클레어 엘리시(Madeleine Clare Elish)의 '도덕적 크럼플 존'(Moral Crumple Zones)
 인류학자 매들린 엘리시(2019)는 항공기 자동항법장치와 자율주행차 사고 분석을 통해 매우 위선적인 제도적 현상인 <strong>'도덕적 크럼플 존'(Moral Crumple Zones)</strong>을 폭로했습니다.
 
 자동차 공학에서 '크럼플 존(crumple zone, 충격흡수구역)'은 충돌 시 차체 앞부분이 대신 찌그러져 에너지를 흡수함으로써 탑승자를 보호하는 구조입니다. 반면 인간-기계 복합 시스템(Human-in-the-Loop)에서는 <strong>가장 말단에 위치한 인간 작업자(안전요원, 당직 간호사, 부조종사)가 거대 기술 기업과 알고리즘 결함을 대신해 법적·도덕적 비난의 충격을 온몸으로 흡수하는 '도덕적 크럼플 존'으로 소모</strong>됩니다. 기업은 자동화의 효율성과 상업적 찬사를 독차지하면서도, 약관을 통해 인간 운영자에게 통제 불능에 빠진 복잡한 알고리즘을 0.5초 만에 인수할 것을 요구합니다. 사고가 터지면 기업은 모든 죄책을 일선 인력의 '부주의'나 '조작 실수'로 떠넘기고, 알고리즘 설계 결함과 공격적인 상업 배포의 책임에서 빠져나갑니다.
 
-### 5.3 아이리스 매리언 영(Iris Marion Young)의 '사회적 연결 모델'과 미래지향적 제도 설계
+따라서 기계만 보거나 자동화 체계의 말단에 있는 작업자만 탓해서는 문제가 해결되지 않습니다. 개발·배포·감독으로 이루어진 사회기술적 시스템 전체가 책임의 대상입니다. <strong>Meaningful Human Control</strong> 이론에는 두 조건이 있습니다. 시스템이 관련된 인간의 도덕적 이유와 환경의 사실에 반응해야 하며(<em>tracking</em>), 결과를 설계와 운영 과정에 참여한 최소 한 명의 인간까지 추적할 수 있어야 합니다(<em>tracing</em>). 시스템의 거버넌스와 감독에 대한 제도적 책임은 조직에 남습니다.
+
+### 5.4 아이리스 매리언 영(Iris Marion Young)의 '사회적 연결 모델'과 미래지향적 제도 설계
 '다수의 손 문제'와 '도덕적 크럼플 존'을 극복하기 위해 정치철학자 아이리스 매리언 영은 『정의에 대한 책임』(*Responsibility for Justice*, 2011)에서 두 가지 책임 모델을 구분했습니다.
 1. <strong>과거지향적 배상/책임 모델(Backward-Looking Liability Model)</strong>: 과거의 직접적 인과 행위자를 찾아내 처벌하는 모델로, 구조적 부정의나 복잡한 인간-AI 시스템에서는 작동 불능에 빠지거나 말단 희생양을 찾는 도구로 전락합니다.
 2. <strong>미래지향적 사회적 연결 모델(Forward-Looking Social Connection Model)</strong>: 제도, 공급망, 기술 아키텍처에 참여하고 그 구조적 과정에서 혜택을 누리는 모든 주체는, 해악을 낳는 제도적 구조(CID) 자체를 집단적 행동을 통해 개혁해야 할 <strong>미래지향적 정치·도덕적 의무</strong>를 공유합니다.
 
+| 비교 차원 | 귀책 모델(*Liability Model*) | 사회적 연결 모델(*Social Connection Model*) |
+| :--- | :--- | :--- |
+| <strong>시간적 방향</strong> | <strong>과거 지향</strong>: 과거 행위와 손해 사이의 인과관계를 밝힘 | <strong>미래 지향</strong>: 진행 중인 구조적 과정을 변화시킴 |
+| <strong>대상 문제</strong> | 특정 개인이나 조직의 위법 행위, 과실 또는 손해 | 공급망 착취, 기후 변화, 차별 등의 구조적 부정의 |
+| <strong>책임의 근거</strong> | 의도 또는 과실(*mens rea*)과 인과적 기여(*actus reus*) | 부정의를 낳는 사회·경제적 과정에 참여한 사실 |
+| <strong>도덕적 태도</strong> | 책임자를 특정하고 비난함 | 제도를 바꿀 공동의 정치적 의무를 부여함 |
+| <strong>실천 방법</strong> | 처벌, 손해배상, 법적 제재 | 집단행동을 통한 제도 개혁 |
+
+두 관점은 함께 적용될 수 있습니다. 조직은 CID 구조에 따른 과거 피해에 대해 책임을 질 수 있고, 부정의한 구조 속에서 살아가거나 일하거나 그 혜택을 얻는 사람들도 그 구조를 함께 바꿀 미래 지향적 책임을 질 수 있습니다.
+
 ---
 
-## 결론: 하이브리드 집단(Hybrid Collectives)의 입헌적 책임성 재구축
+## 결론: 조직의 ‘양심’ 만들기
 
-설로 남작의 '영혼 없는 기업'에 대한 조롱에서 시작해 설·브래트먼·길버트의 공유 의도 분석, 페팃의 담론적 딜레마와 프렌치의 CID 구조에 이르기까지, 현대 철학은 <strong>기업과 고도로 조직화된 시스템이 결코 개인들의 단순한 산술적 합이 아니라 자율적 합리성과 막강한 인과력을 지닌 집단 행위자</strong>임을 논증해 왔습니다.
+사회존재론과 현대 윤리는 에드워드 설로 남작의 질문에 답할 수 있습니다. 기업에는 생물학적 영혼도 처벌할 인간의 몸도 없습니다. 하지만 사람들이 계획을 서로 맞물리게 하고(브래트먼), 공동 헌신으로 규범적 관계를 맺으며(길버트), 시간이 지나도 논리적 일관성을 지키는 제도적 절차를 세우면(리스트와 페팃, 프렌치의 CID 구조), 개인 의식의 단순한 합으로 환원되지 않는 실제 집단 행위자가 생겨납니다.
 
-인간과 자율 AI가 얽혀 '하이브리드 집단(Hybrid Collectives)'을 이루는 오늘날, 집단 수준의 비환원적 도덕 책임을 인정하는 것은 부패한 경영진에게 면죄부를 주기 위함이 아닙니다. 오히려 그것은 '다수의 손 문제'라는 면책 방패와 '도덕적 크럼플 존'이라는 희생양 메커니즘을 타파하고, 말단 개인의 처벌에만 매달리던 낡은 패러다임을 넘어 기업의 의사결정 헌법, 인센티브 알고리즘, 기술 거버넌스 아키텍처 자체를 근본적으로 개혁하기 위한 필수불가결한 철학적 토대입니다.
+계약을 맺고 이익을 얻으며 큰 인과적 영향력을 행사하는 조직은 어느 한 사람에게 모든 해로운 의도가 모여 있지 않았다는 이유만으로 책임을 피할 수 없습니다. 조직의 ‘양심’은 신비한 영혼이 아닙니다. 위험 신호를 듣는지, 위험이 발견되면 운영을 멈출 수 있는지, 다수의 손 문제나 도덕적 크럼플 존의 부담을 말단 개인에게 떠넘기지 않는지와 같은 의사결정·숙의 구조의 윤리적 품질을 말합니다.
+
+## 주요 참고문헌
+
+- <strong>Bratman, Michael E.</strong> (1992). “Shared Cooperative Activity.” *The Philosophical Review*, 101(2), 327–341.
+- <strong>Bratman, Michael E.</strong> (2014). *Shared Agency: A Planning Theory of Acting Together*. Oxford University Press.
+- <strong>Elish, Madeleine Clare</strong> (2019). “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” *Engaging Science, Technology, and Society*, 5, 40–60. https://doi.org/10.17351/ests2019.260
+- <strong>French, Peter A.</strong> (1979). “The Corporation as a Moral Person.” *American Philosophical Quarterly*, 16(3), 207–215.
+- <strong>French, Peter A.</strong> (1984). *Collective and Corporate Responsibility*. Columbia University Press.
+- <strong>Great Britain, Department of Transport.</strong> (1987). *The Herald of Free Enterprise: Report of the Court (No. 8074).* https://assets.publishing.service.gov.uk/media/54c1704ce5274a15b6000025/FormalInvestigation_HeraldofFreeEnterprise-MSA1894.pdf
+- <strong>Gilbert, Margaret</strong> (1989). *On Social Facts*. Princeton University Press.
+- <strong>Gilbert, Margaret</strong> (1990). “Walking Together: A Paradigmatic Social Phenomenon.” *Midwest Studies in Philosophy*, 15(1), 1–14.
+- <strong>Kornhauser, Lewis A., & Sager, Lawrence G.</strong> (1986). “Unpacking the Court.” *The Yale Law Journal*, 96(1), 82–117.
+- <strong>Kutz, Christopher</strong> (2000). *Complicity: Ethics and Law for a Collective Age*. Cambridge University Press.
+- <strong>Law Commission.</strong> (1996). *Legislating the Criminal Code: Involuntary Manslaughter (Law Com No 237).* https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/228943/0171.pdf
+- <strong>Lewis, H. D.</strong> (1948). “Collective Responsibility.” *Philosophy*, 23(84), 3–18.
+- <strong>List, Christian, & Pettit, Philip</strong> (2002). “Aggregating Sets of Judgments: An Impossibility Result.” *Economics and Philosophy*, 18(1), 89–110.
+- <strong>List, Christian, & Pettit, Philip</strong> (2011). *Group Agency: The Possibility, Design, and Status of Corporate Agents*. Oxford University Press.
+- <strong>Matthias, Andreas</strong> (2004). “The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata.” *Ethics and Information Technology*, 6(3), 175–183. https://doi.org/10.1007/s10676-004-3422-1
+- <strong>Pettit, Philip</strong> (2001). *A Theory of Freedom: From the Psychology to the Politics of Agency*. Oxford University Press.
+- <strong>Santoni de Sio, Filippo, & van den Hoven, Jeroen.</strong> (2018). “Meaningful Human Control over Autonomous Systems: A Philosophical Account.” *Frontiers in Robotics and AI*, 5, Article 15. https://doi.org/10.3389/frobt.2018.00015
+- <strong>Searle, John R.</strong> (1990). “Collective Intentions and Actions.” In P. R. Cohen, J. Morgan, & M. E. Pollack (Eds.), *Intentions in Communication* (pp. 401–415). MIT Press.
+- <strong>Searle, John R.</strong> (1995). *The Construction of Social Reality*. Free Press.
+- <strong>Thompson, Dennis F.</strong> (1980). “Moral Responsibility of Public Officials: The Problem of Many Hands.” *American Political Science Review*, 74(4), 905–916.
+- <strong>Young, Iris Marion</strong> (2011). *Responsibility for Justice*. Oxford University Press.
+- <strong>Corporate Manslaughter and Corporate Homicide Act 2007</strong>, c. 19, sections 1 and 20. https://www.legislation.gov.uk/ukpga/2007/19/body

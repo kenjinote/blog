@@ -1,5 +1,5 @@
 ---
-title: "Georg Cantor: Jenius Tragis yang Menemukan Hierarki Ketakterhinggaan dan Membangun Fondasi Matematika"
+title: "Georg Cantor: Jenius tragis yang mengungkap hierarki ketakterhinggaan dan meletakkan dasar matematika"
 description: "Penjelasan mendetail tentang kehidupan penuh gejolak Georg Cantor, pendiri teori himpunan, dan pencapaian matematisnya yang menakjubkan dalam membuktikan bahwa ada ukuran ketakterhinggaan yang berbeda."
 slug: "cantor"
 date: "2026-09-20T19:50:00+09:00"
@@ -14,7 +14,7 @@ tags:
 
 # Siapakah [Georg Cantor](https://kenji.blog/id/p/cantor/)?
 
-Dalam sejarah matematika, konsep "ketakterhinggaan" telah lama dianggap sebagai tabu. Ketakterhinggaan secara ketat diperlakukan sebagai "keadaan tanpa akhir (ketakterhinggaan potensial)" dan dipandang berbahaya untuk memperlakukannya sebagai "keseluruhan yang selesai (ketakterhinggaan aktual)". Namun, pada akhir abad ke-19, ada seorang pria yang menantang tabu ini secara langsung dan mengukir ketakterhinggaan itu sendiri sebagai subjek matematika. Pria itu adalah **[Georg Cantor](https://kenji.blog/id/p/cantor/)**.
+Dalam sejarah matematika, konsep "ketakterhinggaan" telah lama dianggap sebagai tabu. Ketakterhinggaan secara ketat diperlakukan sebagai "keadaan tanpa akhir (ketakterhinggaan potensial)" dan dipandang berbahaya untuk memperlakukannya sebagai "keseluruhan yang selesai (ketakterhinggaan aktual)". Namun, pada akhir abad ke-19, ada seorang pria yang menantang tabu ini secara langsung dan membuka jalan untuk menjadikan ketakterhinggaan sebagai objek kajian matematika. Pria itu adalah **[Georg Cantor](https://kenji.blog/id/p/cantor/)**.
 
 Penciptaannya tentang "Teori Himpunan" telah menjadi fondasi dari setiap bidang dalam matematika modern. Pada artikel ini, kita akan melihat secara mendetail kehidupan Cantor dan pencapaian matematisnya yang menakjubkan.
 
@@ -70,7 +70,7 @@ Yang lebih mengejutkan lagi, Cantor membuktikan bahwa himpunan bilangan rasional
 
 ### Argumen Diagonal Cantor
 
-Jadi, apakah semua himpunan tak terhingga berukuran sama dengan bilangan asli? Cantor menjawab "Tidak" untuk pertanyaan ini. Ia membuktikan bahwa himpunan bilangan real $\mathbb{R}$ memiliki kardinalitas yang "jauh lebih besar" daripada himpunan bilangan asli. Apa yang digunakan untuk pembuktian itu adalah **Argumen diagonal** yang terkenal.
+Jadi, apakah semua himpunan tak terhingga berukuran sama dengan bilangan asli? Cantor menjawab "Tidak" untuk pertanyaan ini. Ia membuktikan bahwa himpunan bilangan real $\mathbb{R}$ memiliki kardinalitas yang lebih besar secara ketat daripada himpunan bilangan asli. Untuk pembuktian itu, Cantor menggunakan **argumen diagonal** yang terkenal.
 
 Dengan mewakili bilangan real antara 0 dan 1 sebagai desimal tak terhingga, asumsikan mereka dapat memiliki korespondensi satu-ke-satu dengan bilangan asli.
 
@@ -88,13 +88,13 @@ Di sini, kita mengonstruksi bilangan real baru $x = 0. x_1 x_2 x_3 x_4 \dots$ se
 
 Pilih setiap digit $x_n$ sehingga berbeda dengan digit $d_{nn}$ yang berbaris pada diagonal. (Misalnya, jika $d_{nn} = 1$ maka $x_n = 2$, dan jika $d_{nn} \neq 1$ maka $x_n = 1$)
 
-Bilangan real $x$ yang dibuat dengan cara ini berbeda dari bilangan pertama dalam daftar pada digit pertamanya, dari bilangan kedua pada digit keduanya, dan seterusnya, membuatnya berbeda dari bilangan mana pun di daftar. Oleh karena itu, ditunjukkan bahwa bilangan real tidak dapat dimuat di dalam daftar, dan terbukti bahwa kardinalitas bilangan real jauh lebih besar daripada kardinalitas bilangan asli. Misalkan kardinalitas bilangan asli menjadi $\aleph_0$ (Aleph-nol), dan kardinalitas bilangan real menjadi $\mathfrak{c}$ (Kardinalitas kontinum), hubungan berikut berlaku:
+Bilangan real $x$ yang dibuat dengan cara ini berbeda dari bilangan pertama dalam daftar pada digit pertamanya, dari bilangan kedua pada digit keduanya, dan seterusnya, membuatnya berbeda dari bilangan mana pun di daftar. Oleh karena itu, ditunjukkan bahwa bilangan real tidak dapat dimuat di dalam daftar, dan terbukti bahwa kardinalitas bilangan real lebih besar secara ketat daripada kardinalitas bilangan asli. Misalkan kardinalitas bilangan asli menjadi $\aleph_0$ (Aleph-nol), dan kardinalitas bilangan real menjadi $\mathfrak{c}$ (Kardinalitas kontinum), hubungan berikut berlaku:
 
 $$ \aleph_0 < \mathfrak{c} $$
 
 ### Teorema Cantor dan Ketakterhinggaan dari Ketakterhinggaan
 
-Selanjutnya, Cantor membuktikan bahwa untuk himpunan $A$ mana pun, kardinalitas himpunan yang terdiri dari semua himpunan bagiannya (himpunan kuasa $\mathcal{P}(A)$) jauh lebih besar daripada kardinalitas himpunan asli $A$.
+Selanjutnya, Cantor membuktikan bahwa untuk himpunan $A$ mana pun, kardinalitas himpunan yang terdiri dari semua himpunan bagiannya (himpunan kuasa $\mathcal{P}(A)$) lebih besar secara ketat daripada kardinalitas himpunan asal $A$.
 
 $$ |A| < |\mathcal{P}(A)| $$
 

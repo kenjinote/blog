@@ -132,7 +132,7 @@ Aus kosmologischer Sicht existiert jedoch ein definitives Problem. Der aus diese
 Die Antimaterieforschung steht auch heute noch an vorderster Front. Der Antiproton Decelerator (AD) am CERN „entschleunigt“ hochenergetische Antiprotonen und mischt sie mit kryogenen Positronen, um Antiwasserstoffatome zu synthetisieren. Internationale Forschungsverbünde wie das ALPHA-Experiment nutzen magnetische Flaschen (Penning-Fallen und Ioffe-Pritchard-Fallen), um neutrale Antiwasserstoffatome einzufangen und ihre spektroskopischen Eigenschaften zu untersuchen.
 Seit 2018 ist mit einer Genauigkeit von einem Billionstel bestätigt worden, dass die Frequenz des 1S-2S-Übergangs in Antiwasserstoffatomen perfekt mit der von Wasserstoffatomen übereinstimmt, was das CPT-Theorem strengen Tests unterzieht.
 
-### Direkte Messung des gravitativen Falls der Antimaterie auf der Erde
+### Direkte Messung des freien Falls von Antimaterie im Gravitationsfeld der Erde
 Eine weitere große Frage in der Physik lautet: „Wie verhält sich Antimaterie in Bezug auf die Schwerkraft?“ Früher gab es eine Science-Fiction-artige Hypothese, dass Antimaterie Antigravitation erfahren und nach oben fallen könnte. Im Jahr 2023 fing die ALPHA-g-Experimentiergruppe Antiwasserstoffatome in einer vertikalen Falle ein und ließ das Magnetfeld allmählich los, um zu beobachten, in welche Richtung sie fallen würden. Die Ergebnisse lieferten den direkten Beweis, dass Antimaterie genau wie normale Materie von der Erdanziehungskraft nach unten gezogen wird. Dies legte stark nahe, dass Einsteins Allgemeine Relativitätstheorie (das Äquivalenzprinzip) auch für Antimaterie gilt.
 
 ### Weltraumgestützte Antimaterie-Forschung (AMS-02) und zukünftige Weltraumforschung

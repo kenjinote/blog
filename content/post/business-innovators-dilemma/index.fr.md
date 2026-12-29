@@ -109,7 +109,7 @@ Face à Oracle ou SAP qui fournissaient d'immenses logiciels sur site (on-premis
 Pour échapper à ce solide « piège de la rationalité » et permettre aux entreprises existantes de déclencher elles-mêmes une innovation de rupture (ou d'y survivre), il faut un management qui bouleverse le bon sens conventionnel.
 
 ### 1. Création d'organisations indépendantes ou de spin-offs
-Il ne faut pas essayer de cultiver des projets disruptifs au sein des processus et des critères de valeur d'une organisation existante et gigantesque. Pour un département qui réalise 100 milliards de yens de chiffre d'affaires, une nouvelle activité d'un milliard de yens n'est qu'une « marge d'erreur », et elle perdra inévitablement lors des réunions d'allocation des ressources.
+Il ne faut pas essayer de cultiver des projets disruptifs au sein des processus et des critères de valeur d'une organisation existante et gigantesque. Pour un département qui réalise 100 milliards de yens de chiffre d'affaires, une nouvelle activité de cent millions de yens n'est qu'une « marge d'erreur », et elle perdra inévitablement lors des réunions d'allocation des ressources.
 Il faut accorder aux technologies de rupture **« une organisation distincte et totalement indépendante, capable d'être suffisamment enthousiaste même pour un petit marché et de fonctionner selon ses propres normes de marge bénéficiaire »**.
 
 ### 2. L'approche heuristique basée sur l'« échec comme prémisse » (Discovery-driven Planning)
@@ -128,7 +128,7 @@ Ce qu'une entreprise peut ou ne peut pas faire est déterminé par trois éléme
 ## 6. Le dilemme de l'innovateur à l'époque contemporaine (Ère de l'IA et du Web3)
 
 Actuellement, avec l'essor de l'IA générative (comme ChatGPT), on dit que des géants de la technologie tels que Google et Apple sont confrontés au dilemme de l'innovateur.
-Par exemple, Google possède un moteur de recherche d'une précision écrasante (le sommet de l'innovation de soutien) et un modèle publicitaire. C'est là qu'est apparue l'IA générative, qui fournit des réponses directes sous forme de dialogue, bien qu'elle provoque parfois des erreurs factuelles (hallucinations). Comme l'IA générative menace de détruire le modèle de revenus existant consistant à « chercher, cliquer sur des liens et voir des publicités », le géant de la recherche fait face à un dilemme quant à une transition complète vers l'IA.
+Par exemple, Google possède un [moteur de recherche](/fr/p/how-search-engines-work/) d'une précision écrasante (le sommet de l'innovation de soutien) et un modèle publicitaire. C'est là qu'est apparue l'IA générative, qui fournit des réponses directes sous forme de dialogue, bien qu'elle provoque parfois des erreurs factuelles (hallucinations). Comme l'IA générative menace de détruire le modèle de revenus existant consistant à « chercher, cliquer sur des liens et voir des publicités », le géant de la recherche fait face à un dilemme quant à une transition complète vers l'IA.
 
 Ainsi, dans le monde d'aujourd'hui où l'évolution technologique s'accélère, le cycle de « destruction » est plus court que jamais. Dans le domaine des logiciels et du numérique, où les contraintes physiques sont moindres, l'érosion du bas de gamme vers le haut de gamme peut se produire en quelques années, voire quelques mois, au lieu de quelques décennies.
 

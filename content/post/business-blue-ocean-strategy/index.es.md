@@ -47,7 +47,7 @@ En la teoría estratégica tradicional, se pensaba que la "diferenciación (ofre
 
 Sin embargo, la Innovación de Valor rompe con este sentido común. Su objetivo es lograr **simultáneamente** una "mejora del valor (diferenciación)" para el comprador y una "reducción de costes" para la empresa.
 
-La Innovación de Valor no es sinónimo de innovación tecnológica. Incluso sin utilizar la tecnología más avanzada, es posible crear un valor exponencial para los clientes simplemente revisando la combinación de tecnologías existentes o la forma en que se prestan los servicios. Al aumentar los elementos que aumentan el valor para el comprador y reducir/eliminar los elementos innecesarios, se dibuja una curva de valor sin precedentes.
+La Innovación de Valor no es sinónimo de innovación tecnológica. Incluso sin utilizar la tecnología más avanzada, es posible crear un valor considerable para los clientes simplemente revisando la combinación de tecnologías existentes o la forma en que se prestan los servicios. Al aumentar los elementos que aumentan el valor para el comprador y reducir/eliminar los elementos innecesarios, se dibuja una curva de valor sin precedentes.
 
 ## 4. Marco para la formulación de estrategias: Matriz de Acción (Cuadrícula ERRC)
 
@@ -84,7 +84,7 @@ El Cirque du Soleil aplicó las 4 acciones de la siguiente manera:
 *   **Incrementar**: Las instalaciones de una sola carpa, el nivel artístico y un entorno refinado.
 *   **Crear**: Una temática, elementos teatrales y de ballet, música artística y danza.
 
-Como resultado, creó un nuevo entretenimiento que fusionó el circo y el teatro, y logró captar a los "no clientes", como los adultos y la demanda de entretenimiento corporativo. Los precios de las entradas pudieron establecerse mucho más altos que los de los circos tradicionales, logrando una estructura altamente rentable.
+Como resultado, creó un nuevo entretenimiento que fusionó el circo y el teatro, y logró captar a los "no clientes", como adultos y empresas interesadas en opciones de entretenimiento corporativo. Los precios de las entradas pudieron establecerse mucho más altos que los de los circos tradicionales, logrando una estructura altamente rentable.
 
 ### Caso 2: Nintendo Wii (Industria de los Videojuegos)
 
@@ -103,12 +103,12 @@ Al retirarse de la carrera tecnológica, Nintendo redujo drásticamente los cost
 En la industria de la peluquería en Japón, QB House construyó un modelo de negocio revolucionario.
 Las barberías tradicionales ofrecían servicios distintos al corte de pelo, como lavado, afeitado y masajes, y generalmente requerían alrededor de una hora y costaban miles de yenes.
 
-*   **Eliminar**: Lavado de cabello, afeitado, masajes, reservas, nominación de estilistas.
+*   **Eliminar**: Lavado de cabello, afeitado, masajes, reservas, elección de un peluquero concreto.
 *   **Reducir**: Tiempo de estancia (reducido a 10 minutos), espacio inútil en la tienda.
 *   **Incrementar**: Accesibilidad (como en las estaciones de tren), higiene (succión de cabello con "air washer").
 *   **Crear**: Precios claros y asequibles de 1000 yenes (en ese momento), pago por adelantado a través de máquinas expendedoras de billetes.
 
-Respondieron a las necesidades latentes de los clientes como "personas de negocios sin tiempo" o "aquellos para quienes un corte de pelo es suficiente", y lograron una alta tasa de rotación especializándose solo en cortes.
+Respondieron a las necesidades latentes de los clientes como "personas de negocios sin tiempo" o "aquellos para quienes un corte de pelo es suficiente", y pudieron atender a más clientes en menos tiempo al especializarse solo en cortes.
 
 ## 6. Los "6 caminos" para explorar sistemáticamente los Océanos Azules
 

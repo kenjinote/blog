@@ -121,6 +121,46 @@ Bidding $b_i = v_i$ is a weakly dominant strategy. The Vickrey auction achieves 
 
 ---
 
+### 2.2 The Revolution in Mechanism Design
+In a first-price sealed-bid auction, bidding one's true value yields zero surplus if one wins: $v_i-v_i=0$. Bidders therefore shade their bids below their valuations and try to predict what everyone else will bid, creating a costly strategic guessing game.
+
+Vickrey's rule separates a winner's payment from their own bid and bases it on the other bids. This removes the need to outguess rivals and makes truthful reporting of one's value the strongest strategy.
+
+### 2.3 Extending the Idea to Multiple Goods: The VCG Mechanism
+Edward Clarke (1971) and Theodore Groves (1973) generalized the single-item Vickrey auction to problems involving multiple goods and public-goods provision. Their result is the **Vickrey–Clarke–Groves (VCG) mechanism**.
+
+```mermaid
+flowchart TD
+    State[Choose the allocation x* that maximizes reported total surplus] --> Tax[Charge participant i using the Clarke pivot rule]
+    Tax --> Formula[Payment equals others' best surplus without i minus their realized surplus with i]
+    Formula --> Social[Participant i pays the external cost their presence imposes on others]
+```
+
+#### The Clarke Pivot Rule
+Let $N$ be the set of participants, $X$ the set of feasible allocations, and $v_i(x)$ participant $i$'s value for allocation $x$. VCG selects the allocation maximizing total reported surplus:
+$$
+x^* = \arg\max_{x \in X} \sum_{j \in N} v_j(x)
+$$
+Participant $i$'s payment is:
+$$
+P_i = \max_{x \in X} \sum_{j \ne i} v_j(x) - \sum_{j \ne i} v_j(x^*)
+$$
+The first term is the maximum surplus everyone else could obtain if $i$ did not participate. The second is the surplus those participants actually obtain with $i$ present. Thus, **participant $i$ pays the reduction in others' surplus caused by their participation**, the social externality they impose.
+
+The participant's utility is:
+$$
+\pi_i = v_i(x^*) - P_i = \left(v_i(x^*) + \sum_{j \ne i} v_j(x^*)\right) - \max_{x \in X} \sum_{j \ne i} v_j(x)
+$$
+The expression in parentheses is total social surplus. Maximizing one's own utility therefore aligns with maximizing total surplus, removing the incentive to misreport one's value.
+
+#### Why VCG Is Not Used Everywhere
+Despite its theoretical appeal, VCG is often avoided in practice:
+1. **Collusion vulnerability:** two bidders can coordinate false reports and arrange to pay nothing while dividing the goods.
+2. **Seller revenue risk:** depending on the setting, the seller may receive no revenue or even run a deficit.
+3. **Computational complexity:** with thousands of goods and possible combinations, finding the optimal allocation $x^*$ can become computationally intractable (NP-hard).
+
+---
+
 ## 3. The Revenue Equivalence Theorem (RET)
 
 From the seller's perspective, the Vickrey auction appears counter-intuitive: why willingly forfeit the highest bid and accept the second-highest offer? Would a first-price auction not extract greater revenue?
@@ -144,6 +184,49 @@ $$
 b(v) = \frac{n-1}{n} v
 $$
 The highest bidder wins, but their shaded payment $\frac{n-1}{n} v_{(1)}$ is mathematically identical in expectation to the expected value of the second-highest unshaded bid in a Vickrey auction, $E[v_{(2)} | v_{(1)}]$. The formats collect revenue through completely divergent mechanics, yet converge upon identical expected revenues.
+
+---
+
+### 3.3 Deriving the Symmetric Nash Equilibrium in a First-Price Auction
+We can derive bidders' optimal bid shading in a first-price auction using a differential equation.
+
+#### Model
+- There are $n$ bidders.
+- Each bidder's value $v_i$ is independently drawn from the uniform distribution $U[0,1]$.
+- All bidders use the same strictly increasing, differentiable bidding strategy $b(v)$.
+
+Suppose bidder 1 has value $v$ but bids as if their value were $r$, submitting $b(r)$. Because $b$ is increasing, they win exactly when all other $n-1$ values are below $r$. Each rival's value is below $r$ with probability $r$, so the probability of winning is $r^{n-1}$. Expected utility is:
+$$
+E[\pi(r;v)] = (v-b(r))r^{n-1}
+$$
+At a symmetric equilibrium, reporting $r=v$ maximizes expected utility. The first-order condition is:
+$$
+\left.\frac{\partial E[\pi(r;v)]}{\partial r}\right|_{r=v}=0
+$$
+Differentiating and evaluating at $r=v$ gives:
+$$
+(n-1)v\,v^{n-2}-b'(v)v^{n-1}-(n-1)b(v)v^{n-2}=0
+$$
+Dividing by $v^{n-2}$ yields the linear differential equation:
+$$
+vb'(v)+(n-1)b(v)=(n-1)v
+$$
+Multiplying by the integrating factor $v^{n-2}$ turns the left side into a product derivative:
+$$
+\frac{d}{dv}\left[v^{n-1}b(v)\right]=(n-1)v^{n-1}
+$$
+Integrating from $0$ to $v$ and using $b(0)=0$:
+$$
+v^{n-1}b(v)=\int_0^v(n-1)t^{n-1}dt=\frac{n-1}{n}v^n
+$$
+Therefore, the symmetric equilibrium strategy is:
+$$
+b(v)=\frac{n-1}{n}v
+$$
+
+#### Economic Interpretation
+- With two bidders ($n=2$), each bids half their value: $b(v)=\frac12v$.
+- As the number of bidders grows, $(n-1)/n$ approaches 1 and bids approach true values. More competition leaves bidders less room to shade their bids without risking a loss.
 
 ---
 
@@ -176,6 +259,17 @@ $$
 E[V \mid s_i = \max_{j} s_j] \ll E[V \mid s_i]
 $$
 Bidders must aggressively shade their bids downward to discount for this adverse selection effect. Paradoxically, as the number of competing bidders $n$ increases, the danger of extreme statistical outliers rises, compelling sophisticated participants to bid *more conservatively* rather than more aggressively.
+
+---
+
+### 4.3 New Zealand's 1990 Spectrum Auction: A Cautionary Tale
+A notorious failure in New Zealand in 1990 showed how auction design can have serious consequences. The government used a second-price sealed-bid auction to privatize spectrum licenses but failed to set an adequate **reserve price**.
+
+The results were striking:
+- A university student won a local television frequency license with a bid of just NZ$1 because no rival submitted a competing bid.
+- For another major frequency, the winning company bid NZ$100,000, but the second-highest bid was only NZ$6. Under the second-price rule, the company paid NZ$6.
+
+The proceeds fell far below the government's estimates and drew public criticism as a giveaway of public assets. The episode is a reminder that reserve prices and a competitive bidding environment are central to auction design.
 
 ---
 
@@ -239,6 +333,20 @@ Rather than using the computationally daunting multi-unit VCG mechanism, Google 
 
 ### 6.2 Equilibrium Economics of GSP
 Pioneering game-theoretic papers by Edelman, Ostrovsky, and Schwarz (2007) and Hal Varian (2007) demonstrated that while GSP lacks the strict dominant-strategy truth-telling property of single-item Vickrey auctions, it possesses a natural, highly robust **Locally Envy-Free Nash Equilibrium**. In this equilibrium, no advertiser wishes to swap positions with the tier above or below them, generating stable revenue and transparent bidding incentives that power the modern digital advertising ecosystem.
+
+---
+
+### 6.3 Header Bidding and the Shift Back to First-Price Auctions
+```mermaid
+flowchart TD
+    Waterfall[Legacy waterfall: ad server queries buyers in sequence] --> Friction[Publishers may miss the highest-valuing buyer]
+    Friction --> HeaderBidding[Header bidding: browser invites networks to bid simultaneously]
+    HeaderBidding --> Transparent[More transparent competition among buyers]
+    Transparent --> FirstPrice[Major platforms shift inventory to first-price auctions]
+```
+In the late 2010s, digital advertising began moving from second-price GSP auctions back toward first-price auctions. In the older waterfall system, an ad server queried buyers in sequence; the opaque process could prevent publishers from selling an ad slot to the highest-valuing buyer.
+
+Publishers responded with **header bidding**, which lets multiple ad networks compete at the same time in the browser. The simultaneous competition improved transparency and made the highest bid more likely to win. Google also moved major ad inventory to first-price auctions in 2019. This shift illustrates how technology and market conditions can change which mechanism works best.
 
 ---
 

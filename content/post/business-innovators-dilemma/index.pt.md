@@ -109,7 +109,7 @@ Contra a Oracle e a SAP, que forneciam softwares empresariais massivos on-premis
 Para escapar dessa forte "armadilha da racionalidade" e para que as empresas existentes provoquem (ou sobrevivam a) a inovação disruptiva elas próprias, é necessária uma gestão que contrarie o senso comum do passado.
 
 ### 1. Estabelecimento de organizações independentes / Spin-outs
-Você não deve tentar cultivar projetos disruptivos dentro dos processos e padrões de valor de organizações enormes já existentes. Para um departamento com US$ 1 bilhão em vendas, um novo negócio de US$ 1 milhão é apenas uma "margem de erro" e certamente será derrotado em reuniões de disputa de recursos.
+Você não deve tentar cultivar projetos disruptivos dentro dos processos e padrões de valor de organizações enormes já existentes. Para um departamento com 100 bilhões de ienes em vendas, um novo negócio de 100 milhões de ienes é apenas uma "margem de erro" e certamente será derrotado em reuniões de disputa de recursos.
 A tecnologia disruptiva requer **"uma organização separada, completamente independente, que possa se empolgar o suficiente mesmo em um mercado pequeno e possa agir com base em seus próprios padrões de margem de lucro"**.
 
 ### 2. Abordagem de descoberta assumindo o "fracasso" (Discovery-driven Planning)
@@ -128,7 +128,7 @@ O que uma empresa pode ou não fazer é determinado por três coisas: "Recursos 
 ## 6. O Dilema do Inovador nos Tempos Modernos (Era da IA / Web3)
 
 Atualmente, diz-se que gigantes da tecnologia como o Google e a Apple estão enfrentando o dilema do inovador devido à ascensão da IA generativa (como o ChatGPT).
-Por exemplo, o Google tem um mecanismo de busca incrivelmente preciso (o auge da inovação sustentável) e um modelo de anúncios. Lá, surgiu a IA generativa, que dá respostas diretamente num formato interativo, embora por vezes sofra alucinações (fatos equivocados). Como a IA generativa ameaça perturbar o modelo de receita existente de "pesquisar, clicar num link e ver anúncios", o gigante das buscas enfrenta um dilema quanto à transição total para a IA.
+Por exemplo, o Google tem um [mecanismo de busca](/pt/p/how-search-engines-work/) incrivelmente preciso (o auge da inovação sustentável) e um modelo de anúncios. Lá, surgiu a IA generativa, que dá respostas diretamente num formato interativo, embora por vezes sofra alucinações (fatos equivocados). Como a IA generativa ameaça perturbar o modelo de receita existente de "pesquisar, clicar num link e ver anúncios", o gigante das buscas enfrenta um dilema quanto à transição total para a IA.
 
 Desta forma, nos tempos modernos onde a evolução da tecnologia acelera, o ciclo de "disrupção" é mais curto do que nunca. No domínio de software e no âmbito digital, devido à escassez de restrições físicas, a erosão do low-end ao high-end pode ocorrer em unidades de anos ou meses, e não de décadas.
 

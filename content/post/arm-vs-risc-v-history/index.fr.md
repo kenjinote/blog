@@ -1,6 +1,6 @@
 ---
 title: "ARM et RISC-V : La nouvelle compétition de l'industrie des semi-conducteurs autour des jeux d'instructions"
-description: "Une traversée de l'histoire d'entreprise d'Intel, AMD, Apple et NVIDIA. Une plongée approfondie dans les batailles architecturales historiques entre x86, ARM et RISC-V, l'hégémonie sur le marché mobile, l'impact d'Apple Silicon, l'émergence de l'ISA open source RISC-V et ses implications géopolitiques et technologiques."
+description: "Cet article retrace les trajectoires d'Intel, AMD, Apple et NVIDIA, la rivalité entre x86, ARM et RISC-V, l'essor d'ARM sur le marché mobile, l'impact d'Apple Silicon et la portée géopolitique et technologique de RISC-V en tant qu'ISA ouverte."
 date: 2026-09-25T23:46:37+09:00
 slug: arm-vs-risc-v-history
 categories:
@@ -17,7 +17,7 @@ image: eyecatch.jpg
 
 ## Introduction : La lutte sans fin pour l'hégémonie du silicium
 
-L'histoire de l'industrie des semi-conducteurs est en soi l'histoire de la lutte pour l'hégémonie autour de « l'Architecture de Jeu d'Instructions (ISA : Instruction Set Architecture) ». Depuis ses débuts dans les années 1970 jusqu'à aujourd'hui, cette règle fondamentale qui définit la manière dont un processeur interprète et exécute les instructions logicielles sur le matériel a déterminé la direction de l'évolution technologique.
+L'histoire de l'industrie des semi-conducteurs est en soi l'histoire de la lutte pour l'hégémonie autour de « l'architecture du jeu d'instructions (ISA, de l'anglais Instruction Set Architecture) ». Depuis ses débuts dans les années 1970 jusqu'à aujourd'hui, cette règle fondamentale qui définit la manière dont un processeur interprète et exécute les instructions logicielles sur le matériel a déterminé la direction de l'évolution technologique.
 
 Autrefois, l'architecture x86, représentée par Intel et AMD, dominait complètement les marchés des ordinateurs personnels et des serveurs, bâtissant un empire inébranlable connu sous le nom de « Wintel » (Windows + Intel). Cependant, alors que le monde passait du PC au mobile, ce système de domination a commencé à vaciller progressivement. C'est là qu'a émergé l'architecture ARM, qui a poussé l'efficacité énergétique à son paroxysme.
 
@@ -29,13 +29,13 @@ L'émergence et la diffusion d'ARM n'étaient pas un simple changement de géné
 
 En 1971, Intel a annoncé le « 4004 », le premier microprocesseur au monde. Bien qu'il ait été initialement développé pour les calculatrices de la société japonaise Busicom, il est devenu le point de départ de la croissance explosive de l'industrie des semi-conducteurs qui a suivi. Par la suite, l'évolution s'est poursuivie avec les 8008 et 8080, pour donner naissance en 1978 au chef-d'œuvre historique, le « 8086 ». C'est le début de la lignée de l'architecture « x86 » qui se poursuit encore aujourd'hui.
 
-Le 8086 était un processeur 16 bits qui, en étant adopté dans le futur IBM PC, a établi sa position de norme industrielle de fait (de facto standard). À cette époque, la mémoire était extrêmement coûteuse et la capacité de stockage limitée. Par conséquent, il était nécessaire de maintenir la taille des programmes aussi petite que possible, et l'approche « CISC (Complex Instruction Set Computer) », qui permettait d'exécuter des traitements complexes avec une seule instruction, était rationnelle.
+Le 8086 était un processeur 16 bits ; son adoption dans l'IBM PC qui a suivi en a fait un standard de facto dans l'industrie. À cette époque, la mémoire était extrêmement coûteuse et la capacité de stockage limitée. Par conséquent, il était nécessaire de maintenir la taille des programmes aussi petite que possible, et l'approche « CISC (Complex Instruction Set Computer) », qui permettait d'exécuter des traitements complexes avec une seule instruction, était rationnelle.
 
 ### 1.2 L'établissement de l'empire Wintel et le défi d'AMD
 
 De la fin des années 1980 aux années 1990, la combinaison du système d'exploitation Windows de Microsoft et des processeurs d'Intel a été appelée « Wintel », dominant totalement le marché des PC. Intel a lancé de nouveaux produits à un rythme effréné avec les séries 80286, 80386, i486, puis Pentium, augmentant considérablement les performances grâce à l'augmentation de la fréquence d'horloge et à l'extension des instructions.
 
-Face à cette hégémonie d'Intel, c'est AMD (Advanced Micro Devices) qui a continué à relever le défi avec audace. Initialement lancée comme seconde source (fabricant de fabrication alternatif) pour Intel, AMD a progressivement développé ses propres processeurs conçus en interne, engageant une féroce guerre des prix et des performances (la fameuse « course aux mégahertz ») avec Intel. En particulier, le processeur « Athlon » annoncé en 1999 a temporairement surpassé le Pentium III d'Intel en termes de performances, montrant ainsi au monde la puissance technologique d'AMD.
+Face à cette hégémonie d'Intel, c'est AMD (Advanced Micro Devices) qui a continué à relever le défi avec audace. Après avoir d'abord fabriqué des processeurs Intel en tant que fournisseur secondaire, AMD a progressivement développé ses propres processeurs, engageant une féroce guerre des prix et des performances (la fameuse « course aux mégahertz ») avec Intel. En particulier, le processeur « Athlon » annoncé en 1999 a temporairement surpassé le Pentium III d'Intel en termes de performances, montrant ainsi au monde la puissance technologique d'AMD.
 
 Cependant, la bataille entre Intel et AMD était avant tout une compétition sur le même terrain de jeu (ISA) du « x86 ». Tout en conservant le jeu d'instructions complexe de l'architecture CISC, ils ont cherché à améliorer les performances en adoptant une approche de type RISC, qui consistait en interne à décomposer les instructions en micro-opérations simples avant de les exécuter.
 

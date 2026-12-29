@@ -16,137 +16,185 @@ math: true
 draft: false
 ---
 
-Se um ser humano, uma planta, uma mosca-das-frutas ou uma cultura de bactérias fotossintéticas for trancado em uma caverna subterrânea profunda ou em uma câmara escura totalmente isolada da luz solar e das variações de temperatura, o organismo perde a noção de dia e noite?
+Os seres vivos perdem a noção de dia e noite quando permanecem na escuridão constante? Muitas plantas, animais e microrganismos estudados mantêm ritmos internos próximos de 24 horas quando os sinais diários habituais são removidos. Esses ritmos são chamados circadianos. Isso não significa que todas as funções de todas as espécies obedeçam ao mesmo relógio, nem que esses ritmos sejam independentes do ambiente.
 
-Surpreendentemente, a resposta é não. Mesmo sob condições de <strong>escuridão constante (Constant Darkness, DD)</strong>, praticamente todos os seres vivos da Terra — desde cianobactérias unicelulares e fungos até plantas, insetos e mamíferos — mantêm uma <strong>oscilação autônoma com período de aproximadamente 24 horas</strong>. O ciclo sono-vigília, a temperatura corporal central, a secreção de cortisol e melatonina, a pressão arterial, a vigilância imunológica e a expressão de 10% a 40% de todos os genes codificadores de proteínas são governados por pêndulos moleculares dentro de cada célula.
-
-Contudo, sob a ótica da físico-química e da dinâmica não linear, esse relógio intracelular esconde três profundos paradoxos científicos:
-
-1. <strong>O paradoxo da escala de tempo e da estabilidade (Dinâmica não linear)</strong>: As reações bioquímicas elementares (ligação de fatores de transcrição, tradução, fosforilação) ocorrem em milissegundos ou minutos. Além disso, um circuito simples de retroalimentação negativa de duas variáveis inevitavelmente sofre amortecimento e para em um ponto de equilíbrio estático. Como uma rede molecular consegue, por meio de uma <strong>bifurcação de Hopf</strong>, sustentar uma <strong>oscilação de ciclo limite (Limit-Cycle Oscillation)</strong> com período de $86.400\text{ segundos}$ ($24\text{ horas}$)?
-2. <strong>O dogma da transcrição genética versus relógios puramente proteicos (Biologia molecular e estrutural)</strong>: Durante décadas, acreditou-se que todo relógio circadiano dependia de um <strong>circuito de retroalimentação transcrição-tradução (TTFL)</strong> envolvendo DNA e mRNA. Em 2005, <strong>Takao Kondo</strong> e <strong>Masahiro Ishiura</strong> derrubaram esse dogma ao demonstrar que a simples mistura de <strong>três proteínas purificadas de cianobactérias (KaiA, KaiB e KaiC) com ATP em um tubo de ensaio</strong> — <strong>sem DNA, sem mRNA e sem ribossomos</strong> — produz uma oscilação de fosforilação de 24 horas perfeitamente estável por vários dias!
-3. <strong>O mistério biofísico da compensação de temperatura ($Q_{10} \approx 1{,}0$)</strong>: As taxas das reações químicas e enzimáticas obedecem à <strong>equação de Arrhenius</strong>, $k(T) = A \exp(-E_a / RT)$, dobrando ou triplicando a cada aumento de $10^\circ\text{C}$ ($Q_{10} \approx 2\text{–}3$). Se o relógio biológico seguisse a cinética comum de Arrhenius, ele correria mais de duas vezes mais rápido em uma tarde quente, tornando-se inútil como marcador de tempo. Como os relógios biológicos alcançam um coeficiente térmico invariante de <strong>$Q_{10} \approx 0{,}95\text{–}1{,}05$</strong>?
+A cronobiologia investiga questões fundamentais: como um ciclo pode durar muito mais do que as reações químicas que o compõem? Como ele se mantém? E por que o período de alguns relógios varia menos com a temperatura do que a velocidade de uma reação isolada? A seguir, apresentamos alguns modelos e exemplos, distinguindo observações experimentais de explicações teóricas.
 
 ---
 
-## 1. Da planta *Mimosa pudica* (1729) aos mutantes de *Drosophila* e ao Prêmio Nobel de 2017
+## 1. Da dormideira no escuro às mutações em moscas-das-frutas
 
-Em 1729, o astrônomo francês <strong>Jean-Jacques d'Ortous de Mairan</strong> colocou a planta sensitiva <strong>*Mimosa pudica</strong>* em uma adega em <strong>escuridão constante (DD)</strong> e observou que suas folhas continuavam se abrindo todas as manhãs e se fechando todas as noites. Em 1832, o botânico suíço <strong>Augustin Pyramus de Candolle</strong> demonstrou que, em condições constantes, esse ciclo se repete com um <strong>período de livre curso (Free-Running Period) $\tau \approx 22\text{–}23\,\text{h}$</strong>.
+### 1.1 O experimento de de Mairan em 1729 e o período em livre curso $\tau$
 
-Na ausência de sincronizadores externos (<strong>Zeitgebers</strong>), cada espécie revela seu período endógeno $\tau$: $\tau \approx 23{,}5\,\text{h}$ no camundongo, $\tau \approx 23{,}8\,\text{h}$ na *Drosophila melanogaster* e <strong>$\tau \approx 24{,}18\,\text{h}$ no ser humano</strong> ($24\text{ h } 11\text{ min}$, medido por Charles Czeisler em 1999). O fato de $\tau$ divergir ligeiramente de 24,00 horas comprova que o oscilador é <strong>endógeno</strong>, batizado de <strong>circadiano</strong> por <strong>Franz Halberg</strong> em 1959 (do latim *circa*, "cerca de", e *dies*, "dia").
+Em 1729, o astrônomo francês Jean-Jacques d’Ortous de Mairan colocou uma dormideira (*Mimosa pudica*) no escuro e observou o movimento de suas folhas. Experimentos posteriores mostraram que alguns ritmos de plantas e outros organismos persistem sem o ciclo diário de claro e escuro. O período medido após a remoção dos sinais ambientais é chamado período em livre curso, $\tau$. Seu valor depende do organismo e das condições e não é sempre exatamente 24 horas.
 
-Em 1971, <strong>Ronald Konopka</strong> e <strong>Seymour Benzer</strong> (Caltech) descobriram por mutagênese em *Drosophila* três alelos mutantes de um único gene no cromossomo X chamado <strong>`period` ($per$)</strong>: <strong>$per^0$</strong> (arrítmico), <strong>$per^S$</strong> (período curto $\tau \approx 19\,\text{h}$) e <strong>$per^L$</strong> (período longo $\tau \approx 29\,\text{h}$). Em 1984, <strong>Jeffrey C. Hall</strong>, <strong>Michael Rosbash</strong> e <strong>Michael W. Young</strong> clonaram o gene `period` e elucidaram seu mecanismo de retroalimentação negativa, conquista laureada com o <strong>Prêmio Nobel de Fisiologia ou Medicina de 2017</strong>.
+### 1.2 A descoberta de Konopka e Benzer (1971): o gene *period* altera o período
 
----
+No laboratório de Seymour Benzer, Ronald Konopka identificou mutações no gene *period* de moscas-das-frutas. Diferentes mutações podiam encurtar ou alongar o ritmo de atividade, ou tornar o ritmo indetectável. O trabalho forneceu forte evidência genética de uma relação entre comportamento circadiano e um gene específico. O experimento de 1971, por si só, não revelou todo o mecanismo molecular.
 
-## 2. O circuito de retroalimentação transcrição-tradução (TTFL) em eucariotos
+## 2. O ciclo de retroalimentação transcrição-tradução (TTFL) em mamíferos
+
+### 2.1 Ciclo central: CLOCK:BMAL1 regula PER e CRY
+
+Nas células de mamíferos, as proteínas CLOCK e BMAL1 ativam a transcrição de vários genes, entre eles *Period* (*Per*) e *Cryptochrome* (*Cry*). As proteínas PER e CRY são produzidas e depois inibem essa ativação. A produção, o transporte e a degradação das proteínas levam tempo e contribuem para a oscilação. Este é um esquema útil, não uma descrição completa de todas as espécies e tecidos.
 
 ```mermaid
-flowchart TD
-    subgraph Nucleus["Núcleo celular (Nucleus)"]
-        CB["Braço positivo: Heterodímero CLOCK:BMAL1"]
-        EBOX["Elemento intensificador E-box (5'-CACGTG-3')"]
-        CB -->|"Ligação ao DNA e acetilação de histonas (CBP/p300 HAT)"| EBOX
-        EBOX -->|"Ativa a transcrição (Dia subjetivo)"| MRNA_N["mRNA de Per1/2/3 e Cry1/2"]
-        EBOX -->|"Aciona o circuito secundário"| REV_ROR["mRNA de Rev-erbα/β e Rorα/β/γ"]
-        INHIB["Complexo repressor nuclear PER:CRY:CK1δ/ε (~1,9 MDa)"]
-        INHIB -.->|"Inibição por bloqueio e deslocamento (Fim da noite)"| CB
-        RORE["Elemento RORE no promotor de Bmal1"]
-        RORE -->|"Gera transcrição em antifase de Bmal1"| CB
-    end
-
-    subgraph Cytoplasm["Citoplasma (Cytoplasm)"]
-        MRNA_C["mRNA citoplasmático de Per / Cry"]
-        PROT["Proteínas nascentes PER1/2/3 e CRY1/2"]
-        CK1["Caseína Quinase 1δ/ε (CK1δ/ε)"]
-        PHOS["Complexo multifosforilado PER:CRY:CK1"]
-        DEG["Ubiquitinação SCF^(β-TrCP / FBXL3) e Proteassoma 26S"]
-        REV_PROT["RORα (Ativador) vs REV-ERBα (Repressor)"]
-    end
-
-    MRNA_N -->|"Exportação nuclear"| MRNA_C
-    MRNA_C -->|"Tradução ribossômica"| PROT
-    PROT -->|"Phosphoswitch e atraso de fase de várias horas (Δτ)"| CK1
-    CK1 --> PHOS
-    PHOS -->|"Estabilização e importação nuclear (Noite)"| INHIB
-    PHOS -->|"Degradação citoplasmática"| DEG
-    INHIB -->|"Remoção dos repressores (Amanhecer)"| DEG
-    REV_ROR -->|"Tradução e retorno ao núcleo"| REV_PROT
-    REV_PROT -->|"Ligação competitiva"| RORE
+flowchart LR
+  A[CLOCK:BMAL1] -->|transcrição de Per e Cry| B[mRNA de PER e CRY]
+  B --> C[proteínas PER e CRY]
+  C --> D[complexo entra no núcleo celular]
+  D --|inibe CLOCK:BMAL1| A
 ```
 
-Nos mamíferos, o heterodímero <strong>CLOCK:BMAL1</strong> liga-se às sequências <strong>E-box (`5'-CACGTG-3'`)</strong> para ativar a transcrição de <strong>`Per1/2/3`</strong> e <strong>`Cry1/2`</strong>. No citoplasma, as proteínas PER monoméricas são fosforiladas pela <strong>Caseína Quinase $1\delta/\varepsilon$ (CK1$\delta/\varepsilon$)</strong> e degradadas via <strong>$\text{SCF}^{\beta\text{-TrCP}}$</strong>. Após um <strong>atraso de fase ($\Delta\tau$) de 4 a 6 horas</strong>, os complexos <strong>PER:CRY:CK1$\delta/\varepsilon$</strong> ($\sim 1{,}9\,\text{MDa}$) entram no núcleo e inibem CLOCK:BMAL1 por <strong>bloqueio</strong> (CRY1) e <strong>deslocamento do DNA</strong> (fosforilação de CLOCK por PER2:CK1$\delta/\varepsilon$), estabilizados pelo circuito secundário <strong>REV-ERB$\alpha/\beta$ / ROR$\alpha/\beta/\gamma$</strong> nos elementos <strong>RORE</strong>.
+### 2.2 Síndrome familiar de fase avançada do sono (FASPS): uma alteração pode mudar o ritmo
 
-Em humanos, a mutação <strong>Ser662Gly em `PER2`</strong> (ou <strong>Thr44Ala em `CSNK1D`/CK1$\delta$</strong>) impede a fosforilação estabilizadora da região FASP, acelera a degradação de PER2 via Ser478, encurta o período para $\tau \approx 21{,}6\,\text{h}$ e causa a <strong>Síndrome Familiar da Fase do Sono Avançada (FASPS)</strong>: os pacientes sentem sono às 19h e <strong>despertam totalmente alertas às 3h da madrugada</strong>! Já a mutação $\text{CRY1}\,\Delta 11$ prolonga a repressão e causa a síndrome da fase atrasada (FDSPS).
+Variantes genéticas raras em *PER2* ou em quinases relacionadas foram associadas à fase avançada do sono em algumas famílias. Esses exemplos mostram que modificações ou a estabilidade de uma proteína podem influenciar o horário e o período do relógio. Nem todos os casos de FASPS têm a mesma causa genética, e uma variante não produz necessariamente o mesmo efeito em todas as pessoas.
 
----
+### 2.3 Ciclos auxiliares: REV-ERB/ROR e DBP/E4BP4 formam uma arquitetura em camadas
 
-## 3. Biologia matemática dos osciladores genéticos: Modelo de Goodwin–Goldbeter e bifurcação de Hopf
+Fatores de transcrição conectados ao ciclo central, como REV-ERB e ROR, afetam a expressão de *Bmal1* em direções diferentes. DBP e NFIL3 (também chamado E4BP4) ajudam a regular o momento de expressão de outros genes-alvo. Esses ciclos interligados moldam o ritmo celular e a expressão gênica; não são uma simples cadeia unidirecional.
 
-Em um sistema bidimensional de retroalimentação negativa sem atraso ($\dot{M} = f(P) - \gamma_M M,\; \dot{P} = k_s M - \gamma_P P$ com $f'(P) < 0$), a divergência do campo vetorial é estritamente negativa em todo o quadrante positivo:
+## 3. Teoria matemática dos osciladores: a retroalimentação negativa pode oscilar?
 
-$$\nabla \cdot \mathbf{F} = \frac{\partial \dot{M}}{\partial M} + \frac{\partial \dot{P}}{\partial P} = -\gamma_M - \gamma_P < 0$$
+### 3.1 Limite de estabilidade em um sistema de retroalimentação com duas variáveis (argumento de Bendixson–Green)
 
-Pelo <strong>critério negativo de Bendixson</strong>, nenhuma órbita fechada (ciclo limite) pode existir. Para cruzar uma <strong>bifurcação de Hopf</strong>, <strong>Brian Goodwin (1965)</strong> e <strong>Albert Goldbeter (1995)</strong> formularam o sistema de três variáveis ($M$, proteína citoplasmática $P_C$, proteína nuclear $P_N$):
+Considere um sistema simples com a quantidade de mRNA $M$ e de proteína $P$:
 
-$$\frac{dM}{dt} = \frac{v_s K_I^n}{K_I^n + P_N^n} - v_m \frac{M}{K_m + M}, \qquad \frac{dP_C}{dt} = k_s M - v_d \frac{P_C}{K_d + P_C} - k_1 P_C + k_2 P_N, \qquad \frac{dP_N}{dt} = k_1 P_C - k_2 P_N$$
+$$\frac{dM}{dt}=f(P)-\gamma_M M\equiv F_1(M,P),\qquad\frac{dP}{dt}=k_sM-\gamma_P P\equiv F_2(M,P)$$
 
-A oscilação sustentada exige <strong>três ingredientes matemáticos</strong>: (1) <strong>retroalimentação negativa</strong>, (2) <strong>atraso de fase $\Delta\tau$ suficiente</strong> (defasagem de $180^\circ$) e (3) <strong>forte não linearidade / ultrassensibilidade</strong>. Com degradação linear de primeira ordem, o teorema de Griffith (1968) exige um <strong>coeficiente de Hill $n > \sec^3(\pi/3) = 8$</strong>. Os relógios biológicos reais superam essa barreira por meio da <strong>saturação enzimática de Michaelis-Menten (ultrassensibilidade de ordem zero, $K_d \ll P_C$, Goldbeter 1995)</strong> e da <strong>titulação molecular / sequestro estequiométrico 1:1 de CLOCK:BMAL1 por PER:CRY (Kim & Forger, 2012)</strong>, que gera um limiar não linear abrupto mesmo com $n = 1$.
+Se $f(P)$ diminui quando $P$ aumenta, há retroalimentação negativa. Nesse modelo simples:
 
----
+$$\nabla\cdot\mathbf{F}=\frac{\partial F_1}{\partial M}+\frac{\partial F_2}{\partial P}=-\gamma_M-\gamma_P<0$$
 
-## 4. A surpreendente descoberta de Takao Kondo e Masahiro Ishiura (2005): O relógio KaiABC em tubo de ensaio
+Pelo teorema de Green, em uma região limitada e simplesmente conexa:
 
-Em 2005, <strong>Masato Nakajima</strong>, <strong>Takao Kondo</strong> e colaboradores (*Science*, 2005) demonstraram na cianobactéria *Synechococcus elongatus* PCC 7942 que misturar apenas <strong>três proteínas purificadas (KaiA, KaiB e KaiC) mais ATP</strong> em um tubo de ensaio — sem DNA nem mRNA — reconstitui uma oscilação de fosforilação de 24 horas compensada termicamente (<strong>oscilador pós-traducional, PTO</strong>).
+$$\iint_{\Omega}(\nabla\cdot\mathbf{F})\,dM\,dP=\oint_{\Gamma}(\mathbf{F}\cdot\mathbf{n})\,ds=0$$
+
+Como o lado esquerdo é sempre negativo, uma órbita fechada não pode surgir nesse modelo de duas variáveis. A conclusão depende das hipóteses do modelo e não é um teorema sobre todos os sistemas biológicos de retroalimentação.
+
+### 3.2 Oscilador de Goodwin (1965) e modelo mínimo de Goldbeter (1995)
+
+O modelo de Goodwin representa a repressão do próprio mRNA pela proteína com uma função de Hill, introduzindo não linearidade e atraso. O modelo de Goldbeter também estuda oscilações distinguindo diferentes formas de proteínas na célula. São idealizações e não incluem todas as reações de uma célula real.
+
+Uma relação simplificada de titulação estequiométrica para a quantidade de ativador livre é:
+
+$$A_{\text{free}}=\frac{1}{2}\left[(A_T-I_T-K_d)+\sqrt{(A_T-I_T-K_d)^2+4A_TK_d}\right]$$
+
+A matriz jacobiana linearizada em torno de um ponto fixo é:
+
+$$J=\begin{pmatrix}-\gamma_M&f'(P^*)\\k_s&-\gamma_P\end{pmatrix}$$
+
+Uma condição geral de estabilidade local é:
+
+$$\operatorname{Tr}(J)=-(\gamma_M+\gamma_P)<0,\qquad\det(J)=\gamma_M\gamma_P-k_sf'(P^*)>0$$
+
+### 3.3 Três condições para a instabilidade de Hopf e a “barreira do coeficiente de Hill $n>8$”
+
+Uma forma de um modelo de Goodwin com três variáveis é:
+
+$$\frac{dM}{dt}=\frac{v_sK_I^n}{K_I^n+P_N^n}-v_m\frac{M}{K_m+M},\quad\frac{dP_C}{dt}=k_sM-v_d\frac{P_C}{K_d+P_C}-k_1P_C+k_2P_N,\quad\frac{dP_N}{dt}=k_1P_C-k_2P_N$$
+
+Para essa forma e suas hipóteses específicas, a equação característica pode ser reduzida a:
+
+$$(\lambda+k)^3+g=0$$
+
+Nesse caso, o limiar para a oscilação é:
+
+$$\cos\left(\frac{\pi}{3}\right)=\frac{1}{2}\implies\frac{g}{k^3}\geq\sec^3\left(\frac{\pi}{3}\right)=2^3=8$$
+
+Isso indica que o modelo requer não linearidade elevada. $n>8$ não é uma regra universal para todos os relógios biológicos; variáveis, mecanismos e escolhas de modelagem podem alterar o limiar.
+
+## 4. Relógio proteico KaiABC em cianobactérias: oscilação sem RNA
+
+### 4.1 O conjunto de genes `kaiABC` que mede o tempo nas cianobactérias
+
+Nas cianobactérias, as proteínas KaiA, KaiB e KaiC estão associadas a ritmos bioquímicos diários. O estado de fosforilação de KaiC muda ao longo do tempo, enquanto KaiA e KaiB influenciam esse ciclo. Dentro da célula, esse mecanismo também se relaciona à expressão gênica e ao metabolismo.
+
+### 4.2 O experimento de *Science* de 2005: oscilação em tubo de ensaio sem DNA nem mRNA
+
+Em 2005, foi possível reconstituir em um tubo de ensaio um ciclo de fosforilação de KaiC próximo de um dia usando proteínas KaiA, KaiB e KaiC purificadas e ATP. O resultado demonstrou a reconstituição de um mecanismo bioquímico específico. Não demonstra que o relógio da célula viva inteira funcione apenas com esses componentes.
+
+### 4.3 Fosforilação e dinâmica estrutural no oscilador proteico KaiABC (PTO)
+
+A atividade ATPase de KaiC, sua fosforilação e mudanças conformacionais contribuem para o ritmo temporal. As taxas de ATPase medidas em laboratório dependem das condições e do método de ensaio. KaiABC é melhor entendido como exemplo de um oscilador com organização molecular diferente do TTFL eucariótico, e não como uma cópia dele.
 
 ```mermaid
-flowchart TD
-    subgraph DayPhase["Dia subjetivo: Fase de fosforilação ordenada"]
-        U["Hexâmero U-KaiC (Não fosforilado: Ser431 / Thr432)"]
-        T["Hexâmero T-KaiC (Apenas Fosfo-Thr432: pThr432)"]
-        ST["Hexâmero ST-KaiC (Duplamente fosforilado: pSer431 / pThr432)"]
-        U -->|"O dímero KaiA liga-se ao A-loop do anel CII e estimula a autoquinase"| T
-        T -->|"Fosforilação sequencial de Ser431"| ST
-    end
-
-    subgraph NightPhase["Noite subjetiva: Mudança de dobramento, sequestro de KaiA e desfosforilação"]
-        B_SWITCH["ATPase ultralenta do anel CI + Mudança metamórfica de KaiB (gsKaiB → fsKaiB)"]
-        S["Hexâmero S-KaiC (Apenas Fosfo-Ser431: pSer431)"]
-        SEQ["Sequestro estequiométrico de KaiA (Complexo noturno KaiA12-KaiB6-KaiC6) e troca de monômeros"]
-        ST -->|"Acoplamento alostérico entre os anéis CII e CI"| B_SWITCH
-        B_SWITCH -->|"Inibe KaiA e reverte a fosforilação de Thr432 (regeneração de ATP)"| S
-        S -->|"fsKaiB captura e sequestra os dímeros livres de KaiA"| SEQ
-        SEQ -->|"Desfosforilação de Ser431 e dissociação ao amanhecer"| U
-    end
+flowchart LR
+  A[KaiC: baixa fosforilação] -->|auxílio de KaiA| B[KaiC: fosforilação aumenta]
+  B --> C[complexo KaiC-P]
+  C -->|KaiB se liga a KaiA| D[fosforilação diminui]
+  D --> A
 ```
 
-O hexâmero de anel duplo <strong>KaiC</strong> (anéis CI e CII) é a ATPase mais lenta da natureza, hidrolisando apenas <strong>$\sim 15\text{ moléculas de ATP por monômero por dia}$</strong>. Durante o dia, <strong>KaiA</strong> estimula a autofosforilação ordenada de <strong>Thr432 (T)</strong> e <strong>Ser431 (S)</strong> ($\text{U} \to \text{T} \to \text{ST}$). A fosforilação de Ser431 aciona alostericamente a hidrólise de ATP no anel CI, onde a <strong>proteína metamórfica KaiB</strong> muda radicalmente seu dobramento tridimensional (<strong>gsKaiB $\to$ fsKaiB</strong> tipo tiorredoxina), liga-se ao anel CI e <strong>sequestra todo o KaiA livre</strong> no complexo noturno $\text{KaiA}_{12}\text{KaiB}_6\text{KaiC}_6$. Sem KaiA, o KaiC se desfosforila regenerando ATP a partir de ADP ($\text{ST} \to \text{S} \to \text{U}$) e sincroniza os hexâmeros por <strong>troca de monômeros (monomer shuffling)</strong>.
+## 5. Estabilidade das escalas de tempo: o enigma da compensação de temperatura ($Q_{10}\approx1.0$)
 
-| Característica | Relógios eucarióticos (Mamíferos, Insetos, Plantas, Fungos) | Relógio central de cianobactérias (Sistema KaiABC) |
-| :--- | :--- | :--- |
-| <strong>Arquitetura</strong> | <strong>Circuito transcrição-tradução (TTFL)</strong> | <strong>Oscilador pós-traducional (PTO)</strong> (acoplado a TTFL in vivo) |
-| <strong>Reconstituição in vitro</strong> | Impossível sem núcleo, ribossomos e proteassoma | <strong>Completa</strong> com <strong>KaiA + KaiB + KaiC + ATP + $\text{Mg}^{2+}$</strong> purificados |
-| <strong>Elemento positivo</strong> | Fatores de transcrição (<strong>CLOCK:BMAL1</strong>, CLK:CYC, WC-1:WC-2) | <strong>Dímero KaiA</strong> (liga-se ao A-loop de CII e estimula a autoquinase) |
-| <strong>Elemento negativo</strong> | Complexos repressores (<strong>PER:CRY</strong>, PER:TIM, FRQ) + <strong>CK1$\delta/\varepsilon$</strong> | <strong>KaiB metamórfico (fsKaiB)</strong> mediando <strong>sequestro estequiométrico de KaiA</strong> |
-| <strong>Origem do atraso $\Delta\tau$</strong> | Transcrição, tradução, fosforilação CK1, importação nuclear | <strong>ATPase CI ultralenta ($\sim 15\,\text{ATP/dia}$)</strong> + <strong>mudança de dobramento de KaiB</strong> |
-| <strong>Compensação térmica</strong> | $Q_{10} \approx 0{,}95\text{–}1{,}05$ (autoinibição de CK1$\delta/\varepsilon$ e phosphoswitch PER2) | $Q_{10} \approx 1{,}0$ (alosteria estrutural intrínseca da ATPase KaiC) |
+### 5.1 O paradoxo da lei de Arrhenius: por que o relógio não acelera como uma reação química comum?
 
----
+O aumento da temperatura geralmente eleva a velocidade de uma reação química isolada. A equação de Arrhenius expressa essa relação:
 
-## 5. O mistério da compensação de temperatura ($Q_{10} \approx 1{,}0$)
+$$k(T)=A\exp\left(-\frac{E_a}{RT}\right)$$
 
-Enquanto a <strong>equação de Arrhenius</strong> $k(T) = A \exp(-E_a / RT)$ impõe um $Q_{10} = \frac{k(T+10)}{k(T)} \approx 2\text{–}3$ às reações bioquímicas comuns, os relógios circadianos alcançam $Q_{10} \approx 1{,}0$ por meio de dois mecanismos:
+Para um aumento de 10 graus:
 
-1. <strong>Equilíbrio antagônico de Peter Ruoff (1992)</strong>:
-   Em função dos coeficientes de controle do período $C_i^\tau = \frac{\partial \ln \tau}{\partial \ln k_i}$ ($\sum_i C_i^\tau = -1$) e das energias de ativação $E_{a,i}$:
-   $$\frac{d \ln \tau}{d T} = \sum_{i=1}^{N} \frac{\partial \ln \tau}{\partial \ln k_i} \frac{d \ln k_i}{d T} = \frac{1}{R T^2} \sum_{i=1}^{N} C_i^{\tau} E_{a,i} \approx 0$$
-   As reações que encurtam o período ($C_i^\tau < 0$) são exatamente compensadas pelas reações antagônicas que o alongam ($C_j^\tau > 0$).
-2. <strong>Compensação intrínseca nas enzimas CK1$\delta/\varepsilon$ e KaiC</strong>:
-   <strong>Terauchi e Kondo (2007)</strong> demonstraram que a atividade ATPase basal do KaiC isolado já possui $Q_{10} \approx 1{,}0$. Da mesma forma, <strong>Yasushi Isojima, Yusuke Shinohara e Hiroki R. Ueda (2009, 2017)</strong> descobriram que a fosforilação de PER2 por <strong>CK1$\delta/\varepsilon$</strong> in vitro é compensada termicamente ($Q_{10} \approx 1{,}0$), pois a aceleração catalítica em temperaturas mais altas é contrabalançada por uma maior afinidade pelo produto fosforilado (inibição por produto mediada pelo bolso aniônico K224).
+$$Q_{10}=\frac{k(T+10)}{k(T)}=\exp\left(\frac{10E_a}{RT(T+10)}\right)$$
 
----
+Por exemplo, com $E_a=60\,\mathrm{kJ/mol}$ e temperatura próxima de 300 K:
 
-## 6. O núcleo supraquiasmático (SCN), a melanopsina e a cronomedicina
+$$Q_{10}\approx\exp\left(\frac{10\times60{,}000}{8.314\times300\times310}\right)\approx e^{0.78}\approx2.2$$
 
-Para sincronizar o relógio humano ($\tau \approx 24{,}18\,\text{h}$) com o dia solar de 24,00 horas (<strong>fotoarrastamento</strong>), 1% a 2% das células ganglionares da retina (<strong>ipRGCs</strong>) expressam <strong>melanopsina (OPN4)</strong>, sensível à <strong>luz azul ($\lambda_{\text{max}} \approx 480\,\text{nm}$)</strong>. Pelo trato retino-hipotalâmico (RHT), liberam glutamato e PACAP no <strong>núcleo supraquiasmático (SCN)</strong>, fosforilando <strong>CREB</strong> e induzindo a transcrição imediata de <strong>*Per1/2</strong>* conforme a <strong>curva de resposta de fase (PRC)</strong>: atraso de fase no início da noite e avanço de fase ao amanhecer.
+Os valores variam entre reações; 2 a 3 é apenas uma faixa aproximada comum, não um valor fixo para todos os processos biológicos.
 
-No SCN, cerca de <strong>20.000 neurônios</strong> acoplados via <strong>VIP</strong>, <strong>AVP</strong> e <strong>GABA</strong> formam uma rede de osciladores de Kuramoto. O <strong>jet lag</strong> decorre da <strong>dessincronização interna</strong> entre o SCN (rapidamente ajustado pela luz) e os relógios periféricos (fígado, trato digestivo) sincronizados pelas refeições. Na <strong>cronomedicina</strong>, administrar estatinas de meia-vida curta antes de dormir, aplicar quimioterapia cronomodulada (5-FU e oxaliplatina segundo Francis Lévi) e realizar <strong>infusões de imunoterapia (inibidores de PD-1 como pembrolizumabe ou nivolumabe) pela manhã em vez da tarde quase dobra a sobrevida global de pacientes com melanoma e câncer de pulmão</strong> (*Qian et al., Lancet Oncology, 2021*).
+Para o período do relógio, usa-se:
+
+$$Q_{10}^{(\tau)}=\frac{\tau(T)}{\tau(T+10^\circ\text{C})}\approx0.95\text{–}1.05\quad(\text{próximo de }1.0)$$
+
+### 5.2 Adaptação em nível de sistema: a ideia de coeficientes de controle de Peter Ruoff (1992)
+
+Peter Ruoff propôs que os efeitos de temperatura de processos que encurtam e alongam o período podem se compensar. Se $k_i$ é a velocidade de um processo e $C_i^\tau$ seu coeficiente de controle do período:
+
+$$\frac{d\ln\tau}{dT}=\sum_{i=1}^{N}\left(\frac{\partial\ln\tau}{\partial\ln k_i}\right)\frac{d\ln k_i}{dT}=\frac{1}{RT^2}\sum_{i=1}^{N}C_i^\tau E_{a,i}$$
+
+A definição é:
+
+$$C_i^\tau\equiv\frac{\partial\ln\tau}{\partial\ln k_i}=\frac{k_i}{\tau}\frac{\partial\tau}{\partial k_i}$$
+
+Em alguns modelos, a soma dos coeficientes de controle é:
+
+$$\sum_{i=1}^{N}C_i^\tau=-1$$
+
+Quando as contribuições dos processos têm sinais opostos, seu efeito total pode se aproximar de zero:
+
+$$\sum_{i=1}^{N}C_i^\tau E_{a,i}=\sum_{i\in\text{processos que encurtam o período}}|C_i^\tau|(-E_{a,i})+\sum_{j\in\text{processos que alongam o período}}C_j^\tau E_{a,j}\approx0$$
+
+Essa é uma explicação baseada em modelo; por si só, não comprova o mecanismo biológico da compensação em cada espécie.
+
+### 5.3 Comparação em nível molecular: CK1δ/ε e temperatura da ATPase KaiC
+
+No relógio dos mamíferos, a fosforilação de PER por CK1δ/ε está relacionada à estabilidade da proteína e ao período do relógio. A atividade ATPase de KaiC foi medida no contexto do sistema circadiano de cianobactérias. Diferentes processos proteicos têm dependências térmicas distintas; a compensação do período pode emergir da interação entre vários processos, e não de uma única enzima em todos os organismos.
+
+## 6. Sinais de luz, núcleo supraquiasmático (SCN) e sincronização neural
+
+### 6.1 Por que o período interno humano não é “exatamente 24 horas”? Curva de resposta de fase (PRC) e melanopsina
+
+O período interno humano varia entre pessoas e conforme o método de estudo. Um estudo conhecido em condições controladas mediu uma média de cerca de 24,18 horas; esse não é um valor fixo para todos. Células ganglionares da retina sensíveis à luz transmitem informações, por meio da melanopsina, ao relógio cerebral. A luz pode adiantar ou atrasar a fase conforme o horário de exposição; esse padrão é descrito pela curva de resposta de fase (PRC).
+
+### 6.2 Cerca de 20 mil neurônios no SCN e o “relógio integrado”
+
+O SCN é uma região do hipotálamo com neurônios interconectados. As células apresentam oscilações próprias, e os sinais entre elas podem sincronizar o ritmo coletivo. A estimativa de cerca de 20 mil células não é uma contagem universal exata para seres humanos; depende da espécie e do método. O SCN também não é o único relógio do corpo: outros tecidos têm relógios locais.
+
+### 6.3 A fronteira da cronomedicina e da cronoterapia
+
+A cronomedicina estuda a relação entre o tempo biológico, a saúde e o tratamento. Algumas bulas incluem recomendações de horário, e estudos clínicos avaliaram o momento de administração de terapias. Um estudo observacional de centro único sobre melanoma encontrou associação entre o horário de certos inibidores de checkpoint imunológico e a sobrevida, mas não demonstrou causalidade. Um ensaio randomizado de fase III, também de centro único, publicado em 2026 comparou dois horários de quimioimunoterapia para câncer de pulmão avançado; o resultado se limita àquele contexto terapêutico. Esses dados não estabelecem uma regra para todos os cânceres ou medicamentos. As decisões devem ser tomadas com a equipe médica.
+
+## 7. Conclusão: relógios moleculares em interação com o ambiente
+
+Os relógios circadianos mostram como redes de genes e proteínas podem gerar ritmos e se sincronizar com a luz e outros sinais ambientais. TTFL e KaiABC ilustram arquiteturas distintas de oscilador. A compensação de temperatura pode emergir da interação de vários processos. Os detalhes dependem da espécie, do tecido e das condições experimentais; resultados de laboratório devem ser distinguidos de evidências clínicas.
+
+## Referências
+
+- [Reconstituição *in vitro* da fosforilação de KaiC, *Science* (2005)](https://pubmed.ncbi.nlm.nih.gov/15831759/)
+- [Atividade ATPase de KaiC e relógio cianobacteriano (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2042214/)
+- [Fosforilação associada à CK1ε/δ e período circadiano de mamíferos (2009)](https://sys-pharm.m.u-tokyo.ac.jp/pdf/Isojima_2009.pdf)
+- [Período intrínseco humano em condições controladas (Czeisler et al., 1999)](https://pubmed.ncbi.nlm.nih.gov/10381883/)
+- [Estudo observacional sobre horário de imunoterapia para melanoma (2021)](https://pubmed.ncbi.nlm.nih.gov/34780711/)
+- [Ensaio randomizado de quimioimunoterapia em NSCLC avançado (2026)](https://pubmed.ncbi.nlm.nih.gov/41629425/)

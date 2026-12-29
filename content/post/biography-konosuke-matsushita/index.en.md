@@ -22,11 +22,11 @@ In 1918 (Taisho 7), at the age of 23, Matsushita achieved independence and found
 
 Matsushita's true essence lay not only in making good products but in accurately grasping societal needs and incorporating innovative sales techniques. He produced a series of hit products such as square lamps and National lamps, rapidly expanding the business. In 1929, he established the "Basic Management Objective and Company Creed," clarifying that the purpose of the enterprise was not merely profit-seeking, but contribution to society.
 
-## Industrial Patriotism and the "Tap Water Philosophy"
+## Serving Society Through Industry and the "Tap Water Philosophy"
 
 Even in the face of unprecedented crises such as the Showa Depression and World War II, Matsushita's beliefs remained unshaken. The "Tap Water Philosophy" he advocated most directly expresses the mission of Matsushita Electric. The philosophy that "by providing a limitless supply of high-quality goods at low prices, like tap water, we will eliminate poverty from the world" anticipated the era of mass production and mass consumption, while at the same time being rooted in profound humanitarianism.
 
-After the war, when he faced the crisis of being purged from public office by the GHQ, he made a comeback thanks to a passionate petition campaign from labor unions and business partners. This episode speaks volumes about how trusted and loved he was by his employees and society. The reinstated Matsushita Electric rode the wave of the home appliance boom, rapidly growing into a global corporation.
+After the war, GHQ ordered Matsushita to resign from his company position because of the company’s wartime activities. A passionate petition campaign by the labor union and the company’s distributors helped secure a reversal in 1947, allowing him and the company’s directors to remain in office. This episode speaks to the trust he had earned among employees and business partners. Matsushita Electric later rode the wave of the home-appliance boom and grew rapidly into a global corporation.
 
 ## Konosuke Matsushita the Human and His Legacy
 

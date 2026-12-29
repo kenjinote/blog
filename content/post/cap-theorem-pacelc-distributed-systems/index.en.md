@@ -15,7 +15,7 @@ image: eyecatch.jpg
 
 # Introduction: The Ultimate Choice in Distributed Systems
 
-The massive services supporting the modern internet are not built on a single server, but on countless server groups (nodes) distributed worldwide. From giant tech companies like Google, Amazon, and Facebook to rapidly growing startups, the adoption of "distributed database systems" has become inevitable to cope with the explosive growth of data.
+The massive services supporting the modern internet are not built on a single server, but on countless servers (nodes) distributed worldwide. From giant tech companies like Google, Amazon, and Facebook to rapidly growing startups, the adoption of "distributed database systems" has become inevitable to cope with the explosive growth of data.
 
 However, managing data by distributing it across multiple nodes comes with complex challenges that were never encountered with a single server. Architects aiming to improve system performance and build fault-tolerant systems are constantly forced to make tough trade-off decisions between three elements: **Consistency**, **Availability**, and **Latency**.
 

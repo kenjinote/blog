@@ -22,11 +22,11 @@ Em 1918 (Taisho 7), com 23 anos de idade, Matsushita alcançou a independência 
 
 A verdadeira essência de Matsushita não residia apenas em fazer bons produtos, mas em compreender com precisão as necessidades da sociedade e incorporar técnicas de vendas inovadoras. Ele produziu uma série de produtos de sucesso, como as lâmpadas quadradas e as lâmpadas National, expandindo rapidamente o negócio. Em 1929, estabeleceu o "Objetivo Básico de Gestão e o Credo da Empresa", clarificando que o propósito da empresa não era meramente a procura do lucro, mas a contribuição para a sociedade.
 
-## Patriotismo Industrial e a "Filosofia da Água da Torneira"
+## Contribuição social por meio da indústria e a "Filosofia da Água da Torneira"
 
-Mesmo perante crises sem precedentes como a Depressão de Showa e a Segunda Guerra Mundial, as crenças de Matsushita permaneceram inabaláveis. A "Filosofia da Água da Torneira" que ele defendia expressa de forma mais direta a missão da Matsushita Electric. A filosofia de que "ao fornecer um fornecimento ilimitado de bens de alta qualidade a preços baixos, como a água da torneira, eliminaremos a pobreza do mundo" antecipou a era da produção e consumo em massa, ao mesmo tempo que estava enraizada num profundo humanitarismo.
+Mesmo perante crises sem precedentes como a crise econômica da era Shōwa e a Segunda Guerra Mundial, as crenças de Matsushita permaneceram inabaláveis. A "Filosofia da Água da Torneira" que ele defendia expressa de forma mais direta a missão da Matsushita Electric. A filosofia de que "ao fornecer um fornecimento ilimitado de bens de alta qualidade a preços baixos, como a água da torneira, eliminaremos a pobreza do mundo" antecipou a era da produção e consumo em massa, ao mesmo tempo que estava enraizada num profundo humanitarismo.
 
-Após a guerra, quando enfrentou a crise de ser expurgado do cargo público pelo GHQ, conseguiu regressar graças a uma apaixonada campanha de petições de sindicatos e parceiros de negócios. Este episódio diz muito sobre o quão confiável e amado ele era pelos seus funcionários e pela sociedade. A Matsushita Electric reintegrada surfou a onda do boom dos eletrodomésticos, crescendo rapidamente para uma corporação global.
+Após a guerra, o GHQ ordenou que Matsushita deixasse seu cargo de direção na empresa por causa das atividades da companhia durante a guerra. Uma campanha de petições do sindicato e dos distribuidores da empresa ajudou a levar o GHQ a revogar a ordem em 1947, permitindo que Matsushita e os diretores permanecessem em seus cargos. O episódio mostra a confiança que ele conquistou entre funcionários e parceiros comerciais. Mais tarde, a Matsushita Electric aproveitou o crescimento do mercado de eletrodomésticos e se tornou rapidamente uma empresa global.
 
 ## Konosuke Matsushita o Humano e o Seu Legado
 

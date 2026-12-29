@@ -132,7 +132,7 @@ However, from a cosmological perspective, a definitive problem exists. The baryo
 Antimatter research continues on the cutting edge today. CERN's Antiproton Decelerator (AD) "decelerates" high-energy antiprotons and mixes them with cryogenic positrons to synthesize antihydrogen atoms. International collaborative research groups like the ALPHA experiment use magnetic bottles (Penning traps and Ioffe-Pritchard traps) to trap neutral antihydrogen atoms and study their spectroscopic properties.
 Since 2018, it has been confirmed with an accuracy of one part in a trillion that the frequency of the 1S-2S transition in antihydrogen atoms perfectly matches that of hydrogen atoms, subjecting the CPT theorem to rigorous testing.
 
-### Direct Measurement of Earth's Gravitational Fall on Antimatter
+### Direct Measurement of Antimatter's Free Fall in Earth's Gravity
 Another major question in physics is: "How does antimatter behave in response to gravity?" There used to be a sci-fi-like hypothesis that antimatter might experience anti-gravity and fall upwards. In 2023, the ALPHA-g experiment group trapped antihydrogen atoms in a vertical trap and gradually released the magnetic field to observe which way they would fall. The results provided direct proof that antimatter, just like normal matter, is pulled downward by Earth's gravity. This strongly suggested that Einstein's general relativity (the equivalence principle) holds true for antimatter as well.
 
 ### Space-based Antimatter Exploration (AMS-02) and Future Space Exploration

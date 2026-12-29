@@ -1,5 +1,5 @@
 ---
-title: "Teorema CAP dan Sistem Terdistribusi (Pertukaran antara Konsistensi, Ketersediaan, dan Toleransi Partisi)"
+title: "Teorema CAP dan Sistem Terdistribusi (Kompromi antara Konsistensi, Ketersediaan, dan Toleransi Partisi)"
 description: "Aturan absolut 'Teorema CAP' dalam desain sistem terdistribusi dan kompromi arsitektur yang dipilih oleh basis data modern."
 slug: "cap-theorem-distributed-systems-tradeoff"
 date: "2026-09-22T08:00:00+09:00"
@@ -15,7 +15,7 @@ tags:
 
 ---
 
-# Teorema CAP dan Sistem Terdistribusi (Pertukaran antara Konsistensi, Ketersediaan, dan Toleransi Partisi)
+# Teorema CAP dan Sistem Terdistribusi (Kompromi antara Konsistensi, Ketersediaan, dan Toleransi Partisi)
 
 Dalam layanan web dan aplikasi perusahaan modern, **Sistem Terdistribusi** (Distributed Systems) telah menjadi elemen yang sangat penting. Untuk menangani lalu lintas dan data yang sangat besar yang tidak dapat diproses oleh satu server saja, atau untuk mencegah penghentian layanan akibat kerusakan server, beberapa node (server) dihubungkan untuk beroperasi sebagai satu sistem.
 
@@ -31,7 +31,7 @@ Teorema CAP secara teoritis mendukung realitas bahwa "tidak mungkin membuat semu
 
 ## 2. Definisi Ketat dari 3 Elemen CAP
 
-Teorema CAP menyatakan, "Dalam sistem terdistribusi, paling banyak hanya dua dari tiga jaminan berikut yang dapat dipenuhi secara bersamaan."
+Teorema CAP menyatakan, "Dalam sistem terdistribusi, paling banyak dua dari tiga jaminan berikut yang dapat dipenuhi secara bersamaan."
 
 *   **C (Consistency: Konsistensi)**
 *   **A (Availability: Ketersediaan)**
@@ -201,13 +201,13 @@ sequenceDiagram
 
 Misalkan terjadi pemisahan jaringan dan Node A serta Node B tidak dapat berkomunikasi. Jika klien melakukan penulisan ke Node A dalam keadaan ini, Node A (tergantung pada tingkat konsistensi) hanya menulis data ke disk lokalnya sendiri dan segera mengembalikan "penulisan berhasil" kepada klien (ketersediaan tinggi). Replikasi ke Node B gagal, tetapi Node A mengingat fakta itu untuk sementara (Hinted Handoff).
 
-Segera setelah itu, jika klien lain membaca data dari Node B, Node B akan dengan santai mengembalikan data lama yang dimilikinya karena belum menerima pembaruan terbaru yang dilakukan di Node A. Inilah **keadaan di mana konsistensi dikorbankan**.
+Segera setelah itu, jika klien lain membaca data dari Node B, Node B tetap mengembalikan data lama yang dimilikinya karena belum menerima pembaruan terbaru yang dilakukan di Node A. Inilah **keadaan di mana konsistensi dikorbankan**.
 
-Namun, ketika jaringan pulih, Node A mengirimkan data pembaruan yang diingatnya ke Node B, dan data disinkronkan di latar belakang. Ini disebut **Konsistensi Eventual (Eventual Consistency)**.
+Namun, ketika jaringan pulih, Node A mengirimkan data pembaruan yang diingatnya ke Node B, dan data disinkronkan di latar belakang. Ini disebut **konsistensi eventual (Eventual Consistency)**.
 
-## 5. Eksplorasi Lebih Dalam mengenai Konsistensi Eventual (Eventual Consistency)
+## 5. Eksplorasi Lebih Dalam mengenai konsistensi eventual (Eventual Consistency)
 
-Bahkan jika "konsistensi dikorbankan" dalam sistem AP, bukan berarti data akan dibiarkan berantakan selamanya. Konsistensi Eventual adalah jaminan bahwa "jika tidak ada pembaruan baru pada sistem selama periode waktu tertentu, **pada akhirnya (Eventually)** nilai semua replika akan cocok, menyatu menjadi keadaan di mana konsistensi dipertahankan".
+Bahkan jika "konsistensi dikorbankan" dalam sistem AP, bukan berarti data akan tetap tidak konsisten selamanya. Konsistensi eventual adalah jaminan bahwa "jika tidak ada pembaruan baru pada sistem selama periode waktu tertentu, **pada akhirnya (Eventually)** nilai semua replika akan cocok, menyatu menjadi keadaan di mana konsistensi dipertahankan".
 
 Dalam sistem terdistribusi yang mengasumsikan konsistensi eventual (sistem dengan **sifat BASE**: Basically Available, Soft state, Eventual consistency), pengembang harus merancang aplikasi dengan mempertimbangkan "kemungkinan membaca data lama" dan "konflik data akan terjadi jika pembaruan berbeda dilakukan secara bersamaan di beberapa node".
 
@@ -239,7 +239,7 @@ import time
 def update_shopping_cart(user_id, new_item, database):
     """
     Fungsi untuk menambahkan item ke keranjang belanja.
-    Mengasumsikan DB dengan konsistensi eventual, melakukan kunci optimis dan penyelesaian konflik.
+    Mengasumsikan DB dengan konsistensi eventual, menerapkan penguncian optimistis dan penyelesaian konflik.
     """
     max_retries = 3
     
@@ -258,7 +258,7 @@ def update_shopping_cart(user_id, new_item, database):
                 resolved_cart.append(new_item)
             
             # 4. Tulis ke basis data bersama dengan konteks versi (Optimistic Locking)
-            # Di sisi DB, akan diverifikasi apakah context yang diberikan cocok dengan context terbaru DB
+            # Di sisi DB, akan diverifikasi apakah konteks yang diberikan cocok dengan konteks terbaru basis data
             success = database.write(user_id, resolved_cart, version_context)
             
             if success:
@@ -338,9 +338,9 @@ Di sini, jika diatur untuk memenuhi rumus matematika berikut, pasti akan ada set
 
 *   **Fokus Konsistensi Kuat (Quorum Read/Write):** `W = Quorum`, `R = Quorum`
     (Contoh: Konfigurasi 3 node berarti N=3, W=2, R=2. Baik penulisan maupun pembacaan menunggu respons dari mayoritas node. Data terbaru selalu terjamin, tetapi latensinya sedang.)
-*   **Fokus Latensi Penulisan (Gaya AP / Konsistensi Eventual):** `W = 1`, `R = All`
+*   **Fokus Latensi Penulisan (Gaya AP / konsistensi eventual):** `W = 1`, `R = All`
     (Selesai begitu berhasil ditulis ke 1 node, sehingga penulisan sangat cepat. Namun, saat membaca, ia harus bertanya kepada semua mesin untuk mencari stempel waktu terbaru, sehingga pembacaan menjadi lambat.)
-*   **Fokus Latensi Pembacaan (Gaya AP / Konsistensi Eventual):** `W = All`, `R = 1`
+*   **Fokus Latensi Pembacaan (Gaya AP / konsistensi eventual):** `W = All`, `R = 1`
     (Penulisan lambat karena menunggu penyelesaian di semua mesin. Namun, karena dijamin selalu yang terbaru dari node mana pun data dibaca, pembacaan hanya perlu bertanya kepada 1 mesin, sehingga sangat cepat.)
 *   **Ketersediaan Ultimate dan Fokus Latensi (PA/EL):** `W = 1`, `R = 1`
     (Penulisan dan pembacaan hanya diselesaikan dengan 1 node terdekat. Paling cepat dan kemungkinan *down* paling kecil, tetapi kemungkinan membaca data lama adalah yang tertinggi.)

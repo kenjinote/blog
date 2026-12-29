@@ -14,7 +14,7 @@ tags:
 
 # Quem foi [Georg Cantor](https://kenji.blog/pt/p/cantor/)?
 
-Na história da matemática, o conceito de "infinito" foi considerado um tabu por muito tempo. O infinito era tratado estritamente como um "estado sem fim (infinito potencial)" e era visto como perigoso tratá-lo como um "todo completo (infinito atual)". No entanto, no final do século XIX, houve um homem que desafiou esse tabu de frente e esculpiu o próprio infinito como um assunto da matemática. Esse homem foi **[Georg Cantor](https://kenji.blog/pt/p/cantor/)**.
+Na história da matemática, o conceito de "infinito" foi considerado um tabu por muito tempo. O infinito era tratado estritamente como um "estado sem fim (infinito potencial)" e era visto como perigoso tratá-lo como um "todo completo (infinito atual)". No entanto, no final do século XIX, houve um homem que desafiou esse tabu de frente e abriu caminho para tratar o próprio infinito como objeto matemático. Esse homem foi **[Georg Cantor](https://kenji.blog/pt/p/cantor/)**.
 
 Sua criação da "Teoria dos Conjuntos" tornou-se a base de todos os campos da matemática moderna. Neste artigo, examinaremos em detalhes a vida de Cantor e suas surpreendentes realizações matemáticas.
 
@@ -42,7 +42,7 @@ graph TD
 
 O fato de sua teoria não ter sido compreendida e de ele ter continuado a receber ataques implacáveis de seu ex-professor minou profundamente a saúde mental de Cantor. Ele desenvolveu depressão e entrou e saiu repetidamente de hospitais psiquiátricos.
 
-No entanto, sua teoria foi gradualmente apoiada pelas gerações mais jovens de matemáticos, como **[David Hilbert](https://kenji.blog/pt/p/hilbert/)**. [Hilbert](https://kenji.blog/pt/p/hilbert/) elogiou Cantor com os maiores elogios, afirmando: "Ninguém nos expulsará do paraíso que Cantor criou para nós." Cantor encerrou a vida em um hospital psiquiátrico em Halle em 1918, mas após sua morte, a teoria dos conjuntos estabeleceu uma posição inabalável como o fundamento mais importante da matemática.
+No entanto, sua teoria foi gradualmente apoiada pelas gerações mais jovens de matemáticos, como **[David Hilbert](https://kenji.blog/pt/p/hilbert/)**. [Hilbert](https://kenji.blog/pt/p/hilbert/) dirigiu a Cantor os mais altos elogios, afirmando: "Ninguém nos expulsará do paraíso que Cantor criou para nós." Cantor encerrou a vida em um hospital psiquiátrico em Halle em 1918, mas após sua morte, a teoria dos conjuntos estabeleceu uma posição inabalável como o fundamento mais importante da matemática.
 
 ## Realizações Matemáticas: Contando o Infinito
 
@@ -70,7 +70,7 @@ Ainda mais surpreendente, Cantor provou que o conjunto dos números racionais (n
 
 ### [O Argumento de Diagonalização de Cantor](https://kenji.blog/pt/p/cantors-diagonal-argument/)
 
-Então, todos os conjuntos infinitos têm o mesmo tamanho que os números naturais? Cantor respondeu "Não" a esta pergunta. Ele provou que o conjunto dos números reais $\mathbb{R}$ tem uma cardinalidade "estritamente maior" do que o conjunto dos números naturais. O que foi usado para essa prova é o famoso **Argumento de [diagonalização](/pt/p/diagonalization-and-jordan-normal-form/)**.
+Então, todos os conjuntos infinitos têm o mesmo tamanho que os números naturais? Cantor respondeu "Não" a esta pergunta. Ele provou que o conjunto dos números reais $\mathbb{R}$ tem uma cardinalidade "estritamente maior" do que o conjunto dos números naturais. Para essa demonstração, Cantor usou o famoso **argumento da [diagonalização](/pt/p/cantors-diagonal-argument/)**.
 
 Representando os números reais entre 0 e 1 como decimais infinitos, suponha que eles possam ter uma correspondência biunívoca com os números naturais.
 
@@ -98,13 +98,13 @@ Além disso, Cantor provou que para qualquer conjunto $A$, a cardinalidade do co
 
 $$ |A| < |\mathcal{P}(A)| $$
 
-Este é o **Teorema de Cantor**. Por meio desse teorema, descobriu-se que, ao continuar considerando o conjunto das partes dos números naturais, depois seu conjunto das partes e assim por diante... pode-se criar infinitamente conjuntos infinitos com cardinalidades maiores. Ou seja, mostrou-se que o infinito não tem fim e há uma hierarquia de infinitos que continua infinitamente.
+Este é o **Teorema de Cantor**. Por meio desse teorema, descobriu-se que, ao continuar considerando o conjunto das partes dos números naturais, depois seu conjunto das partes e assim por diante... é possível construir indefinidamente conjuntos infinitos com cardinalidades cada vez maiores. Ou seja, o infinito não tem fim e há uma hierarquia de cardinalidades que cresce sem limite.
 
 ```mermaid
 graph TD
-    N["Cardinalidade dos números naturais (Aleph-zero)"] -->|"Pegar o conjunto das partes"| P1["Cardinalidade dos números reais (c)"]
-    P1 -->|"Pegar o conjunto das partes"| P2["Infinito ainda maior"]
-    P2 -->|"Pegar o conjunto das partes"| P3["Continuando infinitamente..."]
+    N["Cardinalidade dos números naturais (Aleph-zero)"] -->|"Formar o conjunto das partes"| P1["Cardinalidade dos números reais (c)"]
+    P1 -->|"Formar o conjunto das partes"| P2["Infinito ainda maior"]
+    P2 -->|"Formar o conjunto das partes"| P3["Continuando infinitamente..."]
 ```
 
 ## A Hipótese do Contínuo

@@ -36,7 +36,7 @@ When Cantor advanced his research in set theory and published the revolutionary 
 graph TD
     A["Cantor"] -->|"Published revolutionary set theory"| B["Mathematical Community"]
     C["Kronecker"] -->|"Fierce criticism and obstruction"| A
-    C -->|"Constructivist standpoint"| B
+    C["Kronecker"] -->|"Constructivist standpoint"| B
     A -->|"Mental distress"| D["Isolation at the University of Halle"]
 ```
 

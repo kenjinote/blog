@@ -24,7 +24,7 @@ Yet in 1880, a chief clerk at the United States Census Office computing congress
 
 Increasing the total pie caused a participant's slice to shrink. This phenomenon, immortalized as the <strong>Alabama Paradox</strong>, was neither a clerical error nor a statistical fluke. Over the ensuing decades, an entire rogue's gallery of mathematical pathologies emerged from official census tabulations: a state whose population grew rapidly could lose a seat to a state whose population stagnated (the <strong>Population Paradox</strong>), and admitting a new state to the Union along with the exact number of new seats warranted by its population could cause two completely unrelated existing states to swap seats (the <strong>New States Paradox</strong>). For nearly two centuries, these anomalies embroiled U.S. presidents, Founding Fathers, congressional committees, and the National Academy of Sciences in fierce constitutional and mathematical warfare.
 
-Finally, in 1982, mathematicians <strong>Michel Balinski</strong> and <strong>H. Peyton Young</strong> delivered the ultimate verdict: the <strong>Balinski-Young Impossibility Theorem</strong>. Their theorem proved with airtight mathematical finality that <strong>no apportionment method can simultaneously guarantee the Quota Rule</strong> (that every state receives either the floor or the ceiling of its exact proportional share) <strong>and avoid the Population Paradox</strong> (so that a faster-growing state never loses a seat to a slower-growing state). Just as Kenneth Arrow's Impossibility Theorem shattered the dream of a perfect voting system, the Balinski-Young theorem revealed an irreconcilable quantization barrier at the heart of representative democracy.
+Finally, in 1982, mathematicians <strong>Michel Balinski</strong> and <strong>H. Peyton Young</strong> delivered the ultimate verdict: the <strong>Balinski-Young Impossibility Theorem</strong>. Their theorem proved that, for $s \ge 4$ states and $H \ge 7$ seats, <strong>no apportionment method can always satisfy both the Quota Rule</strong> (each state receives either the floor or the ceiling of its exact proportional share) <strong>and Population Monotonicity</strong> (a faster-growing state never loses a seat to a slower-growing state). Just as Kenneth Arrow's Impossibility Theorem challenges the dream of a perfect voting system, the Balinski-Young theorem reveals an irreconcilable quantization barrier at the heart of representative democracy.
 
 In this article, we trace the 230-year mathematical saga of apportionment—beginning with George Washington's historic first presidential veto in 1792 over the clash between Alexander Hamilton and Thomas Jefferson, deriving the exact algebraic and geometric mechanisms behind the three classic paradoxes with complete numerical tables, unifying the five classical <strong>Divisor Methods</strong> (Jefferson/D'Hondt, Adams, Webster/Sainte-Laguë, Dean, and Huntington-Hill) via signpost functions $d(n)$, and proving why even the most unbiased divisor method (Webster's method) is forced to violate the Quota Rule under the Balinski-Young theorem.
 
@@ -238,15 +238,19 @@ The common root of all three paradoxes in Hamilton's Method is its two-stage arc
 
 A Divisor Method is uniquely specified by choosing a monotone increasing <strong>Signpost Function (or Dividing Function) $d(n)$</strong> that places a rounding threshold $d(n) \in [n, n+1]$ inside each integer interval $[n, n+1]$ for $n = 0, 1, 2, \dots$. Given $d(n)$, any non-negative real quotient $q = p_i / x$ is rounded to an integer $[q]_d = n$ according to:
 
-$$[q]_d = n \iff d(n-1) \le q \le d(n), \qquad a_i = \left[\frac{p_i}{x}\right]_d, \qquad \sum_{i=1}^s a_i = H$$
+$$[q]_d = n \iff d(n-1) < q < d(n), \qquad a_i = \left[\frac{p_i}{x}\right]_d, \qquad \sum_{i=1}^s a_i = H$$
 
-Here $x > 0$ is an adjustable <strong>modified divisor</strong> chosen so that the rounded integers $a_i = [p_i / x]_d$ sum to the target House size $H$.
+Here $d(-1)=0$, and $x > 0$ is an adjustable <strong>modified divisor</strong> chosen so that the rounded integers $a_i = [p_i / x]_d$ sum to the target House size $H$. At a boundary $q=d(n)$, the result may be either $n$ or $n+1$ according to the chosen tie-breaking rule.
 
 ### 5.2 Exact Equivalence to Highest Averages (Priority Value) Methods
 
 Rewriting the rounding condition $d(a_i - 1) \le \frac{p_i}{x} \le d(a_i)$ in terms of the modified divisor $x$ yields a profound equivalence:
 
-$$\frac{p_i}{d(a_i)} \le x \le \frac{p_i}{d(a_i - 1)} \quad \Longleftrightarrow \quad \text{Priority}(i, n) = \frac{p_i}{d(n)}$$
+$$\frac{p_i}{d(a_i)} \le x \le \frac{p_i}{d(a_i - 1)}$$
+
+The priority value for state $i$ to receive its $(n+1)$th seat is:
+
+$$\text{Priority}(i, n) = \frac{p_i}{d(n)}$$
 
 This inequality states that every seat $n + 1$ ($0 \le n \le a_i - 1$) awarded to any state $i$ has a <strong>Priority Value $\text{Priority}(i, n) = \frac{p_i}{d(n)} \ge x$</strong>, while every un-awarded seat ($n \ge a_i$) has a priority value $\frac{p_i}{d(n)} \le x$. Consequently, finding a modified divisor $x$ and rounding via $d(n)$ is <strong>$100\%$ mathematically equivalent to computing the infinite matrix of priority values $\frac{p_i}{d(n)}$ for all states $i$ and seat numbers $n = 0, 1, 2, \dots$, sorting them in descending order, and awarding seats one by one to the top $H$ priority values!</strong> (If $d(0) = 0$, then $\frac{p_i}{0} = +\infty$, which automatically awards $1$ mandatory minimum seat to every state before comparing $n \ge 1$.)
 
@@ -318,7 +322,7 @@ flowchart TD
     GOAL["Quest for an Ideal Fair Apportionment Method"]
     AXIOM1["Axiom 1: Population Monotonicity<br/>A faster-growing state never loses a seat to a slower-growing state<br/>(Eliminates both the Population Paradox and the Alabama Paradox)"]
     AXIOM2["Axiom 2: The Quota Rule<br/>Every state's seat allocation a_i stays within its exact quota bounds<br/>⌊q_i⌋ ≤ a_i ≤ ⌈q_i⌉"]
-    THM1["Balinski-Young Characterization Theorem (Theorem 1)<br/>An anonymous, homogeneous apportionment method is Population Monotone<br/>if and only if it is a Divisor Method generated by some signpost d(n)"]
+    THM1["Balinski-Young Characterization Theorem (Theorem 1)<br/>An anonymous, homogeneous, consistent method is Population Monotone<br/>if and only if it is a Divisor Method generated by some signpost d(n)"]
     THM2["Structural Scaling Trap of Divisor Methods (Theorem 2)<br/>Scaling all quotas q_i by a common multiplier D/x shifts large quotas q_A<br/>by Δq_A = q_A·|1 - D/x|, inevitably crossing integer boundaries"]
     IMPOSS["Balinski-Young Impossibility Theorem (1982)<br/>For s ≥ 4 states and H ≥ 7 seats, NO apportionment method<br/>can simultaneously satisfy Population Monotonicity and the Quota Rule!"]
 
@@ -333,7 +337,7 @@ flowchart TD
 Balinski and Young established their landmark impossibility result by combining two fundamental theorems:
 
 > <strong>Theorem 1 (Balinski-Young Characterization Theorem for Divisor Methods)</strong>:
-> An anonymous, homogeneous apportionment method satisfies <strong>Population Monotonicity</strong> (is free of the Population Paradox) if and only if it is a <strong>Divisor Method</strong> defined by some monotone signpost function $d(n)$.
+> An anonymous, homogeneous, and consistent apportionment method satisfies <strong>Population Monotonicity</strong> (is free of the Population Paradox) if and only if it is a <strong>Divisor Method</strong> defined by some monotone signpost function $d(n)$.
 
 > <strong>Theorem 2 (Balinski-Young Impossibility Theorem, 1982)</strong>:
 > For any legislature with $s \ge 4$ states and House size $H \ge 7$, <strong>there exists no apportionment method that simultaneously satisfies Population Monotonicity and the Quota Rule ($\lfloor q_i \rfloor \le a_i \le \lceil q_i \rceil$) for all population vectors</strong>.
@@ -344,9 +348,29 @@ The geometric intuition behind the proof unites everything we have seen in this 
    $$\frac{p_i}{x} = q_i \cdot \left(\frac{D}{x}\right) = \lambda \, q_i$$
    When several small states cluster just above a signpost threshold $d(k)$ (as in Case A) or just below $d(k)$ (as in Case B), they collectively absorb or forfeit multiple seats, forcing $\lambda = D/x$ to deviate noticeably from $1$. Because $\lambda$ acts <strong>multiplicatively</strong>, the absolute shift in a large state's scaled quota is $\Delta q_A = |1 - \lambda| \cdot q_A$, which grows linearly with $q_A$! For a sufficiently large state $A$, this multiplicative shift inevitably pushes $\lambda \, q_A$ past one or more integer boundaries, violating either the lower quota $\lfloor q_A \rfloor$ or the upper quota $\lceil q_A \rceil$.
 
-In short, <strong>the exact same mathematical asymmetry between additive remainders and multiplicative scaling</strong> that causes the Alabama and Population Paradoxes when we fix $D = P/H$ (Hamilton's Method) causes Quota Violations when we allow $x$ to float (Divisor Methods)! Even if we weaken the requirement from Population Monotonicity to mere <strong>House Monotonicity</strong> (avoiding only the Alabama Paradox), Balinski and Young constructed specialized "Quota-Divisor" methods (such as the Balinski-Young Quota Method, which restricts Jefferson's priority transfer to states currently below their upper quota), but Theorem 1 guarantees that any such method must then inevitably suffer from the <strong>Population Paradox</strong> and the <strong>New States Paradox</strong>.
+In short, <strong>the same mathematical asymmetry between additive remainders and multiplicative scaling</strong> that causes the Alabama and Population Paradoxes when we fix $D = P/H$ (Hamilton's Method) causes quota violations when we allow $x$ to vary (Divisor Methods). Balinski and Young also constructed a specialized <strong>Quota Method</strong> that satisfies House Monotonicity and the Quota Rule by excluding states once they reach their upper quota. It still cannot avoid the <strong>Population Paradox</strong>; preserving the quota and house monotonicity does not guarantee population monotonicity.
 
 ---
+
+## Chapter 7: The Echo of Arrow's Impossibility Theorem — Choosing What “Fairness” Means
+
+In the history of discrete mathematics and social choice theory, the Balinski-Young Impossibility Theorem (1982) stands alongside <strong>Kenneth Arrow's Impossibility Theorem</strong>, proved in 1951:
+
+- <strong>Arrow's theorem (aggregating preferences):</strong> With three or more alternatives, no ideal voting or ranking rule can simultaneously satisfy respect for unanimity (Pareto efficiency), independence of irrelevant alternatives (IIA), and non-dictatorship.
+- <strong>Balinski-Young (proportional apportionment):</strong> Under the theorem's conditions, no integer apportionment rule can always satisfy both the Quota Rule and Population Monotonicity.
+
+These theorems do not show that democracy or fair distribution is meaningless. They show that “fairness” contains several values that can be mathematically incompatible. People who design institutions must decide which kinds of unfairness to prevent and which compromises to accept.
+
+The choice appears in contemporary institutions and system design:
+
+1. <strong>When the Quota Rule takes priority (Hamilton / largest remainder):</strong> If the total number of seats is fixed by law and will not later be increased, Hamilton's method keeps every allocation within its lower and upper quota.
+2. <strong>When monotonicity and avoiding paradoxes take priority (divisor methods):</strong> Where populations and house sizes change regularly, preventing a growing population from losing representation can matter most. The choice among divisor methods then reflects further values:
+   - Jefferson / <strong>D'Hondt</strong> ($d(n)=n+1$) favors large parties and coalition stability.
+   - Webster / <strong>Sainte-Laguë</strong> ($d(n)=n+0.5$) aims for neutrality between large and small states.
+   - <strong>Huntington-Hill</strong> ($d(n)=\sqrt{n(n+1)}$) minimizes relative differences in per-person representation; it is used for the U.S. House.
+   - <strong>Adams</strong> ($d(n)=n$) protects minimum representation for small jurisdictions; the Japanese House of Representatives uses it for prefectural district apportionment.
+
+This mathematical structure extends beyond elections. It appears whenever continuous proportions $p_i/P$ must become integer allocations $a_i$ summing to $H$: assigning server containers in cloud computing, staffing departments, or allocating contributions and voting rights among member states of international institutions. The Alabama paradox and Balinski-Young theorem can emerge anywhere a proportional share is rounded into indivisible units.
 
 ## Conclusion: Fairness Is Not a Single Formula, Stepwise Quantization Is a Political Choice
 

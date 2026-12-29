@@ -21,7 +21,7 @@ In diesem Artikel werden wir tief in die Geschichte der Klimaveränderungen auf 
 Einer der größten natürlichen Faktoren bei Klimaveränderungen auf der Erde sind Veränderungen der Erdbahnparameter. Der serbische Geophysiker Milutin Milanković schlug vor, dass die folgenden drei Faktoren die Menge an Sonneneinstrahlung (Insolation), die die Erde erhält, beeinflussen:
 
 1.  **Exzentrizität (Eccentricity)**: Der Grad der elliptischen Form der Erdumlaufbahn (Zyklus von etwa 100.000 Jahren).
-2.  **Schiefe der Ekliptik (Obliquity)**: Die Schwankung des Neigungswinkels der Erdachse (Zyklus von etwa 41.000 Jahren).
+2.  **Achsneigung (Obliquity)**: Die Schwankung des Neigungswinkels der Erdachse (Zyklus von etwa 41.000 Jahren).
 3.  **Präzession (Precession)**: Die Taumelbewegung der Erdachse (Zyklus von etwa 26.000 Jahren).
 
 Durch die Überlagerung dieser zyklischen Schwankungen hat die Erde immer wieder kalte "Kaltzeiten" (Eiszeiten) und relativ warme "Warmzeiten" (Interglaziale) durchlaufen. Gegenwärtig leben wir in einer Warmzeit namens "Holozän" (Holocene), die vor etwa 11.700 Jahren begann.

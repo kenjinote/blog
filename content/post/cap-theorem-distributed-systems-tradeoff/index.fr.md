@@ -45,7 +45,7 @@ La **cohérence** dans le théorème CAP fait référence à la propriété selo
 
 Dans un système distribué, les données sont répliquées sur plusieurs nœuds pour améliorer la disponibilité et les performances. Dans un système où la cohérence est garantie, immédiatement après la fin de l'écriture de la mise à jour des données sur un nœud, si un autre client quelconque tente de lire les données à partir d'un nœud quelconque, il recevra toujours le résultat de la dernière mise à jour, ou une erreur sera renvoyée (par exemple, si les dernières données ne peuvent pas être renvoyées en raison d'un retard de synchronisation).
 
-En d'autres termes, le système entier doit se comporter comme s'il s'agissait « d'un seul nœud ne conservant que les données uniques les plus récentes ». Il n'est en aucun cas acceptable qu'un client lise des **données obsolètes (Stale Data)**.
+En d'autres termes, le système entier doit se comporter comme s'il s'agissait « d'un seul nœud ne conservant que les données les plus récentes ». Il n'est en aucun cas acceptable qu'un client lise des **données obsolètes (Stale Data)**.
 
 ### 2.2. A : Availability (Disponibilité)
 
@@ -201,7 +201,7 @@ sequenceDiagram
 
 Supposons qu'une partition réseau se produit et que Node A et Node B ne puissent plus communiquer. Si un client écrit sur Node A dans cet état, Node A n'écrit les données (selon le niveau de cohérence défini) que sur son disque local et renvoie immédiatement un "succès d'écriture" au client (haute disponibilité). La réplication sur Node B échoue, mais Node A mémorise temporairement ce fait (Hinted Handoff).
 
-Immédiatement après, si un autre client lit des données depuis Node B, Node B renverra calmement les anciennes données qu'il possède, car il n'a pas encore reçu la dernière mise à jour effectuée sur Node A. C'est **l'état où la cohérence est sacrifiée**.
+Immédiatement après, si un autre client lit des données depuis Node B, Node B renvoie simplement les anciennes données qu'il possède, car il n'a pas encore reçu la dernière mise à jour effectuée sur Node A. C'est **l'état où la cohérence est sacrifiée**.
 
 Cependant, lorsque le réseau est rétabli, Node A envoie les données de mise à jour mémorisées à Node B, et les données sont synchronisées en arrière-plan. C'est ce qu'on appelle la **cohérence éventuelle (Eventual Consistency)**.
 
@@ -322,7 +322,7 @@ Si l'on classe les bases de données distribuées modernes selon le théorème P
 
 Jusqu'à présent, vous avez peut-être eu l'impression que "CP ou AP est fixé pour chaque produit de base de données", mais de nombreuses bases de données [NoSQL](https://kenji.blog/fr/p/nosql-database-selection-kvs-document-graph-wide-column/) modernes et sophistiquées (Cassandra, DynamoDB, Cosmos DB, etc.) offrent une fonctionnalité où **les développeurs peuvent définir (ajuster) de manière flexible le "niveau de cohérence" par requête ou par session**, c'est-à-dire **Tunable Consistency**.
 
-### 7.1. Contrôle à l'aide de Quorum (Quorum)
+### 7.1. Contrôle à l'aide d'un quorum (nombre minimal de réponses)
 
 En prenant Cassandra comme exemple, la cohérence des données est contrôlée par l'équilibre des variables suivantes.
 
@@ -359,7 +359,7 @@ Parce que Spanner s'exécute sur le réseau privé extrêmement robuste et redon
 
 ## 8. Meilleures pratiques et conclusion dans la conception de systèmes distribués
 
-Les théorèmes CAP et PACELC sont des lois qui nous confrontent à la dure réalité physique et logique qu'il n'y a "pas de balle d'argent magique parfaite en tout" lors de la conception et de la sélection de systèmes distribués.
+Les théorèmes CAP et PACELC sont des lois qui nous confrontent à la dure réalité physique et logique qu'il n'y a "aucune solution miracle parfaite en tout point" lors de la conception et de la sélection de systèmes distribués.
 
 *   Les partitions réseau (P) sont inévitables dans les réseaux réels.
 *   En cas de partition, vous devez choisir entre préserver la cohérence (C) et arrêter le système, ou préserver la disponibilité (A) et tolérer l'incohérence des données.
@@ -369,4 +369,4 @@ Les architectes et les ingénieurs logiciels ne doivent pas choisir une base de 
 
 Pour les transactions financières, vous devez sans aucun doute choisir un système CP (ou [RDBMS](https://kenji.blog/fr/p/rdbms-transaction-acid-isolation-level-lock/)) pour garantir une forte cohérence. D'autre part, pour un service de réseau social mondial, vous devez choisir un système AP, acceptant la cohérence éventuelle pour poursuivre une haute disponibilité 24/7 et une faible latence.
 
-Et dans de nombreux cas, vous ne pouvez pas vous fier uniquement aux fonctionnalités de l'infrastructure ou des produits de base de données. C'est votre **« capacité de conception fail-safe »** pour couvrir astucieusement les défauts de l'infrastructure et l'incohérence des données avec des modèles d'implémentation côté application (processus de nouvelle tentative, garantie d'idempotence, transactions de compensation (modèle Saga, etc.), logique de résolution des conflits) tout en supposant que la base de données se comporte comme un système AP, qui est la clé ultime de la construction de systèmes distribués robustes et modernes.
+Et dans de nombreux cas, vous ne pouvez pas vous fier uniquement aux fonctionnalités de l'infrastructure ou des produits de base de données. La **capacité à concevoir des systèmes à sûreté intégrée (fail-safe)** est essentielle pour bâtir des systèmes distribués modernes et robustes : en supposant que la base de données se comporte comme un système AP, il faut compenser les faiblesses de l'infrastructure et les incohérences de données par des modèles d'implémentation côté application (nouvelles tentatives, idempotence, transactions compensatoires comme le modèle Saga et logique de résolution des conflits).
