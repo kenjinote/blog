@@ -36,3 +36,5 @@ Lange galten Penrose-Kacheln als mathematische Kuriosität. 1982 entdeckte Dan S
 Es stellte sich die Frage: "Kann eine einzige Kachelform die Ebene ausschließlich aperiodisch parkettieren?" Dieses "Einstein-Problem" wurde 2023 gelöst, als ein Team um David Smith die 13-seitige "Hut"-Kachel (The Hat) und später die "Spectre"-Kachel entdeckte.
 
 Diese mathematischen Entdeckungen sind mehr als nur Rätsel; sie bergen das Potenzial für die Entwicklung neuer Metamaterialien.
+
+Wichtig ist die Unterscheidung: Jede Parkettierung mit dem Hat benötigt sowohl ungespiegelte als auch gespiegelte Exemplare. Das Spectre kann dagegen allein durch Drehungen und Verschiebungen aperiodisch parkettieren, ohne Spiegelungen. Der [Hat-Artikel](https://arxiv.org/abs/2303.10798) beweist die Aperiodizität; der Artikel zu [Spectre](https://arxiv.org/abs/2305.17743) beschreibt die Variante ohne Spiegelungen. ([Nobelpreis 2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))

@@ -3,38 +3,38 @@
   "reviews": {
     "post/aperiodic-tiling-problem/index.zh-tw.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "7f04151ddaa35ab779a58f3422b16af6ff999d0a1e302d7cd1a0329ddd95a75e",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "beeb77f35caf670af27908e56e6036d8ea0ab3d36ba384430f90669db743192d",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the Traditional Chinese translation with all source sections and the Mermaid diagram. Full historical details are present. Removed an unsupported addition about unknown physical properties from the final materials claim.",
+      "summary": "Rechecked the complete current Japanese source against this locale, including historical and scientific claims, definitions, diagram structure, the Hat and Spectre distinction, terminology, links, and all translated sections. Corrected inaccuracies and recorded the current exact revisions.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Checked Wang’s 1961 tiles; Penrose’s two-tile kite-and-dart system and local/golden-ratio properties; Shechtman’s tenfold diffraction pattern in an Al-Mn alloy and 2011 Nobel; the 13-sided Hat and proof, Spectre without mirror images, and materials potential."
+          "note": "Compared every translated section with the current Japanese source. Checked Wang and Penrose history, the 1982 tenfold diffraction observation, quasicrystal versus aperiodic-tiling distinction, Einstein problem, Hat and Spectre properties, and the stated materials-science possibility."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Traditional Chinese/Taiwan terms 鑲嵌, 王氏磁磚, 彭羅斯磁磚, 準晶體, 繞射圖樣, 十重對稱性 and 愛因斯坦問題."
+          "note": "Checked locale terminology for tiling/tessellation, periodic and aperiodic order, quasicrystal, diffraction symmetry, Einstein monotile, reflected copies, and Spectre."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "Neither source nor translation contains displayed mathematical equations."
+          "note": "Neither the current source nor this translation contains displayed mathematical equations or numerical derivations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+          "note": "Compared the Mermaid diagram structure: the same six nodes and five directed relationships are present, with localized labels."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "Neither source nor translation contains Markdown links."
+          "status": "checked",
+          "note": "Checked the Hat paper (arXiv:2303.10798), Spectre paper (arXiv:2305.17743), and 2011 Nobel Chemistry press-release links and their placement against the related claims."
         }
       },
       "limitations": [
-        "This is an AI review by Codex, not human mathematical or editorial review.",
-        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
-        "All 12 translated locales for this article are now reviewed; no public deployment was performed."
+        "This is an AI review by Codex, not a human native-language or specialist mathematical review.",
+        "External references were used to check the Hat, Spectre, and Nobel-related claims; other historical details were checked primarily for source-to-translation fidelity.",
+        "No public deployment or post-publication rendering check was performed. The site-wide translation review remains incomplete."
       ]
     }
   }

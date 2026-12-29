@@ -30,3 +30,5 @@ Dans les années 1970, Roger Penrose a découvert les tuiles apériodiques. En 1
 ## Le problème d'Einstein (2023)
 
 En 2023, l'équipe de David Smith a découvert "The Hat" (Le Chapeau), résolvant le problème d'Einstein : une seule tuile pavant le plan de façon apériodique.
+
+Une distinction est importante : tout pavage par The Hat nécessite des exemplaires non réfléchis et réfléchis. Spectre permet en revanche un pavage apériodique par rotations et translations, sans réflexion. L’[article sur The Hat](https://arxiv.org/abs/2303.10798) démontre l’apériodicité ; l’[article sur Spectre](https://arxiv.org/abs/2305.17743) présente la forme qui n’exige pas de réflexion. ([Prix Nobel 2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))

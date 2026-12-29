@@ -8,7 +8,7 @@ slug: "aperiodic-tiling-problem"
 image: "eyecatch.jpg"
 ---
 
-Di dunia matematika, ada masalah yang belum terpecahkan yang tampaknya sederhana pada pandangan pertama. Masalah "pengubinan" (tesselation) adalah salah satunya, memiliki dampak besar tidak hanya pada geometri tetapi juga pada fisika dan ilmu material.
+Di dunia matematika, ada masalah yang belum terpecahkan yang tampaknya sederhana pada pandangan pertama. Masalah "pengubinan" (tessellation) adalah salah satunya, memiliki dampak besar tidak hanya pada geometri tetapi juga pada fisika dan ilmu material.
 
 ## Dasar-dasar Pengubinan
 
@@ -30,3 +30,5 @@ Roger Penrose menemukan ubin Penrose pada 1970-an. Pada tahun 1982, Dan Shechtma
 ## Masalah Einstein dan Terobosan 2023
 
 Pada tahun 2023, masalah "Einstein" (satu ubin aperiodik) terpecahkan dengan penemuan ubin "Topi" (The Hat) oleh David Smith dan timnya.
+
+Perlu dibedakan bahwa setiap pengubinan dengan The Hat memerlukan salinan yang tidak dicerminkan dan yang dicerminkan. Sebaliknya, Spectre dapat menghasilkan pengubinan aperiodik hanya dengan rotasi dan translasi, tanpa pencerminan. [Makalah The Hat](https://arxiv.org/abs/2303.10798) membuktikan sifat aperiodiknya; [makalah Spectre](https://arxiv.org/abs/2305.17743) memperkenalkan bentuk yang tidak memerlukan pencerminan. ([Nobel 2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))

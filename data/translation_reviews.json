@@ -25868,135 +25868,123 @@
     },
     "post/aperiodic-tiling-problem/index.ar.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "330e260be6c3945ff5856ef0900277d6da6908ea5741e175c8d93e844db1ff28",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "9e1076f28dd6bac96324364a927157637bd5e7030d7a8a0555e1d58287234477",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-ar.json",
-      "evidenceHash": "63d09790d0b0ba0e11126e8533aded933c6b0020da1d6bec212407527d915430",
-      "scopeIncomplete": true
+      "evidenceHash": "161f18b7c0e4de4950d08d312446f555da09fc35baa1a1bece06cf15055762e0"
     },
     "post/aperiodic-tiling-problem/index.de.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "e8fd3aa18033fca877b8963797e441186132dd2d09df2ae11d04d7d062564e06",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "7244b4af8f249c72f4787c4e90c306c8e6b86a0a55fb87eb63296eee529835b0",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-de.json",
-      "evidenceHash": "c3b9d5e0949b7f0e43b9fe683f4ccf2ded7a041a7903c1f2d8c9e3db80448158",
-      "scopeIncomplete": true
+      "evidenceHash": "dc42c7f4df0397fad8ade8bc6ccfc6e476addf5c7f36133b307c12b9db3e4500"
     },
     "post/aperiodic-tiling-problem/index.es.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "97f3851adc1d43babc01c67a30ff7f3be70c1c5aa54e40c5d3c7cecc5b57d787",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "8044084fe91e4e77b536197aafe747c41e482c819c8977056a77f8e125732ac4",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-es.json",
-      "evidenceHash": "3b642492f19176eb46d5e7579a72f2cfed33652daac2f546196017112f21ef98",
-      "scopeIncomplete": true
+      "evidenceHash": "659068f4130cfd52a7192c98baf471bd29fc4133c82a60370bf9d764badbad5f"
     },
     "post/aperiodic-tiling-problem/index.en.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "da9307d30015244c01b003a663ed4b8b8260f3f777dd90515688fa5d0ff152ec",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "f0f8270ab8469761979b75a203a8a469a98be8dbce261485c0a2abf374c8d654",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-en.json",
-      "evidenceHash": "b4aa2dd959efeec71ecd9dfaa49ef59d2a2fce860ce27b0afe2864130e86cf94",
-      "scopeIncomplete": true
+      "evidenceHash": "8228ecf5418fbd2cdeeb11e2ca053e24909d9627b7edcd8ca84442fd40291a93"
     },
     "post/aperiodic-tiling-problem/index.fr.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "afc8a1ce2ae81fc019771bb42c5c040332cf020a212af73184153330cad48ffd",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "ca5d799494a84a1c217aca4df785ccef47a98f2deb6c54d1a4dc55f779d55a76",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-fr.json",
-      "evidenceHash": "b9bae648b905258a09317d357cfca834bb90756672c11f80f1e2c193e899e83a",
-      "scopeIncomplete": true
+      "evidenceHash": "f850e8c464f151d62e5ba48d76abbca896c331ffcc3caa691b42b9c6f324ed26"
     },
     "post/aperiodic-tiling-problem/index.hi.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "780e1a4c4c33055353de8ffa4d222731c6c28219f44ad2f7ec8e107648887a57",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "85892c64ec06e487e9b16150a85a7cf93f069b824ed5aba8a1561d7ad6fce04f",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-hi.json",
-      "evidenceHash": "8e9e1d0dae4672a2572266e651da7f7eb855fdb7cf684d0d59bd5ec546cbe3ed",
-      "scopeIncomplete": true
+      "evidenceHash": "0e0e93a38ce66b3625d1253ac34e78266b191f26fbf3bde2c7e109fcddb9e52c"
     },
     "post/aperiodic-tiling-problem/index.id.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "bd70e1c92c017fd494489d23e8550872c965d84eaaed5a49e9c25015977722da",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "79d8a88537574979770c4cb28cec56ddf55e7e51a739285b7a02e02924356203",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-id.json",
-      "evidenceHash": "d1fa30fb3012ba444926ce9a2bdd9c01fbb16cca8e6ceeedee59a964d7e68a87",
-      "scopeIncomplete": true
+      "evidenceHash": "a76b4041c8c4b1fd9999e97217f55cc8da9b88a3629c4a17c50535f0d2a1ec51"
     },
     "post/aperiodic-tiling-problem/index.ko.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "72af52a29da5eab38e0684999b48a3bb9136ff3e1c868c5e17221ee2de6b2ab8",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "247f81fa22aa99d849d0fe8a9a67410239cb19cddf3e173f1012087f080b69b7",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-ko.json",
-      "evidenceHash": "476646761a6494d11896ef414e6b6cdc7ec8a514eab073752759e01aee2db533",
-      "scopeIncomplete": true
+      "evidenceHash": "7a8d42339ded7c371ef2a54ecf48f01be8e8857320b7a97c38ae03c16f0a12d9"
     },
     "post/aperiodic-tiling-problem/index.pt.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "d2b6ea811347a5aa55f213c454be4e96d65ce3c21996d60f7c78e5cca0b91bf9",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "f6ea38747aadc5300d6922365372131d7a7a8e77cc806344f741a483ffacc559",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-pt.json",
-      "evidenceHash": "3baa3757a2d745add4302e56f898fe05e50fe362103cc7fef07add3f6024189b",
-      "scopeIncomplete": true
+      "evidenceHash": "c9dfc6854ed1e8c1e069315f6c3ea2f8cb3c1a1268d3e24eab5b7db7408c2dc8"
     },
     "post/aperiodic-tiling-problem/index.ru.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "b5639b20d99e7dd2e7b1c049b66ea029d2f6594fc964cb0bb146b6037f6f363d",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "0392d798a6f8d21493fa2e0071b4aa186a6e5e72a136998fe0a9ef8b4046ce63",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-ru.json",
-      "evidenceHash": "61f136b2836140e054d72d4c73ac85ed4e77f9add6a23fa8f7afa30ea7977278",
-      "scopeIncomplete": true
+      "evidenceHash": "d92b0ee3276161afc80d5b32e5062b1e8c4808ee4668b8df8639bfdf18d03210"
     },
     "post/aperiodic-tiling-problem/index.zh-cn.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "2602a36cbe27c1acfaed70f38bf18bfb57983e5df9627c81066f18c82060a1cb",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "d667d3bc34848055ed28780bb75e94509f20402f51da90fb9af80852d32fd078",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-zh-cn.json",
-      "evidenceHash": "ae58298dbf9a7d9ee1cb981ad7130f96a1d7252d84443a409398a1170fd38ffe",
-      "scopeIncomplete": true
+      "evidenceHash": "99520b97e47404a29ab691a0792503a621be25fb0b8a191ce6af521ebc523d56"
     },
     "post/aperiodic-tiling-problem/index.zh-tw.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "reviewedAt": "2026-11-25",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "7f04151ddaa35ab779a58f3422b16af6ff999d0a1e302d7cd1a0329ddd95a75e",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "beeb77f35caf670af27908e56e6036d8ea0ab3d36ba384430f90669db743192d",
       "reviewKind": "ai",
       "evidence": "docs/translation-review/aperiodic-tiling-problem-zh-tw.json",
-      "evidenceHash": "385656d75be10141b06f70ac28b9b017d8fb45a646c92aed931edd82ac59bba1",
-      "scopeIncomplete": true
+      "evidenceHash": "441c5723df8224cc5f2d8c0c9e4c9f00ecaf1cf41f1b286db62359ab6837e629"
     },
     "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ar.md": {
       "source": "post/apportionment-paradoxes-alabama-paradox-hamilton-jefferson-fair-representation/index.ja.md",
@@ -97753,5 +97741,5 @@
       "evidenceHash": "c0b19e0713602b047f8ae733fd11612dfd3e4b223b0978133718b565399e76e6"
     }
   },
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-29"
 }

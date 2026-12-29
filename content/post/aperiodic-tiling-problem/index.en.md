@@ -29,10 +29,12 @@ In 1961, mathematician Hao Wang introduced "Wang tiles," sparking discussions ab
 
 ## A Paradigm Shift in Crystallography: Discovery of Quasicrystals
 
-For a long time, Penrose tiles were considered a mathematical curiosity. However, in 1982, Dan Shechtman discovered a diffraction pattern exhibiting "10-fold symmetry" in an aluminum-manganese alloy. This symmetry, impossible in periodic structures, perfectly matched the structure of 3D aperiodic tiling. For his discovery of "quasicrystals," Shechtman was awarded the Nobel Prize in Chemistry in 2011.
+Penrose tilings provide a geometric example of aperiodic order. In 1982, Dan Shechtman observed a tenfold-symmetric diffraction pattern in an aluminum-manganese alloy, a result that conventional periodic crystals could not explain. His discovery opened the study of quasicrystals, for which he received the 2011 Nobel Prize in Chemistry. Quasicrystals and aperiodic tilings have related kinds of order, and mathematical tilings help illustrate that order, but they are not the same structure.
 
 ## The Einstein Problem and the 2023 Breakthrough
 
 Following Penrose's discovery, a new question arose: "Can a single shape tile the plane only aperiodically?" This became known as the "Einstein problem" (from the German "ein stein," meaning one stone). It remained unsolved for decades until 2023, when a team including David Smith discovered a 13-sided tile called "The Hat." A few months later, they also discovered "The Spectre," a tile that achieves this without requiring mirror reflections, making history in geometry.
 
 These mathematical discoveries are more than just puzzles; they hold the potential for the development of new metamaterials and novel physical properties.
+
+There is an important distinction: every tiling by The Hat uses both unreflected and reflected copies. Spectre, by contrast, admits aperiodic tilings using rotations and translations without reflections. The [Hat paper](https://arxiv.org/abs/2303.10798) proves aperiodicity; the [Spectre paper](https://arxiv.org/abs/2305.17743) presents the reflection-free shape. ([2011 Nobel Prize](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))

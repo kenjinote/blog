@@ -30,3 +30,5 @@ Roger Penrose descobriu os ladrilhos de Penrose nos anos 1970. Em 1982, Dan Shec
 ## O Problema de Einstein (2023)
 
 O problema "Einstein" (um único ladrilho) foi resolvido em 2023 pela descoberta de "O Chapéu" (The Hat) por David Smith e equipe.
+
+Há uma distinção importante: todo ladrilhamento com The Hat exige cópias sem reflexão e cópias refletidas. Já Spectre permite ladrilhamentos aperiódicos apenas com rotações e translações, sem reflexões. O [artigo sobre The Hat](https://arxiv.org/abs/2303.10798) demonstra a aperiodicidade; o [artigo sobre Spectre](https://arxiv.org/abs/2305.17743) apresenta a forma que dispensa reflexões. ([Prêmio Nobel de 2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))

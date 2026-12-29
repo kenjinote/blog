@@ -3,38 +3,38 @@
   "reviews": {
     "post/aperiodic-tiling-problem/index.ko.md": {
       "source": "post/aperiodic-tiling-problem/index.md",
-      "sourceHash": "c1c0d5df4b65aa5ee652bf3c69c492e6a62f2a498c12186d5cbe859646322c53",
-      "translationHash": "72af52a29da5eab38e0684999b48a3bb9136ff3e1c868c5e17221ee2de6b2ab8",
-      "reviewedAt": "2026-11-25",
+      "sourceHash": "592ac7f6620e7bf9cb73951ee024eb6fd13cb5f3c692ccf78127b5a021a12109",
+      "translationHash": "247f81fa22aa99d849d0fe8a9a67410239cb19cddf3e173f1012087f080b69b7",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Compared the Korean translation with all source sections and the Mermaid diagram. All four sections and source details are represented. Refined the term for tenfold rotational symmetry and removed unsupported wording about unknown physical properties in the closing materials claim.",
+      "summary": "Rechecked the complete current Japanese source against this locale, including historical and scientific claims, definitions, diagram structure, the Hat and Spectre distinction, terminology, links, and all translated sections. Corrected inaccuracies and recorded the current exact revisions.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Checked Wang’s 1961 tiles; Penrose’s two shapes and local/golden-ratio properties; Shechtman’s 1982 tenfold diffraction pattern in Al-Mn alloy and 2011 Nobel; the 13-sided Hat and proof, Spectre without mirror image, and materials potential."
+          "note": "Compared every translated section with the current Japanese source. Checked Wang and Penrose history, the 1982 tenfold diffraction observation, quasicrystal versus aperiodic-tiling distinction, Einstein problem, Hat and Spectre properties, and the stated materials-science possibility."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Korean terms for 주기적/비주기적 타일링, 왕의 타일, 펜로즈 타일, 회절 패턴, 10회전 대칭성, 준결정 and 아인슈타인 문제."
+          "note": "Checked locale terminology for tiling/tessellation, periodic and aperiodic order, quasicrystal, diffraction symmetry, Einstein monotile, reflected copies, and Spectre."
         },
         "mathematics": {
           "status": "not_applicable",
-          "note": "Neither source nor translation contains displayed mathematical equations."
+          "note": "Neither the current source nor this translation contains displayed mathematical equations or numerical derivations."
         },
         "code": {
           "status": "checked",
-          "note": "Compared the sole Mermaid diagram: same six nodes, five directed edges and relationships; labels translated."
+          "note": "Compared the Mermaid diagram structure: the same six nodes and five directed relationships are present, with localized labels."
         },
         "links": {
-          "status": "not_applicable",
-          "note": "Neither source nor translation contains Markdown links."
+          "status": "checked",
+          "note": "Checked the Hat paper (arXiv:2303.10798), Spectre paper (arXiv:2305.17743), and 2011 Nobel Chemistry press-release links and their placement against the related claims."
         }
       },
       "limitations": [
-        "This is an AI review by Codex, not human mathematical or editorial review.",
-        "Historical and scientific claims were checked for fidelity to the Japanese source, not independently verified against external references.",
-        "This is the eighth of 12 locales reviewed for this article; four remain and no public deployment was performed."
+        "This is an AI review by Codex, not a human native-language or specialist mathematical review.",
+        "External references were used to check the Hat, Spectre, and Nobel-related claims; other historical details were checked primarily for source-to-translation fidelity.",
+        "No public deployment or post-publication rendering check was performed. The site-wide translation review remains incomplete."
       ]
     }
   }

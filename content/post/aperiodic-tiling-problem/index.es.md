@@ -36,3 +36,5 @@ En 1982, Dan Shechtman descubrió los cuasicristales, ganando el Premio Nobel de
 En 2023, David Smith y su equipo resolvieron el "problema de Einstein" al descubrir "El Sombrero" (The Hat), una sola tesela que cubre el plano aperiódicamente.
 
 Estos descubrimientos abren la puerta a nuevos metamateriales y aplicaciones prácticas.
+
+Hay una distinción importante: toda teselación con The Hat requiere copias sin reflejar y copias reflejadas. En cambio, Spectre permite teselar de forma aperiódica mediante rotaciones y traslaciones, sin reflexiones. El [artículo sobre The Hat](https://arxiv.org/abs/2303.10798) demuestra la aperiodicidad; el [artículo sobre Spectre](https://arxiv.org/abs/2305.17743) presenta la forma que no requiere reflexiones. ([Premio Nobel de 2011](https://www.nobelprize.org/prizes/chemistry/2011/press-release/))
