@@ -148,7 +148,7 @@ In *"Intention and Weakness of Will"* (1999) and *Willing, Wanting, Waiting* (20
 | <strong>Weakness of Will *without* Akrasia</strong> | <strong>No</strong> (Judgment at $t_1$ flips to $y \succ x$) | <strong>Yes</strong> (Reconsiders resolution) | Resolving at $t_0$ to quit smoking, but rationalizing at a party at $t_1$ that smoking is best. |
 | <strong>Akrasia *without* Weakness of Will</strong> | <strong>Yes</strong> (Acts against moral judgment) | <strong>No</strong> (Violates no resolution) | <strong>Huckleberry Finn</strong> (Bennett, 1974): judges turning in Jim obligatory, yet refuses out of empathy. |
 
-Complementing this, <strong>Amélie Rorty</strong> (1980) analyzed executive akrasia, while <strong>Alfred Mele</strong> (*Irrationality*, 1987; *Backsliding*, 2012) integrated Walter Mischel's Hot/Cool system theory to show how attentional focus governs self-control.
+Complementing this, <strong>Amélie Rorty</strong> (1980) analyzed where practical reasoning can break down. <strong>Alfred Mele</strong> (*Irrationality*, 1987; *Backsliding*, 2012) wrote on akrasia, self-deception, and self-control. An evaluative judgment does not automatically produce a motivation of equal strength; attention and how a situation is framed can matter to choice. Mele's account should not be summarized as an integration of Walter Mischel's Hot/Cool theory; these are distinct research frameworks.
 
 ---
 
@@ -168,7 +168,7 @@ $$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\
 
 Because $t$ cancels out, exponential discounting exhibits strict <strong>Time Consistency</strong>: the curves never cross.
 
-By contrast, empirical research by <strong>Richard Herrnstein</strong>, <strong>Richard Thaler</strong> (1981), <strong>James Mazur</strong> (1987), and <strong>George Ainslie</strong> (*Specious Reward*, 1975; *Picoeconomics*, 1992) established that biological organisms follow <strong>Hyperbolic Discounting</strong>:
+Exponential discounting is one standard model of time preference. Experiments have also reported choices in which estimated discount rates vary with delay or reward size, and have studied preference reversals that a constant rate does not capture well. [<strong>Richard Thaler (1981)</strong>](https://doi.org/10.1016/0165-1765(81)90067-7) reported such variation in survey-based monetary choices. <strong>George Ainslie</strong> (*Specious Reward*, 1975; *Picoeconomics*, 1992) discussed hyperbolic curves as a model of impulsive choice. Hyperbolic discounting is an influential model, not an empirical claim that every person or choice follows one function:
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}$$
 
@@ -194,7 +194,7 @@ Setting $V_{\text{SS}}(t^*) = V_{\text{LL}}(t^*)$ gives $1 + 7.5 - 0.5 t^* = 2(1
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS Dominant (Preference Reversal):</strong> Hyperbolic surge & akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS Peak:</strong> Immediate indulgence followed by regret |
 
-In neuroeconomics, <strong>Samuel McClure et al.</strong> (*Science*, 2004) showed via fMRI that this reflects competition between the <strong>$\beta$-system</strong> (mesolimbic dopamine circuit: ventral striatum, mPFC) firing for immediate rewards ($D \to 0$) and the <strong>$\delta$-system</strong> (dorsolateral prefrontal cortex dlPFC) evaluating long-run value.
+In an fMRI study of monetary choices involving delayed rewards, <strong>Samuel McClure et al.</strong> (*Science*, 2004) found stronger activity in regions associated with the midbrain dopamine system for choices involving immediately available rewards. Lateral prefrontal and posterior parietal regions were engaged across choices, and relative activity was associated with choice. The study reported differences between groups of regions; it did not establish a one-to-one mapping to hyperbolic discounting or to Davidson's or Plato's theories.
 
 ---
 
@@ -230,21 +230,21 @@ flowchart TD
 
 ### 7.2 George Ainslie's *Picoeconomics*: Bright-Line Personal Rules and Choice Bundling
 
-When external binding is unavailable, <strong>George Ainslie</strong> (*Picoeconomics*, 1992) showed that willpower operates as an <strong>Intertemporal Repeated Prisoner's Dilemma</strong> among successive selves. Because hyperbolic curves $V(D) = \frac{A}{1+kD}$ have thick tails at long delays, adopting a <strong>Bright-Line Personal Rule</strong> makes tonight's choice a precedent for a bundle of $N+1$ choices spaced by $\tau = 10$:
+When external binding is unavailable, <strong>George Ainslie</strong> (*Picoeconomics*, 1992) analyzes self-control through interactions among successive motivational states. In this numerical illustration, we compare the summed discounted values of $M$ recurring SS and LL rewards spaced by $\tau = 10$:
 
-$$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
+$$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
 
-At $t = 9$, where an isolated choice loses ($33.33 > 25.00$), bundling $N+1 = 5$ choices yields:
+At $t = 9$, where the isolated SS value exceeds LL ($33.33 > 25.00$), setting $M=5$ (five terms, $i=0,1,2,3,4$) yields:
 * $V_{\text{bundle}}^{\text{SS}}(9) = \frac{50}{1.5} + \frac{50}{6.5} + \frac{50}{11.5} + \frac{50}{16.5} + \frac{50}{21.5} \approx \mathbf{50.73}$
 * $V_{\text{bundle}}^{\text{LL}}(9) = \frac{100}{4.0} + \frac{100}{9.0} + \frac{100}{14.0} + \frac{100}{19.0} + \frac{100}{24.0} \approx \mathbf{52.68}$
 
-Thus $V_{\text{bundle}}^{\text{LL}}(9) > V_{\text{bundle}}^{\text{SS}}(9)$ ($52.68 > 50.73$), defeating temptation! Claiming <strong>"Just this once"</strong> is fatal because it unbundles tonight's choice from the series and destroys rule credibility across future selves.
+In this example, $V_{\text{bundle}}^{\text{LL}}(9) > V_{\text{bundle}}^{\text{SS}}(9)$ ($52.68 > 50.73$). The result depends on the specified rewards, spacing, and discount parameter; it is not a general guarantee that bundling will overcome temptation or that every exception destroys a rule.
 
 ---
 
 ## 8. Conclusion: Practical Wisdom (*Phronesis*) as Self-Knowledge and Architecture
 
-Our 2,400-year inquiry shows that Socrates' temporal illusion is mathematically realized in hyperbolic discounting $V(D) = \frac{A}{1+kD}$; Plato's and Aristotle's conflict between reason and appetite is instantiated in frontoparietal ($\delta$) versus mesolimbic ($\beta$) neural competition; and Davidson's and Holton's analyses clarify the gap between conditional all-things-considered judgments, unconditional intentions, and resolutions. True practical wisdom (φρόνησις) lies in designing precommitments and bright-line personal rules during our hours of calm deliberation.
+This inquiry connected Socratic discussions of temporal judgment with modern models of time preference, while distinguishing those models from the philosophical accounts of Plato, Aristotle, Davidson, and Holton. McClure et al.'s fMRI findings concern associations between regional activity and monetary choices; they do not directly establish a philosophical theory of akrasia. Precommitment and personal rules offer frameworks for considering self-control, with effects that depend on the person and situation.
 
 ---
 

@@ -109,7 +109,7 @@ Sementara <strong>Gary Watson</strong> menolak P2 dengan memisahkan <strong>Sist
 
 ### 4.1 Diskonto Eksponensial (Samuelson) vs. Hiperbolik (Ainslie)
 
-Sementara model <strong>diskonto eksponensial</strong> Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, menjamin <strong>konsistensi waktu</strong> yang ketat, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) membuktikan bahwa manusia dan hewan mendiskonto imbalan masa depan menurut <strong>fungsi diskonto hiperbolik</strong> yang berbanding terbalik dengan penundaan $D = T - t$:
+Diskonto eksponensial Paul Samuelson (1937) adalah salah satu model standar preferensi waktu. Eksperimen juga melaporkan pilihan dengan tingkat diskonto terestimasi yang berubah menurut penundaan atau besarnya imbalan. [Richard Thaler (1981)](https://doi.org/10.1016/0165-1765(81)90067-7) melaporkan variasi tersebut dalam pilihan uang berbasis survei. George Ainslie (1975, *Picoeconomics*, 1992) membahas kurva hiperbolik sebagai model pilihan impulsif. Diskonto hiperbolik adalah model berpengaruh, bukan klaim empiris bahwa setiap orang atau pilihan mengikuti satu fungsi yang sama:
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -124,7 +124,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS Dominan (Pembalikan):</strong> Lonjakan hiperbolik & akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Puncak SS:</strong> Pemuasan instan diikuti penyesalan |
 
-Neuroekonomi (McClure et al., *Science*, 2004) lewat fMRI mengonfirmasi bahwa hal ini mencerminkan kompetisi antara <strong>sistem dopamin mesolimbik $\beta$</strong> (striatum ventral, aktif saat $D \to 0$) dan <strong>sistem eksekutif frontoparietal $\delta$</strong> (dlPFC).
+McClure et al. (*Science*, 2004) meneliti pilihan uang dengan imbalan tertunda menggunakan fMRI. Pilihan yang melibatkan imbalan yang tersedia segera menunjukkan aktivitas lebih kuat di wilayah yang terkait dengan sistem dopamin otak tengah. Wilayah prefrontal lateral dan parietal posterior aktif pada berbagai pilihan, dan aktivitas relatifnya berkaitan dengan pilihan. Studi ini melaporkan perbedaan pola aktivitas antarkelompok wilayah; studi tersebut tidak membuktikan pemetaan satu-ke-satu dengan diskonto hiperbolik atau teori Davidson maupun Plato.
 
 ### 4.2 Pra-komitmen (*Ulysses dan Siren*) dan Penggabungan Pilihan (Bundling)
 
@@ -153,6 +153,6 @@ flowchart TD
 ```
 
 1. <strong>Pra-komitmen Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Seperti <strong>Ulysses (Odysseus)</strong> yang meminta dirinya diikat ke tiang kapal sebelum mendengar nyanyian Siren, diri rasional $S_{t_0}$ mengikat diri impulsif masa depan $S_{t_1}$ dengan menghilangkan opsi SS secara fisik atau mengenakan penalti instan $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
-2. <strong>Penggabungan Pilihan (Bundling) George Ainslie:</strong> Karena kurva hiperbolik memiliki ekor jangka panjang yang jauh lebih tebal daripada kurva eksponensial, menetapkan <strong>Aturan Pribadi Garis Tegas (Bright-Line Rule)</strong> yang menggabungkan $N+1 = 5$ pilihan berurutan berjarak $\tau = 10$ membalikkan ketidaksamaan pada $t = 9$:
+2. <strong>Penggabungan pilihan George Ainslie:</strong> Dalam contoh angka ini, pada $t=9$ kita membandingkan jumlah nilai kini dari lima imbalan SS dan LL yang berjarak $\tau=10$:
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
-   Ini menjelaskan secara matematis mengapa rasionalisasi <strong>"Hanya kali ini saja"</strong> sangat mematikan: alasan itu memisahkan pilihan malam ini dari rangkaian masa depan dan menghancurkan kredibilitas aturan. Kebijaksanaan praktis sejati (φρόνησις) terletak pada perancangan arsitektur pra-komitmen dan aturan pribadi saat kita berada dalam pikiran tenang.
+   Dalam contoh ini, jumlah nilai LL lebih besar daripada SS. Hasilnya bergantung pada imbalan, jarak waktu, dan parameter diskonto yang dipilih; ini bukan bukti umum bahwa penggabungan selalu mengatasi godaan.

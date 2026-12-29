@@ -109,7 +109,7 @@ Mientras <strong>Gary Watson</strong> rechaza P2 separando el <strong>sistema de
 | Debilidad de la voluntad sin akrasia | No: en $t_1$ ahora juzga $y \succ x$ | Sí: reabre la deliberación y abandona la resolución | Tras decidir dejar de fumar, se convence en una reunión de que fumar ahora es mejor y lo hace. |
 | Akrasia sin debilidad de la voluntad | Sí: actúa contra el juicio moral presente | No: no viola una resolución previa | Huck Finn cree que debe denunciar a Jim, pero no lo hace por compasión. |
 
-Amélie Oksenberg Rorty (1980) analiza dónde se quiebra el razonamiento práctico; Alfred Mele (1987, 2012), a partir de los sistemas frío y caliente de Walter Mischel, estudia cómo la atención influye en el autocontrol.
+Amélie Oksenberg Rorty (1980) analiza en qué punto puede fallar el razonamiento práctico. Alfred Mele (1987, 2012) estudia la akrasia, el autoengaño y el autocontrol. Un juicio evaluativo no produce automáticamente una motivación de igual intensidad; la atención y la interpretación de la situación pueden influir en la elección. No conviene resumir la obra de Mele como una integración de la teoría Hot/Cool de Walter Mischel: son marcos de investigación distintos.
 
 ---
 
@@ -117,7 +117,7 @@ Amélie Oksenberg Rorty (1980) analiza dónde se quiebra el razonamiento prácti
 
 ### 4.1 Descuento exponencial (Samuelson) vs. hiperbólico (Ainslie)
 
-Mientras que el modelo de <strong>descuento exponencial</strong> de Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, garantiza una estricta <strong>consistencia temporal</strong>, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) demostró que los humanos y animales descuentan las recompensas futuras según una <strong>función de descuento hiperbólico</strong> inversamente proporcional a la demora $D = T - t$:
+El descuento exponencial de Paul Samuelson (1937) es un modelo estándar de preferencias temporales. Los experimentos también han observado elecciones en las que las tasas de descuento estimadas varían según la demora o el tamaño de la recompensa. [Richard Thaler (1981)](https://doi.org/10.1016/0165-1765(81)90067-7) informó de esa variación en elecciones monetarias obtenidas mediante encuestas. George Ainslie (1975, *Picoeconomics*, 1992) analizó las curvas hiperbólicas como modelo de la elección impulsiva. El descuento hiperbólico es un modelo influyente, pero no una afirmación empírica de que todas las personas o elecciones sigan una única función:
 
 La razón entre los valores de LL y SS bajo descuento exponencial es:
 
@@ -141,7 +141,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominante (Inversión):</strong> Pico hiperbólico y akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Pico de SS:</strong> Indulgencia inmediata seguida de arrepentimiento |
 
-La neuroeconomía (McClure et al., *Science*, 2004) confirmó mediante fMRI que esta pugna enfrenta al <strong>sistema dopaminérgico mesolímbico $\beta$</strong> (estriado ventral, activo cuando $D \to 0$) contra el <strong>sistema ejecutivo frontoparietal $\delta$</strong> (dlPFC).
+McClure et al. (*Science*, 2004) estudiaron con fMRI decisiones monetarias que incluían recompensas demoradas. En las elecciones con recompensas disponibles de inmediato observaron mayor actividad en regiones asociadas al sistema dopaminérgico del mesencéfalo. Las regiones prefrontales laterales y parietales posteriores mostraron actividad en las distintas elecciones, y su actividad relativa se asoció con la elección. El estudio informa diferencias entre grupos de regiones, pero no demuestra una correspondencia biunívoca con el descuento hiperbólico ni con las teorías de Davidson o Platón.
 
 ### 4.2 Precompromiso (*Ulises y las Sirenas*) y empaquetamiento de elecciones (Bundling)
 
@@ -170,17 +170,17 @@ flowchart TD
 ```
 
 1. <strong>El precompromiso de Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Como <strong>Ulises</strong> haciéndose atar al mástil antes de escuchar a las Sirenas, el yo racional $S_{t_0}$ restringe de antemano al yo impulsivo $S_{t_1}$ eliminando físicamente SS o imponiéndole una penalización inmediata $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
-2. <strong>El empaquetamiento de elecciones (Bundling) de George Ainslie:</strong> Dado que las curvas hiperbólicas poseen colas mucho más gruesas a largo plazo que las exponenciales, adoptar una <strong>regla personal de línea clara (Bright-Line Rule)</strong> que agrupe $N+1 = 5$ elecciones sucesivas espaciadas por $\tau = 10$ invierte la desigualdad en $t = 9$:
-   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
+2. <strong>El agrupamiento de elecciones de George Ainslie:</strong> En este ejemplo numérico se comparan, en $t=9$, las sumas de cinco recompensas SS y LL separadas por $\tau=10$. Los cinco términos corresponden a $i=0,1,2,3,4$:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
-   Esto explica matemáticamente por qué la racionalización <strong>«Solo por esta vez»</strong> es letal: separa la elección de esta noche de la serie futura y destruye la credibilidad de la regla. La verdadera sabiduría práctica (φρόνησις) consiste en diseñar preventivamente nuestra arquitectura de precompromisos y reglas personales.
+   En este ejemplo, el valor agrupado de LL supera al de SS. El resultado depende de las recompensas, los intervalos y el parámetro de descuento elegidos; no demuestra que agrupar elecciones siempre venza la tentación.
 
 ## 5. Conclusión: la sabiduría práctica como autoconocimiento y diseño del entorno
 
 Este artículo ha recorrido 2400 años de debate filosófico y científico sobre la akrasia, el enigma de saber qué conviene hacer y aun así elegir otra cosa. Sus conclusiones principales son:
 
 1. **La intuición socrática sigue vigente:** la proximidad temporal distorsiona la valoración subjetiva del placer y el dolor; la economía conductual puede describir este efecto mediante el descuento hiperbólico $V(D)=\frac{A}{1+kD}$.
-2. **De Platón y Aristóteles a la neurociencia:** la mente no es un calculador único, sino que combina un sistema racional que evalúa el valor global a largo plazo ($\delta$) con un sistema apetitivo que responde a recompensas inmediatas ($\beta$). Una pasión intensa puede impedir que la premisa particular del silogismo práctico guíe la acción.
+2. **Platón, Aristóteles y neurociencia:** McClure et al. observaron patrones de actividad en regiones asociadas a recompensas inmediatas y actividad en regiones prefrontales laterales y parietales posteriores. Estos hallazgos no se corresponden de forma unívoca con los modelos filosóficos del alma.
 3. **Davidson y Holton explican dos estructuras distintas:** una persona puede conservar el juicio condicional global $\text{pf}(x \succ y,\;\mathcal{E})$ y formar a la vez la intención incondicional $y \succ x$ bajo una interferencia causal irracional (Davidson); también puede mostrar debilidad de la voluntad al reabrir con ligereza una resolución previa y abandonarla ante la tentación (Holton).
 4. **El autocontrol requiere precompromiso y reglas personales:** la sabiduría práctica ($\phi\rho\acute{o}\nu\eta\sigma\iota\varsigma$) no consiste solo en resistir cuando la tentación ya está cerca. Consiste en reconocer en calma nuestra vulnerabilidad a la distorsión temporal y al apetito, y preparar restricciones externas o reglas personales que unan nuestras decisiones diarias.
 

@@ -112,7 +112,7 @@ Während <strong>Gary Watson</strong> P2 verwirft und zwischen <strong>Bewertung
 | Willensschwäche ohne Akrasia | Nein: bei $t_1$ lautet das Urteil nun $y \succ x$ | Ja: berät neu und gibt den Vorsatz auf | Beschließt, mit dem Rauchen aufzuhören, redet sich auf einer Feier ein, Rauchen sei jetzt besser, und tut es. |
 | Akrasia ohne Willensschwäche | Ja: handelt gegen das aktuelle moralische Urteil | Nein: kein früherer Vorsatz wird verletzt | Huckleberry Finn hält es für seine Pflicht, Jim zu verraten, tut es aber aus Mitgefühl nicht. |
 
-Amélie Oksenberg Rorty (1980) untersucht, an welcher Stelle praktisches Denken scheitert. Alfred Mele (1987, 2012) verbindet die heißen und kalten Systeme von Walter Mischel mit der Frage, wie Aufmerksamkeit die Selbstkontrolle beeinflusst.
+Amélie Oksenberg Rorty (1980) untersucht, an welcher Stelle praktisches Denken scheitern kann. Alfred Mele (1987, 2012) schreibt über Akrasia, Selbsttäuschung und Selbstkontrolle. Ein wertendes Urteil führt nicht automatisch zu einer gleich starken Motivation; Aufmerksamkeit und die Deutung einer Situation können für die Wahl eine Rolle spielen. Meles Ansatz sollte nicht als Integration von Walter Mischels Hot/Cool-Theorie zusammengefasst werden; es sind unterschiedliche Forschungsansätze.
 
 ---
 
@@ -120,7 +120,7 @@ Amélie Oksenberg Rorty (1980) untersucht, an welcher Stelle praktisches Denken 
 
 ### 4.1 Samuelsons exponentielle vs. Ainslies hyperbolische Diskontierung
 
-Während Paul Samuelsons (1937) <strong>exponentielles Diskontierungsmodell</strong> $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$ eine konstante Diskontrate $r$ und strikte <strong>Zeitkonsistenz</strong> aufweist, bewies <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992), dass Menschen zukünftige Belohnungen mit der Verzögerung $D = T - t$ nach einer <strong>hyperbolischen Diskontierungsfunktion</strong> entwerten:
+Paul Samuelsons (1937) exponentielles Diskontierungsmodell ist ein Standardmodell für Zeitpräferenzen. Experimente berichten auch von Wahlmustern, bei denen geschätzte Diskontraten mit Verzögerung oder Belohnungshöhe variieren. [Richard Thaler (1981)](https://doi.org/10.1016/0165-1765(81)90067-7) berichtete solche Unterschiede für Geldbeträge. George Ainslie (1975, *Picoeconomics*, 1992) diskutierte hyperbolische Kurven als Modell impulsiver Entscheidungen. Hyperbolische Diskontierung ist ein einflussreiches Modell, aber keine empirische Behauptung, dass jede Person oder Entscheidung einer einzigen Funktion folgt:
 
 Das Verhältnis der exponentiell diskontierten Werte von LL und SS lautet:
 
@@ -144,7 +144,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominant (Präferenzumkehr):</strong> Hyperbolischer Anstieg & Akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS-Maximum:</strong> Nachgeben gegenüber der Versuchung, danach Reue |
 
-Neuroökonomische fMRI-Studien (McClure et al., *Science*, 2004) belegen die Konkurrenz zwischen dem dopaminergen <strong>$\beta$-System</strong> (ventrales Striatum, aktiv bei $D \to 0$) und dem exekutiven <strong>$\delta$-System</strong> (dorsolateraler präfrontaler Kortex dlPFC).
+McClure et al. (*Science*, 2004) untersuchten Geldentscheidungen mit verzögerten Belohnungen mittels fMRI. Bei Entscheidungen mit sofort verfügbaren Belohnungen war die Aktivität in Regionen, die mit dem Mittelhirn-Dopaminsystem verbunden sind, stärker. Laterale präfrontale und posterior-parietale Regionen waren über Entscheidungen hinweg aktiv; ihre relative Aktivität hing mit der Wahl zusammen. Die Studie zeigt Unterschiede zwischen Aktivitätsmustern von Regionen, aber keine eindeutige Zuordnung zu hyperbolischer Diskontierung oder zu Davidson oder Platon.
 
 ### 4.2 Selbstbindung (*Ulysses and the Sirens*) und Entscheidungsbündelung (Bundling)
 
@@ -173,17 +173,17 @@ flowchart TD
 ```
 
 1. <strong>Jon Elsters (*Ulysses and the Sirens*, 1979) Selbstbindung (Precommitment):</strong> Wie Homers <strong>Odysseus (Ulysses)</strong> sich an den Mast binden ließ, bevor er die Sirenen hörte, entzieht das rationale Selbst $S_{t_0}$ dem zukünftigen impulsiven Selbst $S_{t_1}$ die Option SS oder belegt sie mit einer sofortigen Strafe $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
-2. <strong>George Ainslies Entscheidungsbündelung (Bundling via Bright-Line Rules):</strong> Da Hyperbeln bei großen Verzögerungen viel flacher abfallen als Exponentialkurven, kehrt die Bündelung von nur $N+1 = 5$ Entscheidungen im Abstand $\tau = 10$ unter einer klaren persönlichen Regel das Verhältnis bei $t = 9$ um:
-   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
+2. <strong>George Ainslies Entscheidungsbündelung:</strong> In diesem Zahlenbeispiel werden bei $t=9$ die Summen von fünf SS- und LL-Belohnungen im Abstand $\tau=10$ verglichen. Die fünf Terme entsprechen $i=0,1,2,3,4$:
+   $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
-   Dies beweist mathematisch, warum die Ausrede <strong>„Nur dieses eine Mal“</strong> tödlich für die Selbstkontrolle ist: Sie entbündelt die heutige Wahl von der Serie und zerstört die Glaubwürdigkeit der Regel. Wahre praktische Weisheit (φρόνησις) besteht im vorausschauenden Entwurf unserer Umwelt- und Regelarchitektur.
+   In diesem Beispiel übersteigt der gebündelte LL-Wert den SS-Wert. Das Ergebnis hängt von den gewählten Belohnungen, Abständen und dem Diskontparameter ab; es ist kein allgemeiner Beweis dafür, dass Bündelung Versuchungen immer überwindet.
 
 ## 5. Schluss: praktische Weisheit als Selbsterkenntnis und Gestaltung der Umwelt
 
 Dieser Artikel hat 2.400 Jahre philosophischer und wissenschaftlicher Debatten über Akrasia nachgezeichnet: das Rätsel, zu wissen, was man tun sollte, und dennoch anders zu handeln. Daraus ergeben sich vier zentrale Einsichten:
 
 1. **Sokrates' Einsicht bleibt aktuell:** Zeitliche Nähe verzerrt unsere subjektive Bewertung von Lust und Schmerz. Die Verhaltensökonomik beschreibt diesen Effekt mit der hyperbolischen Diskontierungsfunktion $V(D)=\frac{A}{1+kD}$.
-2. **Von Platon und Aristoteles zur Neurowissenschaft:** Der Geist ist kein einzelner Rechner. Er verbindet ein rationales System zur Bewertung langfristiger Gesamtwerte ($\delta$) mit einem Begehrenssystem, das auf unmittelbare Belohnungen reagiert ($\beta$). Eine starke Leidenschaft kann verhindern, dass die konkrete Prämisse des praktischen Syllogismus handlungsleitend wird.
+2. **Platon, Aristoteles und Neurowissenschaft:** McClure et al. beobachteten Aktivitätsmuster in Regionen, die mit sofortigen Belohnungen verbunden sind, sowie Aktivität in lateralen präfrontalen und posterior-parietalen Regionen. Diese Befunde lassen sich nicht eins zu eins mit philosophischen Seelenmodellen gleichsetzen.
 3. **Davidson und Holton erklären unterschiedliche Strukturen:** Eine Person kann das bedingte Gesamturteil $\text{pf}(x \succ y,\;\mathcal{E})$ bewahren und zugleich unter irrationaler kausaler Störung die unbedingte Absicht $y \succ x$ bilden (Davidson). Willensschwäche kann außerdem darin bestehen, einen früheren Vorsatz bei Versuchung vorschnell neu zu prüfen und aufzugeben (Holton).
 4. **Selbstkontrolle braucht Selbstbindung und persönliche Regeln:** Praktische Weisheit ($\phi\rho\acute{o}\nu\eta\sigma\iota\varsigma$) bedeutet nicht nur, der Versuchung im letzten Moment zu widerstehen. Sie verlangt, die eigene Anfälligkeit für zeitliche Verzerrungen und Begierden nüchtern anzuerkennen und äußere Beschränkungen oder Regeln vorzubereiten, die tägliche Entscheidungen zu einem Ganzen verbinden.
 

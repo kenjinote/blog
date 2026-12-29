@@ -3,24 +3,24 @@
   "reviews": {
     "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.de.md": {
       "source": "post/akrasia-weakness-of-will-socrates-aristotle-davidson-practical-rationality/index.ja.md",
-      "sourceHash": "3cc6aee21d672cd63ca83085f9a08799af9d2906378767d5a2f08be61b451e1c",
-      "translationHash": "fbeae1b6167d19f3f7cb5df0c2fbd49cf7de1d4b2c40e74a3ca41dadc047d833",
-      "reviewedAt": "2026-12-22",
+      "sourceHash": "3b77ef02ffe3c2bf6eadbc138e10d395305a0d86b677f15b0294d6b9ac1f8cc4",
+      "translationHash": "27ee178ffd6c732cfae8ab53629922be8f93ddadff7d18682fe66240235a4421",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Rechecked the German edition against the current Japanese source. Restored the Holton comparison table, exponential value-ratio explanation, t=4 row, general bundling formula, conclusion and source-aligned 14-item bibliography. Recalculated the hyperbolic table and bundled-choice values; compared both Mermaid diagrams.",
+      "summary": "Re-reviewed this full edition against the revised Japanese source and retained the prior full-edition checks. Corrected/rechecked Mele and Mischel as distinct frameworks where present, the scope of hyperbolic-discounting and Thaler claims, McClure fMRI interpretation, five-term bundling notation/calculation, and the conclusion. Math was independently recalculated; formulas, diagrams/code, terminology, and references were checked against this exact revision.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the German article by corresponding sections and restored the Holton three-case comparison, Rorty/Mele discussion, conclusion and bibliography absent from the current file. AI language review; no native-speaker certification."
+          "note": "Compared the German article by corresponding sections and restored the Holton three-case comparison, Rorty/Mele discussion, conclusion and bibliography absent from the current file. AI language review; no native-speaker certification. Re-reviewed the revised source passage on Mele and the distinct Hot/Cool framework, the scope of discounting evidence, the McClure findings, and the conclusion; corrected those claims where present in this edition. Re-reviewed the changed source claims on Mele, discounting evidence, McClure, and conclusion; corrected the corresponding translation wording where present."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked Akrasia/Unenthaltsamkeit and continence, practical syllogism, conditional and all-out judgments, valuation/motivation, Holton resolutions, exponential/hyperbolic discounting, precommitment and bundling against the Japanese source."
+          "note": "Checked Akrasia/Unenthaltsamkeit and continence, practical syllogism, conditional and all-out judgments, valuation/motivation, Holton resolutions, exponential/hyperbolic discounting, precommitment and bundling against the Japanese source. Rechecked the distinction between hyperbolic discounting as a model and a universal empirical rule, and avoided treating neural region groups as one-to-one philosophical systems. Distinguished hyperbolic discounting as a model from a universal empirical rule and neural region groups from one-to-one philosophical systems."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Checked exponential value-ratio cancellation, hyperbolic value/rate equations, reversal at t*=7, t=0/4/7/9/10 table values, and the five-choice bundle (N=4, tau=10) at t=9 (LL≈52.68, SS≈50.73)."
+          "note": "Checked exponential value-ratio cancellation, hyperbolic value/rate equations, reversal at t*=7, t=0/4/7/9/10 table values, and the five-choice bundle (N=4, tau=10) at t=9 (LL≈52.68, SS≈50.73). Rechecked the bundling notation as M total terms with i=0..M-1 (M=5 means i=0..4); independently recalculated SS=50.7293515 and LL=52.6837928 at t=9, and confirmed the crossing t*=7. Rechecked the bundled sum as M total terms, i=0..M-1 (M=5 means i=0..4); independently recalculated SS=50.7293515 and LL=52.6837928 at t=9 and confirmed t*=7."
         },
         "code": {
           "status": "checked",
@@ -28,14 +28,14 @@
         },
         "links": {
           "status": "checked",
-          "note": "Neither the Japanese source nor the German edition contains Markdown links. Checked the 14 bibliography entries against the source; external publication details were not independently verified."
+          "note": "Neither the Japanese source nor the German edition contains Markdown links. Checked the 14 bibliography entries against the source; external publication details were not independently verified. Rechecked the Thaler (1981) DOI target https://doi.org/10.1016/0165-1765(81)90067-7 where linked in the translation, along with existing bibliography/link checks. Rechecked Thaler (1981) DOI https://doi.org/10.1016/0165-1765(81)90067-7 where linked, along with existing bibliography and link checks."
         }
       },
       "limitations": [
-        "Review performed by Codex (AI); no human or native-speaker certification.",
-        "Evidence is tied to the exact source and translation hashes recorded here; later edits make it stale.",
-        "External publication details were checked for source-list parity only, not independently verified against publishers.",
-        "Public deployment and post-publication verification are pending; other translations of this article and the site-wide review queue remain unfinished."
+        "Review performed by Codex (AI); no human or native-language editor has certified idiom or specialist terminology.",
+        "Evidence applies only to the exact Japanese source and translation hashes recorded here; later edits make it stale.",
+        "DOI identifiers and link targets were checked for consistency; publisher landing-page content was not independently fetched during this review.",
+        "Public deployment and post-publication verification remain pending; the site-wide translation-review queue is still incomplete."
       ]
     }
   }

@@ -109,7 +109,7 @@ Enquanto <strong>Gary Watson</strong> rejeita P2 separando o <strong>sistema de 
 
 ### 4.1 Desconto exponencial (Samuelson) vs. hiperbólico (Ainslie)
 
-Enquanto o modelo de <strong>desconto exponencial</strong> de Paul Samuelson (1937), $U_{\text{exp}}(A, D) = A \cdot e^{-rD}$, garante estrita <strong>consistência temporal</strong>, <strong>George Ainslie</strong> (1975, *Picoeconomics*, 1992) demonstrou que humanos e animais descontam recompensas futuras segundo uma <strong>função de desconto hiperbólico</strong> inversamente proporcional ao atraso $D = T - t$:
+O desconto exponencial de Paul Samuelson (1937) é um modelo padrão de preferências temporais. Experimentos também observaram escolhas em que as taxas de desconto estimadas variam conforme o atraso ou o tamanho da recompensa. [Richard Thaler (1981)](https://doi.org/10.1016/0165-1765(81)90067-7) relatou essa variação em escolhas monetárias obtidas por questionário. George Ainslie (1975, *Picoeconomics*, 1992) discutiu curvas hiperbólicas como modelo de escolha impulsiva. O desconto hiperbólico é um modelo influente, mas não uma afirmação empírica de que todas as pessoas ou escolhas sigam uma única função:
 
 $$V(D) = \frac{A}{1 + k D} = \frac{A}{1 + k(T - t)}, \qquad \rho(D) = -\frac{V'(D)}{V(D)} = \frac{k}{1 + k D}$$
 
@@ -124,7 +124,7 @@ $$\frac{50}{1 + 0.5(10 - t^*)} = \frac{100}{1 + 0.5(15 - t^*)} \implies 8.5 - 0.
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS dominante (Inversão):</strong> Disparo hiperbólico e akrasia |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>Pico de SS:</strong> Indulgência imediata seguida de arrependimento |
 
-A neuroeconomia (McClure et al., *Science*, 2004) confirmou via fMRI que essa disputa opõe o <strong>sistema dopaminérgico mesolímbico $\beta$</strong> (estriado ventral, ativo quando $D \to 0$) ao <strong>sistema executivo frontoparietal $\delta$</strong> (dlPFC).
+McClure et al. (*Science*, 2004) estudaram por fMRI escolhas monetárias com recompensas atrasadas. Nas escolhas que incluíam recompensas disponíveis de imediato, observaram maior atividade em regiões associadas ao sistema dopaminérgico do mesencéfalo. Regiões pré-frontais laterais e parietais posteriores estavam ativas em diferentes escolhas, e sua atividade relativa se associou à escolha. O estudo relata diferenças entre grupos de regiões; não demonstra uma correspondência direta com o desconto hiperbólico nem com as teorias de Davidson ou Platão.
 
 ### 4.2 Pré-compromisso (*Ulisses e as Sereias*) e agrupamento de escolhas (Bundling)
 
@@ -153,6 +153,6 @@ flowchart TD
 ```
 
 1. <strong>O pré-compromisso de Jon Elster (*Ulysses and the Sirens*, 1979):</strong> Como <strong>Ulisses</strong> fazendo-se amarrar ao mastro antes de ouvir as Sereias, o eu racional $S_{t_0}$ restringe antecipadamente o eu impulsivo $S_{t_1}$ eliminando fisicamente SS ou impondo-lhe uma penalidade imediata $C = 15$ ($33.33 - 15 = 18.33 < 25.00$).
-2. <strong>O agrupamento de escolhas (Bundling) de George Ainslie:</strong> Como as curvas hiperbólicas possuem caudas muito mais espessas no longo prazo do que as exponenciais, adotar uma <strong>regra pessoal de linha clara (Bright-Line Rule)</strong> que agrupe $N+1 = 5$ escolhas sucessivas espaçadas por $\tau = 10$ inverte a desigualdade em $t = 9$:
+2. <strong>O agrupamento de escolhas de George Ainslie:</strong> Neste exemplo numérico, comparamos em $t=9$ as somas de cinco recompensas SS e LL separadas por $\tau=10$:
    $$V_{\text{bundle}}^{\text{LL}}(9) = \sum_{i=0}^{4} \frac{100}{1 + 0.5(6 + 10i)} \approx \mathbf{52.68} > V_{\text{bundle}}^{\text{SS}}(9) = \sum_{i=0}^{4} \frac{50}{1 + 0.5(1 + 10i)} \approx \mathbf{50.73}$$
-   Isso explica matematicamente por que a racionalização <strong>"Só desta vez"</strong> é fatal: ela desagrupa a escolha de hoje da série futura e destrói a credibilidade da regra. A verdadeira sabedoria prática (φρόνησις) consiste em projetar preventivamente nossa arquitetura de pré-compromissos e regras pessoais.
+   Neste exemplo, a soma de LL supera a de SS. O resultado depende das recompensas, dos intervalos e do parâmetro de desconto escolhidos; não prova que o agrupamento sempre vence a tentação.

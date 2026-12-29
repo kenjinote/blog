@@ -265,13 +265,13 @@ flowchart TD
 
 さらに<strong>アメリー・オクセンバーグ・ローティ（Amélie Oksenberg Rorty）</strong>は論文「アクラシアはどこでどのように生じるのか（Where Does the Akratic Break Take Place?）」（1980年）において、アクラシアが単一のポイントで生じるのではなく、(1) 一般的価値へのコミットメント、(2) 個別的状況の解釈、(3) 実践的決定（意図の形成）、(4) 決定から実際の身体運動への<strong>遂行的移行（Executive Akrasia）</strong>という4つのフェーズのどの段階でも生じうることを体系化した。
 
-また、現代の行為の哲学において最も包括的なアクラシア理論を展開する<strong>アルフレッド・ミール（Alfred Mele, *Irrationality*, 1987; *Backsliding*, 2012）</strong>は、デイヴィドソン、ワトソン、および認知心理学（ウォルター・ミシェルのマシュマロ実験における Hot/Cool システム理論）を統合した。ミールによれば、私たちが下す<strong>「理由の評価的判断（Evaluative assessment）」</strong>は、そのまま自動的に同等の<strong>「動機づけの力（Motivational force）」</strong>に変換されるわけではない。なぜなら、欲求の動機づけの強度は、対象への知覚的近接性や<strong>「注意の焦点化（Attentional focus）」</strong>によって劇的に増幅されるからである。したがって、厳密なアクラシアに抗う自己制御（Self-control）の核心は、目の前の報酬の感覚的・情動的側面（Hot representation）から注意を逸らし、それを抽象的・長期的文脈（Cool representation）へと認知的に再フレーム化するメタ認知的介入にあるとされる。
+行為の哲学者<strong>アルフレッド・ミール（Alfred Mele, *Irrationality*, 1987; *Backsliding*, 2012）</strong>は、アクラシア、自己欺瞞、自己制御を論じている。評価的判断があるだけで、それに対応する動機が必ず同じ強さで生じるとは限らない。注意や状況の捉え方が選択に関わりうるという点は、自己制御を考えるうえで有用である。ただし、ミールの議論をミシェルの Hot/Cool システム理論との統合説として要約するのは避ける。ここでは両者を別の研究枠組みとして扱う。
 
 ---
 
 ## 6. 行動経済学と認知神経科学による数理的定式化——双曲割引（Hyperbolic Discounting）と動学的非整合性
 
-さて、ここで時計の針をソクラテスの『プロタゴラス』へと戻してみよう。ソクラテスは「時間的に近い快楽は巨大に見え、遠い快楽や苦痛は小さく見える」という時間的遠近法の錯覚を指摘した。驚くべきことに、20世紀後半から21世紀にかけて、行動経済学（Behavioral Economics）、実験心理学、および認知神経科学（Neuroeconomics）は、このソクラテスの洞察を<strong>厳密な微分方程式と割引関数（Discount Function）</strong>として数理的に定式化し、実証的に証明することに成功したのである。
+さて、ここで時計の針をソクラテスの『プロタゴラス』へと戻してみよう。ソクラテスは、時間的に近い快楽と遠い快楽の見積もりが判断を誤らせる場合を論じた。20世紀後半以降の行動経済学や実験心理学は、時間選好を割引関数で表すモデルを発展させ、選好逆転を含む時間的選択の特徴を実験的に調べてきた。これらの研究はソクラテスの議論をそのまま証明したものではないが、時間と選択の関係を定量的に検討する枠組みを与えている。
 
 ### 6.1 新古典派経済学の標準モデル：サミュエルソンの「指数割引（Exponential Discounting）」と時間整合性
 
@@ -293,7 +293,7 @@ $$\frac{U_{\text{exp}}(\text{LL}, t)}{U_{\text{exp}}(\text{SS}, t)} = \frac{A_{\
 
 ### 6.2 ジョージ・エインズリーとリチャード・セイラー：「双曲割引（Hyperbolic Discounting）」と選好逆転の数理導出
 
-しかし、ハトやラットを用いた動物実験（Richard Herrnstein, James Mazur 1987）から人間の金銭・健康選択の行動実験（Richard Thaler 1981）に至るまで、現実の生物および人間の時間割引を測定したすべての実証研究は、サミュエルソンの指数割引モデルが体系的に破綻していることを明らかにした。精神医学者・行動経済学者の<strong>ジョージ・エインズリー（George Ainslie, 1975, *Picoeconomics*, 1992）</strong>が示したように、人間を含む生物が実際に従っているのは指数関数ではなく、遅延時間 $D$ に反比例して減衰する<strong>「双曲割引（Hyperbolic Discounting）」</strong>である。
+指数割引は時間選好を表す標準的なモデルの一つだが、遅延や報酬額によって割引率が変わる選択も報告されており、一定割引率だけでは捉えにくい選好逆転が研究されてきた。リチャード・セイラー（Richard Thaler, 1981）は金銭報酬の調査で、推定された割引率が報酬額や遅延に応じて変わることを報告した。精神科医<strong>ジョージ・エインズリー（George Ainslie, 1975, *Picoeconomics*, 1992）</strong>は、衝動的選択を説明するモデルとして双曲型の割引曲線を論じた。双曲割引は有力なモデルの一つであり、すべての人や選択が単一の関数に従うとする実証的事実ではない。
 
 エインズリー＝メイザー型の標準的な双曲割引関数は、以下の数式で表される。
 
@@ -344,12 +344,12 @@ $$V_{\text{SS}}(t) = \frac{50}{1 + 0.5(10 - t)}, \qquad V_{\text{LL}}(t) = \frac
 | $t = 9$ | $1$ | $6$ | <strong>$33.33$</strong> | $25.00$ | <strong>SS 優位（選好逆転）</strong>：誘惑の急騰による決意の崩壊・アクラシア |
 | $t = 10$ | $0$ | $5$ | <strong>$50.00$</strong> | $28.57$ | <strong>SS 爆発</strong>：眼前の快楽への屈服（直後に後悔へ転じる） |
 
-さらに興味深いことに、サミュエル・マクルーア（Samuel McClure et al., *Science*, 2004）らによるfMRIを用いた<strong>神経経済学（Neuroeconomics）</strong>の研究は、この双曲割引とデイヴィドソン／プラトンのモデルが脳内の2つの神経回路の競合に対応していることを実証した。
+さらに、サミュエル・マクルーア（Samuel McClure et al., *Science*, 2004）らは、遅延報酬を含む金銭選択をfMRIで調べた。即時報酬を含む選択では中脳ドーパミン系と関連する領域の活動が強まり、外側前頭前野や頭頂葉後部の領域は遅延の有無にかかわらず活動した。領域間の相対的な活動は選択と関連していた。この研究は、二つの領域群の活動差を示すが、双曲割引やデイヴィドソン／プラトンの理論との一対一対応を実証したものではない。
 
-* <strong>$\beta$ システム（大脳辺縁系・中脳辺縁系ドーパミン回路：腹側線条体 Ventral Striatum、内側前頭前皮質 mPFC）</strong>：今すぐ手に入る即時報酬（$D \to 0$）に対して選択的かつ爆発的に発火するシステム（プラトンの欲望的部分 $\dot{\epsilon}\pi\iota\theta\upsilon\mu\eta\tau\iota\kappa\acute{\omicron}\nu$、ミシェルの Hot システム）。
-* <strong>$\delta$ システム（外側前頭前皮質 dlPFC、頭頂葉後部皮質 PPC）</strong>：時間的遅延に関わらず、すべての選択肢の客観的・長期的価値を計算・比較するシステム（プラトンの理性的部分 $\lambda\omicron\gamma\iota\sigma\tau\iota\kappa\acute{\omicron}\nu$、ソクラテスの計量術、デイヴィドソンのATC判断 $\text{pf}(x \succ y, \mathcal{E})$）。
+* <strong>即時報酬に敏感な領域群</strong>：中脳ドーパミン系と関連する領域（腹側線条体など）は、即時報酬を含む選択で活動が強まった。これを単一の「$\beta$ システム」やプラトンの欲望的部分と同一視することはできない。
+* <strong>遅延にかかわらず活動する領域群</strong>：外側前頭前野や頭頂葉後部の領域は、遅延報酬の選択にも活動した。これを単一の「$\delta$ システム」やプラトンの理性的部分と同一視することもできない。
 
-つまり、時点 $t=9 \sim 10$ において、外側前頭前皮質（$\delta$ システム）は依然として「総合的に見れば LL のほうが価値が高い（$\text{pf}(\text{LL} \succ \text{SS}, \mathcal{E})$）」と計算し続けているにもかかわらず、腹側線条体（$\beta$ システム）のドーパミン的急騰が運動系への主導権を奪うことで、「よくないとわかっているのに選んでしまう」という共時的アクラシアが神経生物学的に実現されるのである。
+この実験結果から、特定の個人が誘惑の瞬間にも「LL がよい」と判断しながら、別の神経回路に行動を奪われたと結論づけることはできない。脳活動と選択の関係は、哲学的なアクラシアの定義と区別して解釈する必要がある。
 
 ---
 
@@ -396,7 +396,7 @@ flowchart TD
 2. <strong>ペイオフ構造の改変・ペナルティ契約（Payoff Modification / Commitment Contracts）</strong>：
    時点 $t_1$ で SS を選択した場合に、即座に発生するペナルティ（コスト $C > 0$）を事前に設定しておく。先ほどの数値例（$t=9$ で $V_{\text{SS}}(9) = 33.33,\; V_{\text{LL}}(9) = 25.00$）において、もし事前に「SS を選んだら即座に $C = 15$ の罰金（または社会的恥）が発生する」という拘束契約を結んでおけば、$t=9$ における SS の純価値は $33.33 - 15 = 18.33 < 25.00$ となり、選好逆転そのものが数学的に消滅する！
 3. <strong>強制的遅延の挿入（Delay Injection / Cooling-off）</strong>：
-   双曲割引が暴走するのは遅延 $D_{\text{SS}} \to 0$ の極限だけである。したがって、SS を欲してから実際に入手できるまでに必ず一定の待機時間 $\delta$（例：$D_{\text{SS}} \ge 4$）が生じるよう環境を設計すれば、比較は常に曲線の平坦な裾野で行われ、常に $V_{\text{LL}} > V_{\text{SS}}$ が維持される。
+   SS を欲してから実際に入手できるまで待ち時間を設けると、選択時点での遅延が短い状態から比較することを避けられる場合がある。効果は報酬額、遅延、割引パラメータに依存するため、一定の待機時間で常に LL が優位になるとは限らない。
 
 ### 7.2 ジョージ・エインズリーの『ピコエコノミクス』：個人的ルール（Personal Rules）と選択の束ね効果（Bundling）
 
@@ -408,20 +408,20 @@ flowchart TD
 
 ところが、もし主体が<strong>「明確な境界線を持つ個人的ルール（Bright-Line Personal Rule）」</strong>——たとえば「平日はいかなる理由があっても午前0時以降はスマートフォンを見ない」——を定め、<strong>「今夜の私がこのルールを守るか破るかは、明日以降のすべての未来の私がこのルールを信じて守るかどうかの『判例（Precedent）』になる」</strong>と認識したとしたらどうなるか。
 
-このとき、時点 $t=9$ の主体が天秤にかけているのは、「今夜1回分の SS 対 今夜1回分の LL」ではなく、<strong>「今日から将来にわたる $N$ 回分の SS の系列全体の現在価値」対「今日から将来にわたる $N$ 回分の LL の系列全体の現在価値」という『束（Bundle）』の比較</strong>へと変化する！
+このモデルでは、時点 $t=9$ の主体が比較するものを、「今夜1回分の SS 対今夜1回分の LL」から、<strong>今日から将来にわたる複数回分の SS と LL の現在価値の合計</strong>へ広げて考える。実際の選択が必ずこの合計に従うという意味ではなく、Ainslie の束ね化の考えを数値例で示す。
 
-ここで双曲関数 $V(D) = \frac{A}{1 + k D}$ のもう一つの驚くべき数学的性質が味方をする。双曲関数は $D \to 0$ で急騰する代わりに、<strong>遠い未来（$D$ が大きい領域）における減衰が指数関数 $e^{-rD}$ よりもはるかに緩やかであり、裾野が非常に厚い（Fat Tail）</strong>という特徴を持つ。そのため、未来の $N$ 回分の報酬（たとえば間隔 $\tau = 10$ ごとに到来する一連の報酬 $i = 0, 1, 2, \dots, N$）を足し合わせると、以下のようになる。
+ここで双曲関数 $V(D) = \frac{A}{1 + k D}$ は、遅延が大きくなるにつれて指数割引より緩やかに減衰する。この特徴を持つモデルでは、複数回の報酬を足し合わせた価値が単発の比較と異なる場合がある。間隔 $\tau = 10$ で合計 $M$ 回到来する報酬を、$i=0$ から $M-1$ まで加えると、次のように表せる。
 
-$$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{N} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
+$$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{LL}}}{1 + k(D_{\text{LL}} + i \cdot \tau)}, \qquad V_{\text{bundle}}^{\text{SS}}(t) = \sum_{i=0}^{M-1} \frac{A_{\text{SS}}}{1 + k(D_{\text{SS}} + i \cdot \tau)}$$
 
-先ほどの数値例（$A_{\text{SS}}=50, A_{\text{LL}}=100, k=0.5$、単発では $t=9$ で $V_{\text{SS}}(9) = 33.33 > V_{\text{LL}}(9) = 25.00$）において、周期 $\tau = 10$ で今後わずか $N = 5$ 回分の選択を「1つのルールとして束ねた（Bundled）」場合の合計現在価値を $t=9$ で計算してみよう。
+先ほどの数値例（$A_{\text{SS}}=50, A_{\text{LL}}=100, k=0.5$、単発では $t=9$ で $V_{\text{SS}}(9) = 33.33 > V_{\text{LL}}(9) = 25.00$）において、周期 $\tau = 10$ で合計 $M = 5$ 回分の選択を束ねた場合の合計現在価値を計算しよう。ここでは各系列の $i=0,1,2,3,4$ の5項を足す。
 
 * <strong>SS の5回分の束の価値</strong>（遅延 $D = 1, 11, 21, 31, 41$）：
   $$V_{\text{bundle}}^{\text{SS}}(9) = \frac{50}{1.5} + \frac{50}{6.5} + \frac{50}{11.5} + \frac{50}{16.5} + \frac{50}{21.5} \approx 33.33 + 7.69 + 4.35 + 3.03 + 2.33 = 50.73$$
 * <strong>LL の5回分の束の価値</strong>（遅延 $D = 6, 16, 26, 36, 46$）：
   $$V_{\text{bundle}}^{\text{LL}}(9) = \frac{100}{4.0} + \frac{100}{9.0} + \frac{100}{14.0} + \frac{100}{19.0} + \frac{100}{24.0} \approx 25.00 + 11.11 + 7.14 + 5.26 + 4.17 = 52.68$$
 
-なんと、単発では $33.33$ 対 $25.00$ で圧倒的に負けていた $t=9$ の直前局面において、<strong>わずか5回分の選択を「個人的ルール」として束ねるだけで、$V_{\text{bundle}}^{\text{LL}}(9) = 52.68 > V_{\text{bundle}}^{\text{SS}}(9) = 50.73$ となり、誘惑の直前でも LL の優位（自己制御）が逆転せずに維持される</strong>のである！（束ねる回数 $N$ が増えれば増えるほど、対数級数的に LL の優位は盤石になる）。
+この数値例では、単発では $33.33$ 対 $25.00$ で SS が上回る $t=9$ の局面でも、5回分を束ねると $V_{\text{bundle}}^{\text{LL}}(9) = 52.68 > V_{\text{bundle}}^{\text{SS}}(9) = 50.73$ となる。これは指定した報酬額、間隔、割引率にもとづく例であり、束ねる回数を増やせば常に自己制御が成功するという一般則ではない。
 
 同時に、このエインズリーのモデルは以下の2つの重大な実践的教訓を私たちに教えてくれる。
 
@@ -436,10 +436,10 @@ $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D
 
 本稿では、「よくないとわかっているのに、なぜ選んでしまうのか」というアクラシア（意志の弱さ）の謎をめぐって、2400年にわたる哲学と科学の対話を辿ってきた。最後に、私たちが到達した知見を統合しておこう。
 
-1. <strong>ソクラテスの洞察の現代的復権</strong>：ソクラテスが『プロタゴラス』で喝破した「時間的近接性が快楽と苦痛の主観的大きさを歪める」という指摘は、単なる比喩ではなく、現代行動経済学における<strong>双曲割引関数 $V(D) = \frac{A}{1 + k D}$</strong> として文字通り数理的に実証された。
-2. <strong>プラトン・アリストテレスから神経科学へ</strong>：人間の心は単一の冷徹な計算機ではなく、長期的・総合的価値を推論する理性的システム（外側前頭前皮質 / $\delta$ システム）と、眼前の知覚的報酬に反応する情動・欲求システム（腹側線条体 / $\beta$ システム）の複合体であり、情念の高まりは実践的三段論法の個別的小前提（知覚的注意）を麻痺させる。
+1. <strong>ソクラテスの洞察と現代のモデル</strong>：ソクラテスは『プロタゴラス』で、時間的な近さが快楽や苦痛の見積もりを歪めうると論じた。現代の時間選好研究には双曲割引関数 $V(D) = \frac{A}{1 + k D}$ などの数理モデルがある。これらは古代の議論をそのまま実証したものではなく、時間的選択を定量的に調べる枠組みである。
+2. <strong>プラトン・アリストテレスと神経科学</strong>：McClure らのfMRI研究では、即時報酬を含む選択に関連する領域群と、遅延にかかわらず活動する領域群が観察された。ただし、これらを哲学上の心の区分や単一の「$\beta$／$\delta$ システム」と一対一に対応させることはできない。
 3. <strong>デイヴィドソンとホルトンによる論理構造の解明</strong>：私たちは「すべての事情を考慮した条件付き判断 $\text{pf}(x \succ y, \mathcal{E})$」を保持したまま、非理性的な因果的干渉によって「無条件の意図 $y \succ x$」へと飛躍してしまう（デイヴィドソン）。また、誘惑の渦中で「事前の決意（Resolution）」を安易に再考・再計算すること自体が意志の弱さの核心である（ホルトン）。
-4. <strong>事前拘束と選択の束ね化による克服</strong>：したがって、真の自己制御（Self-Control）およびアリストテレスの言う<strong>実践的知恵（$\phi\rho\acute{\omicron}\nu\eta\sigma\iota\varsigma$ / Phronesis）</strong>とは、誘惑が目の前に迫った午前3時（$t=9$）になってから精神論で歯を食いしばることではない。その時点ではすでに双曲曲線は交差し、脳の報酬系はハイジャックされている。真の知恵とは、自分が冷静な時点（$t=0$）において、<strong>「未来の自分は必ず時間的錯覚と情念によって認知的に揺らぐ有限な存在である」という人間的脆弱性を謙虚に認め、ユリシーズのように物理的・制度的な事前拘束（Precommitment）を環境に仕掛け、あるいはエインズリーが示した明確な個人的ルールによって日々の選択を未来への一貫した束（Bundle）として織り上げていくアーキテクチャの技法</strong>にほかならないのである。
+4. <strong>事前拘束と個人的ルール</strong>：自己制御の一つの方法は、誘惑が強まる前に環境を整えたり、行動のルールを決めたりすることである。事前拘束や Ainslie の束ね化は、将来の選択を考えるための理論的な枠組みを与える。ただし、ここで示した数理例は特定のパラメータにもとづくもので、すべての状況で同じ結果や実践的効果を保証するものではない。
 
 ---
 
@@ -453,9 +453,10 @@ $$V_{\text{bundle}}^{\text{LL}}(t) = \sum_{i=0}^{N} \frac{A_{\text{LL}}}{1 + k(D
 * Rorty, Amélie Oksenberg (1980). "Where Does the Akratic Break Take Place?" *Australasian Journal of Philosophy*, 58(4), 333–346.
 * Mele, Alfred R. (1987). *Irrationality: An Essay on Akrasia, Self-Deception, and Self-Control*. Oxford University Press.
 * Holton, Richard (1999). "Intention and Weakness of Will." *The Journal of Philosophy*, 96(5), 241–262.
-* Ainslie, George (1975). "Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control." *Psychological Bulletin*, 82(4), 463–496.
+* Ainslie, George (1975). "Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control." *Psychological Bulletin*, 82(4), 463–496. [https://doi.org/10.1037/h0076860](https://doi.org/10.1037/h0076860)
 * Ainslie, George (1992). *Picoeconomics: The Strategic Interaction of Successive Motivational States within the Person*. Cambridge University Press.
 * Elster, Jon (1979). *Ulysses and the Sirens: Studies in Rationality and Irrationality*. Cambridge University Press.
 * Schelling, Thomas C. (1984). *Choice and Consequence*. Harvard University Press.
-* Laibson, David (1997). "Golden Eggs and Hyperbolic Discounting." *Quarterly Journal of Economics*, 112(2), 443–478.
-* McClure, Samuel M., Laibson, David I., Loewenstein, George, & Cohen, Jonathan D. (2004). "Separate Neural Systems Value Immediate and Delayed Monetary Rewards." *Science*, 306(5695), 503–507.
+* Thaler, Richard (1981). "Some Empirical Evidence on Dynamic Inconsistency." *Economics Letters*, 8(3), 201–207. [https://doi.org/10.1016/0165-1765(81)90067-7](https://doi.org/10.1016/0165-1765(81)90067-7)
+* Laibson, David (1997). "Golden Eggs and Hyperbolic Discounting." *Quarterly Journal of Economics*, 112(2), 443–478. [https://doi.org/10.1162/003355397555253](https://doi.org/10.1162/003355397555253)
+* McClure, Samuel M., Laibson, David I., Loewenstein, George, & Cohen, Jonathan D. (2004). "Separate Neural Systems Value Immediate and Delayed Monetary Rewards." *Science*, 306(5695), 503–507. [https://doi.org/10.1126/science.1100907](https://doi.org/10.1126/science.1100907)
