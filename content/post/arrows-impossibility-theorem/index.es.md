@@ -49,7 +49,7 @@ Por ejemplo, ya sea una opinión "A > B > C" o "C > A > B", sin importar el orde
 Si todos piensan que "la alternativa A es preferible a la alternativa B (A > B)", entonces el resultado para la sociedad en su conjunto también debe ser "A > B". Parece una exigencia sumamente natural.
 
 ### Condición 3: Independencia de alternativas irrelevantes (Independence of Irrelevant Alternatives, IIA)
-El orden social de dos alternativas A y B debe determinarse únicamente por el orden relativo de A y B para cada votante, y no debe verse afectado por la existencia de una tercera alternativa irrelevante C o su posición relativa respecto a ella.
+El orden social entre A y B debe depender únicamente de cómo ordena cada votante esas dos alternativas. No debe cambiar por la incorporación de una tercera alternativa C ni por el lugar que cada votante le asigne respecto de A y B.
 
 ### Condición 4: No dictadura (Non-dictatorship)
 No debe ser un sistema donde, independientemente de la opinión de todas las demás personas, la opinión de una persona específica (el dictador) se convierta siempre directamente en la decisión de la sociedad en su conjunto.
@@ -151,7 +151,7 @@ Las condiciones de Arrow se formalizan de la siguiente manera:
 
 3. **Independencia de alternativas irrelevantes (I)**:
    Para cualesquiera dos perfiles $P, P'$ y cualesquiera $x, y \in X$, si la relación de orden relativo entre $x, y$ para todo votante $i$ es igual en $P$ y en $P'$, entonces la relación de orden relativo de $x, y$ en $F(P)$ y $F(P')$ también es igual.
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **No dictadura (D)**:
    No existe un dictador $d \in V$ tal que para cualquier perfil $P$, independientemente de las preferencias de otros votantes, su preferencia estricta siempre se decida como la preferencia de la sociedad.

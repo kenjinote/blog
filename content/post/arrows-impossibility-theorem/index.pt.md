@@ -49,7 +49,7 @@ Por exemplo, o sistema de agregação deve ser capaz de aceitar opiniões como "
 Se todos consideram que "a alternativa A é preferível à B (A > B)", então o resultado para toda a sociedade também deve ser "A > B". Parece uma exigência extremamente óbvia.
 
 ### Condição 3: Independência de Alternativas Irrelevantes (Independence of Irrelevant Alternatives, IIA)
-A posição social relativa de duas alternativas, A e B, deve depender apenas do ranking relativo de A e B por parte dos eleitores individuais, e não deve ser influenciada pela existência de uma terceira alternativa C não relacionada, nem pela posição de C.
+A classificação social entre A e B deve depender apenas de como cada eleitor ordena essas duas alternativas. Ela não deve mudar quando uma terceira alternativa C é acrescentada, nem conforme a posição que cada eleitor atribui a C em relação a A e B.
 
 ### Condição 4: Não-ditadura (Non-dictatorship)
 O sistema não deve permitir que a opinião de um indivíduo específico (o ditador) se torne sempre a decisão de toda a sociedade, independentemente da opinião de todos os outros.
@@ -151,7 +151,7 @@ As condições de Arrow formulam-se assim:
 
 3. **Independência de Alternativas Irrelevantes (I)**:
    Para quaisquer dois perfis $P, P'$ e para quaisquer $x, y \in X$, se a relação de ordem relativa entre $x$ e $y$ for idêntica em $P$ e $P'$ para todos os eleitores $i$, então a relação de ordem relativa entre $x$ e $y$ em $F(P)$ e $F(P')$ também será idêntica.
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **Não-ditadura (D)**:
    Não existe nenhum ditador $d \in V$ tal que, para qualquer perfil $P$, a sua forte preferência se torne sempre a preferência da sociedade, independentemente da preferência de outros eleitores.

@@ -33,7 +33,7 @@ L'expression « élections équitables » désigne ici quelques critères intuit
 Pour examiner le théorème, nous mettons en place la situation suivante :
 
 - Un ensemble d'options $X = \{A, B, C, \dots\}$ (*trois options ou plus)
-- Un ensemble d'électeurs $V = \{1, 2, \dots, n\}$ (*trois personnes ou plus)
+- Un ensemble d'électeurs $V = \{1, 2, \dots, n\}$ (*deux personnes ou plus)
 - Chaque électeur possède son propre « ordre de préférence (classement) » pour ces options.
 - Une **fonction de bien-être social (Social Welfare Function)** $F$ : c'est la fonction (ou la règle de décompte des élections) qui prend les préférences de tous les électeurs en entrée, et qui produit l'ordre de préférence global de la société en sortie.
 
@@ -49,7 +49,7 @@ Par exemple, que l'opinion soit « A > B > C » ou « C > A > B », le système 
 Si tout le monde pense que « l'option A est préférable à l'option B (A > B) », le résultat pour l'ensemble de la société doit également être « A > B ». C'est une exigence qui semble extrêmement naturelle.
 
 ### Condition 3 : Indépendance aux alternatives non pertinentes (Independence of Irrelevant Alternatives, IIA)
-L'ordre social entre deux options A et B ne doit dépendre que du classement relatif de A et de B par les électeurs individuels, et ne doit pas être affecté par la présence d'une troisième option non pertinente C, ni par son classement par rapport à C.
+Le classement social entre A et B ne doit dépendre que de la manière dont chaque électeur classe ces deux options. Il ne doit pas changer si une troisième option C est ajoutée, ni selon la place que chaque électeur attribue à C par rapport à A et B.
 
 ### Condition 4 : Non-dictature (Non-dictatorship)
 Le système ne doit pas permettre que l'opinion d'une seule personne (le dictateur) devienne toujours la décision de la société entière, indépendamment des opinions de tous les autres.
@@ -151,7 +151,7 @@ Les conditions d'Arrow se formulent ainsi :
 
 3. **Indépendance aux alternatives non pertinentes (I)** :
    Pour tous les profils $P, P'$ et pour toutes options $x, y \in X$, si la relation d'ordre relative entre $x, y$ chez tous les électeurs $i$ est identique dans $P$ et dans $P'$, alors la relation d'ordre relative entre $x, y$ dans $F(P)$ et $F(P')$ est également identique.
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **Non-dictature (D)** :
    Il n'existe aucun dictateur $d \in V$ tel que, pour tout profil $P$ et pour toutes options $x, y \in X$, sa stricte préférence détermine toujours celle de la société, quelles que soient les préférences des autres électeurs.

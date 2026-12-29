@@ -3,38 +3,38 @@
   "reviews": {
     "post/arrows-impossibility-theorem/index.en.md": {
       "source": "post/arrows-impossibility-theorem/index.md",
-      "sourceHash": "805d0da79e557003f3d113bb79a744aa62f82c293e938cf505f3d294f901882c",
-      "translationHash": "2c18d3d0726db288d058b7cb7b6596b9e540cc4d4295068f35e0232e28cdd34b",
-      "reviewedAt": "2026-11-28",
+      "sourceHash": "527aa3f73182f596cd71bd58216e22e6d5160434e28e6fac3423709c3180ced0",
+      "translationHash": "4066e0b7ad55fc25fea98cebe4105032cd04ba43f20f499d8f47f4236552ebb2",
+      "reviewedAt": "2026-12-29",
       "reviewer": "Codex (AI)",
       "reviewKind": "ai",
-      "summary": "Reviewed the English translation against the complete Japanese source, including the fairness criteria, Condorcet and Borda examples, formal theorem, formulas, diagrams, and self-links. Corrected the two-voter threshold, title and description, malformed list notation, non-dictatorship wording, and a mistranslation of preference acceptability. Duplicate publication-date metadata was removed in this reviewed revision; the article body is unchanged.",
+      "summary": "Completed a full re-review of this locale against the current Japanese article. Corrected the two-voter minimum, clarified IIA wording, checked every section and example, and aligned the formal IIA expression with weak rankings that include indifference.",
       "checks": {
         "meaning": {
           "status": "checked",
-          "note": "Compared the introduction, six second-level sections, seven subsections, numerical examples, and conclusion; no sections were missing. Removed the erroneous duplicate date added by the 2026-09-24 batch update; retained the prior, source-backed publication date. Article text was unchanged."
+          "note": "Compared every section with the current Japanese source, including the theorem explanation, all four conditions, Condorcet and Borda examples, formal theorem statement, practical implications, and conclusion. The German edition was expanded to cover the complete source structure."
         },
         "terminology": {
           "status": "checked",
-          "note": "Checked social welfare function, unrestricted domain, Pareto unanimity, independence of irrelevant alternatives, non-dictatorship, Condorcet paradox, and Borda count terminology."
+          "note": "Checked localized wording for social welfare function, unrestricted domain, Pareto unanimity, independence of irrelevant alternatives, non-dictatorship, Condorcet paradox, Borda count, and single-peaked preferences."
         },
         "mathematics": {
           "status": "checked",
-          "note": "Compared all formal Arrow conditions and displayed expressions, the theorem's two-voter threshold, and both Borda score calculations. The social ranking formulas and examples agree with the Japanese source."
+          "note": "Checked the minimum of three alternatives and two voters, all Borda point totals, U/P/I/D conditions, and formula notation. The IIA formula compares each weak pairwise ranking in both directions and therefore preserves indifference."
         },
         "code": {
           "status": "checked",
-          "note": "Compared all three Mermaid diagrams for the fairness conditions, Condorcet cycle, and logical implication of the theorem. No executable code occurs."
+          "note": "Compared all three Mermaid diagrams for the fairness criteria, Condorcet cycle, and theorem implication. The translated editions preserve the source relationships and contain no executable code."
         },
         "links": {
           "status": "checked",
-          "note": "Compared the six English-route Markdown self-links; each links to this article's English route. The Japanese source also includes a separate English title link in its bilingual introduction, which is not needed in the English translation."
+          "note": "Checked localized self-links for this article. All twelve language routes resolve on the published site; this branch's changed article content has not yet been deployed."
         }
       },
       "limitations": [
-        "AI review by Codex, not human proofreading; a native English editor may refine style and specialist terminology.",
-        "The voter-threshold correction was cross-checked against a formalization for two individuals and three alternatives; other historical claims were compared with the supplied Japanese source, not independently fact-checked.",
-        "This is locale 2 of 12 for the article; 10 locales remain. Publication verification is pending; no deployment was performed."
+        "This is an AI review by Codex, not human proofreading; native-language economics editors may refine style and specialist terminology.",
+        "The review checks translation fidelity and formula consistency; it is not an independent proof of Arrow's theorem or a full fact-check of every historical and political claim.",
+        "The edited branch has not been published, so rendered output and the corrected public page have not been verified."
       ]
     }
   }

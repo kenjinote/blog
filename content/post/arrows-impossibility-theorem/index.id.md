@@ -24,7 +24,7 @@ Dalam artikel ini, kami akan menjelaskan secara rinci apa arti dari teorema ini,
 
 ## 1. Apa itu [Teorema Ketidakmungkinan Arrow](https://kenji.blog/id/p/arrows-impossibility-theorem/)?
 
-Singkatnya, [Teorema Ketidakmungkinan Arrow](https://kenji.blog/id/p/arrows-impossibility-theorem/) menyatakan bahwa: **"Ketika ada tiga atau lebih pemilih yang memilih dari tiga atau lebih pilihan, tidak mungkin untuk memenuhi semua kondisi dari 'pemilu (aturan pengambilan keputusan) yang adil' secara bersamaan."**
+Singkatnya, teorema Arrow menyatakan bahwa jika terdapat setidaknya tiga alternatif, setiap fungsi kesejahteraan sosial yang menggabungkan preferensi semua orang dan memenuhi domain universal, prinsip Pareto, serta independensi alternatif yang tidak relevan harus bersifat diktatorial.
 
 "Pemilu yang adil" di sini mengacu pada beberapa kondisi yang secara intuitif kita rasakan "adil". Arrow mendefinisikan kondisi rasional minimum yang harus dipenuhi masyarakat, dan menunjukkan bahwa kondisi-kondisi tersebut secara logis tidak selaras.
 
@@ -33,7 +33,7 @@ Singkatnya, [Teorema Ketidakmungkinan Arrow](https://kenji.blog/id/p/arrows-impo
 Untuk memahami teorema ini, mari kita tetapkan situasi berikut:
 
 - Himpunan pilihan $X = \{A, B, C, \dots\}$ (※ pilihan berjumlah tiga atau lebih)
-- Himpunan pemilih $V = \{1, 2, \dots, n\}$ (※ pemilih berjumlah tiga atau lebih)
+- Himpunan pemilih $V = \{1, 2, \dots, n\}$ (※ pemilih berjumlah dua atau lebih)
 - Setiap pemilih memiliki "urutan preferensi (peringkat)" masing-masing terhadap pilihan tersebut.
 - **Fungsi Kesejahteraan Sosial (Social Welfare Function)** $F$: Sebuah fungsi yang menerima urutan preferensi dari semua pemilih sebagai input dan menghasilkan urutan preferensi masyarakat secara keseluruhan sebagai output (yaitu, aturan agregasi/penghitungan pemilu).
 
@@ -45,11 +45,11 @@ Arrow mengajukan empat (atau diperluas menjadi lima) kondisi berikut yang harus 
 Kondisi ini menyatakan bahwa pemilih boleh memiliki urutan preferensi (peringkat) apa pun.
 Misalnya, baik pendapat "A > B > C" maupun "C > A > B", apa pun urutannya, sistem agregasi harus menerimanya dan mampu menentukan urutan bagi masyarakat secara keseluruhan tanpa mengalami kesalahan.
 
-### Kondisi 2: Aklamasi / Prinsip Pareto (Pareto Principle / Unanimity)
+### Kondisi 2: Prinsip Pareto (Unanimity)
 Jika semua orang berpikir bahwa "pilihan A lebih disukai daripada pilihan B (A > B)", maka hasil untuk masyarakat secara keseluruhan juga harus "A > B". Kondisi ini tampak seperti tuntutan yang sangat wajar.
 
 ### Kondisi 3: Independensi dari Pilihan yang Tidak Relevan (Independence of Irrelevant Alternatives, IIA)
-Peringkat sosial antara dua pilihan, A dan B, harus ditentukan semata-mata oleh peringkat relatif A dan B dari masing-masing pemilih, dan tidak boleh dipengaruhi oleh keberadaan pilihan ketiga yang tidak relevan (C), maupun peringkat terhadap C.
+Peringkat sosial antara A dan B hanya boleh bergantung pada bagaimana setiap pemilih mengurutkan kedua pilihan tersebut. Peringkat itu tidak boleh berubah ketika alternatif ketiga C ditambahkan atau ketika pemilih menempatkan C secara berbeda relatif terhadap A dan B.
 
 ### Kondisi 4: Non-Diktator (Non-dictatorship)
 Sistem tidak boleh sedemikian rupa sehingga pendapat dari satu orang tertentu (diktator) selalu menjadi keputusan masyarakat secara keseluruhan, tanpa mempedulikan pendapat semua orang lain.
@@ -62,7 +62,7 @@ Sistem tidak boleh sedemikian rupa sehingga pendapat dari satu orang tertentu (d
 graph TD
     subgraph "Kondisi Pemilu yang Adil"
         C1["Domain Tidak Terbatas"]
-        C2["Aklamasi"]
+        C2["Prinsip Pareto"]
         C3["Independensi dari Pilihan yang Tidak Relevan (IIA)"]
         C4["Non-Diktator"]
     end
@@ -145,13 +145,13 @@ Kondisi Arrow diformulasikan sebagai berikut:
 1. **Domain Tidak Terbatas (U)**:
    $F$ terdefinisi untuk semua profil $P$ yang mungkin, di mana setiap $\succeq_i$ adalah relasi biner yang lengkap dan transitif atas $X$.
 
-2. **Aklamasi / Prinsip Pareto (P)**:
+2. **Prinsip Pareto (P)**:
    Untuk setiap pilihan $x, y \in X$, jika untuk semua pemilih $i \in V$ berlaku $x \succ_i y$, maka $x \succ y$ juga berlaku pada $F(P)$.
    $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y) \implies x \succ y $$
 
 3. **Independensi dari Pilihan yang Tidak Relevan (I)**:
    Untuk setiap dua profil $P, P'$ dan setiap $x, y \in X$, jika urutan relatif antara $x, y$ untuk semua pemilih $i$ adalah sama dalam $P$ dan $P'$, maka urutan relatif dari $x, y$ dalam $F(P)$ dan $F(P')$ juga sama.
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **Non-Diktator (D)**:
    Untuk profil $P$ mana pun, tidak ada diktator $d \in V$ yang selalu dapat menentukan preferensi kuatnya sendiri sebagai preferensi masyarakat, tanpa mempedulikan preferensi pemilih lain.
@@ -165,11 +165,11 @@ Dengan kata lain, $F$ yang memenuhi (U), (P), (I), dan (D) secara bersamaan tida
 graph TD
     subgraph "Konsekuensi Logis"
         A_U["Kondisi U (Domain Tidak Terbatas)"] --> AND1(("AND"))
-        A_P["条件P (Aklamasi)"] --> AND1
+        A_P["Kondisi P (Prinsip Pareto)"] --> AND1
         A_I["Kondisi I (IIA)"] --> AND1
         
         AND1 -->|"Sebagai Konsekuensi Logis"| D_TRUE["Keberadaan Diktator (Dictatorship)"]
-        D_FALSE["条件D (Non-Diktator)"] --> CONFLICT{{"Kontradiksi・不成立"}}
+        D_FALSE["Kondisi D (Non-Diktator)"] --> CONFLICT{{"Kontradiksi / Tidak terpenuhi"}}
         
         D_TRUE -.->|"Bertentangan"| D_FALSE
         D_TRUE -.->|"Menyebabkan"| CONFLICT

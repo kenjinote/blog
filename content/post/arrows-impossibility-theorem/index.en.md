@@ -24,7 +24,7 @@ In this article, we will explain in detail what this theorem means, incorporatin
 
 ## 1. What is [Arrow's Impossibility Theorem](https://kenji.blog/en/p/arrows-impossibility-theorem/)?
 
-Put simply, Arrow's Impossibility Theorem says that with at least three alternatives, any social welfare function that aggregates everyone's rankings and satisfies unrestricted domain, Pareto unanimity, and independence of irrelevant alternatives must be dictatorial.
+Put simply, with at least three alternatives and two voters, any social welfare function that aggregates everyone's rankings and satisfies unrestricted domain, Pareto unanimity, and independence of irrelevant alternatives must be dictatorial.
 
 Here, a "fair election" refers to several conditions that we intuitively feel "would make it fair." Arrow defined the minimum reasonable conditions that a society should meet and showed that they are logically incompatible.
 
@@ -49,7 +49,7 @@ For example, whether the opinion is "A > B > C" or "C > A > B," the aggregation 
 If everyone thinks "Option A is preferable to Option B (A > B)," then the result for society as a whole must also be "A > B." This seems like an extremely natural requirement.
 
 ### Condition 3: Independence of Irrelevant Alternatives (IIA)
-The social ranking of any two options A and B should be determined solely by the relative ranking of A and B by individual voters, and must not be affected by the existence of an irrelevant third option C, or their ranking relative to C.
+The social ranking between A and B must depend only on how each voter ranks A against B. It must not change when a third option C is added or when voters rank C differently relative to A and B.
 
 ### Condition 4: Non-dictatorship
 The system must not be such that the opinion of one specific person (a dictator) always becomes the decision of the entire society exactly as it is, regardless of the opinions of all other people.
@@ -151,7 +151,7 @@ Arrow's conditions are formulated as follows:
 
 3. **Independence of Irrelevant Alternatives (I)**:
    For any two profiles $P, P'$ and any $x, y \in X$, if the relative ordering between $x, y$ for every voter $i$ is the same in $P$ and $P'$, then the relative ordering of $x, y$ in $F(P)$ and $F(P')$ is also the same.
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **Non-dictatorship (D)**:
    There exists no dictator $d \in V$ such that for any profile $P$, regardless of the preferences of other voters, their own strict preference can always be determined as the society's preference.

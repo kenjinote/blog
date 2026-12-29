@@ -49,7 +49,7 @@ slug: "arrows-impossibility-theorem"
 如果所有人都認為「選項A比選項B更好（A > B）」，那麼整個社會的結果也必須是「A > B」。這似乎是非常理所當然的要求。
 
 ### 條件3：無關選項的獨立性（Independence of Irrelevant Alternatives, IIA）
-某兩個選項 A 和 B 之間的社會排名，應該只由個別選民對 A 和 B 的相對排名來決定，不應該受到無關的第三個選項 C 的存在，或對 C 的排名所影響。
+A 和 B 之間的社會排名只能取決於每位選民如何排列這兩個選項。即使加入第三個選項 C，或選民改變 C 相對於 A、B 的位置，A 和 B 的社會排名也不應改變。
 
 ### 條件4：非獨裁性（Non-dictatorship）
 這項條件規定，系統不能無論其他所有人的意見如何，總是讓特定一人（獨裁者）的意見直接成為整個社會的決定。
@@ -151,7 +151,7 @@ graph LR
 
 3. **無關選項的獨立性 (I)** ：
    對於任意兩個配置 $P, P'$ 以及任意的 $x, y \in X$ ，如果在所有選民 $i$ 中， $x, y$ 之間的相對順序關係在 $P$ 和 $P'$ 是相等的，那麼 $F(P)$ 和 $F(P')$ 之中 $x, y$ 的相對順序關係也是相等的。
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **非獨裁性 (D)** ：
    對於任何的配置 $P$ ，都不存在一個獨裁者 $d \in V$ ，可以無論其他選民的偏好為何，總是能將自己強烈的偏好決定為社會的偏好。

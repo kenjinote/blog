@@ -49,7 +49,7 @@ slug: "arrows-impossibility-theorem"
 如果所有人都认为“选项A比选项B更好（A > B）”，那么作为整个社会的结果也必须是“A > B”，这是一个显得理所应当的条件。
 
 ### 条件3：无关选项的独立性（Independence of Irrelevant Alternatives, IIA）
-某两个选项 A 和 B 的社会排名，应该仅由各个选民对 A 和 B 的相对排名决定，而不应该受到无关的第三个选项 C 的存在，或者对 C 的排名的影响，这样一个条件。
+A 和 B 之间的社会排名只能取决于每位选民如何排列这两个选项。即使加入第三个选项 C，或选民改变 C 相对于 A、B 的位置，A 和 B 的社会排名也不应改变。
 
 ### 条件4：非独裁性（Non-dictatorship）
 系统不能无论其他所有人的意见如何，总是让特定1人（独裁者）的意见原封不动地成为整个社会的决定，这样一个条件。
@@ -151,7 +151,7 @@ graph LR
 
 3. **无关选项的独立性 (I)** ：
    对于任意两个偏好组合 $P, P'$ 以及任意的 $x, y \in X$ ，如果所有选民 $i$ 在 $P$ 和 $P'$ 中对 $x, y$ 之间的相对顺序关系相同，那么 $F(P)$ 和 $F(P')$ 中对 $x, y$ 的相对顺序关系也相同。
-   $$ \forall x, y \in X, \ (\forall i \in V, \ x \succ_i y \iff x \succ'_i y) \implies (x \succ y \iff x \succ' y) $$
+   $$ \forall x, y \in X, \ (\forall i \in V, \ (x \succeq_i y \iff x \succeq'_i y) \land (y \succeq_i x \iff y \succeq'_i x)) \implies ((x \succeq y \iff x \succeq' y) \land (y \succeq x \iff y \succeq' x)) $$
 
 4. **非独裁性 (D)** ：
    不存在这样的独裁者 $d \in V$ ，对于任何偏好组合 $P$ ，不论其他选民的偏好如何，他总能将其强烈的个人偏好决定为社会的偏好。
